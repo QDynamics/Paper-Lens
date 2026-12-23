@@ -1,0 +1,5 @@
+In order to test whether correlated noise limits a quantum sensor, we measured the phase of two spins in the same magnetic field. We varied the distance between the spins from 2 to 20 micrometres and kept the interrogation time fixed at 40 microseconds.
+
+We performed an analysis of 600 trials at each separation. At 2 micrometres, the variance of the phase difference was 0.018 radians squared. At 20 micrometres, it rose to 0.071 radians squared. When we applied independent fields to the two spins, the variance changed by less than 3% over the same range.
+
+These results highlight the importance of spatial correlations in the design of quantum sensors. Our method offers a significant improvement over conventional measurements and paves the way for applications in imaging.

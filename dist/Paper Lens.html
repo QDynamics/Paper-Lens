@@ -1,0 +1,1858 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-8Gm3A3GqsVeovFJEkYuIqiMrhyfGNrE0q6hX1xRbzAU='; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Paper Lens · AI Detector</title>
+  <style>*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#f6f7f5;--paper:#fff;--ink:#202f2d;--muted:#60716f;--faint:#edf1ee;--line:#dde4df;--accent:#155d51;--wash:#e8f4ef;--sub:#f7faf8;--serif:Georgia,"Times New Roman",serif;--shadow:0 1px 2px #1e3a2e07,0 3px 10px #1e3a2e03;--width:1290px}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 "Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}
+.symbols{position:absolute;height:0;width:0}
+.icon{display:block;flex:none;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.icon.small{width:14px;height:14px}
+.icon.mirror{transform:scaleX(-1)}
+button,textarea,input{color:inherit;font:inherit}
+button{display:inline-flex;justify-content:center;align-items:center;gap:7px;border:0;background:none;cursor:pointer;border-radius:7px;font-weight:500;font-size:13.5px;padding:8px 11px;transition:background .13s}
+button:hover{background:var(--faint)}
+button:focus-visible,textarea:focus-visible,input:focus-visible+span{outline:2px solid #499886;outline-offset:2px}
+button:disabled{opacity:.37;cursor:default;background:none}
+button.primary{background:var(--accent);color:var(--paper);padding:8px 14px;font-weight:600}
+.primary:hover{filter:brightness(1.13)}
+button.subtle,.icon-btn{color:var(--muted)}
+.icon-btn{width:34px;height:34px;padding:0}
+.row,.toolbar,.foot,.bar,.brand,.local,.switch,nav{display:flex;align-items:center}
+.spacer{flex:1}
+header{border-bottom:1px solid var(--line);background:var(--paper)}
+.bar,main{width:min(calc(100% - 80px),var(--width));margin:0 auto}
+.bar{height:76px;gap:14px}
+.brand{gap:11px;color:var(--ink);font:600 26px/1 var(--serif);letter-spacing:-1.15px}
+.strap{color:var(--muted);border-left:1px solid var(--line);padding-left:16px;font-size:14px;margin-left:2px}
+.local{gap:6px;font-size:13px;color:var(--accent);font-weight:500}
+#help{border:1px solid var(--line)}
+main{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(385px,1fr);gap:22px;height:calc(100dvh - 135px);min-height:565px;max-height:1140px;margin-top:28px;padding-bottom:1px}
+.paper,aside{display:flex;min-height:0;min-width:0;flex-direction:column;border:1px solid var(--line);background:var(--paper);box-shadow:var(--shadow);border-radius:15px}
+.toolbar,nav{height:64px;flex:none;border-bottom:1px solid var(--line)}
+.toolbar{padding:0 18px;gap:2px}
+#files{position:relative;min-width:0}
+#fileButton{max-width:100%;font-weight:600;gap:9px;font-size:14px}
+#fileButton .icon{color:var(--muted)}
+#filename,#source{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#source{font-weight:600;font-size:13px}
+.divider{height:19px;border-right:1px solid var(--line);margin:0 6px}
+#start{margin-left:6px}
+.dropdown{position:absolute;top:calc(100% + 6px);width:213px;background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:6px;box-shadow:0 12px 32px #15352918;z-index:5}
+.dropdown button{width:100%;gap:11px;justify-content:flex-start;padding:9px 12px}
+#example{border-top:1px solid var(--line);border-radius:0;margin-top:4px}
+.writing{position:relative;flex:1;min-height:0}
+.sheet{position:absolute;inset:0;display:block;padding:clamp(26px,3vw,46px) clamp(28px,3.6vw,55px) 36px;border:0;width:100%;height:100%;margin:0;resize:none;font:normal clamp(18px,1.42vw,21px)/1.8 var(--serif);letter-spacing:normal;word-spacing:normal;white-space:pre-wrap;overflow-wrap:break-word;tab-size:4;overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:var(--line) transparent;background:transparent;color:var(--ink);font-kerning:none;font-variant-ligatures:none}
+#mirror{pointer-events:none;color:transparent;scrollbar-color:transparent transparent}
+#draft:focus{outline:none}
+#draft::selection{background:#98cfc885}
+textarea::placeholder{color:var(--muted);opacity:.8}
+mark{border-radius:2px;background:var(--tint);color:transparent;box-shadow:inset 0 -1.5px var(--spot);padding:2px 0}
+mark.current{background:var(--strong);box-shadow:inset 0 -2px var(--spot)}
+.clarity{--spot:#46a58f;--tint:#daf2e9;--strong:#b8e7d9;--kind:#156650}
+.evidence{--spot:#dba044;--tint:#fff1d3;--strong:#ffe2a4;--kind:#8e5b0f}
+.flow{--spot:#9283cb;--tint:#ede9ff;--strong:#dbd2ff;--kind:#6b56a6}
+.foot{height:54px;padding:0 26px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.switch{gap:8px;cursor:pointer}
+.switch input{opacity:0;position:absolute;width:29px;height:20px}
+.switch span{width:29px;border-radius:12px;background:var(--muted);height:17px;position:relative}
+.switch span::after{content:"";position:absolute;top:3px;left:3px;height:11px;width:11px;border-radius:50%;background:var(--paper);transition:transform .12s}
+.switch input:checked+span{background:var(--accent)}
+.switch input:checked+span::after{transform:translateX(12px)}
+nav{justify-content:space-between;padding:0 6%;gap:8px}
+nav button{position:relative;height:100%;color:var(--muted);padding:0 4px;font-weight:500;font-size:14px;border-radius:0}
+nav button[aria-pressed=true]{color:var(--accent);font-weight:650}
+nav button[aria-pressed=true]::after{position:absolute;content:"";height:3px;bottom:-1px;inset-inline:0;background:var(--accent);border-radius:3px}
+nav button:hover{background:none;color:var(--accent)}
+#badge{display:inline-grid;place-items:center;min-width:21px;padding:0 5px;border-radius:9px;background:var(--wash);color:var(--accent);font-size:12px;font-weight:650;height:20px}
+.scroller{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--line) transparent;flex:1}
+#review-view,.view{padding:23px}
+.overview{padding:17px 18px;border:1px solid var(--line);border-radius:11px;background:var(--sub)}
+h2,h3,p{margin:0}
+h2{font-size:16px;font-weight:630;letter-spacing:-.22px;line-height:1.44}
+h3{font-size:14px;letter-spacing:-.08px;font-weight:600}
+p{font-size:14px;line-height:1.56;color:var(--muted);margin-top:8px}
+.overview h3{font-size:14px}
+.overview button,.refinfo button,#restore,.link{color:var(--accent);gap:3px;padding:1px 0;font-size:12.5px;font-weight:600}
+.overview button:hover,.refinfo button:hover,#restore:hover,.link:hover{background:none;text-decoration:underline}
+.index-row{display:flex;align-items:center;gap:16px;margin-top:10px}
+.big{font:normal 36px/1.1 var(--serif);letter-spacing:-1px;white-space:nowrap}
+.big small{font:13px "Segoe UI",system-ui,sans-serif;color:var(--muted);letter-spacing:0}
+.track{height:7px;position:relative;border-radius:5px;background:linear-gradient(to right,#55a894,#b1cfc1 35%,#d4d8c7 50%,#e8ce99 67%,#dfa254);margin:8px 4px 0}
+.pin{position:absolute;top:50%;transform:translate(-50%,-50%);background:var(--ink);border:2px solid var(--paper);height:14px;width:14px;border-radius:50%;box-shadow:0 0 2px #0004}
+.labels{display:flex;justify-content:space-between;gap:12px;font-size:11.5px;color:var(--muted);margin-top:6px}
+.overview p,.fine{font-size:12.8px;line-height:1.5;color:var(--muted)}
+.note-title{margin:23px 0 12px}
+#notes{display:flex;flex-direction:column;gap:10px}
+.note{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note.open{border-color:var(--spot);box-shadow:0 1px 4px #13362a08}
+.note-head{display:block;padding:13px 16px;width:100%;text-align:left;white-space:normal;border-radius:0}
+.note-head:hover{background:var(--sub)}
+.note-head .row{color:var(--kind);font-weight:600;gap:7px;font-size:12px}
+.note-head .row::before{content:"";width:7px;height:7px;background:var(--spot);border-radius:5px}
+.note-head .icon{color:var(--muted)}
+.note-head strong{display:block;margin-top:4px;font-weight:600;color:var(--ink);font-size:14.5px;line-height:1.42}
+.note.open .note-head .icon{transform:rotate(180deg)}
+.note.open .note-head{padding-bottom:8px}
+.note-body{padding:0 16px 15px}
+.changes{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font:17px/1.5 var(--serif);overflow-wrap:anywhere}
+.changes .icon{color:var(--muted)}
+.changes del{color:var(--muted);text-decoration-color:#b56e5c}
+.changes ins,.changes q{background:var(--tint);border-radius:4px;text-decoration:none;padding:0 5px}
+.note-body p{margin:9px 0 12px;font-size:13.5px}
+.actions{gap:8px}
+.actions button{font-size:13px;padding:6px 11px}
+.view h2{font:normal 23px/1.3 var(--serif);letter-spacing:-.5px}
+.view h3{margin-top:20px}
+#reference{display:block;width:100%;border:1px solid var(--line);background:var(--sub);border-radius:9px;padding:11px 13px;resize:vertical;min-height:95px;font:16px/1.44 var(--serif);margin-top:15px}
+.refinfo{font-size:12px;color:var(--muted);margin:7px 1px 15px}
+table{border-collapse:collapse;margin:12px 0 17px;font-size:13.2px;width:100%}
+th,td{padding:10px 0;text-align:right;vertical-align:middle;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+th{font-weight:600;color:var(--muted);font-size:12px}
+td:first-child,th:first-child{text-align:left;padding-right:6px;width:55%}
+td:nth-child(2){color:var(--accent);font-weight:600}
+.impact{padding:7px 0;border-bottom:1px solid var(--line);font-size:13px}
+.impact b{font-size:12px;color:var(--muted);font-weight:550}
+.view .overview{margin-top:15px}
+.hist{display:flex;align-items:flex-end;gap:5px;height:94px;margin-top:11px;border-bottom:1px solid var(--line)}
+.bin{flex:1;display:flex;gap:2px;height:100%;align-items:flex-end;padding:0 2px}
+.bin.active{background:var(--faint);outline:1px solid var(--line)}
+.bin i{display:block;border-radius:2px 2px 0 0;flex:1}
+.lo{background:#449781}
+.hi{background:#dc9f47}
+.legend{display:flex;align-items:center;font-size:12px;gap:7px;margin:8px 0;color:var(--muted)}
+.legend i{width:9px;height:9px;border-radius:2px}
+.legend .hi{margin-left:10px}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:27px;padding:12px 20px;border-radius:10px;background:var(--ink);color:var(--paper);z-index:8;font-size:14px;box-shadow:var(--shadow);max-width:85%}
+dialog{width:min(90%,536px);border:1px solid var(--line);border-radius:16px;padding:26px 30px 30px;color:var(--ink);background:var(--paper)}
+dialog::backdrop{background:#122f2b55}
+dialog h2{font:normal 25px var(--serif)}
+dialog h3{margin-top:19px}
+dialog p{margin-top:5px}
+@media(max-width:1100px){
+  .bar,main{width:calc(100% - 40px)}
+  main{gap:16px;margin-top:19px;height:calc(100dvh - 116px)}
+  .sheet{padding:27px 27px 30px}
+  #review-view,.view{padding:17px}
+  .toolbar{padding:0 11px}
+  .foot{padding:0 18px}
+  #start{padding:8px}
+}
+@media(max-width:920px){
+  .bar,main{width:calc(100% - 24px)}
+  main{grid-template-columns:minmax(0,1.4fr) minmax(322px,1fr);gap:12px}
+  #start{display:none}
+  .sheet{padding:20px;font-size:17px;line-height:1.65}
+  .foot{font-size:12px}
+  .strap{display:none}
+  .bar{height:66px}
+  .toolbar,nav{height:56px}
+}
+@media(max-width:760px){
+  body{height:auto}
+  main{display:flex;flex-direction:column;height:auto;max-height:none;margin:12px auto}
+  .bar{height:57px;gap:9px}
+  .brand{gap:7px;font-size:21px;white-space:nowrap}
+  .brand svg{width:29px;height:29px}
+  .paper{height:48dvh;min-height:300px;flex:none}
+  .foot{height:42px}
+  .toolbar,nav{height:48px}
+  .scroller{max-height:65dvh}
+  #help span,.local{display:none}
+  #help{border:0;padding:5px}
+  #send{font-size:12px;padding:7px 10px}
+  #start{display:inline-flex}
+}
+@media(max-width:510px){
+  #start{display:none}
+  .toolbar{padding:0 7px}
+  .icon-btn{width:28px}
+  #copy{font-size:0;gap:0}
+  #fileButton{font-size:13px;padding:4px}
+  .foot{padding:0 12px}
+  .sheet{padding:16px}
+  #toast{width:max-content}
+}
+@media(prefers-color-scheme:dark){
+  :root{color-scheme:dark;--bg:#181e1f;--paper:#202728;--ink:#e5ece8;--muted:#a7b8b6;--line:#394748;--faint:#344243;--accent:#88d4bd;--wash:#25493f;--sub:#252f30}
+  .clarity{--tint:#254d45;--strong:#286356;--kind:#85d8bb}
+  .evidence{--tint:#53432b;--strong:#70552c;--kind:#efbd72}
+  .flow{--tint:#443e60;--strong:#524674;--kind:#bdb0e7}
+}
+.clear{--tone:#258370}
+.weak{--tone:#7872bd;--ink-tone:#6355a9;--soft:#f2effd;--on:#e6dffd;--more:#d6c8fb}
+.moderate{--tone:#cc8224;--ink-tone:#92550d;--soft:#fff4dc;--on:#ffe9b5;--more:#ffda86}
+.strong,.flagged{--tone:#d7583d;--ink-tone:#b44229;--soft:#ffebe5;--on:#ffddd2;--more:#ffc3b3}
+mark.signal{background:var(--soft);box-shadow:inset 0 -1px color-mix(in srgb,var(--tone) 45%,transparent);padding:2px 0;border-radius:1px}
+mark.signal.selected{background:var(--on);box-shadow:inset 0 -1.5px var(--tone)}
+mark.signal.deep{background:var(--more)}
+#detector-view{padding:22px 23px 26px}
+nav{padding:0 5%;gap:5px}
+nav button{padding:0 1px;font-size:13.5px;gap:5px;white-space:nowrap}
+#connection{margin-bottom:16px}
+.webActions{display:flex;gap:8px;flex-wrap:wrap}
+.webActions button{padding:9px 8px;flex:auto;font-size:13px;gap:5px}
+#importReport{background:var(--sub);border:1px solid var(--line);color:var(--accent)}
+#importReport:hover{background:var(--wash)}
+#webInstructions{margin:7px 0 0;font-size:12px}
+#checkOnline{padding:9px 0 0;font-size:12px}
+#reportInput{background:var(--sub);width:100%;border-radius:8px;border:1px solid var(--line);padding:12px;resize:vertical;font-size:14px}
+.fileOptions{margin:14px 0 10px;gap:6px}
+.fileOptions:last-child{margin-bottom:0}
+#chooseReport{background:var(--faint);color:var(--accent)}
+#reportStatus{font-size:13px;color:var(--muted)}
+#reportStatus.error{color:var(--ink-tone)}
+#useReport{white-space:nowrap}
+#detectorSummary .row{flex-wrap:wrap;column-gap:6px}
+#detectorSummary .result{column-gap:12px}
+#cancelCheck{background:var(--faint);margin-bottom:8px}
+#onlineStatus{border-radius:8px;color:var(--ink);font-size:13px;padding:10px 12px;background:var(--wash);margin-bottom:12px}
+.reportLabel{font-size:13px;color:var(--muted);font-weight:500}
+.result{gap:12px;align-items:baseline;margin:6px 0 15px}
+.result strong{font:normal 45px/1.05 var(--serif);letter-spacing:-1.5px;white-space:nowrap}
+.result span{font-size:15px;font-weight:500}
+.split{height:8px;border-radius:3px;display:flex;overflow:hidden;margin-bottom:11px;background:var(--line);gap:2px}
+.split span,.level i{background:var(--tone)}
+.levels{display:flex;flex-wrap:wrap;gap:4px;justify-content:space-between;margin:10px -4px}
+.level{font-size:12px;font-weight:500;gap:5px;padding:4px 5px;border-radius:6px}
+.level[aria-pressed=true]{background:var(--soft);box-shadow:inset 0 0 0 1px var(--tone)}
+.level:disabled{opacity:.75}
+.level i{display:block;width:8px;height:8px;border-radius:99px}
+.level b{font-variant-numeric:tabular-nums;font-size:13px}
+#detectorSummary .fine{margin:6px 0 0}
+.sectionline{margin:18px 0 11px;border-top:1px solid var(--line);padding-top:14px}
+.sectionline h2{font-size:15px}
+.step{width:27px;height:27px;font-size:22px;color:var(--accent);padding:0 0 4px;line-height:1}
+.step-count{font-size:13px;min-width:46px;text-align:center;font-variant-numeric:tabular-nums;color:var(--muted)}
+.inspect{border:1px solid var(--line);border-left:3px solid var(--tone);padding:14px 16px 15px;border-radius:9px;box-shadow:var(--shadow)}
+.passage-button{display:block;width:100%;text-align:left;padding:0;font-weight:400}
+.passage-button:hover{background:none}
+.passage-button:hover blockquote{color:var(--accent)}
+.passage-button .row{gap:4px;flex-wrap:wrap}
+.passage-button strong{color:var(--ink-tone);font-size:14px;font-weight:630}
+.raw{font-size:12px;color:var(--muted)}
+blockquote{margin:8px 0 0;font:16.5px/1.45 var(--serif);overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.inspect p{font-size:13px;line-height:1.5;margin-top:10px}
+.inspect .cue{color:var(--ink);background:var(--sub);padding:10px 12px;border-radius:6px}
+.inspect>.row{margin:14px 0 0;gap:6px}
+.inspect>.row button{font-size:13px;padding:6px 11px}
+.peek{display:block;width:100%;text-align:left;border:1px solid var(--line);margin-top:10px;padding:12px 15px;overflow:hidden}
+.peek span:first-child{font-size:12px;font-weight:600;color:var(--ink-tone)}
+.peek span:last-child{font-size:14px;color:var(--ink);display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:400;margin-top:3px}
+.empty{margin-bottom:20px}
+#method{margin-top:18px;padding:13px 0 2px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+#method summary{cursor:pointer;font-weight:550;color:var(--accent)}
+#method p{font-size:13px}
+#disconnect{margin-top:10px;padding:6px 10px;background:var(--sub);border:1px solid var(--line)}
+@media(max-width:1100px){#detector-view{padding:17px}nav{padding:0 4%}nav button{font-size:13px}}
+@media(max-width:900px){#detector-view{padding:14px}nav button{font-size:12.5px}.level{padding:3px;gap:4px}}
+@media(max-width:390px){nav{padding:0 3%}#badge{display:none}.level{font-size:11.5px}}
+@media(prefers-color-scheme:dark){
+  .weak{--tone:#afa5ea;--ink-tone:#c7bafe;--soft:#383451;--on:#464063;--more:#5d5282}
+  .moderate{--tone:#dba151;--ink-tone:#eabc74;--soft:#473923;--on:#5d4824;--more:#74572c}
+  .strong,.flagged{--tone:#f48267;--ink-tone:#ff9c85;--soft:#4b312e;--on:#613832;--more:#804337}
+}</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.4-4 7.7-8 9-4-1.3-8-4.6-8-9V6z"/><path d="m8.5 12 2.4 2.4 4.8-5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="m9 4-5 5 5 5M4 9h10a6 6 0 0 1 0 12h-2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zm0 0v6h6M8 13h8M8 17h6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 18V5a1 1 0 0 1 1-1h6l3 3h7a1 1 0 0 1 1 1v2H6L3 20h16l3-10"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <div class="brand">
+      <svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#17584f"/><path d="M10 9h17M10 14h12M10 19h7M10 24h5" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/><circle cx="23.3" cy="22" r="5.6" fill="none" stroke="#bdf1cd" stroke-width="2.2"/><path d="m27.5 26.1 3.8 3.8" stroke="#bdf1cd" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <span>Paper Lens</span>
+    </div>
+    <span class="strap">Scientific writing</span>
+    <div class="spacer"></div>
+    <span class="local" id="privacy" title="Local analysis runs without an upload"><svg class="icon"><use href="#i-shield"/></svg><span id="mode">On device</span></span>
+    <button class="subtle" id="help" aria-label="How it works"><svg class="icon"><use href="#i-info"/></svg><span>How it works</span></button>
+    <button hidden id="send" class="primary" disabled>Apply to VS Code</button>
+  </div>
+</header>
+<main>
+  <section class="paper" aria-label="Manuscript">
+    <div class="toolbar">
+      <div id="files">
+        <button aria-expanded="false" aria-controls="fileMenu" id="fileButton">
+          <svg class="icon"><use href="#i-file"/></svg>
+          <span id="filename">Example abstract</span><svg class="icon small"><use href="#i-down"/></svg>
+        </button>
+        <div class="dropdown" id="fileMenu" hidden>
+          <button id="new"><svg class="icon"><use href="#i-plus"/></svg>New draft</button>
+          <button id="load"><svg class="icon"><use href="#i-folder"/></svg>Open file…</button>
+          <button id="save"><svg class="icon"><use href="#i-save"/></svg>Download a copy</button>
+          <button id="example"><svg class="icon"><use href="#i-book"/></svg>Load example</button>
+        </div>
+      </div>
+      <input hidden type="file" id="file" accept=".tex,.md,.txt,.markdown,.ltx,text/plain">
+      <span hidden id="source"></span>
+      <span class="spacer"></span>
+      <button class="icon-btn" id="undo" title="Undo" aria-label="Undo" disabled><svg class="icon"><use href="#i-undo"/></svg></button>
+      <button class="icon-btn" id="redo" title="Redo" aria-label="Redo" disabled><svg class="icon mirror"><use href="#i-undo"/></svg></button>
+      <div class="divider"></div>
+      <button class="subtle" id="copy" title="Copy draft"><svg class="icon"><use href="#i-copy"/></svg>Copy</button>
+      <button id="start" class="primary"><svg class="icon"><use href="#i-plus"/></svg>New draft</button>
+    </div>
+    <div class="writing">
+      <div class="sheet" id="mirror" aria-hidden="true"></div>
+      <textarea class="sheet" id="draft" aria-label="Draft" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Write or paste your manuscript here…"></textarea>
+    </div>
+    <div class="foot">
+      <span id="counts"></span><span class="spacer"></span>
+      <label class="switch"><input type="checkbox" id="highlights" checked><span></span>Highlights</label>
+    </div>
+  </section>
+  <aside>
+    <nav aria-label="Review tools">
+      <button id="tab-detector" data-view="detector" aria-pressed="true">AI Detector</button>
+      <button id="tab-review" data-view="review" aria-pressed="false">Review <span id="badge">0</span></button>
+      <button id="tab-style" data-view="style" aria-pressed="false">Style</button>
+      <button id="tab-model" data-view="model" aria-pressed="false">Model</button>
+    </nav>
+    <div class="scroller" id="scroller">
+      <section id="detector-view" aria-label="AI detector">
+        <div id="connection">
+          <div class="webActions">
+            <button class="primary" id="webDetector" title="Open the detector in your browser without sending any text">Open Grammarly <span aria-hidden="true">↗</span></button>
+            <button id="importReport" title="Import Grammarly report"><svg class="icon"><use href="#i-folder"/></svg>Import report</button>
+          </div>
+          <p class="fine" id="webInstructions">Use Copy to take the draft to your browser. Paste only text you want Grammarly to check.</p>
+          <button id="cancelCheck" hidden>Cancel</button>
+          <div id="onlineStatus" role="status" hidden></div>
+        </div>
+        <div id="detectorSummary"></div>
+        <button class="link" id="checkOnline" hidden>Check with Grammarly</button>
+        <div id="navigator"></div>
+        <div id="passageList"></div>
+        <details id="method">
+          <summary>How to read this result</summary>
+          <p id="explainScore"></p>
+          <p id="sourceNote"></p>
+          <button id="disconnect" hidden>Disconnect Grammarly</button>
+        </details>
+      </section>
+      <div id="review-view" hidden>
+        <div class="overview" id="summary"></div>
+        <div class="row note-title"><h2>Suggestions</h2><div class="spacer"></div><button id="restore" hidden>Show dismissed</button></div>
+        <div id="notes"></div>
+      </div>
+      <section class="view" id="style-view" hidden>
+        <h2>Compare your style</h2>
+        <p>Paste a published abstract you like, or one of your own. Compare passages of similar length.</p>
+        <textarea id="reference" rows="4" aria-label="Reference writing" spellcheck="false" placeholder="Paste reference writing…"></textarea>
+        <div class="row refinfo"><span id="refwords"></span><span class="spacer"></span><button id="clearRef" hidden>Clear reference</button></div>
+        <div id="comparison"></div>
+        <p class="fine">Use the differences to guide your reading. Consistent terminology and a well-placed “we” often make a result easier to follow.</p>
+      </section>
+      <section class="view" id="model-view" hidden></section>
+    </div>
+  </aside>
+</main>
+<div id="toast" role="status" hidden></div>
+<dialog id="reportDialog" aria-labelledby="reportTitle">
+  <div class="row"><h2 id="reportTitle">Import Grammarly report</h2><span class="spacer"></span><button id="closeReport" class="icon-btn" aria-label="Close report"><svg class="icon"><use href="#i-x"/></svg></button></div>
+  <p id="reportGuide">Paste the English detector summary and previews from the same draft, or open a text file. Everything stays on this device.</p>
+  <div class="row fileOptions">
+    <button id="chooseReport"><svg class="icon"><use href="#i-folder"/></svg>Open text file</button>
+    <button class="subtle" id="clearReport">Clear</button>
+  </div>
+  <input hidden type="file" id="reportFile" accept=".txt,text/plain">
+  <textarea id="reportInput" rows="8" spellcheck="false" maxlength="500000" aria-label="Report to import" placeholder="Possible AI text detected 42%&#10;3 passages, 1 strong, 1 moderate and 1 weak&#10;&#10;Strong | Paste a preview from a flagged passage here…"></textarea>
+  <p class="fine" id="reportHelp">Check the numbers and labels. Only unique excerpts will be highlighted. You can add more previews to this report before importing.</p>
+  <div class="row fileOptions"><span id="reportStatus" role="status"></span><span class="spacer"></span><button class="primary" id="useReport">Use report</button></div>
+</dialog>
+<dialog id="guide">
+  <div class="row"><h2>How Paper Lens works</h2><span class="spacer"></span><button class="icon-btn" id="close" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button></div>
+  <h3>Start with AI Detector</h3>
+  <p>The experimental local scan groups English prose into passages. The percentage counts words in flagged passages. Click a passage or a strength level to inspect it. The darker sentence, when present, has the largest measured effect on that local rank when omitted.</p>
+  <p>Open Grammarly takes you to the web detector without sending your draft. Use Import report for a result you already have. In VS Code on Windows you can paste a screenshot of the detector sidebar. Check the readings before using them. The imported highlights locate visible excerpts only.</p>
+  <p>Check with Grammarly requires a Grammarly account with MCP access. In VS Code, it sends the reviewed text, including any LaTeX, only after confirmation. Longer drafts use multiple requests. The connector returns scores and binary flags. The website may segment or score a document differently.</p>
+  <h3>Review the argument</h3>
+  <p>Click a highlight or suggestion. Green marks concise alternatives, amber asks about evidence and purple marks sentence flow. You decide which edits preserve your meaning. The example uses fictional experimental data.</p>
+  <h3>Use your own writing as a reference</h3>
+  <p>Under Style, paste a similar passage from your work. Compare sentence lengths, repeated phrases and how you report measurements. The reference stays in this window.</p>
+  <h3>Interpret the archive index cautiously</h3>
+  <p>The benchmark compares English abstracts of 90–250 prose words to archived Grammarly decisions on RAID. The index ranks writing patterns. It cannot identify who wrote a passage or predict the percentage on Grammarly’s website.</p>
+  <p>The Model tab compares one abstract. AI Detector covers the full open draft. The local model skips common LaTeX equations, commands, citations and code. Inspect complex markup before sending or saving.</p>
+  <h3>Keep your work</h3>
+  <p id="retention">This file works offline and keeps drafts in memory. Copy or download a revision before closing. Opening a file here leaves the original unchanged.</p>
+</dialog>
+<script>(()=>{'use strict'; const modules = Object.create(null);
+const require = key => modules[key];
+modules['./model.json'] = {"mu":[26.4747358827,0.2821797875,0.014911826,0.1416739414,5.5492263303,0.6318661196,0.1046975881,0.0503636295,0.0201074987,27.843601599,0.0067080279,0.1628617257,3.7383420003,0.1771193427,0.0706907415,0.0498036604,0.0265152367,0.5894392293,1.5627380961,0.0082984373,0.6947874092,0.2348086628,0.615956587,0.2656974683,1.3389803826,0.0515170242,0.1688010892,0.0559365419,1.072424294,0.9594671624,0.6326547611,0.8907601946,1.0104039154,1.8810195137,3.0264726777,7.0093449694,0.7365870147,0.3401857875,1.1322384852,3.6701697161,3.1550649462,6.536958763,3.2963739082,1.7549663007,0.2419450742,1.916155961,4.4551642799,0.6394982544],"sd":[13.3053523705,0.1479336732,0.0572639783,0.2141132382,0.6205564401,0.1414915991,0.1019391886,0.0844913835,0.0715242922,7.3439704686,0.0249140791,0.4700581698,2.5218568005,0.4952155479,0.3388921578,0.2637817628,0.1853159835,1.1913854635,2.3180206726,0.0217892612,2.5320709722,0.4088709799,0.5820184037,0.4671095831,1.2276802433,0.193809189,0.361894255,0.2025924039,1.0173823334,1.0231191119,0.8622811874,0.986825468,1.2842012956,1.1424537692,1.9366194865,3.6748229883,0.8013375748,0.5519925675,1.0998511161,2.2066279574,1.9865899812,2.9983326514,1.8381233431,1.1864965686,0.4854528637,1.2397354432,2.2634417068,0.7689327515],"b":[1.6869623783,0.3099100544,-0.3395847556,0.1589949473,-0.205455452,0.0452653282,0.780113247,0.5017486668,0.5442512855,0.4054846662,0.0019753209,0.0381784157,0.0434538823,-0.0023135101,0.5489811531,-0.0718811328,0.3681929908,0.4400529987,-0.163004055,-0.2696902374,0.0350145753,0.0952689469,0.0311523149,0.3213146361,0.0395892579,-0.0557339885,0.1110495449,0.3579608599,0.3194302772,0.4317585333,0.0417049538,-0.0172637123,0.5812571925,0.6853367447,0.1136639529,0.1113346835,0.0808866059,0.1450026505,0.0021725557,-0.2109166799,0.2423740708,-0.2348898758,-0.059293289,0.0831874431,0.2618232718,-0.1257881985,0.0951835302,-0.1868568665,0.1879259346],"low":[-3.720307158,-3.5747536272,-3.5603072355,-3.3888877833,-3.2097161731,-3.1638535027,-3.0116638975,-2.9388632301,-2.8914867101,-2.8514666101,-2.8251035283,-2.795370877,-2.7773064874,-2.7715282235,-2.7361958618,-2.6887244913,-2.6465849111,-2.6196424435,-2.6001179287,-2.5791515713,-2.5682515547,-2.5506890029,-2.5189640143,-2.4881427082,-2.470101217,-2.4331631035,-2.4046177249,-2.3624136474,-2.347553054,-2.3352574253,-2.3105400505,-2.2673271393,-2.2561950484,-2.2518196872,-2.249361607,-2.2281065028,-2.2160215079,-2.1973218701,-2.1936104607,-2.186855174,-2.1843425328,-2.1758534939,-2.1666522904,-2.1564323859,-2.1508012163,-2.1468427807,-2.1300213272,-2.1098576687,-2.0967096605,-2.0892260685,-2.0736655569,-2.0480228014,-2.022621753,-2.0078141418,-2.0024812316,-1.9880890948,-1.9699754081,-1.9464329768,-1.8948764991,-1.850040929,-1.8375338622,-1.8299976754,-1.8198811536,-1.8156619621,-1.8094732409,-1.7905490471,-1.7717219461,-1.7556902338,-1.7533519438,-1.7470971629,-1.7353097136,-1.7332085947,-1.7094566295,-1.6892551026,-1.6678348072,-1.5973794615,-1.5696737936,-1.5665592143,-1.5603131959,-1.5558792135,-1.5546208415,-1.5499888087,-1.5291657105,-1.4978012162,-1.480436648,-1.4781113132,-1.4766756571,-1.4731921239,-1.4678303022,-1.4639677703,-1.4560726204,-1.4418642147,-1.4344514857,-1.4270975905,-1.4203090649,-1.4195627424,-1.4127631422,-1.3771302401,-1.3735149296,-1.3441964858,-1.3411082754,-1.3367294627,-1.2843300083,-1.2729859154,-1.2596672104,-1.2356742615,-1.2161032254,-1.2108975915,-1.2072040789,-1.2005779199,-1.1795196066,-1.1568267054,-1.1353182151,-1.1153079714,-1.1073382729,-1.1069213155,-1.1027392537,-1.092127334,-1.0835830721,-1.0770696125,-1.0701131726,-1.0664051289,-1.0595453552,-1.045696259,-1.0202986867,-1.0115446213,-0.9957185864,-0.9730749034,-0.9618897986,-0.9543062596,-0.9492338137,-0.946969263,-0.9419516253,-0.898858461,-0.8919647478,-0.8844183964,-0.8440459802,-0.8197169664,-0.7731024876,-0.7605464153,-0.7292581845,-0.7192671077,-0.6552931456,-0.6286243971,-0.6267211878,-0.6173321931,-0.5977666315,-0.5792811429,-0.5693694457,-0.564174415,-0.5613133805,-0.5518095359,-0.5256799997,-0.5018303904,-0.4724244098,-0.4286826919,-0.4176430984,-0.408749141,-0.4050898585,-0.3946235404,-0.3658433833,-0.3421713284,-0.3253481705,-0.298571476,-0.2888110842,-0.2841726496,-0.2795617632,-0.2794218477,-0.2403262039,-0.2259537556,-0.2199573636,-0.2022299956,-0.1845375828,-0.1698800157,-0.134820451,-0.1181965708,-0.098396678,-0.09051343,-0.0785697211,-0.019717561,0.0325330665,0.048588275,0.065672004,0.085553275,0.0985460059,0.1187218605,0.1606157376,0.2335810324,0.302364963,0.32333042,0.3658978515,0.4718255263,0.5135579654,0.5352334803,0.6112073296,0.8326811365,0.8693132886,0.9502906057,1.0300110914,1.8194380051,2.258943191],"high":[-3.745868513,-2.3847429065,-2.0159491163,-1.8124507549,-1.6828188145,-1.6137444921,-1.5116849747,-1.4259377418,-1.3685034302,-1.2844534778,-1.2294885636,-1.1663778036,-1.0920261099,-1.0342088562,-0.9716849309,-0.9282489726,-0.8672123194,-0.8267583273,-0.7881601731,-0.7455791508,-0.6886841344,-0.6453257397,-0.6069369367,-0.5618496364,-0.5211550801,-0.4813747622,-0.4490718488,-0.4202838959,-0.3837865963,-0.3586852322,-0.3269775173,-0.2867383446,-0.2457206862,-0.213127151,-0.1855071521,-0.1575523211,-0.12458154,-0.08869987,-0.046461968,-0.0088915879,0.0248444869,0.0654396824,0.1159220381,0.157048204,0.1881454517,0.2149894896,0.2550471094,0.2799796691,0.3047671368,0.3364716216,0.3664141012,0.3980391485,0.435386246,0.4715359375,0.4940957644,0.5149403998,0.5432554399,0.5641747889,0.5896460089,0.6134549486,0.6386624167,0.6636501766,0.6856777739,0.7124215799,0.7369439612,0.7621081952,0.7816022962,0.8038358533,0.8311916865,0.8569153709,0.8826714351,0.903480611,0.931389047,0.9635158141,0.9894861616,1.012522617,1.0308797375,1.0552498919,1.0755063626,1.1064055519,1.1378548436,1.1577866277,1.1797840583,1.2020830623,1.2274811879,1.2640485827,1.2937944651,1.3224083183,1.347346257,1.3807441849,1.3997984254,1.4181858205,1.441184945,1.4650093793,1.4921047086,1.5082124722,1.5409867177,1.563318903,1.5912618987,1.6089310536,1.6303447899,1.647591238,1.6787805651,1.7010909917,1.7186207766,1.7450301908,1.7755072295,1.797879358,1.823866218,1.8424211753,1.8688548231,1.8897979121,1.9171731394,1.9545545354,1.9748511896,1.9993002607,2.0190523508,2.0413389655,2.0604503741,2.0923263874,2.114855197,2.1412097795,2.1678277836,2.1963108768,2.2261228802,2.2546734972,2.2854501213,2.3130904792,2.3349707711,2.3535973956,2.3877264556,2.4156969235,2.4427135253,2.4650555377,2.5008647388,2.5222194424,2.5501391422,2.5667208275,2.5909749042,2.6228385204,2.6433731403,2.6655895736,2.686893977,2.7232639069,2.7450720761,2.7757125951,2.8195147249,2.8507186706,2.8763336037,2.9078122546,2.9350080172,2.9594735761,2.9861853443,3.020490082,3.0570463534,3.0907938095,3.121253126,3.1606200768,3.2115590572,3.2382192939,3.2576446041,3.3060429877,3.3418545461,3.3915299837,3.4423926748,3.4763493155,3.5116956757,3.550828656,3.5938414783,3.6297575205,3.6646945331,3.6920665433,3.7483865323,3.8060601441,3.8530485093,3.8930525527,3.9770248965,4.0133181216,4.056946092,4.1072366665,4.1827509469,4.2359306224,4.3036663815,4.3630303833,4.4352317007,4.5347317521,4.6160925609,4.6802229319,4.7534293037,4.8386921541,4.9945843721,5.1539550442,5.2556604742,5.3884271163,5.5407223561,5.7308188508,5.9219117081,6.1854640715,6.6937778714,7.1846339426,9.6906135934],"names":["Average sentence length","Sentence length variation","Short sentences","Long sentences","Average word length","Distinct words","Repeated word pairs","Repeated three-word phrases","Repeated five-word phrases","Long words","Numbers","Apostrophes","Commas","Colons","Semicolons","Questions or exclamations","Dashes","Parentheses","Hyphenated terms","Acronyms","Single letters","Transitions","Paper framing","Direct result verbs","First-person plural","Emphasis verbs","Significance language","Findings phrasing","Possessives","Passive constructions","Scope and conditions","Promotional wording","General implications","Demonstratives","Indefinite articles","Definite articles","Modals","Contrast","Adverbs ending in ly","Words ending in ing","Words ending in ed","Abstract nouns","Conjunctions","Relative clauses","Negations","Infinitives and to","Of phrases","Comparisons"],"min":90,"max":250,"cutoff":0.09931617913876789,"date":"2026-02-09","validation":{"below":195,"above":4121,"auc":0.89965,"balanced_accuracy_at_50":0.79671,"below_scoring_50_or_more":49,"above_scoring_under_50":640,"below_median":29.71,"above_median":74.61,"folds":[{"below":37,"above":838,"auc":0.90429,"balanced_accuracy_at_50":0.79028,"below_scoring_50_or_more":10,"above_scoring_under_50":125,"below_median":31.59,"above_median":74.4},{"below":38,"above":797,"auc":0.89239,"balanced_accuracy_at_50":0.79565,"below_scoring_50_or_more":10,"above_scoring_under_50":116,"below_median":34.3,"above_median":75.11},{"below":40,"above":824,"auc":0.90667,"balanced_accuracy_at_50":0.81201,"below_scoring_50_or_more":8,"above_scoring_under_50":145,"below_median":26.66,"above_median":72.98},{"below":41,"above":823,"auc":0.88691,"balanced_accuracy_at_50":0.76253,"below_scoring_50_or_more":12,"above_scoring_under_50":150,"below_median":28.65,"above_median":72.33},{"below":39,"above":839,"auc":0.90844,"balanced_accuracy_at_50":0.82264,"below_scoring_50_or_more":9,"above_scoring_under_50":104,"below_median":29.71,"above_median":77.72}],"bins":[[34,33,31,31,17,28,15,3,3,0],[31,73,117,160,259,388,668,769,827,829]]}};
+modules['./passage-model.json'] = {"mu":[27.1457838896,0.1781108373,0.0128883701,0.185245877,5.5325632138,0.7741429098,0.047938729,0.0226150101,0.0099705016,27.5782425751,0.0072612328,0.1712277402,3.7890374961,0.1865602517,0.0757794166,0.0554938878,0.0304524343,0.6158228696,1.5596395974,0.0086110264,0.7266201162,0.2310332721,0.5874019542,0.2624596734,1.3604571667,0.0523675216,0.1638746908,0.0540247389,1.0871060467,0.9666311407,0.6501451295,0.8512422511,0.9559427011,1.8329971258,3.0149733244,6.8745461561,0.7513269446,0.3580614838,1.1668890738,3.6556680818,3.1739424426,6.4971435351,3.249216851,1.7608143163,0.2561293436,1.9143835276,4.4121647382,0.6482841898,0.2819509992,0.6330768678,0.5686982502,0.8950867655,2.1213146114,0.0954744733],"sd":[10.7455871266,0.1557613366,0.0706083187,0.3322392795,0.7553140042,0.1209962167,0.0828351775,0.0716259245,0.0631034723,8.5322107442,0.0296323144,0.7258172624,3.2633447737,0.7792743756,0.5790766884,0.4315411533,0.2987913557,1.6425252089,2.6948157188,0.0249691258,3.085119914,0.6596745776,0.9050693514,0.6995150247,1.5706629019,0.3092568738,0.5447989973,0.3124101683,1.5103726365,1.4065929985,1.2404039294,1.3475251813,1.7233153019,1.636806746,2.6902004197,4.3536212101,1.1864430319,0.8600354948,1.615681157,2.8977758681,2.6249254272,3.8170556224,2.4077812306,1.7106002507,0.7270902182,1.8035241338,2.8799738968,1.1286702894,0.6938392767,1.2276108377,0.9807334369,1.4937801179,2.1066692362,0.1896105058],"b":[1.1465504861,0.178848849,-0.1501547809,0.0489838582,-0.180377532,0.101202711,0.3103232457,0.4249428,0.3488157402,0.2266730063,-0.0583616217,-0.037058016,0.1016677356,0.0605554978,0.3431428646,-0.0860396323,0.2750914924,0.3239857247,-0.1349930371,-0.3040728148,0.0422822561,0.0662384641,-0.0078563398,0.2880749177,-0.0391928563,-0.083762939,0.0906737383,0.2472997377,0.1456432354,0.2259783638,0.0086408121,-0.0075254598,0.3774369332,0.430195555,0.0924821396,0.0888786821,-0.1041231809,0.0942720811,-0.0093962517,-0.1657458463,0.1608783789,-0.1891389315,-0.0823396099,0.0006603557,0.2078562195,-0.0454944687,0.0319602223,-0.1045724564,0.1080940905,-0.0877420481,0.2523041893,0.5859110715,-0.000225587,0.3649357394,0.230350736],"low":[-3.1019951764,-2.7701323601,-2.6089573434,-2.526591827,-2.4471470707,-2.3743233891,-2.3063242008,-2.2572587746,-2.2035552166,-2.1701527689,-2.1280094664,-2.1004876487,-2.0823526347,-2.0581806283,-2.0300720038,-2.0037828048,-1.9684158945,-1.9575936637,-1.9296271573,-1.9223665857,-1.9120242147,-1.8623575598,-1.8505613384,-1.8294767608,-1.8007741616,-1.7879271845,-1.7694497078,-1.7351515036,-1.7163359821,-1.7029833045,-1.6884905008,-1.6651374853,-1.6398285621,-1.6099324922,-1.5961761265,-1.5718091511,-1.5411493592,-1.5194497353,-1.5024723334,-1.4869629908,-1.4695079672,-1.4642762419,-1.4618485543,-1.4399649257,-1.4217098258,-1.4096033666,-1.3748993041,-1.3470270605,-1.3378808425,-1.3233062623,-1.314328303,-1.3096050715,-1.3006814292,-1.280180142,-1.2751412255,-1.2650992569,-1.2577861301,-1.2499085034,-1.2421720485,-1.2363281942,-1.2226298365,-1.2154368965,-1.2078630828,-1.202954671,-1.1895039255,-1.171946942,-1.1575648369,-1.1513920594,-1.1373261698,-1.1308854934,-1.1259138462,-1.1155499644,-1.0956181056,-1.0887053971,-1.0746498246,-1.069562085,-1.060236314,-1.0436018177,-1.0375309857,-1.0295386591,-1.0213180662,-1.0166911243,-1.0066479731,-0.9993811987,-0.9949284697,-0.9877707969,-0.9841677471,-0.9792370153,-0.973423167,-0.9652083037,-0.9621054526,-0.9461093987,-0.9376555279,-0.9313930544,-0.9173254101,-0.9087405133,-0.8977065584,-0.894177083,-0.8870884197,-0.8801473692,-0.8742008804,-0.8699895134,-0.8638085895,-0.8584795048,-0.8426993798,-0.8265514372,-0.8176843221,-0.8115257991,-0.7977464239,-0.7882308847,-0.7696045386,-0.7535223868,-0.7378832617,-0.7245464395,-0.7212722516,-0.7098213591,-0.7003282957,-0.6923946344,-0.6852352926,-0.6711165252,-0.6534857825,-0.6458980804,-0.6341711857,-0.6272806364,-0.6054597114,-0.5926327379,-0.5882567679,-0.5828541938,-0.5719520763,-0.5669720103,-0.5608178716,-0.5463552722,-0.5350209393,-0.5200952404,-0.5018552103,-0.494573568,-0.4782183613,-0.4744109735,-0.4692297527,-0.4602819714,-0.4518722224,-0.4166758133,-0.4127971552,-0.4041311538,-0.3948794887,-0.3878662804,-0.3752084083,-0.3655438416,-0.3553264869,-0.3527687056,-0.341579797,-0.3285822858,-0.3111001718,-0.3025011019,-0.236927554,-0.2077394602,-0.1874881042,-0.1838583417,-0.1700299686,-0.1369991882,-0.1187969129,-0.1034085573,-0.0795494929,-0.0631818294,-0.0348020212,-0.0180065367,-0.0085224837,0.0016070095,0.0247802964,0.0393546451,0.0506911564,0.0587258974,0.0639168046,0.0853930516,0.1091817734,0.1482675986,0.1771394136,0.2085673109,0.2296382333,0.2655020927,0.271098538,0.3153576872,0.34721977,0.3939549733,0.4765189082,0.5278051401,0.5510286097,0.596252804,0.6240294896,0.6866162749,0.7408710922,0.7688930655,0.8235464846,0.922602714,0.94372141,0.9952196879,1.0911631221,1.1880928755,1.4287743171,1.7614746102,2.7264720336],"high":[-3.4650123736,-2.0676686407,-1.8978819061,-1.7370462404,-1.6431768359,-1.5738410434,-1.4845910579,-1.4210450092,-1.3386118376,-1.2903283399,-1.2275131097,-1.1881127381,-1.1467043332,-1.1035377442,-1.0667158217,-1.0267344278,-0.9801223032,-0.9487495892,-0.9148348779,-0.882600101,-0.8551554063,-0.830792605,-0.7987808493,-0.7659322015,-0.7442011546,-0.7114232658,-0.6854501507,-0.6607112756,-0.6380249424,-0.610811045,-0.587295642,-0.5642734228,-0.5367968301,-0.5172261806,-0.4983457471,-0.4732417757,-0.4536157642,-0.4305703487,-0.4053658628,-0.3847547049,-0.3618042638,-0.3408211411,-0.3213547331,-0.3021161235,-0.275230933,-0.2539796019,-0.2341200112,-0.2157745622,-0.1977280517,-0.1779457617,-0.1599366499,-0.1333351426,-0.1167666372,-0.0962607946,-0.0751451678,-0.0541574215,-0.0278739707,-0.0043551882,0.0146403329,0.0342355014,0.0526598618,0.0749972177,0.0945909108,0.1088371824,0.1346075566,0.1559053997,0.1756903446,0.1940002886,0.2141524087,0.2361983622,0.2560888219,0.2718074554,0.2980398239,0.3224281131,0.344509087,0.3638700548,0.3811689244,0.404501583,0.4278142772,0.4443717147,0.466675471,0.4860676259,0.5012723159,0.5240245789,0.5442583289,0.5621319453,0.581485174,0.6054736922,0.6274913157,0.6484510184,0.6713395579,0.6889705317,0.7093337191,0.7263367521,0.745279356,0.7635134188,0.7909900681,0.8126452605,0.8349937197,0.863799278,0.8886772314,0.9142379056,0.9340016182,0.9610076945,0.9876576766,1.0064570067,1.0256298373,1.0480246405,1.0727780934,1.0995122237,1.1246956674,1.1531161763,1.1770405172,1.2069964257,1.2335573855,1.2614727299,1.2908025874,1.3180867079,1.3394337365,1.3583309999,1.3829811206,1.4039229054,1.4309200101,1.4545089991,1.4911026183,1.5197699938,1.5510289177,1.5780110197,1.5988323532,1.6214937476,1.6429804082,1.6713233115,1.6949224216,1.7225961756,1.7480426269,1.7735679634,1.8023216425,1.8345483849,1.867507741,1.9016305908,1.9304395348,1.9595252491,1.9931061951,2.0231079068,2.0656677637,2.0935926083,2.130116728,2.1642741405,2.1951451855,2.2317781787,2.2677709608,2.3008936147,2.3300252673,2.367617909,2.4010350647,2.4384782001,2.474001321,2.5081575483,2.5519441622,2.5871097626,2.623023032,2.6559965046,2.6968140689,2.7332463301,2.7546328862,2.7986699648,2.83779658,2.8790870589,2.9304549702,2.972008265,3.0079773421,3.0605465906,3.1040177613,3.1629675218,3.2112354659,3.2774888333,3.3349316239,3.3879619933,3.4607488347,3.52202902,3.5768806661,3.650746112,3.7044981166,3.7661163124,3.8381419175,3.9063695391,3.9759843955,4.0668228144,4.1580000164,4.2522414883,4.3382954394,4.4653360674,4.6265320321,4.76060468,4.8872637735,5.0225572091,5.2142945203,5.4508250796,5.7974573543,6.2487670109,8.7790753763],"names":["Average sentence length","Sentence length variation","Short sentences","Long sentences","Average word length","Distinct words","Repeated word pairs","Repeated three-word phrases","Repeated five-word phrases","Long words","Numbers","Apostrophes","Commas","Colons","Semicolons","Questions or exclamations","Dashes","Parentheses","Hyphenated terms","Acronyms","Single letters","Transitions","Paper framing","Direct result verbs","First-person plural","Emphasis verbs","Significance language","Findings phrasing","Possessives","Passive constructions","Scope and conditions","Promotional wording","General implications","Demonstratives","Indefinite articles","Definite articles","Modals","Contrast","Adverbs ending in ly","Words ending in ing","Words ending in ed","Abstract nouns","Conjunctions","Relative clauses","Negations","Infinitives and to","Of phrases","Comparisons","Stock introductory phrases","Broad claims","Result summaries","Direct statements","Process verbs","Repeated sentence starts"],"min":30,"max":89,"cutoff":0.09931617913876789,"date":"2026-02-09","validation":{"below":534,"above":10542,"auc":0.83139,"balanced_accuracy_at_50":0.7516,"below_scoring_50_or_more":142,"above_scoring_under_50":2434,"below_median":33.0,"above_median":73.27,"folds":[{"below":100,"above":2155,"auc":0.83572,"balanced_accuracy_at_50":0.77237,"below_scoring_50_or_more":22,"above_scoring_under_50":507,"below_median":31.56,"above_median":74.28},{"below":104,"above":2018,"auc":0.8356,"balanced_accuracy_at_50":0.74353,"below_scoring_50_or_more":30,"above_scoring_under_50":453,"below_median":28.62,"above_median":74.63},{"below":112,"above":2103,"auc":0.81902,"balanced_accuracy_at_50":0.73731,"below_scoring_50_or_more":32,"above_scoring_under_50":504,"below_median":34.92,"above_median":71.41},{"below":109,"above":2089,"auc":0.82555,"balanced_accuracy_at_50":0.7534,"below_scoring_50_or_more":26,"above_scoring_under_50":532,"below_median":32.62,"above_median":71.26},{"below":109,"above":2177,"auc":0.84148,"balanced_accuracy_at_50":0.75261,"below_scoring_50_or_more":32,"above_scoring_under_50":438,"below_median":34.75,"above_median":74.71}],"bins":[[85,77,87,68,75,52,44,35,10,1],[266,368,434,567,799,942,1371,1703,1981,2111]],"lowBands":[374,53,53,54],"highBands":[2177,899,1152,6314]},"levels":[46.876,56.966,66.12]};
+modules['./prose'] = (()=>{const module={exports:{}};
+'use strict';
+
+// All offsets are UTF-16 code units, as in a textarea and VS Code's offsetAt.
+function protect(source, format = 'auto') {
+  const tex = format === 'latex' || (format === 'auto' && /\\(?:begin|end|section|cite\w*|ref|documentclass|label|text\w+|newcommand|emph)\b|\\[%([]/.test(source));
+  const spans = [];
+  function ignore(start, end) {
+    if (end > start) spans.push([start, end]);
+  }
+  function mask(pattern) {
+    for (const match of source.matchAll(pattern)) ignore(match.index, match.index + match[0].length);
+  }
+  // Never match editorial suggestions across a masked stretch of markup.
+  mask(/<!--[\s\S]*?(?:-->|$)/g);
+  mask(/^\s{0,3}(?:~~~+|```+)[^\n]*\n[\s\S]*?(?:^\s{0,3}(?:~~~+|```+)[^\n]*|(?![\s\S]))/gm);
+  mask(/`+[^`\r\n]*`+/g);
+  mask(/!?\[[^\]\n]*\]\([^\n)]*\)|\[@[^\]\n]*\]|https?:\/\/\S+|<[^<>\r\n]+>/g);
+  mask(/\\(?:\[[\s\S]*?\\\]|\([\s\S]*?\\\))/g);
+  mask(/(?<!\\)\$\$[\s\S]*?(?<!\\)\$\$|(?<!\\)\$(?:\\.|[^$\\\r\n])+(?<!\\)\$/g);
+  if (tex) {
+    mask(/\\verb\*?([^\s\w])([^\r\n]*?)\1/g);
+    const begin = /^[ \t]*\\begin\{document\}/m.exec(source);
+    if (begin) ignore(0, begin.index + begin[0].length);
+    const end = /\\(?:end\{document\}|begin\{thebibliography\})/.exec(source);
+    if (end) ignore(end.index, source.length);
+    mask(/(?<!\\)%[^\r\n]*/g);
+    mask(/\\begin\{(equation\*?|align(?:at)?\*?|gather\*?|multline\*?|displaymath|math|eqnarray\*?|tikzpicture|verbatim\*?|lstlisting|minted|tabular\*?|array|algorithm\*?|matrix|cases)\}[\s\S]*?\\end\{\1\}/g);
+    mask(/\\(?:newcommand|renewcommand|providecommand|def|includegraphics|bibliographystyle|bibliography|usepackage|documentclass)\b[^\n]*/g);
+    // A small balanced scanner handles nested citation options and section titles.
+    const cmd = /\\([a-zA-Z@]+)\*?|\\[^\r\n]/g;
+    const opaque = /^(?:\w*cite\w*|[cCvV]?ref|[aA]utoref|[eE]qref|[cC]ref|pageref|label|begin|end|url|href|[aA]uthor|affiliation|title|date|email|input|include|chapter|(?:sub)*section|paragraph|color|textcolor|hspace|vspace|tag|footnotemark|hypertarget|hyperref|setlength|SI|qty|num|unit|verb)$/i;
+    for (let match; (match = cmd.exec(source)); ) {
+      let stop = cmd.lastIndex;
+      if (match[1] && opaque.test(match[1])) {
+        for (let arg = 0; arg < 6; arg++) {
+          let k = stop;
+          while (source[k] === ' ' || source[k] === '\t') k++;
+          const open = source[k], close = open === '[' ? ']' : '}';
+          if (open !== '[' && open !== '{') break;
+          let depth = 1;
+          for (k++; k < source.length && depth; k++) {
+            if (source[k] === '\\') k++;
+            else if (source[k] === open) depth++;
+            else if (source[k] === close) depth--;
+          }
+          if (depth) break;
+          stop = k;
+          if (open === '{' && !/^(?:SI|qty|setlength)$/i.test(match[1])) break;
+        }
+      }
+      ignore(match.index, stop);
+      cmd.lastIndex = stop;
+    }
+    mask(/[{}~]/g);
+  }
+  if (!spans.length) return {text:source, spans:[]};
+  spans.sort((a,b) => a[0]-b[0]);
+  const merged = [];
+  for (const span of spans) {
+    const last = merged[merged.length-1];
+    if (last && last[1] >= span[0]) last[1] = Math.max(last[1],span[1]);
+    else merged.push(span);
+  }
+  let text = '', pos = 0;
+  for (const [a,b] of merged) {
+    text += source.slice(pos,a) + source.slice(a,b).replace(/[^\n\r]/g, ' ');
+    pos = b;
+  }
+  return {text:text + source.slice(pos), spans:merged};
+}
+
+function sentences(text) {
+  const result = [];
+  let start = 0;
+  function emit(end) {
+    const raw = text.slice(start,end), trimmed = raw.trim();
+    if (trimmed) {
+      const offset = start + raw.length - raw.trimStart().length;
+      const words = tokenize(trimmed);
+      if (words.length) result.push({start:offset, end:offset+trimmed.length, text:trimmed, words});
+    }
+    start = end;
+  }
+  const breaks = /[.!?]+["”’')\]]*(?=\s|$)|\r?\n[ \t]*\r?\n/g;
+  for (const m of text.matchAll(breaks)) {
+    if (m[0] === '.' && /(?:\b(?:et al|e\.g|i\.e|cf|vs|approx|figs?|eqs?|refs?|sec|dr|prof|mr|mrs|ms|no|vol|rev|phys)|\b[A-Z])$/i.test(text.slice(Math.max(start,m.index-12),m.index))) continue;
+    emit(m.index+m[0].length);
+  }
+  emit(text.length);
+  return result;
+}
+
+function tokenize(text) {
+  return text.match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu) || [];
+}
+function mean(xs) { return xs.reduce((a,b) => a+b,0) / Math.max(1,xs.length); }
+function count(text, regex) { return (text.match(regex) || []).length; }
+function repeated(words, n) {
+  const grams = new Set();
+  for (let i=0; i<=words.length-n; i++) grams.add(words.slice(i,i+n).join(' '));
+  return words.length >= n ? 1-grams.size/(words.length-n+1) : 0;
+}
+function metrics(prose) {
+  // Normalize even paragraph breaks before calculating ANY benchmark features.
+  const clean = prose.replace(/\s+/g, ' ').trim();
+  const lines = sentences(clean);
+  const original = lines.flatMap(s => s.words);
+  const words = original.map(x=>x.toLowerCase());
+  const lengths = lines.map(s=>s.words.length);
+  const avg = mean(lengths);
+  const cv = Math.sqrt(mean(lengths.map(x => (x-avg)**2))) / (avg||1);
+  return {clean, lines, original, words, avg, cv, lengths, n:words.length,
+    triples:repeated(words,3), numbers:words.filter(x=>/^\d/.test(x)).length,
+    first:lines.filter(s=>/^we\b/i.test(s.text)).length};
+}
+
+// Prose features derived from the audit plus counts that characterize scientific
+// language. No raw text, prompt ID, line breaks or whitespace features in the fit.
+function features(m) {
+  const {clean, original, words, avg, cv, lengths, triples, numbers} = m;
+  const n = m.n || 1, s = lengths.length || 1;
+  const t = clean.toLowerCase();
+  const rate = re => 100*count(t,re)/n;
+  const share = re => 100*words.filter(w=>re.test(w)).length/n;
+  const f = {
+    'Average sentence length':avg,
+    'Sentence length variation':cv,
+    'Short sentences':lengths.filter(x=>x<=8).length/s,
+    'Long sentences':lengths.filter(x=>x>=35).length/s,
+    'Average word length':mean(words.map(w=>w.length)),
+    'Distinct words':new Set(words).size/n,
+    'Repeated word pairs':repeated(words,2),
+    'Repeated three-word phrases':triples,
+    'Repeated five-word phrases':repeated(words,5),
+    'Long words':share(/^.{8}/u),
+    'Numbers':numbers/n,
+    'Apostrophes':share(/['’]/),
+    'Commas':rate(/,/g),
+    'Colons':rate(/:/g),
+    'Semicolons':rate(/;/g),
+    'Questions or exclamations':rate(/[!?]/g),
+    'Dashes':rate(/[—–]/g),
+    'Parentheses':rate(/\(/g),
+    'Hyphenated terms':rate(/\p{L}-\p{L}/gu),
+    'Acronyms':original.filter(x=>/^[A-Z]{2,}$/.test(x)).length/n,
+    'Single letters':share(/^[b-hj-z]$/),
+    'Transitions':rate(/\b(?:moreover|furthermore|additionally|in conclusion|overall|in summary)\b/g),
+    'Paper framing':rate(/\bthis (?:work|study|paper|research|article)\b/g),
+    'Direct result verbs':rate(/\bwe (?:show|find|prove|give|derive|measure)\b/g),
+    'First-person plural':rate(/\bwe\b/g),
+    'Emphasis verbs':rate(/\b(?:highlights?|underscores?)\b/g),
+    'Significance language':rate(/\bsignifican(?:t|tly|ce)\b/g),
+    'Findings phrasing':rate(/\bour findings\b/g),
+    'Possessives':share(/^(?:our|their|its|his|her|your)$/),
+    'Passive constructions':rate(/\b(?:is|are|was|were|be|been) (?:\w+ed|shown|found|seen|known|given|made|done|used)\b/g),
+    'Scope and conditions':share(/^(?:when|where|if|unless|under|only|except|whenever|provided|assuming|within)$/),
+    'Promotional wording':share(/^(?:novel|powerful|promising|innovative|cutting|remarkable|crucial|vital|comprehensive|valuable|potential|profound|transformative|various|numerous|important|unique)$/),
+    'General implications':share(/^(?:insights?|understanding|advancements?|implications?|challenges?|opportunities|avenues?|future|landscape|impact|further|explore|explores|contributes?)$/),
+    'Demonstratives':share(/^(?:this|these|those|such)$/),
+    'Indefinite articles':share(/^(?:a|an)$/),
+    'Definite articles':share(/^the$/),
+    'Modals':share(/^(?:can|may|might|should|could|would|will|must)$/),
+    'Contrast':share(/^(?:although|while|yet|but|however|despite|whereas|unlike|instead|even)$/),
+    'Adverbs ending in ly':share(/^.{2,}ly$/),
+    'Words ending in ing':share(/^.{2,}ing$/),
+    'Words ending in ed':share(/^.{2,}ed$/),
+    'Abstract nouns':share(/(?:tions?|ments?|ness|ities|ity|ances?|ences?)$/),
+    'Conjunctions':share(/^(?:and|or)$/),
+    'Relative clauses':share(/^(?:that|which|whose|whom|who)$/),
+    'Negations':share(/^(?:no|none|never|not|without|neither|nor|cannot)$/),
+    'Infinitives and to':share(/^to$/),
+    'Of phrases':share(/^of$/),
+    'Comparisons':share(/^(?:than|compared|relative|between|against|versus|both|either|respectively|same)$/)
+  };
+  return f;
+}
+
+function abstractRange(source) {
+  const b = /^[ \t]*\\begin\{abstract\}/m.exec(source);
+  if (!b) return null;
+  const start = b.index + b[0].length;
+  const closing = /\\end\{abstract\}/g;
+  closing.lastIndex=start;
+  let end=-1;
+  for (let m; (m=closing.exec(source)); ) {
+    const prefix=source.slice(source.lastIndexOf('\n',m.index)+1,m.index);
+    if (!/(?<!\\)%/.test(prefix)) {end=m.index;break;}
+  }
+  if (end < start) return null;
+  const body = source.slice(start,end);
+  if (!body.trim()) return null;
+  return [start+body.length-body.trimStart().length,start+body.trimEnd().length];
+}
+
+module.exports = {protect, sentences, tokenize, metrics, features, abstractRange};
+return module.exports;})();
+modules['../lib/prose']=modules['./prose'];
+modules['./passages'] = (()=>{const module={exports:{}};
+'use strict';
+
+const {sentences,metrics,features}=require('./prose');
+const MIN=30, MAX=89, TARGET=56;
+
+// Each prose token belongs to exactly one passage. Work on same-length masked
+// UTF-16 text. Physical line wraps are deliberately irrelevant.
+function partition(text) {
+  const words=Array.from(text.matchAll(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu),m=>({a:m.index,b:m.index+m[0].length}));
+  const n=words.length;
+  if(n<MIN)return [];
+  const boundaries=new Set();
+  let k=0;
+  for(const s of sentences(text.replace(/\s/g,' '))) {
+    k+=s.words.length;
+    boundaries.add(k);
+  }
+  // Dynamic programming favors sentence ends, while handling a very long
+  // sentence and never stranding a short tail. No duplicated padding.
+  const loss=new Float64Array(n+1).fill(Infinity),prev=new Int32Array(n+1);
+  loss[0]=0;
+  for(let i=MIN;i<=n;i++) {
+    const penalty=boundaries.has(i)?0:5;
+    for(let j=Math.max(0,i-MAX);j<=i-MIN;j++){
+      const cost=loss[j]+((i-j-TARGET)/TARGET)**2+.03+penalty;
+      if(cost<loss[i]){loss[i]=cost;prev[i]=j;}
+    }
+  }
+  const parts=[];
+  for(let i=n;i>0;i=prev[i]){
+    const start=words[prev[i]].a;
+    let end=words[i-1].b;
+    while(end<text.length && /[.!?,”’"')\]]/.test(text[end]))end++;
+    parts.push({start,end,n:i-prev[i]});
+  }
+  return parts.reverse();
+}
+
+// Extracted identically at training and inference. These are relative
+// measurements of prose, with neither raw layout nor subject identifiers.
+function shortFeatures(prose) {
+  const m=metrics(prose);
+  const f=features(m);
+  const t=m.clean.toLowerCase();
+  const rate=pattern=>(t.match(pattern)||[]).length*100/(m.n||1);
+  return {...f,
+    'Stock introductory phrases':rate(/\b(?:in (?:this|the present) (?:paper|work|article|study|research)|in recent years|the (?:aim|purpose|objective) of (?:this|our)|herein|in the field of|in an effort to|the growing)\b/g),
+    'Broad claims':rate(/\b(?:enhanc\w+|leverag\w+|play\w* (?:a|an) \w+ role|valuable|effectivenes\w*|comprehensive|insight\w*|utiliz\w+|pav\w+ the way|wide range|in-depth|shed\w* light|state-of-the-art|promis\w+|better understand\w*)\b/g),
+    'Result summaries':rate(/\b(?:our (?:research|results|analysis|findings|approach|study|work)|this (?:paper|study|research) (?:aims|presents|examines|offers|provides|investigates|explores)|the results (?:show|indicate|suggest|demonstrate)|these (?:results|findings) (?:show|indicate|suggest|highlight|demonstrate))\b/g),
+    'Direct statements':rate(/\b(?:let|suppose|given|indeed|thus|hence|since|then|namely|denote|therefore|assume|unless|holds|implies|yields|iff|show|prove|exists|equal|every|only|below|above)\b/g),
+    'Process verbs':rate(/\b(?:propos\w+|investigat\w+|examin\w+|discuss\w+|present\w*|demonstrat\w+|employ\w+|explor\w+|analy[zs]\w+|focus\w*|conduct\w+|provid\w+)\b/g),
+    'Repeated sentence starts':m.lines.length?1-new Set(m.lines.map(s=>s.words[0].toLowerCase())).size/m.lines.length:0
+  };
+}
+module.exports={partition,shortFeatures,MIN,MAX,TARGET};
+return module.exports;})();
+modules['../lib/passages']=modules['./passages'];
+modules['./review'] = (()=>{const module={exports:{}};
+'use strict';
+
+const {protect, sentences, metrics, features, abstractRange} = require('./prose');
+const model = require('./model.json');
+
+function cdf(x, a) {
+  if (x <= a[0]) return 0;
+  let j=1;
+  while (j < a.length && a[j] < x) j++;
+  if (j === a.length) return 100;
+  return 100*(j-1+(x-a[j-1])/(a[j]-a[j-1]))/(a.length-1);
+}
+
+function compare(m) {
+  if (m.n < model.min || m.n > model.max) return null;
+  return rankFeatures(features(m),model);
+}
+function rankFeatures(f,model) {
+  const effects = model.names.map((name,i) => ({
+    name, value:model.b[i+1] * Math.max(-4,Math.min(4, (f[name]-model.mu[i])/model.sd[i]))
+  }));
+  const margin = effects.reduce((sum,e)=>sum+e.value, model.b[0]);
+  const index = (cdf(margin,model.low)+cdf(margin,model.high))/2;
+  effects.sort((a,b)=>Math.abs(b.value)-Math.abs(a.value));
+  return {index, effects:effects.slice(0,5)};
+}
+
+// Only rules with an unambiguous local span offer a substitution. All other
+// comments require an author to supply the scientific content.
+const edits = [
+  [/\bin order to\b/gi,'to','Shorten the purpose clause','“To” already introduces the purpose.'],
+  [/\bdue to the fact that\b/gi,'because','Give the reason directly','“Because” connects the finding to its cause in one word.'],
+  [/\bin spite of the fact that\b/gi,'although','Shorten the contrast','Keep the contrast and put the condition closer to the result.'],
+  [/\bin the event that\b/gi,'if','State the condition directly','The shorter form keeps the same condition.'],
+  [/\bfor the purpose of\b/gi,'for','Shorten the introduction','Check that the following phrase still names the purpose.'],
+  [/\bat this point in time\b/gi,'now','Use a shorter time marker','Use the date or experimental stage if the timing matters.'],
+  [/\bon a daily basis\b/gi,'daily','Name the interval','The adverb gives the same frequency.'],
+  [/\bprior to\b/gi,'before','Simplify the timing','“Before” makes the order of operations clear.'],
+  [/\bsubsequent to\b/gi,'after','Simplify the timing','“After” makes the order of operations clear.'],
+  [/\b(?:a large number of|a considerable number of)\b/gi,'many','Shorten the quantity','Give the count if you have it. Otherwise “many” is more concise.'],
+  [/\bthe majority of(?= (?:the|our|their|these|those|its|your|all|them|us)\b)/gi,'most of','Shorten the quantity','Keep an exact fraction when the threshold matters.'],
+  [/\bthe majority of(?= [a-z]+s\b)(?! (?:these|those|its|us)\b)/gi,'most','Shorten the quantity','Keep an exact fraction when the threshold matters.'],
+  [/\bhas the ability to\b/gi,'can','Use a direct verb','Keep any conditions that limit this capability.'],
+  [/\bhave the ability to\b/gi,'can','Use a direct verb','Keep any conditions that limit this capability.'],
+  [/\bis a consequence of\b/gi,'follows from','Make the inference direct','Check the direction of the inference before applying.'],
+  [/\b(?:we|they) (?:performed|carried out) (?:a|an) comparison of\b/gi,x=>x.split(' ')[0]+' compared','Name the action','Use the verb “compared” to put the two cases next to the action.'],
+  [/\bwe (?:performed|carried out) an analysis of\b/gi,'we analyzed','Name the action','The verb “analyzed” says what you did.'],
+  [/\bwe (?:perform|carry out) an analysis of\b/gi,'we analyze','Name the action','The verb “analyze” says what you do.'],
+  [/\bwe (?:conducted|performed|carried out) (?:a )?measurements? of\b/gi,'we measured','Name the action','Use “measured” to bring the quantity forward.'],
+  [/\bwe (?:make use of|utilize)\b/gi,'we use','Simplify the verb','“Use” keeps the focus on your method.'],
+  [/\bwe (?:made use of|utilized)\b/gi,'we used','Simplify the verb','“Used” keeps the focus on your method.'],
+  [/\b(?:in close proximity to)\b/gi,'near','Shorten the description','Give a distance when the separation is important.'],
+  [/\bwith the exception of\b/gi,'except for','State the exception directly','Keep the exception close to the claim it limits.'],
+  [/\bby means of\b/gi,'using','Name the method','Check that the sentence still makes it clear who used the method.'],
+  [/\b(?:in the vicinity of)\b/gi,'near','Shorten the description','Give a distance if it affects the result.']
+];
+const prompts = [
+  [/\b(?:it is (?:important|interesting|worthwhile|essential|crucial) to (?:note|mention|emphasize|point out) that|it (?:should|must) be (?:noted|emphasized) that|it is worth noting that)\b/gi,
+   'Lead with the observation','Try opening with the statement that follows. Keep a qualifier if it limits the claim.'],
+  [/\b(?:highlights?|underscores?|emphasi[sz]es?|demonstrates?) the (?:critical |potential |great )?(?:importance|significance|effectiveness|potential|need|value|power|promise)\b/gi,
+   'State the result behind the claim','What changed, relative to which control, and under what conditions? Give the observation before interpreting it.'],
+  [/\b(?:significantly (?:better|higher|lower|improv\w*|reduc\w*|increas\w*|decreas\w*|outperform\w*|enhanc\w*)|(?:substantial|marked|considerable|significant|remarkable|dramatic) (?:improvements?|gains?|effectiveness|advantages?|benefits?|impact|increases?|reductions?|progress|differences?)|a high (?:level|degree) of (?:accuracy|efficiency|effectiveness|performance))\b/gi,
+   'Quantify the comparison','Name the metric and baseline. Give the size and uncertainty if available. Keep “significant” when a statistical test supports it.'],
+  [/\b(?:outperform(?:s|ed)? (?:existing|prior|previous|other|current|conventional|traditional|state-of-the-art) (?:approaches|methods|models|techniques)|state-of-the-art performance|superior performance)\b/gi,
+   'Name the baseline','Which method did you compare against, on what data and with which metric?'],
+  [/\b(?:a (?:novel and |highly )?(?:novel|innovative|powerful|promising|groundbreaking|revolutionary|cutting-edge|unique) (?:approach|framework|method|methodology|tool|technique|solution|strategy)|unprecedented (?:accuracy|precision|performance))\b/gi,
+   'Say what is new','Identify the step or assumption that differs from prior work. Preserve a novelty claim only where you can support it.'],
+  [/\b(?:provid(?:e|es|ing) (?:valuable|new|important|novel|deeper|critical|useful) insights? (?:into|on)|pav(?:e|es|ing) the way|open(?:s|ing)? (?:up )?(?:new|exciting) (?:avenues|possibilities|opportunities)|(?:wide[- ]ranging|broad|far[- ]reaching|profound|important) implications|contribut(?:e|es|ing) to (?:a |our |the )?(?:deeper|better|more comprehensive) understanding)\b/gi,
+   'Define the implication','Name one inference the data support. If it depends on an untested condition, state that limit.'],
+  [/\b(?:is|are|was|were) (?:clearly|conclusively|undoubtedly) (?:demonstrated|shown|established)|\b(?:clearly|obviously|undoubtedly|conclusively) (?:shows?|demonstrates?|proves?|indicates?)\b/gi,
+   'Check the strength of the claim','Does the evidence prove the claim, or support it under stated assumptions? Keep the distinction explicit.'],
+  [/\b(?:it (?:was|is|has been) (?:found|observed|demonstrated|shown) that|(?:a|an|the) (?:change|increase|decrease|improvement|reduction) (?:in [\w-]+ ){0,1} ?was observed)\b/gi,
+   'Identify what changed','Try putting the measured quantity first. Keep the passive voice if the procedure matters more than the observer.'],
+  [/\b(?:plays? (?:a|an) (?:crucial|pivotal|important|essential|vital|key|significant) role|(?:is|are) of (?:great|paramount|utmost) importance)\b/gi,
+   'Explain the mechanism','What depends on this factor? Describe what changes when you vary or remove it.']
+];
+
+function review(source, format='auto') {
+  const {text,spans} = protect(source,format);
+  const m = metrics(text);
+  const items = [];
+  function add(start,end,kind,title,reason,change) {
+    if (end <= start) return;
+    let left=0, right=spans.length;
+    while (left<right) {
+      const mid=(left+right)>>1;
+      if (spans[mid][1]<=start) left=mid+1;
+      else right=mid;
+    }
+    if (left<spans.length && spans[left][0]<end) return;
+    const quote = source.slice(start,end);
+    const replacement = typeof change === 'function' ? change(quote) : change;
+    const fix = replacement == null ? null : /^[A-Z]/.test(quote) ?
+      replacement[0].toUpperCase()+replacement.slice(1) : replacement;
+    items.push({start,end,kind,title,reason,quote,fix});
+  }
+  const flat = text.replace(/[^\S\r\n]/g,' ');
+  for (const [pattern,replacement,title,reason] of edits) {
+    for (const hit of flat.matchAll(pattern)) add(hit.index,hit.index+hit[0].length,'clarity',title,reason,replacement);
+  }
+  for (const [pattern,title,reason] of prompts) {
+    for (const hit of flat.matchAll(pattern)) add(hit.index,hit.index+hit[0].length,'evidence',title,reason);
+  }
+  const sents = sentences(text);
+  let prev = '', run = 0;
+  for (const line of sents) {
+    const opening = line.text.match(/^[\p{L}’'-]+(?:[ \t]+[\p{L}’'-]+)?/u)?.[0];
+    const key = opening?.toLowerCase();
+    run = key && prev===key ? run+1 : 1;
+    prev = key;
+    if (run === 3) add(line.start,line.start+opening.length,'flow','Repeated opening',
+      'Three consecutive sentences begin alike. Keep the parallelism for a deliberate comparison, or lead with the result in one sentence.');
+    if (line.words.length>=42 && !items.some(r=>r.start >= line.start && r.start < line.end)) {
+      const first = line.text.match(/^[\p{L}\p{N}'’,-]+(?:[ \t]+[\p{L}\p{N}'’,-]+){0,5}/u)?.[0];
+      if (first) add(line.start,line.start+first.length,'flow','Check a '+line.words.length+'-word sentence',
+        'If this sentence combines the setup and the result, try a break between them. Keep any assumptions attached to the claim.');
+    }
+  }
+  items.sort((a,b)=>a.start-b.start || b.end-a.end);
+  let stop = -1;
+  const notes = items.filter(it=>{if (it.start<stop) return false; stop=it.end; return true;});
+  return {notes,m,benchmark:compare(m)};
+}
+
+function style(m) {
+  const pct = x=>(100*x).toFixed(1)+'%';
+  return {
+    'Words per sentence':m.avg.toFixed(1),
+    'Sentences starting with “We”':pct(m.first/(m.lines.length||1)),
+    'Repeated three-word phrases':pct(m.triples),
+    'Words starting with a digit':pct(m.numbers/(m.n||1)),
+    'Sentences over 30 words':pct(m.lengths.filter(n=>n>30).length/(m.lines.length||1)),
+    'Word length in characters':(m.words.reduce((a,w)=>a+w.length,0)/(m.n||1)).toFixed(1)
+  };
+}
+
+module.exports = {review, compare, style, model, abstractRange, rankFeatures};
+return module.exports;})();
+modules['../lib/review']=modules['./review'];
+modules['./detect'] = (()=>{const module={exports:{}};
+'use strict';
+
+const {protect,tokenize,sentences}=require('./prose');
+const {partition,shortFeatures}=require('./passages');
+const {rankFeatures}=require('./review');
+const calibration=require('./passage-model.json');
+
+const levels=['clear','weak','moderate','strong'];
+const compact=s=>s.replace(/\s+/gu,' ').trim();
+const rank=prose=>rankFeatures(shortFeatures(prose),calibration);
+function tier(index) {
+  return levels[calibration.levels.filter(x=>index>=x).length];
+}
+function local(text,format='auto') {
+  const {text:masked,spans}=protect(text,format);
+  const windows=partition(masked);
+  const chunks=windows.map(({start,end,n})=>{
+    const prose=masked.slice(start,end);
+    const {index,effects}=rank(prose);
+    return {start,end,n,index,effects,level:tier(index),excerpt:compact(prose).slice(0,175)};
+  });
+  const total=chunks.reduce((s,c)=>s+c.n,0);
+  const flagged=chunks.filter(c=>c.level!=='clear');
+  const marked=flagged.reduce((s,c)=>s+c.n,0);
+  return {kind:'local',total,marked,chunks,flagged,masked,spans,
+    score:total?100*marked/total:null,words:total||tokenize(masked).length};
+}
+
+// This describes a change in the local feature model when a sentence is
+// omitted, not authorship of that sentence or any remote model's reasoning.
+function explain(report,chunk) {
+  if(report.kind!=='local')return null;
+  const prose=report.masked.slice(chunk.start,chunk.end);
+  let emphasis=null;
+  const units=sentences(prose.replace(/\s/g,' '));
+  for(const s of units){
+    if(chunk.n-s.words.length<calibration.min)continue;
+    const without=rank(prose.slice(0,s.start)+' '+prose.slice(s.end)).index;
+    const drop=chunk.index-without;
+    if(drop>=3 && (!emphasis || drop>emphasis.drop)){
+      emphasis={start:chunk.start+s.start,end:chunk.start+s.end,drop,quote:compact(s.text)};
+    }
+  }
+  const values=shortFeatures(prose);
+  const effects=chunk.effects.filter(e=>e.value>0 && values[e.name]>0).slice(0,3).map(e=>e.name);
+  const cues=[];
+  const phrase=prose.match(/\b(?:our (?:findings|work|study|results|research)|the results (?:show|suggest|indicate)|this (?:study|paper|research)|(?:novel|comprehensive|significant|substantial|important|valuable|promising|powerful) [\p{L}-]+|paves? the way)\b/iu);
+  if(phrase)cues.push('Check whether “'+compact(phrase[0])+'” can give way to the measured quantity, comparison or condition.');
+  const grams=new Map();
+  for(const s of units){
+    for(let i=0;i<s.words.length-2;i++){
+      const term=s.words.slice(i,i+3).join(' ').toLowerCase();
+      grams.set(term,(grams.get(term)||0)+1);
+    }
+  }
+  const repeat=[...grams].filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1])[0];
+  if(repeat)cues.push('“'+repeat[0]+'” appears '+repeat[1]+' times. Keep it if the term needs to stay consistent.');
+  if(!cues.length && /\b(?:while|whereas|but|however|yet|unlike)\b/i.test(prose))
+    cues.push('This passage sets up a contrast. Check that it names what changed and what stayed fixed.');
+  if(!cues.length)cues.push('Read the main claim alongside its assumptions. Preserve technical terms, quantities and qualifications.');
+  return {emphasis,effects,cues};
+}
+
+// Split highlights around every protected region. Never use reconstructed
+// text for a replacement. Offsets always refer to the original editor string.
+function painted(report,active,emphasis) {
+  const ranges=[];
+  let j=0;
+  for(const part of report.flagged) {
+    let at=part.start;
+    const pieces=[];
+    while(j<report.spans.length && report.spans[j][1]<=at)j++;
+    for(let i=j;i<report.spans.length && report.spans[i][0]<part.end;i++){
+      const [lo,hi]=report.spans[i];
+      if(at<lo)pieces.push([at,lo]);
+      at=Math.max(at,hi);
+    }
+    if(at<part.end)pieces.push([at,part.end]);
+    for(const [a,b] of pieces){
+      let start=a,end=b;
+      while(start<end && /\s/.test(report.masked[start]))start++;
+      while(end>start && /\s/.test(report.masked[end-1]))end--;
+      if(end<=start)continue;
+      const bounds=[start,end];
+      if(active===part && emphasis)for(const x of [emphasis.start,emphasis.end])if(start<x&&x<end)bounds.push(x);
+      bounds.sort((a,b)=>a-b);
+      for(let i=0;i<bounds.length-1;i++){
+        const deep=active===part && emphasis && bounds[i]>=emphasis.start && bounds[i+1]<=emphasis.end;
+        ranges.push({start:bounds[i],end:bounds[i+1],level:part.level,selected:active===part,deep:!!deep});
+      }
+    }
+  }
+  return ranges;
+}
+
+const MAX_INPUT=40000;
+function batches(source) {
+  const out=[];
+  let a=0;
+  while(a<source.length){
+    let end=source.length;
+    if(end-a>MAX_INPUT) {
+      // Keep room on the last request, prefer a paragraph or sentence break.
+      const limit=Math.min(a+MAX_INPUT,source.length-1000);
+      const floor=Math.max(a+1000,limit-7000);
+      end=limit;
+      for (const delimiter of ['\n\n','\n','. ',' ']){
+        const cut=source.lastIndexOf(delimiter,limit-delimiter.length);
+        if(cut>=floor){end=cut+delimiter.length;break;}
+      }
+      if(/[\uD800-\uDBFF]/.test(source[end-1]))end--;
+    }
+    out.push({start:a,text:source.slice(a,end)});
+    a=end;
+  }
+  return out;
+}
+
+function remote(source,results) {
+  const parts=batches(source);
+  const invalid=()=>{throw new Error('The detector returned missing or inconsistent offsets. No result was applied.');};
+  if(!parts.length || !Array.isArray(results) || parts.length!==results.length)invalid();
+  const chunks=[];
+  let weighted=0;
+  const scores=[];
+  for(const [i,part] of parts.entries()){
+    const result=results[i];
+    if(!result || !Number.isFinite(result.ai_score) || result.ai_score<0 || result.ai_score>100 || !Array.isArray(result.chunks))invalid();
+    scores.push(result.ai_score);
+    weighted+=result.ai_score*part.text.length;
+    let prev=0;
+    for(const c of result.chunks){
+      const a=c.start_offset,b=c.end_offset;
+      if(!Number.isInteger(a)||!Number.isInteger(b)||a<prev||a>=b||b>part.text.length||typeof c.is_ai_generated!=='boolean'||
+        (c.raw_ai_score!=null&&!Number.isFinite(c.raw_ai_score))||
+        /[\uDC00-\uDFFF]/.test(part.text[a])||/[\uDC00-\uDFFF]/.test(part.text[b]))invalid();
+      const words=part.text.slice(a,b);
+      chunks.push({start:part.start+a,end:part.start+b,n:tokenize(words).length,level:c.is_ai_generated?'flagged':'clear',
+        excerpt:compact(words).slice(0,175),raw:c.raw_ai_score,part:i+1});
+      prev=b;
+    }
+  }
+  const flagged=chunks.filter(c=>c.level==='flagged');
+  return {kind:'grammarly',score:weighted/source.length,scores,masked:source,spans:[],chunks,flagged,
+    total:chunks.reduce((s,c)=>s+c.n,0),marked:flagged.reduce((s,c)=>s+c.n,0)};
+}
+module.exports={local,explain,painted,remote,batches,calibration,tier};
+return module.exports;})();
+modules['../lib/detect']=modules['./detect'];
+modules['./report'] = (()=>{const module={exports:{}};
+'use strict';
+
+// Text from the user-visible English sidebar. A report can be partial. An
+// excerpt is just a locator, never evidence about where a flagged span ends.
+const clean=s=>s.normalize('NFKC').replace(/\u00ad/g,'').trim();
+const levels=['weak','moderate','strong'];
+const title=s=>s[0].toUpperCase()+s.slice(1);
+function summary(raw) {
+  const text=clean(raw).replace(/\s+/g,' ');
+  const total=/\b(\d{1,6})\s+passages?\b/i.exec(text);
+  const pct=/(?:possible\s+A[I1l]\s+text\s+detected\s*[:·-]?\s*|^)(\d{1,3}(?:\.\d+)?)\s*%/i.exec(text)
+    || /\b(\d{1,3}(?:\.\d+)?)\s*%\s+of this text appears to be AI-generated/i.exec(text);
+  const counts=Object.fromEntries(levels.map(name=>{
+    const m=text.match(new RegExp('\\b(\\d{1,6})\\s*'+name+'\\b','i'));
+    return [name,m?Number(m[1]):null];
+  }));
+  const all=levels.every(l=>counts[l]!=null);
+  const sum=all?Object.values(counts).reduce((a,b)=>a+b,0):null;
+  const n=total?Number(total[1]):sum;
+  return {n,counts,score:pct?Number(pct[1]):null,conflict:sum!=null&&n!==sum};
+}
+function parse(raw) {
+  if(typeof raw!=='string'||raw.length>500000)throw Error('Choose a shorter report.');
+  if((raw.match(/possible\s+A[I1l]\s+text\s+detected/gi)||[]).length>1)throw Error('Paste only one summary per report. Add just the extra previews below it.');
+  const info=summary(raw);
+  if(info.score!=null && info.score>100)throw Error('Check the percentage. It must be between 0 and 100.');
+  if(info.conflict)throw Error('Check the counts. Weak, moderate and strong must add up to the reported total.');
+  const cards=[];
+  let level='',words=[];
+  function flush() {
+    if(level && words.length)cards.push({level,quote:words.join(' ').replace(/[.…]+$/,'').trim()});
+    level='';words=[];
+  }
+  for (const line of raw.split(/\r?\n/).map(clean).filter(Boolean)) {
+    const m=/^(?:(?:very |somewhat )?likely AI text\s*)?(weak|moderate|strong)(?: AI patterns)?(?:\s*[|:·–—-]\s*(.*))?$/i.exec(line);
+    if(m){flush();level=m[1].toLowerCase();if(m[2])words.push(m[2]);continue;}
+    if(/^(?:Learn more|Dismiss|Before you turn it in|Possible AI text detected|We found AI patterns|Passages to review|\d+\s+of\s+\d+|.{0,30}\bAI text$)/i.test(line)){flush();continue;}
+    if(level && words.length<10)words.push(line);
+  }
+  flush();
+  if(!cards.length&&info.score==null&&info.n==null)throw Error('Paste the summary, or put a strength and a preview on each line.');
+  if(cards.length>1000)throw Error('Import up to 1,000 previews at a time.');
+  return {...info,cards};
+}
+function normalized(s){
+  const idx=[],chars=[];
+  for(let i=0;i<s.length;i++){
+    const v=s[i];
+    if(/[a-z0-9]/i.test(v)){idx.push(i);chars.push(v.toLowerCase());}
+  }
+  return {idx,str:chars.join('')};
+}
+function locate(haystack,excerpt) {
+  const {idx,str}=haystack;
+  const term=normalized(excerpt.slice(0,512).replace(/(\\[a-zA-Z]+)A(?=\d)/g,'$1^')).str;
+  if(term.length<20)return;
+  // Match only a continuous, unique run of letters and digits. If OCR has
+  // altered a symbol or word, leave the rest outside the marked range.
+  let from=str.indexOf(term),size=term.length;
+  if(from<0){
+    size=0;
+    for(let j=0;j<=term.length-22;j+=3){
+      const part=term.slice(j,j+22);
+      let k=str.indexOf(part);
+      if(k<0||str.indexOf(part,k+1)>=0)continue;
+      let a=j,b=j+22;
+      while(a && k && term[a-1]===str[k-1]){k--;a--;}
+      while(b<term.length && term[b]===str[k+b-a])b++;
+      if(b-a>size){size=b-a;from=k;}
+      j=b-3;
+    }
+  }
+  if(from<0 || str.indexOf(term,from+1)>=0)return;
+  return {start:idx[from],end:idx[from+size-1]+1,partial:size<term.length||excerpt.length>512};
+}
+function imported(source,raw){
+  const info=parse(raw),haystack=normalized(source);
+  const flagged=[];
+  for(const {level,quote} of info.cards) {
+    const m=locate(haystack,quote);
+    if(!m || flagged.some(f=>f.start<m.end&&m.start<f.end))continue;
+    const excerpt=source.slice(m.start,m.end).replace(/\s+/g,' ').slice(0,175);
+    flagged.push({...m,level,excerpt});
+  }
+  flagged.sort((a,b)=>a.start-b.start);
+  return {kind:'import',score:info.score,counts:info.counts,reported:info.n,previews:info.cards.length,
+    masked:source,spans:[],flagged,chunks:flagged};
+}
+
+// Convert only the recognized sidebar into editable text. Discard other OCR
+// text and never send the image or OCR output to the online connector.
+function fromRows({lines,detail,summary:large}){
+  const reading=arr=>[...(arr||[])].sort((a,b)=>a.y-b.y||a.x-b.x);
+  const candidates=[large,detail,lines].filter(a=>a?.length).map(a=>{
+    const label=a.find(l=>/Possible A[I1l] text detected/i.test(l.t));
+    const subset=label?a.filter(l=>l.x>=label.x-24 && l.x<=label.x+3.8*label.w):a;
+    return {rows:reading(subset),text:reading(subset).map(l=>l.t).join('\n')};
+  });
+  const stats=candidates.map(c=>summary(c.text));
+  const best=stats.find(s=>s.n!=null&&!s.conflict&&levels.every(k=>s.counts[k]!=null))||stats.find(s=>s.n!=null);
+  const pct=stats.find(s=>s.score!=null)?.score;
+  const result=[];
+  if(pct!=null)result.push('Possible AI text detected '+pct+'%');
+  if(best)result.push([best.n+' passages',...['strong','moderate','weak'].filter(k=>best.counts[k]!=null).map(k=>best.counts[k]+' '+k)].join(', '));
+  const collections=candidates.map(({rows})=>{
+    const cards=[];
+    let level='',parts=[];
+    const finish=()=>{
+      if(level && parts.join(' ').length>=20)cards.push(title(level)+' | '+parts.join(' '));
+      level='';parts=[];
+    };
+    for(const row of rows){
+      const t=clean(row.t);
+      const label=t.match(/^(?:(?:very |somewhat )?likely AI text\s*)?(weak|moderate|strong)$/i);
+      if(label){finish();level=label[1].toLowerCase();continue;}
+      if(/(?:\bAI text$|Learn more|Dismiss|Before you turn it in|Passages to review|^Summary$)/i.test(t)){finish();continue;}
+      if(level&&t.length>3&&parts.length<5)parts.push(t);
+    }
+    finish();return cards;
+  });
+  const cards=collections.sort((a,b)=>b.length-a.length)[0]||[];
+  return result.concat(cards).join('\n');
+}
+module.exports={parse,imported,fromRows};
+return module.exports;})();
+modules['../lib/report']=modules['./report'];
+modules['detector'] = (()=>{const module={exports:{}};
+'use strict';
+
+const {local,remote,calibration,explain,painted,batches}=require('../lib/detect');
+const {imported,parse}=require('../lib/report');
+const labels={clear:'Unflagged',weak:'Weak',moderate:'Moderate',strong:'Strong',flagged:'Flagged'};
+const percent=n=>n>0&&n<.5?'<1%':n>99.5&&n<100?'>99%':Math.round(n)+'%';
+function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show}) {
+  let source,lang,estimate,official,report,focus,filter='',analysis,task=null,seq=0;
+  const summary=$('detectorSummary'),nav=$('navigator'),list=$('passageList');
+  const online=$('checkOnline'),cancel=$('cancelCheck'),status=$('onlineStatus');
+  const dialog=$('reportDialog'),input=$('reportInput'),file=$('reportFile'),info=$('reportStatus');
+  let ocr=false,reading=0,savedReport='',prior='';
+  const visible=()=>!$('detector-view').hidden;
+  const group=()=>filter?report.flagged.filter(c=>c.level===filter):report.flagged;
+  function say(msg='') {
+    status.hidden=!msg;status.textContent=msg;
+  }
+  function busy() {
+    online.hidden=!host || !!task;
+    cancel.hidden=!task;
+    online.disabled=!source?.trim()||source.trim().split(/\s+/).length<30;
+    online.textContent=(official?.kind==='grammarly'?'Recheck':'Check')+' with Grammarly · requires MCP';
+    $('importReport').hidden=$('webDetector').hidden=!!task;
+    $('webInstructions').hidden=!!task || !!official;
+    $('disconnect').hidden=!host;
+    $('mode').textContent=task?'Grammarly check':official && report===official && visible()?(official.kind==='import'?'Imported report':'Grammarly result'):'On device';
+  }
+  function reset(r){
+    report=r;filter='';focus=r.flagged[0];analysis=null;
+  }
+  function update(text,format){
+    if(source!==text || lang!==format) {
+      const last=focus?.start;
+      const hadLive=!!official;
+      if(savedReport)prior=savedReport;
+      source=text;lang=format;official=null;savedReport='';
+      estimate=local(text,format);
+      reset(estimate);
+      if(last!=null && estimate.flagged.length) focus=estimate.flagged.reduce((best,p)=>Math.abs(p.start-last)<Math.abs(best.start-last)?p:best);
+      if(!task)say(hadLive?'The draft changed. The previous Grammarly result was cleared.':'');
+    }
+    if(visible())render();
+    busy();
+  }
+  function paint(){
+    mirror.replaceChildren();
+    if(!report || source!==draft.value || !$('highlights').checked)return;
+    const frag=document.createDocumentFragment();
+    let pos=0,first=true;
+    for(const r of painted(report,focus,analysis?.emphasis)) {
+      const node=el('mark','signal '+r.level+(r.selected?' selected':'')+(r.deep?' deep':''),source.slice(r.start,r.end));
+      if(r.selected && first){node.classList.add('anchor');first=false;}
+      frag.append(source.slice(pos,r.start),node);
+      pos=r.end;
+    }
+    frag.append(source.slice(pos)+(source.endsWith('\n')?' ':''));
+    mirror.append(frag);sync();
+  }
+  function jump(select=false) {
+    if(!focus||source!==draft.value)return;
+    if(!$('highlights').checked){$('highlights').checked=true;paint();}
+    const tag=mirror.querySelector('mark.anchor');
+    if(tag){
+      draft.scrollTop+=tag.getBoundingClientRect().top-mirror.getBoundingClientRect().top-draft.clientHeight*.19;
+      sync();
+    }
+    if(select){
+      draft.focus({preventScroll:true});draft.setSelectionRange(focus.start,focus.end);
+    }
+  }
+  function choose(chunk,go=true){
+    focus=chunk;render();paint();
+    const row=list.querySelector('.inspect');
+    if(row){
+      const r=row.getBoundingClientRect(),s=scroller.getBoundingClientRect();
+      if(r.top<s.top||r.bottom>s.bottom)scroller.scrollTop+=r.top-s.top-54;
+    }
+    if(go)jump();
+  }
+  function locate(offset) {
+    if(!report||!$('highlights').checked)return;
+    const p=report.flagged.find(c=>c.start<=offset&&offset<c.end);
+    if(p){if(p.level!==filter)filter='';choose(p,false);}
+  }
+  function use(r){reset(r);render();paint();scroller.scrollTop=0;}
+  function enableImages(enabled){
+    ocr=enabled && !!host;
+    if(!ocr)return;
+    file.accept='.png,.jpeg,.jpg,.txt,image/png,image/jpeg,text/plain';
+    $('chooseReport').textContent='Open screenshot or text';
+    $('reportGuide').textContent='Paste a screenshot of the English AI Detector sidebar with Ctrl+V, or paste its text. Include the percentage and the cards you want to find. Windows reads the image locally.';
+  }
+  function prompt(message,error=false){
+    info.textContent=message;
+    info.className=error?'error strong':'';
+    $('useReport').disabled=!!reading||error||!input.value.trim();
+    $('chooseReport').disabled=$('clearReport').disabled=input.readOnly=!!reading;
+  }
+  function preview(){
+    if(!input.value.trim())return prompt('');
+    try{
+      const data=parse(input.value);
+      prompt((data.score==null?'No percentage':data.score+'%')+' · '+plural(data.cards.length,'preview'));
+    }catch(e){prompt(e.message,true);}
+  }
+  function append(text){
+    const original=input.value.trim();
+    if(original){
+      // Keep only one summary when adding screenshots of subsequent cards.
+      let head,extra;
+      try{head=parse(original);extra=parse(text);}catch{prompt('Clear the current entry before opening another report.',true);return;}
+      if(['score','n'].some(k=>head[k]!=null&&extra[k]!=null&&head[k]!==extra[k])||
+        ['weak','moderate','strong'].some(k=>head.counts[k]!=null&&extra.counts[k]!=null&&head.counts[k]!==extra.counts[k])){
+        prompt('The two summaries differ. Clear this entry to start a new report.',true);return;
+      }
+      const seen=new Set(head.cards.map(c=>c.quote));
+      const add=extra.cards.filter(c=>!seen.has(c.quote)).map(c=>labels[c.level]+' | '+c.quote);
+      if(head.score==null && extra.score!=null)add.unshift('Possible AI text detected '+extra.score+'%');
+      if(head.n==null && extra.n!=null)add.unshift(extra.n+' passages'+['strong','moderate','weak'].filter(k=>extra.counts[k]!=null).map(k=>', '+extra.counts[k]+' '+k).join(''));
+      input.value=[original,...add].join('\n');
+    }else input.value=text;
+    preview();
+  }
+  async function read(f){
+    if(reading || !f)return;
+    if(f.type==='text/plain'||/\.txt$/i.test(f.name)){
+      if(f.size>500000)return prompt('Choose a smaller text file.',true);
+      try{append(await f.text());}catch{prompt('Could not read this file.',true);}
+      return;
+    }
+    if(!ocr||f.size>12*1024*1024)return prompt('Choose a PNG or JPEG no larger than 12 MB.',true);
+    const id=reading=++seq;
+    prompt('Reading the image on this device…');
+    const reader=new FileReader();
+    reader.onload=()=>{if(id===reading)host.postMessage({action:'readImage',id,data:reader.result.split(',')[1]});};
+    reader.onerror=()=>{reading=0;prompt('Unable to read this screenshot.',true);};
+    reader.readAsDataURL(f);
+  }
+  $('importReport').onclick=()=>{input.value=savedReport;preview();dialog.showModal();input.focus();};
+  $('closeReport').onclick=()=>dialog.close();
+  dialog.onclose=()=>{reading=0;input.value='';};
+  $('chooseReport').onclick=()=>file.click();
+  file.onchange=()=>{read(file.files[0]);file.value='';};
+  $('clearReport').onclick=()=>{input.value='';preview();input.focus();};
+  dialog.onpaste=e=>{
+    const image=Array.from(e.clipboardData?.files||[]).find(f=>f.type.startsWith('image/'));
+    if(image){e.preventDefault();if(ocr)read(image);else prompt('Screenshot import is available in VS Code on Windows. Paste text here.',true);}
+  };
+  input.oninput=preview;
+  $('useReport').onclick=()=>{
+    try{
+      if(source!==draft.value)update(draft.value,lang);
+      official=imported(source,input.value);savedReport=input.value;prior='';
+      dialog.close();say('');use(official);jump();
+    }catch(e){prompt(e.message,true);}
+  };
+  function render() {
+    if(!report)return;
+    const real=report.kind==='grammarly';
+    const web=report.kind==='import';
+    const all=report.flagged,showing=group();
+    analysis=focus?explain(report,focus):null;
+    summary.replaceChildren();nav.replaceChildren();list.replaceChildren();
+    busy();
+    const top=el('div','row');
+    top.append(el('span','reportLabel',report.prior?'Earlier report · Reference':web?'Grammarly · Imported':real?'Grammarly · Official connector':'Local style scan · Experimental'),spacer());
+    if(official)top.append(button(report===official?'View local':official.prior?'Prior previews':official.kind==='import'?'View import':'View Grammarly','link',()=>use(report===official?estimate:official)));
+    else if(prior)top.append(button('Find prior previews','link',()=>{
+      const old=imported(source,prior);
+      official={...old,prior:true,score:null,reported:null,counts:{}};
+      use(official);say('');jump();
+    }));
+    summary.append(top);
+    const number=el('div','row result');
+    const value=real ? report.score.toFixed(1).replace(/\.0$/,'') : report.score==null?'—':web?report.score+'%':percent(report.score);
+    number.append(el('strong','',value),el('span','',web?(report.score==null?'No score imported':'possible AI text'):real?(report.scores.length===1?'AI score / 100':'Combined score / 100'):'of prose flagged locally'));
+    if(!report.prior)summary.append(number);
+    else summary.append(el('p','fine','These previews come from an earlier draft. Run a new scan for a current score.'));
+    const split=el('div','split');
+    const legend=el('div','levels');
+    for(const level of real?['clear','flagged']:['clear','weak','moderate','strong']) {
+      const set=report.chunks.filter(c=>c.level===level);
+      const n=web?0:set.reduce((s,c)=>s+c.n,0),pct=100*n/(report.total||1);
+      if(n){
+        const piece=el('span',level);
+        piece.style.width=pct+'%';
+        piece.title=labels[level]+' · '+plural(n,'word')+' · '+percent(pct);
+        split.append(piece);
+      }
+      if(level==='clear')continue;
+      const b=button('','level '+level,()=>{
+        filter=filter===level?'':level;
+        const next=group()[0];focus=next;render();paint();jump();
+      });
+      b.append(el('i'),el('span','',labels[level]),el('b','',String(web?(report.counts[level]??'–'):set.length)));
+      b.setAttribute('aria-pressed',String(filter===level));
+      b.title=web?'Show '+plural(set.length,'matched preview'):'Show '+labels[level].toLowerCase()+' passages';
+      b.disabled=!set.length||real;
+      if(!real)legend.append(b);
+    }
+    if(web){
+      if(report.score!=null){
+        for(const [kind,pct] of [['clear',100-report.score],['flagged',report.score]]){
+          if(!pct)continue;
+          const bar=el('span',kind);bar.style.width=pct+'%';bar.title=labels[kind]+' · '+pct+'%';
+          split.append(bar);
+        }
+        summary.append(split);
+      }
+      if(report.reported!=null){
+        const breakdown=Object.values(report.counts).every(x=>x!=null)&&report.reported>0;
+        if(breakdown)summary.append(legend);
+        summary.append(el('p','fine',plural(report.reported,'passage')+' in the imported report.'));
+      }
+      summary.append(el('p','fine',all.length+' of '+plural(report.previews,'preview')+' located in this draft. Highlights cover only matched text. Verify the revision before editing.'));
+    } else if(report.score!=null){
+      summary.append(split);
+      if(!real)summary.append(legend);
+      const copy=real?
+        plural(all.length,'passage')+' flagged in '+plural(report.scores.length,'request')+'. The bar shows word coverage in returned passages.':
+        report.marked.toLocaleString()+' of '+plural(report.total,'word')+' in flagged passages. Local results can differ sharply from Grammarly and cannot establish authorship.';
+      summary.append(el('p','fine',copy));
+      if(real && report.scores.length>1)summary.append(el('p','fine','Part scores  ·  '+report.scores.join('  /  ')+'  ·  Combined by character count.'));
+    } else {
+      summary.append(el('p','fine','Add at least 30 English prose words to scan. Equations and recognized markup are excluded locally.'));
+    }
+    const index=showing.indexOf(focus);
+    const title=el('div','row sectionline');
+    title.append(el('h2','',filter?labels[filter]+' passages':web?'Matched previews':'Passages to review'),spacer());
+    if(showing.length){
+      const step=(sign)=>choose(showing[(index+sign+showing.length)%showing.length]);
+      for(const [n,label,txt] of [[-1,'Previous passage','‹'],[1,'Next passage','›']]){
+        const b=button(txt,'step',()=>step(n));b.title=label;b.setAttribute('aria-label',label);b.disabled=showing.length<2;
+        if(n>0)title.append(el('span','step-count',(index+1)+' of '+showing.length));
+        title.append(b);
+      }
+    }
+    nav.append(title);
+    if(!all.length)list.append(el('p','empty',web?'No unique previews matched. Add visible cards from the same revision to locate passages.':report.score==null?'Highlights will appear here when there is enough prose.':'No passages flagged by this scan. This result cannot establish who wrote the text.'));
+    if(focus){
+      const box=el('article','inspect '+focus.level);
+      const label=el('div','row');
+      const left=el('strong','',real?'Grammarly flag':labels[focus.level]+(web?' AI patterns':' local signal'));
+      const right=web?(focus.partial?'Partial match':'Preview'):real?(focus.raw==null?'Part '+focus.part:'Raw score '+Number(focus.raw.toFixed(3))):'Rank '+focus.index.toFixed(1);
+      label.append(left,spacer(),el('span','raw',right));
+      const quote=el('blockquote','',focus.excerpt+(focus.excerpt.length===175?'…':''));
+      const btn=button('','passage-button',()=>jump());btn.append(label,quote);
+      box.append(btn);
+      if(real)box.append(el('p','fine','Grammarly flagged this span in part '+focus.part+'. Its connector returns a binary flag and a raw value. Strength labels in the web editor may differ.'));
+      if(analysis){
+        if(analysis.effects.length)box.append(el('p','effects','Largest upward influences include '+analysis.effects.map(x=>x.toLowerCase()).join(', ')+'.'));
+        if(analysis.emphasis)box.append(el('p','fine','Without the darker sentence, the local rank drops '+analysis.emphasis.drop.toFixed(1)+' points.'));
+        box.append(el('p','cue',analysis.cues[0]));
+      }
+      const tools=el('div','row');
+      tools.append(button('Go to passage','primary',()=>jump()),button('Select text','subtle',()=>jump(true)));
+      box.append(tools);list.append(box);
+      const limit=Math.min(showing.length-1,5);
+      for(let j=1;j<=limit;j++){
+        const part=showing[(index+j)%showing.length];
+        const b=button('','peek '+part.level,()=>choose(part));
+        b.append(el('span','',labels[part.level]),el('span','',part.excerpt));list.append(b);
+      }
+    }
+    $('explainScore').textContent=web?'This is a snapshot of the report you imported. Check OCR digits and labels against the original. Matching ignores case, spaces and punctuation. It cannot recover missing passages or prove that this draft is the same revision.':real?'This score comes from Grammarly’s check_ai_generated tool. A multi-part result is the character-weighted average of the returned scores. Text without a flag can still be AI-assisted.':
+      'A local model compares 30–89 word passages to the public RAID archive. Weak, moderate and strong start at ranks '+calibration.levels.map(x=>x.toFixed(1)).join(', ')+'. These are local thresholds. A score is never proof of authorship.';
+    $('sourceNote').textContent=host?'Grammarly is optional. Checking sends the text after confirmation. Editing clears a previous remote result. The Style reference stays local.':'This HTML file works offline. Use Paper Lens in VS Code for the optional official Grammarly check.';
+  }
+  $('webDetector').onclick=()=>{
+    if(host)host.postMessage({action:'openDetector'});
+    else window.open('https://www.grammarly.com/ai-detector','_blank','noopener,noreferrer');
+  };
+  online.onclick=()=>{
+    if(task||!host)return;
+    const text=draft.value;
+    task={id:++seq,text};
+    busy();
+    say('Confirm '+plural(batches(text).length,'request')+' in VS Code.');
+    host.postMessage({action:'check',id:task.id,text});
+  };
+  cancel.onclick=()=>{if(host&&task){host.postMessage({action:'cancelCheck'});say('Cancelling…');}};
+  $('disconnect').onclick=()=>host?.postMessage({action:'disconnect'});
+  function message(msg){
+    if(msg.action==='imageReport'){
+      if(!reading || msg.id!==reading)return;
+      reading=0;
+      if(msg.error)prompt(msg.error,true);
+      else append(msg.text);
+      return;
+    }
+    if(!task || task.id!==msg.id)return;
+    if(msg.action==='checkStatus')return say(msg.message);
+    const snapshot=task.text;task=null;busy();
+    if(msg.action==='checkFailed')return say(msg.message);
+    if(snapshot!==draft.value || snapshot!==source)return say('The draft changed while scanning. Run a new check for this revision.');
+    try{
+      official=remote(snapshot,msg.results);savedReport='';prior='';say('');use(official);show('detector');
+    }catch{say('The returned report could not be aligned with this draft.');}
+  }
+  return {paint,locate,update,message,enableImages,reset(){source=undefined;official=null;focus=null;savedReport=prior='';}};
+}
+module.exports={create};
+return module.exports;})();
+modules['app'] = (()=>{const module={exports:{}};
+'use strict';
+
+const {review, style, model, abstractRange} = require('../lib/review');
+const {metrics, protect} = require('../lib/prose');
+const $ = id => document.getElementById(id);
+const draft=$('draft'), mirror=$('mirror'), ref=$('reference'), scroller=$('scroller');
+const host = typeof acquireVsCodeApi === 'function' ? acquireVsCodeApi() : null;
+const sample = 'In order to test whether correlated noise limits a quantum sensor, we measured the phase of two spins in the same magnetic field. We varied the distance between the spins from 2 to 20 micrometres and kept the interrogation time fixed at 40 microseconds.\n\nWe performed an analysis of 600 trials at each separation. At 2 micrometres, the variance of the phase difference was 0.018 radians squared. At 20 micrometres, it rose to 0.071 radians squared. When we applied independent fields to the two spins, the variance changed by less than 3% over the same range.\n\nThese results highlight the importance of spatial correlations in the design of quantum sensors. Our method offers a significant improvement over conventional measurements and paves the way for applications in imaging.';
+const categories = {clarity:'Concision',evidence:'Evidence',flow:'Flow'};
+const icon = name => '<svg class="icon small" aria-hidden="true"><use href="#i-'+name+'"/></svg>';
+function el(tag, cls, text) {
+  const n = document.createElement(tag);
+  if (cls) n.className=cls;
+  if (text!=null) n.textContent=text;
+  return n;
+}
+function button(label, cls, action) {
+  const b=el('button',cls,label);
+  b.onclick=action;
+  return b;
+}
+const spacer = () => el('span','spacer');
+const plural = (n,word) => n.toLocaleString('en-US')+' '+word+(n===1?'':'s');
+let current, notes=[], active=-1, hidden=[], page='detector';
+let format='auto', filename='', baseline='', history=[], future=[], typing=0;
+let timer, notice, stale=false, previous='', selected=null, inputBefore=null;
+let savedText = '';
+const detector=require('detector').create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show});
+function toast(message) {
+  clearTimeout(notice);
+  $('toast').textContent=message;
+  $('toast').hidden=false;
+  notice=setTimeout(()=>$('toast').hidden=true,3600);
+}
+function capture() {
+  return {text:draft.value, start:draft.selectionStart,end:draft.selectionEnd,
+    scroll:draft.scrollTop,hidden:hidden.slice(),format,filename,baseline};
+}
+function push(state) {
+  history.push(state);
+  if (history.length>80) history.shift();
+  future=[];
+  typing=0;
+}
+function load(state) {
+  filename=state.filename;
+  format=state.format;
+  baseline=state.baseline;
+  hidden=state.hidden;
+  $('filename').textContent=filename;
+  previous=draft.value=state.text;
+  draft.setSelectionRange(state.start,state.end);
+  draft.scrollTop=state.scroll;
+  active=-1; selected=null; typing=0;
+  refresh();
+}
+function openText(text,name,lang='auto') {
+  detector.reset();
+  if (current) push(capture());
+  const normal=text.replace(/\r\n?/g,'\n');
+  load({text:normal,start:0,end:0,scroll:0,hidden:[],format:lang,filename:name,baseline:normal});
+  show('detector');
+  if(!normal) draft.focus();
+}
+function undo(redo=false) {
+  const from=redo?future:history, to=redo?history:future;
+  if (!from.length) return;
+  to.push(capture());
+  load(from.pop());
+  draft.focus({preventScroll:true});
+}
+function moveDismissed(before,after) {
+  if(!hidden.length) return;
+  let i=0, j=0;
+  while(i<Math.min(before.length,after.length) && before[i]===after[i]) i++;
+  while(j<Math.min(before.length,after.length)-i && before[before.length-1-j]===after[after.length-1-j]) j++;
+  const delta = after.length-before.length;
+  hidden=hidden.filter(h=>h.end<=i || h.start>=before.length-j).map(h=>
+    h.end<=i ? h : {...h,start:h.start+delta,end:h.end+delta});
+}
+function sync() {
+  mirror.scrollTop=draft.scrollTop;
+  mirror.scrollLeft=draft.scrollLeft;
+}
+function markUp() {
+  if(page==='detector')return detector.paint();
+  mirror.replaceChildren();
+  if (!$('highlights').checked) return;
+  const t=draft.value;
+  let pos=0;
+  const frag=document.createDocumentFragment();
+  for (const [i,n] of notes.entries()) {
+    frag.append(t.slice(pos,n.start),el('mark',n.kind+(i===active?' current':''),n.quote));
+    pos=n.end;
+  }
+  frag.append(t.slice(pos)+(t.endsWith('\n')?' ':''));
+  mirror.append(frag);
+  sync();
+}
+function reveal(i, focus) {
+  const note=notes[i];
+  if(!note) return;
+  const tag=mirror.querySelector('mark.current');
+  if (tag) {
+    const y=tag.getBoundingClientRect().top-mirror.getBoundingClientRect().top;
+    if (y<10 || y>draft.clientHeight-65) draft.scrollTop+=y-draft.clientHeight*.32;
+    sync();
+  }
+  if(focus) {
+    draft.focus({preventScroll:true});
+    draft.setSelectionRange(note.start,note.end);
+  }
+}
+function pick(i, fromEditor=false) {
+  active=i;
+  markUp();
+  renderNotes();
+  const open=$('notes').querySelector('.open');
+  if (open) {
+    const box=open.getBoundingClientRect(), frame=scroller.getBoundingClientRect();
+    if (box.bottom>frame.bottom-12 || box.top<frame.top) scroller.scrollTop+=box.top-frame.top-14;
+    if(!fromEditor) open.querySelector('button').focus({preventScroll:true});
+  }
+  if (!fromEditor) reveal(i,false);
+}
+function change(n) {
+  if (draft.value!==previous || draft.value.slice(n.start,n.end)!==n.quote || n.fix==null) {refresh();return;}
+  push(capture());
+  const scroll=draft.scrollTop;
+  draft.setRangeText(n.fix,n.start,n.end,'end');
+  draft.scrollTop=scroll;
+  moveDismissed(previous,draft.value);
+  previous=draft.value;
+  selected=null;
+  refresh();
+  reveal(active,false);
+  toast('Edit applied. Use Undo to restore the wording.');
+}
+function dismiss(n) {
+  hidden.push(n);
+  refresh();
+}
+function renderNotes() {
+  const box=$('notes');
+  box.replaceChildren();
+  $('badge').textContent=notes.length;
+  $('restore').hidden=!hidden.length;
+  if (!notes.length) {
+    box.append(el('p','',current.m.n?'No more suggestions from these checks. Read through the claims, units and limitations before sharing.':'Write or paste a passage to start reviewing.'));
+    return;
+  }
+  for (const [i,n] of notes.entries()) {
+    const isOpen=active===i;
+    const entry=el('article','note '+n.kind+(isOpen?' open':''));
+    const head=button(null,'note-head',()=>pick(active===i?-1:i));
+    head.setAttribute('aria-expanded',String(isOpen));
+    const tag=el('span','row',categories[n.kind]);
+    tag.append(spacer());tag.insertAdjacentHTML('beforeend',icon('down'));
+    head.append(tag,el('strong','',n.title));
+    entry.append(head);
+    if (isOpen) {
+      const detail=el('div','note-body');
+      const quote=el('div','changes');
+      quote.append(el(n.fix?'del':'q','',n.quote));
+      if(n.fix){
+        quote.insertAdjacentHTML('beforeend',icon('next'));
+        quote.append(el('ins','',n.fix));
+      }
+      const actions=el('div','row actions');
+      const go=n.fix ? button('Apply edit','primary',()=>change(n)) :
+        button('Select phrase','primary',()=>reveal(i,true));
+      actions.append(go,button('Dismiss','subtle',()=>dismiss(n)));
+      detail.append(quote,el('p','',n.reason),actions);
+      entry.append(detail);
+    }
+    box.append(entry);
+  }
+}
+function comparison(data,target,details) {
+  target.replaceChildren();
+  const row=el('div','row');
+  row.append(el('h3','',selected?'Selection · RAID index':'RAID archive index'),spacer());
+  if (!details) {
+    const more=button('Details','',()=>show('model'));
+    more.insertAdjacentHTML('beforeend',icon('next'));
+    row.append(more);
+  }
+  target.append(row);
+  if(!data.benchmark) {
+    target.append(el('p','','For a comparison, write or select 90–250 words from an English abstract. The editing checks work at any length.'));
+    return;
+  }
+  const x=data.benchmark.index;
+  const block=el('div','index-row'), number=el('span','big',String(Math.round(x)));
+  number.append(el('small','',' / 100'));
+  const scale=el('div','spacer'), track=el('div','track'), pin=el('span','pin');
+  pin.style.left=x+'%';track.append(pin);
+  const labels=el('div','labels');
+  labels.append(el('span','','Below cutoff'),el('span','','Above cutoff'));
+  scale.append(track,labels);block.append(number,scale);
+  target.append(block);
+  target.append(el('p','', (selected?plural(data.m.n,'word')+' selected. ':'')+'A rank against archived Grammarly scores for abstracts. It does not measure authorship.'));
+}
+function benchmark() {
+  const data=selected||current;
+  comparison(data,$('summary'),false);
+  const box=$('model-view');
+  if(page!=='model')return;
+  box.replaceChildren(el('h2','','The archive comparison'));
+  const overview=el('div','overview');
+  comparison(data,overview,true);
+  box.append(overview);
+  box.append(el('p','','Higher ranks mean more resemblance to abstracts above the RAID cutoff. The index weights the two groups equally. It is neither an AI percentage nor a live Grammarly score.'));
+  if(data.benchmark) {
+    box.append(el('h3','','Largest influences on this rank'),el('p','fine','These patterns moved the local model up or down. They can occur in excellent writing.'));
+    for(const e of data.benchmark.effects) {
+      const r=el('div','row impact');
+      r.append(el('span','',e.name),spacer(),el('b','',e.value>0?'↑ Higher':'↓ Lower'));box.append(r);
+    }
+  }
+  const v=model.validation;
+  box.append(el('h3','','How often the groups overlap'));
+  const hist=el('div','hist');
+  hist.setAttribute('role','img');
+  hist.setAttribute('aria-label','Ranks for held-out abstracts, grouped in intervals of ten and normalized within each group.');
+  for(let j=0;j<10;j++){
+    const bin=el('div','bin');
+    if(data.benchmark && Math.min(9,Math.floor(data.benchmark.index/10))===j)bin.classList.add('active');
+    const scores=[v.bins[0][j]/v.below, v.bins[1][j]/v.above];
+    for (const [i,value] of scores.entries()) {
+      const bar=el('i',i?'hi':'lo');bar.style.height=(value*450)+'%';bin.append(bar);
+    }
+    bin.title='Rank '+(j*10)+'–'+((j+1)*10)+' · Below '+(scores[0]*100).toFixed(1)+'% · Above '+(scores[1]*100).toFixed(1)+'%';
+    hist.append(bin);
+  }
+  const labels=el('div','labels');labels.append(el('span','','0'),el('span','','50'),el('span','','100'));
+  const legend=el('div','legend');legend.append(el('i','lo'),'Below cutoff',el('i','hi'),'Above cutoff');
+  box.append(hist,labels,legend,
+    el('p','fine','Bars show each group’s share in each interval. At rank 50, '+v.below_scoring_50_or_more+' of '+v.below+' below-cutoff abstracts ranked high and '+v.above_scoring_under_50+' of '+v.above.toLocaleString('en-US')+' above-cutoff abstracts ranked low.'),
+    el('h3','','What was tested'),
+    el('p','fine','The model uses 48 prose features, excludes layout and learns from the public February 2026 Grammarly submission to RAID. The target is RAID’s 1% false-positive setting for abstracts. The five-fold test used estimated topic groups and achieved a ranking AUC of '+v.auc.toFixed(3)+'. This is an internal check on the archive. Performance on new papers is unknown.'));
+}
+function renderStyle() {
+  const stat=metrics(protect(ref.value).text);
+  const mine=style(current.m), other=style(stat);
+  $('refwords').textContent=stat.n?plural(stat.n,'reference word'):'Reference stays on this device';
+  $('clearRef').hidden=!ref.value;
+  const table=el('table');
+  const header=el('tr');
+  for(const h of ['Measure','Draft','Reference']) header.append(el('th','',h));
+  table.append(header);
+  for(const key of Object.keys(mine)) {
+    const tr=el('tr');
+    for(const s of [key,current.m.n?mine[key]:'—',stat.n?other[key]:'—'])tr.append(el('td','',s));
+    table.append(tr);
+  }
+  $('comparison').replaceChildren(table);
+  if(stat.n && current.m.n) {
+    const box=$('comparison');
+    const starts=m=>[...new Set(m.lines.filter(s=>/^we\s/i.test(s.text)).map(s=>s.words.slice(0,2).join(' ')))].slice(0,4);
+    const their=starts(stat), ours=starts(current.m);
+    if(their.length || ours.length) {
+      box.append(el('h3','','How you introduce an action'));
+      for(const [label,items] of [['Draft',ours],['Reference',their]]) {
+        const line=el('p','fine');
+        line.append(el('strong','',label+'  ·  '),items.length?items.map(w=>'“'+w+'”').join(', '):'No sentences open with “We”.');
+        box.append(line);
+      }
+    }
+    if(stat.lines.length>=3 && current.m.lines.length>=3) {
+      const i=current.m.lengths.indexOf(Math.max(...current.m.lengths));
+      const j=stat.lengths.indexOf(Math.max(...stat.lengths));
+      const link=button('Find the longest draft sentence','link',()=>{
+        const {lines}=require('../lib/prose').metrics(protect(draft.value,format).text);
+        const matches=[...protect(draft.value,format).text.matchAll(/\S+/g)];
+        const first=lines[i].start, last=lines[i].end;
+        let at=0, a, b;
+        for(const m of matches){
+          const stop=at+m[0].length;
+          if(a==null && stop>first)a=m.index;
+          if(stop>=last){b=m.index+m[0].length;break;}
+          at=stop+1;
+        }
+        if(a==null||b==null)return;
+        draft.focus();
+        draft.setSelectionRange(a,b);
+        const range=document.createRange();
+        const walker=document.createTreeWalker(mirror,NodeFilter.SHOW_TEXT);
+        for(let node; (node=walker.nextNode()); ) {
+          if(a<node.length) {
+            range.setStart(node,a);range.collapse(true);
+            draft.scrollTop+=range.getBoundingClientRect().top-mirror.getBoundingClientRect().top-draft.clientHeight*.25;
+            sync();break;
+          }
+          a-=node.length;
+        }
+      });
+      box.append(el('h3','','Sentence length'),
+        el('p','fine','The longest sentence in the draft has '+current.m.lengths[i]+' words. The longest in the reference has '+stat.lengths[j]+'.'),link);
+    }
+  }
+}
+function refresh() {
+  clearTimeout(timer);
+  if(!current || previous!==draft.value) previous=draft.value;
+  current=review(previous,format);
+  notes=current.notes.filter(n=>!hidden.some(h=>n.start===h.start && n.quote===h.quote));
+  active=notes.length ? Math.max(0, Math.min(active,notes.length-1)) : -1;
+  $('counts').textContent=plural(current.m.n,'word')+'  ·  '+plural(current.m.lines.length,'sentence');
+  $('undo').disabled=!history.length;
+  $('redo').disabled=!future.length;
+  $('send').disabled=stale || previous===savedText;
+  detector.update(previous,format);
+  markUp();
+  benchmark();
+  renderNotes();
+  if(page==='style')renderStyle();
+}
+function show(view) {
+  page=view;
+  for (const b of document.querySelectorAll('[data-view]')) {
+    $(b.dataset.view+'-view').hidden=b.dataset.view!==page;
+    b.setAttribute('aria-pressed',String(b.dataset.view===page));
+  }
+  if(view==='style') renderStyle();
+  if(view==='model') benchmark();
+  detector.update(draft.value,format);
+  markUp();
+  scroller.scrollTop=0;
+}
+function checkSelection() {
+  if(!current) return;
+  const a=draft.selectionStart,b=draft.selectionEnd;
+  if(a===b) {
+    if(selected){selected=null;benchmark();}
+    if(page==='detector'){detector.locate(a);return;}
+    const i=notes.findIndex(n=>a>=n.start && a<n.end);
+    if(i>=0 && $('highlights').checked) {
+      if(page!=='review')show('review');
+      pick(i,true);
+    }
+  } else {
+    selected=null;
+    if(b-a>=model.min) {
+      const part=review(draft.value.slice(a,b),format);
+      if(part.benchmark) selected=part;
+    }
+    benchmark();
+  }
+}
+
+draft.addEventListener('beforeinput',e=>{
+  if(['historyUndo','historyRedo'].includes(e.inputType)){
+    e.preventDefault();undo(e.inputType==='historyRedo');return;
+  }
+  inputBefore=capture();
+});
+draft.addEventListener('input',e=>{
+  const prior=inputBefore||{...capture(),text:previous};
+  const now=Date.now();
+  if(!typing || now-typing>750 || !['insertText','deleteContentBackward','deleteContentForward'].includes(e.inputType))
+    push(prior);
+  typing=now;
+  inputBefore=null;
+  moveDismissed(previous,draft.value);
+  previous=draft.value;
+  selected=null;
+  if(previous.length>4500) {
+    clearTimeout(timer);
+    mirror.replaceChildren();
+    timer=setTimeout(refresh,210);
+  } else refresh();
+});
+draft.addEventListener('scroll',sync);
+draft.addEventListener('click',checkSelection);
+draft.addEventListener('select',checkSelection);
+draft.addEventListener('keyup',e=>{if(e.key.startsWith('Arrow'))checkSelection();});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape') menu(false);
+  if(e.target===ref || $('guide').open || $('reportDialog').open || !(e.ctrlKey||e.metaKey) || e.altKey) return;
+  const key=e.key.toLowerCase();
+  if(key==='z'||key==='y') {e.preventDefault();undo(e.shiftKey||key==='y');}
+  if(key==='s'&&!host){e.preventDefault();download();}
+});
+$('undo').onclick=()=>undo();
+$('redo').onclick=()=>undo(true);
+$('restore').onclick=()=>{hidden=[];refresh();};
+$('highlights').onchange=markUp;
+$('clearRef').onclick=()=>{ref.value='';renderStyle();};
+ref.oninput=renderStyle;
+for (const b of document.querySelectorAll('[data-view]')) b.onclick=()=>show(b.dataset.view);
+$('help').onclick=()=>$('guide').showModal();
+$('close').onclick=()=>$('guide').close();
+$('guide').onclick=e=>{if(e.target===$('guide') && e.offsetX<0)$('guide').close();};
+$('copy').onclick=async()=>{
+  if(host) {host.postMessage({action:'copy',text:draft.value});return;}
+  try{await navigator.clipboard.writeText(draft.value);toast('Copied draft');}
+  catch{
+    draft.focus();draft.select();
+    toast(document.execCommand('copy')?'Copied draft':'Press Ctrl+C to copy your selection.');
+  }
+};
+function menu(visible) {
+  $('fileMenu').hidden=!visible;
+  $('fileButton').setAttribute('aria-expanded',String(visible));
+}
+$('fileButton').onclick=()=>menu($('fileMenu').hidden);
+document.addEventListener('click',e=>{if(!e.target.closest('#fileButton'))menu(false);});
+$('start').onclick=$('new').onclick=()=>openText('','Untitled draft');
+$('example').onclick=()=>openText(sample,'Example abstract');
+$('load').onclick=()=>$('file').click();
+$('file').onchange=async()=>{
+  const file=$('file').files[0];
+  if(!file)return;
+  $('file').value='';
+  if(file.size>2000000){toast('Open a text excerpt smaller than 2 MB.');return;}
+  try {
+    const content=await file.text();
+    if(content.includes('\0')) throw Error();
+    openText(content,file.name,/\.(?:tex|ltx)$/i.test(file.name)?'latex':'auto');
+    toast('Full file loaded. The original is unchanged.');
+  } catch{toast('Please choose a UTF-8 text, Markdown or LaTeX file.');}
+};
+function download() {
+  const a=el('a');
+  const name=filename.match(/^(.*)\.(tex|md|markdown|txt|ltx)$/i);
+  a.download=name?name[1]+'-revised.'+name[2]:'draft.txt';
+  a.href=URL.createObjectURL(new Blob([draft.value],{type:'text/plain;charset=utf-8'}));
+  a.click(); setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+  baseline=draft.value;
+}
+$('save').onclick=download;
+if (host) {
+  $('files').hidden=$('start').hidden=true;
+  $('source').hidden=$('send').hidden=false;
+  $('retention').textContent='Apply to VS Code replaces the reviewed passage in the editor. You can undo the change there. Save the document in VS Code when ready. Copy any unfinished work before closing the panel.';
+  $('send').onclick=()=>{
+    if(stale)return;
+    $('send').disabled=true;
+    host.postMessage({action:'apply',text:draft.value,original:savedText});
+  };
+  window.addEventListener('message',e=>{
+    const msg=e.data;
+    if(msg.action?.startsWith('check')||msg.action==='imageReport'){detector.message(msg);return;}
+    if(msg.action==='open'){
+      detector.enableImages(!!msg.ocr);
+      $('source').textContent=msg.name;
+      savedText=msg.text.replace(/\r\n?/g,'\n');
+      openText(savedText,msg.name,msg.format);
+      if(msg.view==='review')show('review');
+      host.postMessage({action:'loaded',length:draft.value.length});
+    }
+    if(msg.action==='applied'){
+      savedText=msg.text;
+      $('send').disabled=draft.value===savedText;
+      toast('Applied in VS Code. Save the document when ready.');
+    }
+    if(msg.action==='copied')toast('Copied draft');
+    if(msg.action==='stale'){
+      stale=true;$('send').disabled=true;$('send').textContent='Source changed';
+      toast('Source changed. Copy this draft or reopen the review before applying.');
+    }
+    if(msg.action==='failed') {
+      $('send').disabled=stale || draft.value===savedText;
+      toast('Edit could not be applied. Copy the revision to keep it.');
+    }
+  });
+  host.postMessage({action:'ready'});
+} else {
+  window.addEventListener('beforeunload',e=>{
+    if(draft.value!==baseline && draft.value){e.preventDefault();e.returnValue=true;}
+  });
+  openText(sample,'Example abstract');
+}
+return module.exports;})();
+})();</script>
+</body>
+</html>

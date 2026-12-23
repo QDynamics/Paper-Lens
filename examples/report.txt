@@ -1,0 +1,6 @@
+Possible AI text detected 34%
+3 passages, 1 strong, 1 moderate and 1 weak
+
+Weak | We performed an analysis of 600 trials at each separation.
+Moderate | These results highlight the importance of spatial correlations in the design of quantum sensors.
+Strong | Our method offers a significant improvement over conventional measurements and paves the way for applications in imaging.

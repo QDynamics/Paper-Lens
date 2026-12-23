@@ -1,0 +1,5 @@
+# Keep the bundled HTML script hash and model checksums stable on Windows.
+* text=auto eol=lf
+lib/*model.json -text !eol whitespace=cr-at-eol
+*.png binary
+*.vsix binary

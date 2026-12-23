@@ -1,0 +1,34 @@
+{
+  "name": "paper-lens",
+  "displayName": "Paper Lens",
+  "repository": { "type": "git", "url": "https://github.com/QDynamics/Paper-Lens.git" },
+  "homepage": "https://github.com/QDynamics/Paper-Lens#readme",
+  "description": "Scan scientific manuscripts for AI patterns with a local detector or an optional Grammarly check. Review highlighted passages and compare writing styles.",
+  "publisher": "local-science-tools",
+  "version": "1.1.0",
+  "engines": { "vscode": "^1.100.0" },
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "categories": ["Linters","Other"],
+  "capabilities": { "untrustedWorkspaces": {"supported": true}, "virtualWorkspaces": {"supported": true} },
+  "contributes": {
+    "commands": [
+      { "command": "paperLens.detect", "title": "AI Detector", "category": "Paper Lens" },
+      { "command": "paperLens.review", "title": "Review Writing", "category": "Paper Lens" },
+      { "command": "paperLens.disconnect", "title": "Disconnect Grammarly", "category": "Paper Lens" },
+      { "command": "paperLens.inline", "title": "Toggle Inline Suggestions", "category": "Paper Lens" }
+    ],
+    "menus": {
+      "editor/context": [
+        {"command": "paperLens.detect", "when": "editorLangId =~ /^(latex|tex|markdown|plaintext|rmarkdown|quarto)$/ || resourceExtname == .tex", "group": "1_modification@49"},
+        {"command": "paperLens.review", "when": "editorLangId =~ /^(latex|tex|markdown|plaintext|rmarkdown|quarto)$/ || resourceExtname == .tex", "group": "1_modification@50"},
+        {"command": "paperLens.inline", "when": "editorLangId =~ /^(latex|tex|markdown|plaintext|rmarkdown|quarto)$/ || resourceExtname == .tex", "group": "1_modification@51"}
+      ]
+    }
+  },
+  "scripts": {
+    "build": "python scripts/build.py",
+    "test": "node --test test/core.test.js"
+  },
+  "private": true
+}

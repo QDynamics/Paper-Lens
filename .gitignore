@@ -1,0 +1,38 @@
+# Local writing, detector exports and research downloads
+/reports/
+/drafts/
+/data/
+/research/data/
+predictions.json
+raid_grammarly.json
+test_none.csv
+*.tex
+*.ltx
+*.docx
+*.pdf
+*.txt
+!/examples/*.txt
+
+# Local builds, dependency caches and editor state
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.tmp
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/test-output/
+/test-results/
+/playwright-report/
+*.zip
+/dist/*
+!/dist/Paper Lens.html
+!/dist/paper-lens-1.1.0.vsix
+!/dist/SHA256SUMS

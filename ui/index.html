@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-__HASH__'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Paper Lens · AI Detector</title>
+  <style>/*STYLE*/</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.4-4 7.7-8 9-4-1.3-8-4.6-8-9V6z"/><path d="m8.5 12 2.4 2.4 4.8-5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="m9 4-5 5 5 5M4 9h10a6 6 0 0 1 0 12h-2"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zm0 0v6h6M8 13h8M8 17h6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 18V5a1 1 0 0 1 1-1h6l3 3h7a1 1 0 0 1 1 1v2H6L3 20h16l3-10"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <div class="brand">
+      <svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#17584f"/><path d="M10 9h17M10 14h12M10 19h7M10 24h5" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/><circle cx="23.3" cy="22" r="5.6" fill="none" stroke="#bdf1cd" stroke-width="2.2"/><path d="m27.5 26.1 3.8 3.8" stroke="#bdf1cd" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <span>Paper Lens</span>
+    </div>
+    <span class="strap">Scientific writing</span>
+    <div class="spacer"></div>
+    <span class="local" id="privacy" title="Local analysis runs without an upload"><svg class="icon"><use href="#i-shield"/></svg><span id="mode">On device</span></span>
+    <button class="subtle" id="help" aria-label="How it works"><svg class="icon"><use href="#i-info"/></svg><span>How it works</span></button>
+    <button hidden id="send" class="primary" disabled>Apply to VS Code</button>
+  </div>
+</header>
+<main>
+  <section class="paper" aria-label="Manuscript">
+    <div class="toolbar">
+      <div id="files">
+        <button aria-expanded="false" aria-controls="fileMenu" id="fileButton">
+          <svg class="icon"><use href="#i-file"/></svg>
+          <span id="filename">Example abstract</span><svg class="icon small"><use href="#i-down"/></svg>
+        </button>
+        <div class="dropdown" id="fileMenu" hidden>
+          <button id="new"><svg class="icon"><use href="#i-plus"/></svg>New draft</button>
+          <button id="load"><svg class="icon"><use href="#i-folder"/></svg>Open file…</button>
+          <button id="save"><svg class="icon"><use href="#i-save"/></svg>Download a copy</button>
+          <button id="example"><svg class="icon"><use href="#i-book"/></svg>Load example</button>
+        </div>
+      </div>
+      <input hidden type="file" id="file" accept=".tex,.md,.txt,.markdown,.ltx,text/plain">
+      <span hidden id="source"></span>
+      <span class="spacer"></span>
+      <button class="icon-btn" id="undo" title="Undo" aria-label="Undo" disabled><svg class="icon"><use href="#i-undo"/></svg></button>
+      <button class="icon-btn" id="redo" title="Redo" aria-label="Redo" disabled><svg class="icon mirror"><use href="#i-undo"/></svg></button>
+      <div class="divider"></div>
+      <button class="subtle" id="copy" title="Copy draft"><svg class="icon"><use href="#i-copy"/></svg>Copy</button>
+      <button id="start" class="primary"><svg class="icon"><use href="#i-plus"/></svg>New draft</button>
+    </div>
+    <div class="writing">
+      <div class="sheet" id="mirror" aria-hidden="true"></div>
+      <textarea class="sheet" id="draft" aria-label="Draft" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Write or paste your manuscript here…"></textarea>
+    </div>
+    <div class="foot">
+      <span id="counts"></span><span class="spacer"></span>
+      <label class="switch"><input type="checkbox" id="highlights" checked><span></span>Highlights</label>
+    </div>
+  </section>
+  <aside>
+    <nav aria-label="Review tools">
+      <button id="tab-detector" data-view="detector" aria-pressed="true">AI Detector</button>
+      <button id="tab-review" data-view="review" aria-pressed="false">Review <span id="badge">0</span></button>
+      <button id="tab-style" data-view="style" aria-pressed="false">Style</button>
+      <button id="tab-model" data-view="model" aria-pressed="false">Model</button>
+    </nav>
+    <div class="scroller" id="scroller">
+      <section id="detector-view" aria-label="AI detector">
+        <div id="connection">
+          <div class="webActions">
+            <button class="primary" id="webDetector" title="Open the detector in your browser without sending any text">Open Grammarly <span aria-hidden="true">↗</span></button>
+            <button id="importReport" title="Import Grammarly report"><svg class="icon"><use href="#i-folder"/></svg>Import report</button>
+          </div>
+          <p class="fine" id="webInstructions">Use Copy to take the draft to your browser. Paste only text you want Grammarly to check.</p>
+          <button id="cancelCheck" hidden>Cancel</button>
+          <div id="onlineStatus" role="status" hidden></div>
+        </div>
+        <div id="detectorSummary"></div>
+        <button class="link" id="checkOnline" hidden>Check with Grammarly</button>
+        <div id="navigator"></div>
+        <div id="passageList"></div>
+        <details id="method">
+          <summary>How to read this result</summary>
+          <p id="explainScore"></p>
+          <p id="sourceNote"></p>
+          <button id="disconnect" hidden>Disconnect Grammarly</button>
+        </details>
+      </section>
+      <div id="review-view" hidden>
+        <div class="overview" id="summary"></div>
+        <div class="row note-title"><h2>Suggestions</h2><div class="spacer"></div><button id="restore" hidden>Show dismissed</button></div>
+        <div id="notes"></div>
+      </div>
+      <section class="view" id="style-view" hidden>
+        <h2>Compare your style</h2>
+        <p>Paste a published abstract you like, or one of your own. Compare passages of similar length.</p>
+        <textarea id="reference" rows="4" aria-label="Reference writing" spellcheck="false" placeholder="Paste reference writing…"></textarea>
+        <div class="row refinfo"><span id="refwords"></span><span class="spacer"></span><button id="clearRef" hidden>Clear reference</button></div>
+        <div id="comparison"></div>
+        <p class="fine">Use the differences to guide your reading. Consistent terminology and a well-placed “we” often make a result easier to follow.</p>
+      </section>
+      <section class="view" id="model-view" hidden></section>
+    </div>
+  </aside>
+</main>
+<div id="toast" role="status" hidden></div>
+<dialog id="reportDialog" aria-labelledby="reportTitle">
+  <div class="row"><h2 id="reportTitle">Import Grammarly report</h2><span class="spacer"></span><button id="closeReport" class="icon-btn" aria-label="Close report"><svg class="icon"><use href="#i-x"/></svg></button></div>
+  <p id="reportGuide">Paste the English detector summary and previews from the same draft, or open a text file. Everything stays on this device.</p>
+  <div class="row fileOptions">
+    <button id="chooseReport"><svg class="icon"><use href="#i-folder"/></svg>Open text file</button>
+    <button class="subtle" id="clearReport">Clear</button>
+  </div>
+  <input hidden type="file" id="reportFile" accept=".txt,text/plain">
+  <textarea id="reportInput" rows="8" spellcheck="false" maxlength="500000" aria-label="Report to import" placeholder="Possible AI text detected 42%&#10;3 passages, 1 strong, 1 moderate and 1 weak&#10;&#10;Strong | Paste a preview from a flagged passage here…"></textarea>
+  <p class="fine" id="reportHelp">Check the numbers and labels. Only unique excerpts will be highlighted. You can add more previews to this report before importing.</p>
+  <div class="row fileOptions"><span id="reportStatus" role="status"></span><span class="spacer"></span><button class="primary" id="useReport">Use report</button></div>
+</dialog>
+<dialog id="guide">
+  <div class="row"><h2>How Paper Lens works</h2><span class="spacer"></span><button class="icon-btn" id="close" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button></div>
+  <h3>Start with AI Detector</h3>
+  <p>The experimental local scan groups English prose into passages. The percentage counts words in flagged passages. Click a passage or a strength level to inspect it. The darker sentence, when present, has the largest measured effect on that local rank when omitted.</p>
+  <p>Open Grammarly takes you to the web detector without sending your draft. Use Import report for a result you already have. In VS Code on Windows you can paste a screenshot of the detector sidebar. Check the readings before using them. The imported highlights locate visible excerpts only.</p>
+  <p>Check with Grammarly requires a Grammarly account with MCP access. In VS Code, it sends the reviewed text, including any LaTeX, only after confirmation. Longer drafts use multiple requests. The connector returns scores and binary flags. The website may segment or score a document differently.</p>
+  <h3>Review the argument</h3>
+  <p>Click a highlight or suggestion. Green marks concise alternatives, amber asks about evidence and purple marks sentence flow. You decide which edits preserve your meaning. The example uses fictional experimental data.</p>
+  <h3>Use your own writing as a reference</h3>
+  <p>Under Style, paste a similar passage from your work. Compare sentence lengths, repeated phrases and how you report measurements. The reference stays in this window.</p>
+  <h3>Interpret the archive index cautiously</h3>
+  <p>The benchmark compares English abstracts of 90–250 prose words to archived Grammarly decisions on RAID. The index ranks writing patterns. It cannot identify who wrote a passage or predict the percentage on Grammarly’s website.</p>
+  <p>The Model tab compares one abstract. AI Detector covers the full open draft. The local model skips common LaTeX equations, commands, citations and code. Inspect complex markup before sending or saving.</p>
+  <h3>Keep your work</h3>
+  <p id="retention">This file works offline and keeps drafts in memory. Copy or download a revision before closing. Opening a file here leaves the original unchanged.</p>
+</dialog>
+<script>/*APP*/</script>
+</body>
+</html>
