@@ -1,0 +1,27 @@
+{
+ "hashes": {
+  "lib/inspection.js": "16a7586c27b3f0bf5824217724c78aed9052071b6e6b9885ae27dc6d25c065f3",
+  "lib/pair-reading.js": "3752fa77b5065b72839b548faf2d55186eed62542ad61017a6d80c04ad5e1616",
+  "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+  "lib/science.js": "2c4f19225b69aae1d9a37a7ac7c09e58e54bd7bc4fb823024e2f5230fda8cd19",
+  "lib/claims.js": "6f5eb7212062b5a49fad19d6e64ffa4b5be850103ad9403b79bb67618b355880",
+  "lib/claim-context.js": "657ec28110ac84c0da171b53ee469415b3aae5ca227be89860f621a083984463",
+  "research/v2/inspection-pairs.cjs": "1960e1351077170336f9cc5af873fd66dcec626986c7924902d5975412789195",
+  "research/v2/evidence.cjs": "1b8cbed37943fca789e801aa50ff174b86047ed6772731205e3b1e91e486457c"
+ },
+ "sample": {
+  "conflict": 40,
+  "supported": 45,
+  "insufficient": 45
+ },
+ "limit": 8,
+ "gate": {
+  "minPairs": 60,
+  "minDelta": 0.05,
+  "lower": 0,
+  "badOffsets": 0
+ },
+ "control": "Nearest eight lexical tokens by UTF-16 character gap. Ties use source order.",
+ "seed": 20261223,
+ "draws": 10000
+}

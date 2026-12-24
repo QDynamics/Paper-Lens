@@ -1,0 +1,34 @@
+{
+  "desklib": {
+    "component": "desklib",
+    "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+    "device": "cuda",
+    "precision": "fp16",
+    "torch": "2.8.0+cu126",
+    "count": 38847,
+    "batchLimit": 192,
+    "setupSeconds": [
+      16.40700000000652
+    ],
+    "scoreSeconds": 324.655999999959,
+    "perInputMs": 8.357299147938297,
+    "clipped": 7,
+    "fingerprint": "59f8ca1becf934a52dcbe816952eb9933a52d6164da1815e4c8b83f547a5e065"
+  },
+  "luca": {
+    "component": "luca",
+    "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+    "device": "cuda",
+    "precision": "fp16",
+    "torch": "2.8.0+cu126",
+    "count": 38847,
+    "batchLimit": 192,
+    "setupSeconds": [
+      11.85999999998603
+    ],
+    "scoreSeconds": 401.4680000000517,
+    "perInputMs": 10.334594691998138,
+    "clipped": 7,
+    "fingerprint": "59f8ca1becf934a52dcbe816952eb9933a52d6164da1815e4c8b83f547a5e065"
+  }
+}

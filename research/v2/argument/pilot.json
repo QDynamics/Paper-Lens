@@ -1,0 +1,2852 @@
+{
+ "methods": {
+  "lib/claim-match.js": "557794166d3f8046f641ca54a6ef85cb402f2b764c8f0f44834210fda4facca3",
+  "lib/claim-strength.js": "0b0878512bb6565582a6bed4041442be5da527faa16d69d1c9daeade9b3ead9e",
+  "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+  "lib/revision.js": "835dba531ff5b83932ada0b941159e8426a8eb5ffb2a37c4f96649955d59a546",
+  "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+  "research/v2/argument_sources.py": "01f0db4e0bf225193ecceebdcafcd75b8893e7f2b0a167686ecb6bd3f9868e30",
+  "research/v2/claim-score.cjs": "cfda0ff7bb3f6ef08bb102248b59b1c19fcb8d1c1dee2ec3b10f13a59ab4f517"
+ },
+ "rows": [
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "618aed0ee1b117dcfea46ba2d10df4312cc6f33eb5dec1842c3c8ac850b6e8e7",
+   "generic": [],
+   "givenPair": false,
+   "id": "4cb07b6704b231d2d3fff7474d6c8710d38b4ae78abe552111a5539523494f1f",
+   "matchedCause": false,
+   "n": 33,
+   "priorCheck": false,
+   "source": "9b7c9c363d11dab7813767e1589b24ee77071fc3a53823b6e5e7adc95486af07",
+   "strengths": [
+    2,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 2,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "c67a341e61cf0d6616ece5c371c078142c775cb2b429d231e42144c81efdb83b",
+   "generic": [],
+   "givenPair": false,
+   "id": "b6b5614dc9e40f8861fce53faaaaf7f112ad542af40f954176c584183f836d97",
+   "matchedCause": false,
+   "n": 47,
+   "priorCheck": true,
+   "source": "29870bc9af89eef274d31c8d09d032cd83e2c90f8250178fd88a4966a2da4440",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "6b346fb38b24d487e7b7bc1e8f91a02b6fb9fb555506dc1f87cac5f0e044116a",
+   "generic": [],
+   "givenPair": true,
+   "id": "704a3bffdac55a74a32004616b7d8b896a143c089c689905e98b732cd41814db",
+   "matchedCause": false,
+   "n": 40,
+   "priorCheck": true,
+   "source": "8c024064dcba8870cacb4c9e64cd7f4249bed53b49a1e66b02dac71c8a8c59f8",
+   "strengths": [
+    1,
+    2
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "31a75382fc7052db117dafaa43c01332236237c1d5ea7ed45253d23ee7bd20c4",
+   "generic": [],
+   "givenPair": false,
+   "id": "1eabdf0a5990ddbdfcfce1c7d5b99b3b9733029f04fb8c636465e6c34ac492c4",
+   "matchedCause": false,
+   "n": 5,
+   "priorCheck": false,
+   "source": "ca98e920088e08c4be785c11757abafa861bf9e9a8acae75e8b67d4b5ffdbc75",
+   "strengths": [
+    2,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 0,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "a758689a7c7a1c90f20332d76e92f350234bc7509c576f77b3de13ee3664d4e2",
+   "generic": [],
+   "givenPair": false,
+   "id": "b9c6777adc18beaafb730b0325f0aa95c4f34cc86da8d0dbdc38605d8a1563b9",
+   "matchedCause": false,
+   "n": 31,
+   "priorCheck": true,
+   "source": "25f511a4c14f1cde360312018be52701f2956da123e4b5126bea1c5c4d460090",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 3,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "278ebc41b22b35de74836feac9cba7241cd004959813790295a9f9e0f9dd4e73",
+   "generic": [],
+   "givenPair": false,
+   "id": "86780d911cfcdb3e9cbdaabb57883eafeb88a9d75a7d507c437b173c76e5ea37",
+   "matchedCause": false,
+   "n": 77,
+   "priorCheck": true,
+   "source": "dbe7690412d115993c637ace755cd2023b50352f8a7f3931b9b74158fe3a355d",
+   "strengths": [
+    2,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "98a63faef097249eb0db875b9ada0f3c317ca4e89c0c91680fef526cb2617e7a",
+   "generic": [],
+   "givenPair": false,
+   "id": "0515ff4e6e57682f02a5392a9d77709e7fe50687484da79acefe18adf13d9636",
+   "matchedCause": false,
+   "n": 42,
+   "priorCheck": false,
+   "source": "4065adb9d76ef9ffdf6df1a616c08e4b79ae639520ec3a182442d08e64efdda7",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "852987db193c2759ccaf875f976485b11caab98ef9b5d0f941a7ddd62faa42da",
+   "generic": [],
+   "givenPair": false,
+   "id": "8f59fba90b3b081c5a113a8f16e5516d8b5b6f2318a996da15df2ded14e477b0",
+   "matchedCause": false,
+   "n": 10,
+   "priorCheck": true,
+   "source": "0b36e55db0718741b049d005c35cba2d9639a3834719f04a068f6863c736dcb1",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "3cfa40ca5f2813224b87cc079d655db221306c387f2829a101f3489649138e77",
+   "generic": [],
+   "givenPair": false,
+   "id": "80e487a8379cfd33dd455bc379459542f78e90573cc66a2fa2ecddd08b0b92dd",
+   "matchedCause": false,
+   "n": 39,
+   "priorCheck": true,
+   "source": "9819f608f10e2613698df65c03a44862afe231a0b618f02d85d54e1ca6374c0a",
+   "strengths": [
+    2,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "cb5fb3745dd5a5a0bcb7f3d2df04e8f13d8add4c7c71625a72dcb3911f237239",
+   "generic": [],
+   "givenPair": false,
+   "id": "ef4a398757b72937cc4fbab9e02fa5bbd17fe78eefc7c770039e8306f5a93bbf",
+   "matchedCause": false,
+   "n": 21,
+   "priorCheck": true,
+   "source": "6fb3f7c2293449cb9fa4213b5598ad9c1771f4c3494fb5446fbbcd8fa98963e3",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "cc60e3853b6ac5b0813ea5edb49aeaa08a6a740157bef3e753d690ad0124c009",
+   "generic": [],
+   "givenPair": false,
+   "id": "e24bc5450859929a72f4fc58547772c9c3465a7c1c078fc0061f67d6f13516c5",
+   "matchedCause": false,
+   "n": 41,
+   "priorCheck": true,
+   "source": "4b8a21ae96b1bbf0adda88d10665d0f21807fe002baa43f3b7aab1390d10a7c3",
+   "strengths": [
+    3,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "bb9f1f1103cfd9f2e692a326ca191ecaa8b88d9dc2baa6e64626bb3fe6983886",
+   "generic": [],
+   "givenPair": false,
+   "id": "3580ecd25b25d34e020a2d1a56341699cbbfb84adcadf9afceb25139bba66593",
+   "matchedCause": false,
+   "n": 35,
+   "priorCheck": true,
+   "source": "ca520fa2212662e1e7960287c9a29fdb100eb2e14eedee97d920ec27cc158710",
+   "strengths": [
+    2,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 1,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "eb1a2db272bebd48566585a1393e14dd5cc36a66c8b5e5624f732efa3797e777",
+   "generic": [],
+   "givenPair": false,
+   "id": "b4de60811c0440babf707f2d87a76a70e09fb4281af1fad091cea559c59f1b2c",
+   "matchedCause": false,
+   "n": 43,
+   "priorCheck": true,
+   "source": "77193a55c9550f7084e085ce6974998845fca4508b4a69b55a935bd97288d4b6",
+   "strengths": [
+    3,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "ef9ea803d7e033b3299d74341eb90f5fbdf4d2d408e77fc6129d9f522dd732ff",
+   "generic": [],
+   "givenPair": true,
+   "id": "836ddca5878e9c77b58b379cf11f92d5ca4e03dbfae9f8a0b40979983c70d696",
+   "matchedCause": false,
+   "n": 11,
+   "priorCheck": false,
+   "source": "c64385f65b310c43d21ae6a49b90752a7ac88a802eb5124e31d7494cf26a820e",
+   "strengths": [
+    1,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "cb4ec12b1d7acd5f9374d4f9eaa3b610eb1553714754d56f2da1cbdc477c90dd",
+   "generic": [],
+   "givenPair": false,
+   "id": "9445edb0a72e2e76f40e397be37b8574fd5cd209ceadda8e23af4f47fa686898",
+   "matchedCause": false,
+   "n": 33,
+   "priorCheck": false,
+   "source": "6b3192841b909943cd27489bf1dfe3597b06e35e4172f8e640f30f013b074ff0",
+   "strengths": [
+    2,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "d34f29418a952630a995c2befd58493199cff88ad16ab4fc00ef7ea1f952e5d4",
+   "generic": [],
+   "givenPair": false,
+   "id": "791ee53e011f6ef210436a69486ed2d785baf4d41c2c9766ea43e14ffef5b297",
+   "matchedCause": false,
+   "n": 35,
+   "priorCheck": false,
+   "source": "a8d3b00f01193f15d168ca516b629eea6ea5a454101bee0d5d07b47f3fb86bcc",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "900748a761e3b48be7cdc59ab903a564f9eeb63b7e0a33f306f61ae504b3a42b",
+   "generic": [],
+   "givenPair": false,
+   "id": "716fa836f5f27f9ba9e02ff39e40886e99af50ae712825f821b2bc2095d1976c",
+   "matchedCause": false,
+   "n": 18,
+   "priorCheck": true,
+   "source": "5629adfd5c655d0fe1ddba10f70c99cad40b5b285f3667bdb30b6aff8511b33e",
+   "strengths": [
+    1,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "7b163e50cae84c4b576bbbad1d2f247d22ee5c6d8be4e53a473acbd36c91d021",
+   "generic": [],
+   "givenPair": false,
+   "id": "c30bd0f35d9f7746cf23a6ccac8a2e20711e365dbe48faa26d6150e2d070acba",
+   "matchedCause": false,
+   "n": 26,
+   "priorCheck": false,
+   "source": "e02271ae5b6bce102f58e3d5081f6d3058c31a0c18532199931313343b97db51",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "65e3b1fc8ef78565a632b41bfb5f6f52fe91bcecef3a0e65fa9963e0e8a744c7",
+   "generic": [],
+   "givenPair": false,
+   "id": "b64100d62f258d2a2fd1aeaf68cbe5ef674ce3629f70e2f2c1fe3c6c1ac7e9a1",
+   "matchedCause": false,
+   "n": 18,
+   "priorCheck": true,
+   "source": "2ae0b2315350edc3f9893cd746a937513ffd211659bcbe279e5e438d7f770148",
+   "strengths": [
+    2,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "e042367fdff78f043819118d83a34458da855522e3b95e5a7b045379d091dd94",
+   "generic": [],
+   "givenPair": false,
+   "id": "47575812e722a484b5feb09e517654a27db142276c51f131358592d3c8c9c663",
+   "matchedCause": false,
+   "n": 32,
+   "priorCheck": false,
+   "source": "d2dfda9ef0593fa6fd5edd44a9c5f4453f7727d77bf82fffead97245ca1d29af",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 1,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "2b6d3eb78c18f7d517ac005ae71e033906881fd897f6e5ca46590fd989ae4763",
+   "generic": [],
+   "givenPair": false,
+   "id": "d8a55ed647a703d2eea5e51d10507e0a8d3423d57128626c816598d4f19d1796",
+   "matchedCause": false,
+   "n": 35,
+   "priorCheck": true,
+   "source": "691a96bf1cd2761a33e7b42e1d3ede63b041eb5455871446b82ca3a8e1280563",
+   "strengths": [
+    3,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "7db8775a5617bab7c47b91ff1ece0fe9ea553bed17b68d65df9ee0331c8118d4",
+   "generic": [],
+   "givenPair": false,
+   "id": "9d9e902ea5702a32daa7432f8667133331ea9385ab157b8953cb8c7227e460ad",
+   "matchedCause": false,
+   "n": 28,
+   "priorCheck": true,
+   "source": "56dd4aa9ab09938999ee526fa27eb78dd725eeb72bde4f22f40aba614921ffa9",
+   "strengths": [
+    1,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "10a3445f40a09ff94b678785835998e858544f5eba38da3e9dd171dabf324dae",
+   "generic": [],
+   "givenPair": false,
+   "id": "eb541a7fa69a9e98e16a567b1f34af51608c2ce7a1ed81f294ea811df5ae2198",
+   "matchedCause": false,
+   "n": 31,
+   "priorCheck": false,
+   "source": "2adc0fee4292ccc6728ac415acddacc8056f2242f1dd467efdc04e4805112d85",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 2,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "3d94f97105f0fae583f2d2d904b329b3bb393694dc368bcd7e173be97fb2b6ce",
+   "generic": [],
+   "givenPair": false,
+   "id": "d184d5101ee50cf426b18184e326b68a4c9e463d072ea4c100a22d949e2e3573",
+   "matchedCause": false,
+   "n": 48,
+   "priorCheck": false,
+   "source": "10aeaa3d4a5b99f7e46690c6039e33bd469da55ff6af5aa1cac4065caeb80d88",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "4b773a289178b48b469c288ed092fc3d31efe029492dd43c2c7b502af5a1c6a5",
+   "generic": [],
+   "givenPair": false,
+   "id": "1fc781027af2edd2fa776a9b4e9c35d7c5c29f8e775a8f116cc597bdd454a952",
+   "matchedCause": false,
+   "n": 35,
+   "priorCheck": true,
+   "source": "e12ce81fc0d5b2a449c17eb2c84663cda80c0aea96bd5474d2f7bd21331c2892",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "71ec83983fa0ef1948ba491d284640a3b12e29fb5cbec18bc28ba065b7fa61dd",
+   "generic": [],
+   "givenPair": false,
+   "id": "ba8adc07efcb90fc66bfc1bdd0d7e0a8829a41f9ad5b7b90776d1e5a73c3485d",
+   "matchedCause": false,
+   "n": 13,
+   "priorCheck": false,
+   "source": "86c1a68920a11d9660068099b6e7968e31967e7135170c1c0623b6cfa692d939",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 2,
+   "claims": [
+    [
+     "priority",
+     0,
+     0,
+     [
+      64,
+      82
+     ],
+     null,
+     true
+    ]
+   ],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 1,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "cb27d2689984e4a42c4344b610c9504e5924dd8a373c7fdd7b47d34d965f3f16",
+   "generic": [],
+   "givenPair": false,
+   "id": "d11830796ed9e23f70c129447e33410c7c9f5993c2dc3cc6ce44e5dd89a0e4e5",
+   "matchedCause": false,
+   "n": 33,
+   "priorCheck": true,
+   "source": "5da7da181abfed1e562b54d5b50a72c351e2708272faeee36f9b27d2caffca81",
+   "strengths": [
+    2,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "3e389c7db9ae2cb7b6bdc02b642646a92fb3530acb6e07a4c7ffe4cad0492184",
+   "generic": [],
+   "givenPair": false,
+   "id": "55a46feada94e428fd0c2d487487ee0b1f15c0c3b79fabe90f6b80dec99beeef",
+   "matchedCause": false,
+   "n": 60,
+   "priorCheck": true,
+   "source": "5d930c28eee91457b97570c4c9b90422c919fbeda9bc1bdcd3e0b3dffaef48bd",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "fa22f1bf2501a8fa18d4155a0baade2c79da8c09e73a1e58de796649de098cc9",
+   "generic": [],
+   "givenPair": false,
+   "id": "3cac33f3c5e19a925437272704c9e4f16b4c0ff413eab56b79e41ae3af1c43fc",
+   "matchedCause": false,
+   "n": 25,
+   "priorCheck": false,
+   "source": "afa9f2506a69214d92149bf36bfd9d6cb1560adc70f653e8095b7df97ce105c8",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "94b2e99c562a395ba740fdc139d6d21fc97d36c6150503dc7b7acb9d8660c077",
+   "generic": [],
+   "givenPair": false,
+   "id": "921af420b5274ab3a0317b9485bc34b40bd209891c531078977d71343cd5b546",
+   "matchedCause": false,
+   "n": 47,
+   "priorCheck": false,
+   "source": "ef614ae4f5f478a9cf78a14804f0b1f7726eec778ae6957caf14cb92314272dc",
+   "strengths": [
+    2,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "477a7bbb8106d4dd2d2b715f530e373a072a8da441f54e7866f44934ee438cf7",
+   "generic": [],
+   "givenPair": false,
+   "id": "aaa0dae43c83ef69594ac8719e8ac736254e5c0904cd6e67db0cc26996c5e397",
+   "matchedCause": false,
+   "n": 32,
+   "priorCheck": true,
+   "source": "f81940ba438f07fb6f7b38226067edd480d7355bb131cc1dcdf8cab6bb0ab454",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "1b91eaa605929b92d5b1971d325760342aba0e5b00fc673ca1b5d16cd96540d5",
+   "generic": [],
+   "givenPair": false,
+   "id": "61b0deb2a4e5e50ddf9b018a986cf72e9aed7bc5bd5271507997474a537a9937",
+   "matchedCause": false,
+   "n": 35,
+   "priorCheck": false,
+   "source": "710df2be60c9d843441a5b568f3eea2d7c19490050f74b38f76129f67f5e6ca3",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "f92eb80aad58e4694a7cc53d5d414b5a64a7d7c0db4211ee9627ccc8564a7900",
+   "generic": [],
+   "givenPair": false,
+   "id": "249edcff35758914e5fc8669f5f03b2a4063a649b7d4f7a93fd14c566e04e202",
+   "matchedCause": false,
+   "n": 14,
+   "priorCheck": false,
+   "source": "95173dd1a047a47012e909512502fc68b1756eca11942fe687c0d021ee3a384a",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "f7c5228958e2ef1759362366f158a2ce1c76e739d5c5f2d6b3c0ccbcb46c2b20",
+   "generic": [],
+   "givenPair": false,
+   "id": "972dc2dbf80105b5305ca172dd394191b7a5ae9e558cbc8dbad8c0333b63b7f6",
+   "matchedCause": false,
+   "n": 2,
+   "priorCheck": true,
+   "source": "2a4973971c71f36701ceb0de0b23018a5a2d6015cc1ba66367f398da02968e86",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "ad31c49d3614a1d9cae1bf64929ea8860336e1c49083d1f361e7db671be6a4be",
+   "generic": [],
+   "givenPair": false,
+   "id": "33a4f28fd8be8654a64609059f388d92c0b8b1e7ff7252a3c32edaf22760c1ee",
+   "matchedCause": false,
+   "n": 14,
+   "priorCheck": false,
+   "source": "109b2c9bd226984890b41d8bfdc141873dcecad952be2b81dc6894676a95431b",
+   "strengths": [
+    3,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "044b2e807822927849a61dd6d8ed6f0e810bb3aa99a086d02d4c38da83c3ced1",
+   "generic": [],
+   "givenPair": false,
+   "id": "d238d845e31be197a16739be84b9a91fc2084f46ded362c244cca70fa5107738",
+   "matchedCause": false,
+   "n": 24,
+   "priorCheck": true,
+   "source": "c61d379ca4c3241faffdf73283cd63aa8b4f2e3c2eb44f56bfc38e8455f9e0ae",
+   "strengths": [
+    1,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "033ef65e1e66c04f0fe86033e0737824b393c5cea0d45c3e81cb98e8246380b2",
+   "generic": [],
+   "givenPair": false,
+   "id": "12a34e897881aea6be89b03f86bac2ce828b878b746f7dec89bc19dd10004cca",
+   "matchedCause": false,
+   "n": 33,
+   "priorCheck": false,
+   "source": "9fde0f719ce9aaee978f7d044b9b74bd8c3fa0c9420fee8ec8bb5de250e43b0d",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "867bf4bce2599b8833a68f15dbfe6a41067fd549e9e9b0a2d040ba7b0edb2a95",
+   "generic": [],
+   "givenPair": false,
+   "id": "1ceb0182edcc39f59c99dbc494d9c0f0a996b1128d302913b281f9ff9f7f1f02",
+   "matchedCause": false,
+   "n": 19,
+   "priorCheck": true,
+   "source": "1886867190a5c665e53a975060f0b20deaa54b956a176d3cabc5b79c90d56bf8",
+   "strengths": [
+    3,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "7e098375e1f67ec60d2c9f9d67f54b54e7fb2929ef1d744826938e967c3a4b12",
+   "generic": [],
+   "givenPair": false,
+   "id": "a00d6fb8554fb1b920ff2a28bfd7cb523d4792fa1e3a473804c4624a3380086e",
+   "matchedCause": false,
+   "n": 39,
+   "priorCheck": false,
+   "source": "0cece3b6ed868ee55455a9f57b6eaa7955091102a7b4c5393561e1495bed0d8c",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "c2d6e01d3e12647b902109475fb5d3885b2243e962b9d66812870f81eda6a9a8",
+   "generic": [],
+   "givenPair": false,
+   "id": "2e7a569c7ec21eb6e66d804f24e362b2bd67a99aa3fe32fd84a7e226e8e28cc4",
+   "matchedCause": false,
+   "n": 9,
+   "priorCheck": true,
+   "source": "465bef1216c9b57efabf14c6c49abcf3b3cce5c0aa33cc49dea253388391af56",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "5e4f2c2da778507bd33725c25d00087894b14038862defbc7f7646913bfa66c9",
+   "generic": [],
+   "givenPair": false,
+   "id": "bdba5b9e1cc0e6d9bfdf327f46a148e927f01fa625fd85e047fd65ba2f9d88eb",
+   "matchedCause": false,
+   "n": 34,
+   "priorCheck": false,
+   "source": "8dcea42430e17e2225eb13bcbc48b2d39a8f195ca6bb1b58e660cd994a149fe6",
+   "strengths": [
+    3,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "f2477b1a81d3fd20f82a57bc1bbb3427186a3f9f3bb0493a9cb1a021711358f4",
+   "generic": [],
+   "givenPair": false,
+   "id": "27e05935c43b27523cb261645e6a498c63122896039f91f362d108dbf5d493a0",
+   "matchedCause": false,
+   "n": 5,
+   "priorCheck": true,
+   "source": "d26209b670409764f1e0aad7c1523ba4033f5e7f84d7a0a5bbca18e2b17eec0a",
+   "strengths": [
+    1,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "a1e399ca6ba9ae745c9eaa2898614898cad7b806dfd34990229d1b654734adf5",
+   "generic": [],
+   "givenPair": false,
+   "id": "e538d8c1d54e5f2626a5654b96177831ea6f8b6345b8ea9e1750471f28db092a",
+   "matchedCause": false,
+   "n": 6,
+   "priorCheck": false,
+   "source": "6f68adbc1dfb65e9929bb4ffe6edfd0b98de0c2bd6f52f72ea811b0574c785c1",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [
+    [
+     "scope",
+     0,
+     0,
+     [
+      407,
+      432
+     ],
+     null,
+     true
+    ]
+   ],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 1,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "346ea171811e91daecb0cd2aaf8369c1eedb8d1e92176aa0a70a3f141bc7aa0e",
+   "generic": [],
+   "givenPair": false,
+   "id": "fd206b6d9e2490fbbc015d830a472a7ed63393c46dc61fb549ef75ddcd7fdad7",
+   "matchedCause": false,
+   "n": 74,
+   "priorCheck": false,
+   "source": "2c4e83d726e57e8112c59bcbea4803eb8e1a6585328a8d7ce24ee1134221d0f0",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "2aa981875f2e561720d9b4bbaf1e7ed192ad58c63309158860128e79740079ec",
+   "generic": [],
+   "givenPair": false,
+   "id": "93e94a29061febaf13a678635562db9499686ebc10fb3072fe4a655f18c956c2",
+   "matchedCause": false,
+   "n": 27,
+   "priorCheck": true,
+   "source": "44e8e3294181d223417887a3367c8b73e3d1c7f4691741ff2f70da86ffbe1610",
+   "strengths": [
+    3,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "489c6b384ae6316ec5e9c097a1b599cafa73fb3a2dcdff5a9bd8418186028445",
+   "generic": [],
+   "givenPair": false,
+   "id": "a9d725320aad37c1358810ba5c62d4e4b2c06c83157b964226f77780dc2e89e8",
+   "matchedCause": false,
+   "n": 9,
+   "priorCheck": true,
+   "source": "1136286adfe292b407830a0d3b3ec726c0c1b2807a9f56be3803f3da906f250a",
+   "strengths": [
+    3,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "a4867e68f5fbaecc78f43d307cc76c71278d8e3088fd46447196ba4b3e92f494",
+   "generic": [],
+   "givenPair": false,
+   "id": "cbac03fcdac9801aa6b84e153966aca5cddafdf1c9934241538cb2dc3c76a900",
+   "matchedCause": false,
+   "n": 36,
+   "priorCheck": false,
+   "source": "cb3c02b7df9e22af3b2c2725714c4ddd91d4f2723be1a3d81ef058b9c5673da3",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "d756b81632f0f7a61f5bd82db42a686801c503f0008c778c219b4fdb2108f477",
+   "generic": [],
+   "givenPair": false,
+   "id": "4fcee4c0b562fef2068429074cef35e2c5c0aaba977e534eb0c6e1560dec79ff",
+   "matchedCause": false,
+   "n": 29,
+   "priorCheck": true,
+   "source": "d9d43bf4ba3ee0cd18b5650a1befb2e3191b0c7fe682f38c24108ae835199e37",
+   "strengths": [
+    1,
+    2
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "4d9217d047c558c04d55b6f112360e0e0858d5f138152256521fdd1f8b4197ea",
+   "generic": [],
+   "givenPair": false,
+   "id": "81d15fa2edd8d146ebb29d1a254b52a8ceb07f46b55ee5c67bf44b54a933f770",
+   "matchedCause": false,
+   "n": 38,
+   "priorCheck": false,
+   "source": "451f309f96c7b6b5245eba9e2401bcdaf737c6185deed5ce4c759813f49d1b8e",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "1a1405b7c8b7ff33e9f901575ecc2c9e69f633b535ce4799c228bba9af892821",
+   "generic": [],
+   "givenPair": false,
+   "id": "ed586fc9971438497b43212b2c00837796f21fdfafc2c69b65112ecc88077824",
+   "matchedCause": false,
+   "n": 30,
+   "priorCheck": false,
+   "source": "f4e0c3684e8b49d01a316879015434e7c671ac2367de407c54deeee8f62133b4",
+   "strengths": [
+    3,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "e61c06fa2c36ffdd6ce3e05d2d70fc7bab0d0d72c9c3446db9ddbf184d678ee7",
+   "generic": [],
+   "givenPair": false,
+   "id": "df1bc5784d6bfb449a8efd4fc075c0ede0b18c07d09864cd987714e9ec940aa4",
+   "matchedCause": false,
+   "n": 22,
+   "priorCheck": true,
+   "source": "827b5542b9b1b55bfed09b619af35f815e7445a95b0c02b9b9b0f6d831852baf",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 1,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "a1da6c159608d1d2fee0d57724f4fa7f18285c25c5c69b074a286bc34c7adbc7",
+   "generic": [],
+   "givenPair": false,
+   "id": "dfc2bcb44954a514c552869efba6be377a66c87581b8642e6d0feaca1e5c755a",
+   "matchedCause": false,
+   "n": 47,
+   "priorCheck": true,
+   "source": "7d91b15f263af747f274b0cc001af9a31664c417dc54f63e114ad89b4dcacd45",
+   "strengths": [
+    2,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "4ea8cce4531f063e2b4bc3d94302053111fd2452eb90e1ce3b828627f045f973",
+   "generic": [],
+   "givenPair": false,
+   "id": "32024dd3f8f5fa6f3bcb800b27045d734944db0e4024c494fb2705e77401f861",
+   "matchedCause": false,
+   "n": 10,
+   "priorCheck": false,
+   "source": "8a8048ef6c8d2dd4589cc90fc78655d5937c402a01026a91f511a71672de1414",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "47f179afe00754df868be22af517e076625db998385e7fe88cd61cf070445485",
+   "generic": [],
+   "givenPair": false,
+   "id": "5cb9a9242c2973c3e269154772b4cc34b0a80456f09550ac95008a8355205959",
+   "matchedCause": false,
+   "n": 22,
+   "priorCheck": false,
+   "source": "367f837a78b2f500822b09af30b2644252d8cd9b301615fec509c9d1ef07dd21",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "1ea235cb1e627b77938334b883a548044ee75ddf443a7f6119675bc448b5188e",
+   "generic": [],
+   "givenPair": false,
+   "id": "c8aa825cdfcf400fa51196b68eeb9d65da20aed338c15f39d33bd621655497a6",
+   "matchedCause": false,
+   "n": 34,
+   "priorCheck": false,
+   "source": "72e7d888037e8c6e08adb6b922bc61197548f4b1885ac49a5a0e909e989be5d8",
+   "strengths": [
+    2,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "588a8d56a8f7f46a4928defdde287b8ba75786c47c580bd8d13448bde24b2214",
+   "generic": [],
+   "givenPair": false,
+   "id": "11196ae2ba4a946f0285cf02351ea8344f2f5bd479eb8a454651bf9f4bd33519",
+   "matchedCause": false,
+   "n": 24,
+   "priorCheck": false,
+   "source": "157ed17510b4115bcf7c0f18f0d383e2476109700122822faa7a3b38f911c3fb",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "8b6d45e31c0673af27c7349ea44f7f31722dbeb3e6e945a3eae702ac9fb56e3c",
+   "generic": [],
+   "givenPair": false,
+   "id": "e0141af421a4d4136dc1e0be13fe5eca5ca38afee49f199d1fd77b164d49ecda",
+   "matchedCause": false,
+   "n": 6,
+   "priorCheck": true,
+   "source": "0d4fc31cb8629ccede4c129fdc68579ea4fee8de96f1073dd4b3c1697e1c02ca",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "2da3d21003eb71e7e8536482e2d663b27ae6c0694227e8135a82749b09f7c682",
+   "generic": [],
+   "givenPair": false,
+   "id": "8615198f48f500bc3f5c65d035879264b6b55c81099c0fa8587aa01f5d7e4cb9",
+   "matchedCause": false,
+   "n": 14,
+   "priorCheck": true,
+   "source": "4d85284d77a3ce01bacd82474c7e9f3ea997d58ebc8bd98a0cfea057e215c847",
+   "strengths": [
+    3,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "54e0a174dbc0de1d51166a44a3603b1e83824248361aa883a6fe1dd1b2e8077f",
+   "generic": [],
+   "givenPair": false,
+   "id": "a52b724dbef807516d2ece99dbd4684290ce651188b8063e52980e8af8655f04",
+   "matchedCause": false,
+   "n": 41,
+   "priorCheck": true,
+   "source": "683ae26727effcd995c86656476bf93799cad1702254c94f36e2d1c1fdab3180",
+   "strengths": [
+    0,
+    1
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "1fb353299905013a523e01d691bc9b7aaab829a9a71949929215d02b9d8a9ae3",
+   "generic": [],
+   "givenPair": true,
+   "id": "06ff4ac8d99e1addd4e1f2ed4fe27709716e9a5364ce96624334dc731425aaca",
+   "matchedCause": false,
+   "n": 32,
+   "priorCheck": false,
+   "source": "7ebe416c830d5c1331148c195a6a18f8234e301c29696e4b1eef16ff2d522961",
+   "strengths": [
+    2,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "3b39cc596cc64828fd8a42f4c0c38cd48c74b1f45ab7122a18b0e678dd3139d5",
+   "generic": [],
+   "givenPair": false,
+   "id": "fa4ce320c5fcdcf7a600c5a21041a81619c65f1cb0d9bdbf5a22ce0cd0c07f57",
+   "matchedCause": false,
+   "n": 22,
+   "priorCheck": false,
+   "source": "17faf164b5503ce4e10e667eff342dd99d9ed029f67f3e75733b9e76530c3fef",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "730000c6a5ecd483da0fd581073033dfe70e0ab21a8d1ded0789b3e215614d22",
+   "generic": [],
+   "givenPair": false,
+   "id": "1e317c4f346737f659b9546322afbc7bc080ac8bce154265bc4992aff0f3d2b5",
+   "matchedCause": false,
+   "n": 14,
+   "priorCheck": true,
+   "source": "316a1fc55add277d0e8798ab33ad1fbeb896aab9f782ea388ee48c2d800ef768",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "57eb4e6200b7b92d105be2f21d31747eca60d8095fb4119cdfb98168b9a25975",
+   "generic": [],
+   "givenPair": false,
+   "id": "f8f262f2450cdae8a25348906fc19c73804ae31a13889c12acfb82ab62453929",
+   "matchedCause": false,
+   "n": 33,
+   "priorCheck": false,
+   "source": "20f779a4d7ae09a7e9087789d6563e6e2d9a9a538a03ab36d7e354c423d6caa7",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "2aba3a549103c12727ce2ac9b777ec46ae16602d22c727670d4e32fe0e10904e",
+   "generic": [],
+   "givenPair": false,
+   "id": "deeb619288ceef0523524aa5c2d127860fdba0f08f5ce058686e6221bf99a423",
+   "matchedCause": false,
+   "n": 31,
+   "priorCheck": false,
+   "source": "4cf9f7de993e55ce93fd9ba9a7d10f82cfd6eefd460e5f03632c2d8602be5ea6",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "baf26f167e64b5b5aeff1e7b73d85952e9a329e6021e3e7c1ffe3c8e21d89386",
+   "generic": [],
+   "givenPair": false,
+   "id": "4426df274329aafba64d1b5ee198bca73b886133fa2ded575dd263cdb4f92f04",
+   "matchedCause": false,
+   "n": 7,
+   "priorCheck": false,
+   "source": "136a118d8abe868d2bcb9a8561e3585b2f47640254348299c2fcaa9d05e99aea",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "2c8ddc2bf207a41bdf0c403edab7ecb5c91cbecfca5f6fd2335d000e03264640",
+   "generic": [],
+   "givenPair": false,
+   "id": "749c8419aa3f51b9f0c787ec94aa5d788e06ecc38f200c4db8ced709ebbf5177",
+   "matchedCause": false,
+   "n": 25,
+   "priorCheck": false,
+   "source": "c54f577c63aee1591d7a3d30b70dd213c16a02b2db6045d1aeff0c082181e752",
+   "strengths": [
+    3,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "8ec2ed5167dd3e88ceb1b4d4bbaf1a77f9c3fe78990917d4f4efc409ee54f419",
+   "generic": [],
+   "givenPair": false,
+   "id": "8e60ed873462212a928697d33af0cf93cb15cdaee1fe885feb75651b8a305211",
+   "matchedCause": false,
+   "n": 30,
+   "priorCheck": true,
+   "source": "68ff8dd601470f5428a50c47b123111fe9d41297447053c5248f26dc8932918e",
+   "strengths": [
+    2,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "1302e77c2cda6e53bcb8ea232417d9da5c4c60b5fc4a09943681f43c8dec45ba",
+   "generic": [],
+   "givenPair": false,
+   "id": "1fe600d639d9e8b94999d46eee5ce07386a584935f46fbc42c3a82f55de218e1",
+   "matchedCause": false,
+   "n": 25,
+   "priorCheck": false,
+   "source": "355ef3a9df0b3904fe67717a277c80877ee1cb3e45766d4ae62f70c247375c37",
+   "strengths": [
+    1,
+    2
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "bb15deaf0f5e4935a16575ba0105d62d0519e54cf39ab354aa8c32911f881754",
+   "generic": [],
+   "givenPair": false,
+   "id": "787e88d27565f77ec02754c2fdf3d103407ea8aa53c13928ad49a1a72772805e",
+   "matchedCause": false,
+   "n": 23,
+   "priorCheck": false,
+   "source": "42e0505feda148a1032aa0b3e24884d59dfe1165afa0475612041721ec362b8c",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "07b398e8656b60659ae5ea14f0007874707301a9ccc98c23588546d3300ecfce",
+   "generic": [],
+   "givenPair": false,
+   "id": "865aba4eb9d60020a03891d25e6ef25468a068a0b3bb7b83499dcb9cba46e2eb",
+   "matchedCause": false,
+   "n": 12,
+   "priorCheck": true,
+   "source": "ccd1275048303584bf12ecc37792142f0cab669b8e86bbbf27b6d4bb09a07082",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "4ba10cca62ef84e6ca28264a75906ac0d6d3b89fa481122697e64f891ba3d1e0",
+   "generic": [],
+   "givenPair": true,
+   "id": "87eadd7b8c0557c598a3b1770d98acdd635ca338dc89f7bc0f82612cbbd679e1",
+   "matchedCause": false,
+   "n": 33,
+   "priorCheck": true,
+   "source": "039ad334ca9dcc9e019f4277748490504f02f36c978b7a3bca4931ec050b0105",
+   "strengths": [
+    1,
+    2
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "7a3806b44ff9740119f3a2b191bbb097a34eceecae60e7ebcada0eb4270d84aa",
+   "generic": [],
+   "givenPair": false,
+   "id": "46cfa571a9ecbe5a636f72add3ed48e48cccaebbae359c578ba92a32d501c1be",
+   "matchedCause": false,
+   "n": 9,
+   "priorCheck": true,
+   "source": "0abe9593ab54bbe09a36016e49ded6908cc4d16cde07a6fbd2ecd44ba72489bf",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": 2,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "c6447e9d59a77ba01901729dafa918f6503cca95a6007a45fb3b39564f3d5710",
+   "generic": [],
+   "givenPair": true,
+   "id": "6687eb2aac1d64f3a11dc4617e69cff7da62b505f3a8507343664869a449e063",
+   "matchedCause": false,
+   "n": 28,
+   "priorCheck": false,
+   "source": "d22d54a0d0df7da07aba3633170faca0287dfb4a0b0ccc8f854a86026343a627",
+   "strengths": [
+    2,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "ebefa7c23b8c7765d1f6175ba01edbe506b9286141b66cff26586e389dbc643b",
+   "generic": [],
+   "givenPair": true,
+   "id": "69a6e2fa6803da0be6556823c119fdd9ade250af09f03f6977e0c3e18239845c",
+   "matchedCause": false,
+   "n": 32,
+   "priorCheck": true,
+   "source": "714b751881f22e9f77807ad1a186791cd62b1d3263d2686811259b2e82e4995a",
+   "strengths": [
+    2,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "cf89d5bbb65f8b834357aa644f4896c5f96cb6beb01bbd750d0b18be64eb1775",
+   "generic": [],
+   "givenPair": false,
+   "id": "3902757ef343b88232d1eb8c8da5aba1710a4ed4b019e4ed6d308be9ac932697",
+   "matchedCause": false,
+   "n": 12,
+   "priorCheck": true,
+   "source": "8b42d5532706c2edc24de670bafaadbd8a01814d6a66eb0d9d8e08d670b57d5b",
+   "strengths": [
+    1,
+    2
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "5cff63302c81d1d08aba291dbb38524b4b9ce01639eb3456e610445d25995fa0",
+   "generic": [],
+   "givenPair": false,
+   "id": "c0a535efdae117a18712de81103c1ca408e80bfbd18ca57a3e601d277eb88da2",
+   "matchedCause": false,
+   "n": 7,
+   "priorCheck": false,
+   "source": "7f3c87ff69490303bd47ea2ece034953605ef802dde0c47f0fd7c76dc117e8bb",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "9d85bad6e9cf505d41df8851bb926674e0350fac64e0ab5a8048c1e7b3e66fe1",
+   "generic": [],
+   "givenPair": false,
+   "id": "a4f3374c82d98674e84c712e42f380658fb8bc27d52e5881a9bcdf16a15db912",
+   "matchedCause": false,
+   "n": 34,
+   "priorCheck": true,
+   "source": "e63508b3ee7f65a941032d0b5af8b663850722a90259c8fc97b30ce9d7b4322f",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "237b63ae1cb804a29992157870a32500747f0fe6c90870db5c8ed15b31ab16c5",
+   "generic": [],
+   "givenPair": false,
+   "id": "43cab615321c007ab0b1416a27f89f411944c2ee2b3ef4439ad608ba7c58de8d",
+   "matchedCause": false,
+   "n": 8,
+   "priorCheck": false,
+   "source": "5d342d9fd42a0d31456f7b90895135f8edc5b07af5839038ae079ffbc8920594",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 2,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "3451a8ae4a40b7b4185655101ec7baa2da8bfa1596c645012c20719d3565cb2f",
+   "generic": [],
+   "givenPair": false,
+   "id": "aae162c0f161978325a2d81135ba73c35e0009312c8272a6248cc902c279e765",
+   "matchedCause": false,
+   "n": 51,
+   "priorCheck": true,
+   "source": "8534bfc6adea6d90ffd50cfdb88e0c46740f6a7c78c5f2c839a79215a3434e8c",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "2f0853ea30a983770155ae252da32c4fd05427f8b4322e47481a3b47b7d4cb62",
+   "generic": [],
+   "givenPair": false,
+   "id": "548bd2255202a1c7eb85fcd178d38cf14ae9f3d5f0a24b626ecaf346826cf8dc",
+   "matchedCause": false,
+   "n": 12,
+   "priorCheck": false,
+   "source": "3aaaffaf2697f2618e948d4363363e71cd899ef4473e5ebff4c41add61488a40",
+   "strengths": [
+    2,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "d805e7ce1f36908d35635219b6093a6451a85c883c577a991c9b465b7c912d88",
+   "generic": [],
+   "givenPair": false,
+   "id": "9346415d692df7cf516bd5770a3dbfbe41df76fbd3fc8ded13e5933a6de2cb1c",
+   "matchedCause": false,
+   "n": 10,
+   "priorCheck": false,
+   "source": "806a226d08e57a230e2738bee8247e23667cdfa511910377f673872429eb5563",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "835f9c4f5a36c88aa4a05b6d66a22e24390129ecb19a579627cd8ff8962309dc",
+   "generic": [],
+   "givenPair": false,
+   "id": "47680f237314e6912c665033b4c67a410543d1f10b5748a5043a0682110afc20",
+   "matchedCause": false,
+   "n": 38,
+   "priorCheck": false,
+   "source": "135a39adfcb1a69d0993276b157e239598de568052fd254ec806de5cf33832dc",
+   "strengths": [
+    3,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "8310912d59e5e88a65990e4755be05f59e015984a8c342262ad773e0d3e068c7",
+   "generic": [],
+   "givenPair": false,
+   "id": "0def50cbd4377dbafc3851bb91928b45e36d480ab7ca83f264dae0fc5a72e845",
+   "matchedCause": false,
+   "n": 27,
+   "priorCheck": false,
+   "source": "a7bb3114d47ace8e2cdec7db31591aa26c080089563d10ae8ba4a25e493592c2",
+   "strengths": [
+    1,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "cdfd7c1f88e54c6720c6a1ab720314337ae95d5d703ea504aa3daea7d42642ce",
+   "generic": [],
+   "givenPair": false,
+   "id": "1e0248a8cfbbbecc6d1637321cb9daf66ac4c4f524ebbf145554244b8678466a",
+   "matchedCause": false,
+   "n": 30,
+   "priorCheck": true,
+   "source": "a54d57e4c81e451894542cbc0858e33059a346815b443a10d7e50e7833032890",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "f0d8c476166c0ea6035e0293af9aba1ad52863b19ae721da677deff3b43c9813",
+   "generic": [],
+   "givenPair": false,
+   "id": "53ab9d8e9042af7c0680c3f7663fae73ef17f4277b050c89212126d13fd92efa",
+   "matchedCause": false,
+   "n": 19,
+   "priorCheck": true,
+   "source": "2b2219bb86b2d46767e8a13e2f0c910a662ae9692af8e77b616f1dd479216466",
+   "strengths": [
+    0,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 1,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "7ab631d2794a45c3112ff253399ef677fb8997b505602cd73c63a900e2d97591",
+   "generic": [],
+   "givenPair": false,
+   "id": "193d73397ce416e94513f3d7bb9c24ce8f80ec3272fd9f0d22d1b901e2b2337d",
+   "matchedCause": false,
+   "n": 9,
+   "priorCheck": true,
+   "source": "91626665fb0550dc8d960310f7fa863f4b43beac4701e7c306eeb7781741dde1",
+   "strengths": [
+    1,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 3,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "b501338b6efff718023bb89525b870ed1acd4b7fe97844625a7dcd932c808a4b",
+   "generic": [],
+   "givenPair": false,
+   "id": "466540b4bd45b2f8131563d6bca2cda0597002e9c7889930ec9ec3d7872bf5f1",
+   "matchedCause": false,
+   "n": 84,
+   "priorCheck": false,
+   "source": "fa7f804a41b4890dc5bf56aee13eb253db49ec4577a5ed402ddb16ae130431ba",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 2,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "69657ee81e02fa50c8debd2ed1301188d4a875b4681630697476f6f5db63dcc4",
+   "generic": [],
+   "givenPair": false,
+   "id": "0cdff28b3606b7a1c96dd554d58917a5dab4d0ec899688aed401d9c82575bd59",
+   "matchedCause": false,
+   "n": 45,
+   "priorCheck": true,
+   "source": "5909347ef155c9b88b3d2eabc7094adf0c6df4d135a052151b05b9349ccec260",
+   "strengths": [
+    3,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "be6c251aac69f1dcf47c52f31a5dd4b322f0f69289d11172e7aa537d15cbccf2",
+   "generic": [],
+   "givenPair": false,
+   "id": "71afcb327a4af5dcb4fffc45d70caf2eb833757d4c3e4643f14e8e2a99d4f1d7",
+   "matchedCause": false,
+   "n": 31,
+   "priorCheck": true,
+   "source": "50e23689937ce44c76198a5dfc76d8369d749e6d759d75d525831129a9aadbbf",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "f7ee36b79da38924dbfce40dcd7207cc2538497a39ae5e740ed2b6a5ec619e3a",
+   "generic": [],
+   "givenPair": false,
+   "id": "171dd22336c8a0502066eba1ce6bb5718b22d548c648b6587578c2dc41a62f25",
+   "matchedCause": false,
+   "n": 29,
+   "priorCheck": false,
+   "source": "a84c37cb2117379b6ecabaacb0d3868ee245ab51fbe69b1114f31164e25d311e",
+   "strengths": [
+    3,
+    2
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 1
+   },
+   "draft": "0ee7c0d20a5ddf461dd1a5865aeede5ce21387cd121bd6ef9e0dba297e777df1",
+   "generic": [],
+   "givenPair": false,
+   "id": "8297f38aac11bad19d54e9545e3509c6bf95c81c8b510d77e35985a6d8259371",
+   "matchedCause": false,
+   "n": 36,
+   "priorCheck": true,
+   "source": "1705d637cae3fc9570b6c857b9af1a4159066874c478ba859607440c876878dc",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 1,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "001229518412df777a81611c97ad98c3f4927fb735455c46222355811eddc685",
+   "generic": [],
+   "givenPair": false,
+   "id": "04463238aad83e074640ca5b928eb5dfad0f3d18126eb2ef2ff84c45ded4ce17",
+   "matchedCause": false,
+   "n": 27,
+   "priorCheck": true,
+   "source": "fe9101d744f84a98317ff0979024261e3b6a05443299e4d84754e558387608d4",
+   "strengths": [
+    2,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 3,
+   "afterOnly": true,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 1,
+    "compared": 1,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "993055b52cfb7e25324f05552f58e62ff7bd263723ace06d43dbca7416f133b6",
+   "generic": [],
+   "givenPair": false,
+   "id": "3bdc1af5fd9c61340d7caf0264c751d1ba01a38bdf9ac2b1106dd8cb131162b1",
+   "matchedCause": false,
+   "n": 23,
+   "priorCheck": false,
+   "source": "45dd7134265d3718ada2cacb8faaa82c7dab8420266043c95da800dfbb452a8a",
+   "strengths": [
+    0,
+    0
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "3a81b3ce15c4ae0e0f597fb58f4f12e65af746899bc98b0287b93658db784348",
+   "generic": [],
+   "givenPair": false,
+   "id": "63ec6c6451803637b45da005f932714e367e0d4c3d26334aeb91361529485809",
+   "matchedCause": false,
+   "n": 23,
+   "priorCheck": true,
+   "source": "33b693b25787869505a782ad17daba492b76fdc5628a0c9a9c984629164bebc5",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "6ee72be8ee08e6b4852d6cbc929f270655607a74b48c3f67358ce8daaa9a4b20",
+   "generic": [],
+   "givenPair": false,
+   "id": "d2ecc697750d966a2945ca1bffb58a00f4dcf8d982289942186d21677e18a422",
+   "matchedCause": false,
+   "n": 26,
+   "priorCheck": false,
+   "source": "1bb1382eb581a335f3efacd3c3f91998c5a15c3a1660032cde7222e3d1a3f6f3",
+   "strengths": [
+    1,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": 2,
+   "afterOnly": true,
+   "before": 1,
+   "claims": [
+    [
+     "cause",
+     0,
+     0,
+     [
+      165,
+      171
+     ],
+     [
+      106,
+      116
+     ],
+     true
+    ]
+   ],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 1,
+    "changed": 2,
+    "compared": 1,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "fbd6578e9cc6f197646a075331107bcd00a91ce100a4317255f7b5a50358ccf3",
+   "generic": [],
+   "givenPair": true,
+   "id": "04b8aa6e1f509b2d47d738257a3a93a5a607db2b70b5423cba8dcd2a80e8b9e3",
+   "matchedCause": true,
+   "n": 52,
+   "priorCheck": true,
+   "source": "ceda698bd7b2102f0c236627894565f5744e3c040c6a2813f463dc45ef344059",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": 1,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "b348fe38d77bd9d218c1fcce83ed79a5a72fc31d00d581f8c653b2852a66d7da",
+   "generic": [],
+   "givenPair": false,
+   "id": "e90a842fcec4ec2e21f94314cd43641b5c944e74125bdc1849aacb1801652ad1",
+   "matchedCause": false,
+   "n": 40,
+   "priorCheck": true,
+   "source": "d7aecfcb9fad9090b8096b89627f6068098ff94f0428502a66fadb7679013b67",
+   "strengths": [
+    1,
+    1
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 1,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "17cf987b09539e0c3019af441a09d485b409a374a540cf1885c46213369445ae",
+   "generic": [],
+   "givenPair": false,
+   "id": "2eb199d109342b63afbe3c6973fee6fbb1ec6b4440d7531ad2b15e84cbd5a5fd",
+   "matchedCause": false,
+   "n": 14,
+   "priorCheck": false,
+   "source": "fcb096e359cb44441fe4f030cb7bd66c80798ea5960a0a7ef79e0814e30c1e4e",
+   "strengths": [
+    2,
+    3
+   ],
+   "truth": true,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": 3,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "6f88326bbb02cab6383a0f34dc15f44d9c95df5b11eb89500324f610b922546a",
+   "generic": [],
+   "givenPair": false,
+   "id": "aa5a11b1c4996bde55a7ada92c14bf60943e17eb558457c51ffbda404036de8a",
+   "matchedCause": false,
+   "n": 6,
+   "priorCheck": false,
+   "source": "6bac119f817eebb48990c1199d68696deabc1b1c1e230c180ad3aeb33268ebb6",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  },
+  {
+   "after": null,
+   "afterOnly": false,
+   "before": null,
+   "claims": [],
+   "counts": {
+    "ambiguous": 0,
+    "candidates": 0,
+    "changed": 1,
+    "compared": 0,
+    "skipped": 0,
+    "unmatched": 0
+   },
+   "draft": "e4166896ba41e5409a13aec3b205e402cf36f51d1b2b8fd2d46b1d155e4ee513",
+   "generic": [],
+   "givenPair": false,
+   "id": "95cdca5e9effd4f01ea473160bc7b10548f6a919ebeb18d4086805c56ff0845a",
+   "matchedCause": false,
+   "n": 35,
+   "priorCheck": false,
+   "source": "cbb4dc29a7b818b19f34e2314bb491d9364e9ce04ca1bbdfad1dadbec5829842",
+   "strengths": [
+    3,
+    3
+   ],
+   "truth": false,
+   "version": "train"
+  }
+ ]
+}

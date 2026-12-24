@@ -1,0 +1,205 @@
+{
+  "passed": [
+    14,
+    20
+  ],
+  "statusAndPanel": [
+    14,
+    20
+  ],
+  "anchor": [
+    10,
+    11
+  ],
+  "pointLinks": [
+    9,
+    10
+  ],
+  "abstention": [
+    5,
+    9
+  ],
+  "rows": [
+    {
+      "key": "equal-at-start",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "explicit-percentage",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "explicit-percent",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "equivalent-relative",
+      "expected": "supported",
+      "actual": "insufficient",
+      "correct": false,
+      "located": true,
+      "linked": false,
+      "extras": [],
+      "pass": false
+    },
+    {
+      "key": "axis-name",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "controls",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "contrary-condition",
+      "expected": "conflict",
+      "actual": "supported",
+      "correct": false,
+      "located": false,
+      "linked": true,
+      "extras": [],
+      "pass": false
+    },
+    {
+      "key": "controls-missing",
+      "expected": "insufficient",
+      "actual": "supported",
+      "correct": false,
+      "extras": [],
+      "pass": false
+    },
+    {
+      "key": "unexpected-comparison",
+      "expected": "insufficient",
+      "actual": "supported",
+      "correct": false,
+      "extras": [],
+      "pass": false
+    },
+    {
+      "key": "lone-axis",
+      "expected": "insufficient",
+      "actual": "supported",
+      "correct": false,
+      "extras": [],
+      "pass": false
+    },
+    {
+      "key": "partial-crossing",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "matched-point-width",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "correct-overall-trend",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "range-unsupported",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "overlap-bounds",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "different-observables",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "bare-drop-by-percentage",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "explicit-legend-letters",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "teaching-qualification",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "not-an-assertion",
+      "expected": "insufficient",
+      "actual": "supported",
+      "correct": false,
+      "extras": [],
+      "pass": false
+    }
+  ]
+}

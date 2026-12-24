@@ -1,0 +1,822 @@
+[
+ {
+  "i": 1,
+  "label": "insufficient",
+  "why": "The frequency may be rounded, but precision and the particular transmitter are unresolved."
+ },
+ {
+  "i": 2,
+  "label": "insufficient",
+  "why": "Two treatment arms are listed. The selected temperatures refer to different arms."
+ },
+ {
+  "i": 3,
+  "label": "insufficient",
+  "why": "A strict upper bound does not follow from an example as short as one second."
+ },
+ {
+  "i": 4,
+  "label": "supported",
+  "why": "Both pulse widths describe the pump beam, as distinguished from the probe."
+ },
+ {
+  "i": 5,
+  "label": "insufficient",
+  "why": "The previous low rendering devices and the newly fabricated device differ."
+ },
+ {
+  "i": 6,
+  "label": "insufficient",
+  "why": "The initial gap and the gap at decay concern different times."
+ },
+ {
+  "i": 7,
+  "label": "supported",
+  "why": "Both readings describe laser thinning of the transistors to the same thickness."
+ },
+ {
+  "i": 8,
+  "label": "insufficient",
+  "why": "The simulated absolute efficiency and the incremental gain are different quantities."
+ },
+ {
+  "i": 9,
+  "label": "insufficient",
+  "why": "Amorphous material through 400 does not cover all temperatures below 500."
+ },
+ {
+  "i": 10,
+  "label": "supported",
+  "why": "Both give the same approximate transport distance for the channels."
+ },
+ {
+  "i": 11,
+  "label": "supported",
+  "why": "Same optimal ternary combination and equal efficiency to the indicated precision."
+ },
+ {
+  "i": 12,
+  "label": "supported",
+  "why": "Same upper yield improvement under the equivalent ordering of donor and acceptor frequencies."
+ },
+ {
+  "i": 13,
+  "label": "supported",
+  "why": "Both refer to tandem cells with matching single junction comparator."
+ },
+ {
+  "i": 14,
+  "label": "supported",
+  "why": "Identical external efficiency at the specified drive voltage."
+ },
+ {
+  "i": 15,
+  "label": "supported",
+  "why": "Both identify the same achievable enhancement bandwidth of the laser."
+ },
+ {
+  "i": 16,
+  "label": "supported",
+  "why": "Same additive, current endpoints and reference comparison."
+ },
+ {
+  "i": 17,
+  "label": "insufficient",
+  "why": "A calculated optimum and actual measurement use different temperatures."
+ },
+ {
+  "i": 18,
+  "label": "supported",
+  "why": "Same approximate factor with the same suspended strip reference."
+ },
+ {
+  "i": 19,
+  "label": "insufficient",
+  "why": "Spectral linewidth and temporal correlation width have different dimensions."
+ },
+ {
+  "i": 20,
+  "label": "supported",
+  "why": "Both report the same approximate maximum transmission in the visible band."
+ },
+ {
+  "i": 21,
+  "label": "supported",
+  "why": "Same fiber type and length in the experimental setup."
+ },
+ {
+  "i": 22,
+  "label": "insufficient",
+  "why": "The triplet energy bound and a surface work function are distinct."
+ },
+ {
+  "i": 23,
+  "label": "supported",
+  "why": "Fractional bandwidth paired with same dimension ratio for the antenna."
+ },
+ {
+  "i": 24,
+  "label": "supported",
+  "why": "Both identify the operating band of the proposed structure."
+ },
+ {
+  "i": 25,
+  "label": "supported",
+  "why": "Same net waveguide gain to reported precision, with approximation in the body."
+ },
+ {
+  "i": 26,
+  "label": "insufficient",
+  "why": "A band gap at this setting does not substantiate the optimum film quality."
+ },
+ {
+  "i": 27,
+  "label": "supported",
+  "why": "Both give the maximum delay saving for the trimmed seven stage oscillator."
+ },
+ {
+  "i": 28,
+  "label": "supported",
+  "why": "Identical maximum efficiency under the same illumination conditions."
+ },
+ {
+  "i": 29,
+  "label": "insufficient",
+  "why": "Optimized modified devices are compared to unmodified controls."
+ },
+ {
+  "i": 30,
+  "label": "insufficient",
+  "why": "A particular wire length does not specify the largest fabricated length."
+ },
+ {
+  "i": 31,
+  "label": "supported",
+  "why": "Same near infrared wavelength in the two color apparatus."
+ },
+ {
+  "i": 32,
+  "label": "supported",
+  "why": "Same pulse duration, wavelength and repetition frequency."
+ },
+ {
+  "i": 33,
+  "label": "supported",
+  "why": "Same overall solar to hydrogen efficiency, without an alternative spectrum indicated."
+ },
+ {
+  "i": 34,
+  "label": "insufficient",
+  "why": "The significance cutoff and the sample size measure different things."
+ },
+ {
+  "i": 35,
+  "label": "insufficient",
+  "why": "The gain may have lost exponent markup and one reading gives only an order."
+ },
+ {
+  "i": 36,
+  "label": "insufficient",
+  "why": "Error of a benchmark and a required quality factor are unrelated quantities."
+ },
+ {
+  "i": 37,
+  "label": "insufficient",
+  "why": "Possible missing exponent markup makes the magnitude ambiguous even with matching digits."
+ },
+ {
+  "i": 38,
+  "label": "supported",
+  "why": "Both identify the same subthreshold swing per decade in the printed transistors."
+ },
+ {
+  "i": 39,
+  "label": "supported",
+  "why": "The same pulse frequency is coupled to the same energy and tip size."
+ },
+ {
+  "i": 40,
+  "label": "supported",
+  "why": "Matching open circuit voltage and current for the same junction."
+ },
+ {
+  "i": 41,
+  "label": "insufficient",
+  "why": "The study includes both perturbations but the selected noise levels differ."
+ },
+ {
+  "i": 42,
+  "label": "supported",
+  "why": "Same percentage relative to the cross like reference, with matching second comparator."
+ },
+ {
+  "i": 43,
+  "label": "supported",
+  "why": "Same approximate angle bound for the comparison of tilted and vertical arrays."
+ },
+ {
+  "i": 44,
+  "label": "supported",
+  "why": "Same lower bound for temporal duration and accompanying bandwidth."
+ },
+ {
+  "i": 45,
+  "label": "supported",
+  "why": "The flow cell supplies this path length for all transmission measurements."
+ },
+ {
+  "i": 46,
+  "label": "supported",
+  "why": "Same upper limit for sliding in the vertical direction."
+ },
+ {
+  "i": 47,
+  "label": "supported",
+  "why": "Both state the same optimal efficiency after changing carbon work function."
+ },
+ {
+  "i": 48,
+  "label": "supported",
+  "why": "The reported duration and actual current density meet the stated conditions."
+ },
+ {
+  "i": 49,
+  "label": "insufficient",
+  "why": "The selections refer to distinct indices after a reversal of their listed order."
+ },
+ {
+  "i": 50,
+  "label": "insufficient",
+  "why": "Two output regimes are described and the body bandwidth may refer to the other one."
+ },
+ {
+  "i": 51,
+  "label": "insufficient",
+  "why": "The marked values concern motility and embryo formation respectively."
+ },
+ {
+  "i": 52,
+  "label": "insufficient",
+  "why": "The body does not tie the slope to the specified switching regime or power."
+ },
+ {
+  "i": 53,
+  "label": "supported",
+  "why": "Same defocus for the same laser settings and angle comparison."
+ },
+ {
+  "i": 54,
+  "label": "insufficient",
+  "why": "Spectral range endpoint and conversion efficiency have different units."
+ },
+ {
+  "i": 55,
+  "label": "supported",
+  "why": "Identical first mode frequency alongside the same second mode."
+ },
+ {
+  "i": 56,
+  "label": "supported",
+  "why": "Same second laser fluence and corresponding flow velocity."
+ },
+ {
+  "i": 57,
+  "label": "supported",
+  "why": "Same stability test at matching concentration, duration and temperature."
+ },
+ {
+  "i": 58,
+  "label": "supported",
+  "why": "Both give the same approximate transverse suppression ratio."
+ },
+ {
+  "i": 59,
+  "label": "insufficient",
+  "why": "The second device belongs to a cited earlier study."
+ },
+ {
+  "i": 60,
+  "label": "insufficient",
+  "why": "The matching orbital designation is not a numerical observation or a duration."
+ },
+ {
+  "i": 61,
+  "label": "insufficient",
+  "why": "The first fragment lacks the interval and the beginning of the observation."
+ },
+ {
+  "i": 62,
+  "label": "supported",
+  "why": "The area specified for all devices covers the fabricated cells."
+ },
+ {
+  "i": 63,
+  "label": "supported",
+  "why": "Both pair the same raw particle size with the same inclusion level."
+ },
+ {
+  "i": 64,
+  "label": "insufficient",
+  "why": "The two maxima are for different cell structures."
+ },
+ {
+  "i": 65,
+  "label": "supported",
+  "why": "Identical conditional mortality for the same specimen source."
+ },
+ {
+  "i": 66,
+  "label": "supported",
+  "why": "End point, numerator and denominator agree for resolution of cases."
+ },
+ {
+  "i": 67,
+  "label": "insufficient",
+  "why": "The sinusoidal test may not be the acoustic signal or the same setup. No upper instrument limit is stated."
+ },
+ {
+  "i": 68,
+  "label": "supported",
+  "why": "Same maximum quality factor and temperature to given precision."
+ },
+ {
+  "i": 69,
+  "label": "insufficient",
+  "why": "These are the initial and final pulse durations in one compression process."
+ },
+ {
+  "i": 70,
+  "label": "supported",
+  "why": "Same pulse repetition setting without evidence of a different configuration."
+ },
+ {
+  "i": 71,
+  "label": "insufficient",
+  "why": "The champion and thicker film results refer to different operating points."
+ },
+ {
+  "i": 72,
+  "label": "insufficient",
+  "why": "Device treatment and resistance at the second power maximum are unspecified."
+ },
+ {
+  "i": 73,
+  "label": "supported",
+  "why": "Same simulated breakdown voltage gain with matching loss and forward tradeoff."
+ },
+ {
+  "i": 74,
+  "label": "insufficient",
+  "why": "Measurement rate and number of spectra are distinct."
+ },
+ {
+  "i": 75,
+  "label": "insufficient",
+  "why": "The second number is an absolute temperature. Computing a reduction requires another value and rounding."
+ },
+ {
+  "i": 76,
+  "label": "insufficient",
+  "why": "The selected values concern efficiency and a truncated potential."
+ },
+ {
+  "i": 77,
+  "label": "supported",
+  "why": "Same maximum approximate coupling for the same mode and configurations."
+ },
+ {
+  "i": 78,
+  "label": "insufficient",
+  "why": "The second selection is part of a broken mathematical expression."
+ },
+ {
+  "i": 79,
+  "label": "supported",
+  "why": "Same force resolution with matching hysteresis and repeatability bounds."
+ },
+ {
+  "i": 80,
+  "label": "supported",
+  "why": "Both identify the same coupling parameter and compound."
+ },
+ {
+  "i": 81,
+  "label": "insufficient",
+  "why": "Overall conversion and the storage step have different energy references."
+ },
+ {
+  "i": 82,
+  "label": "supported",
+  "why": "Both report implant based incidence with the same patient based companion rate."
+ },
+ {
+  "i": 83,
+  "label": "supported",
+  "why": "Same energy per pulse at identical average and peak output."
+ },
+ {
+  "i": 84,
+  "label": "supported",
+  "why": "Matching approximate size of the prepared clusters."
+ },
+ {
+  "i": 85,
+  "label": "insufficient",
+  "why": "A resolution is given without specifying averaging or the interval used for the average."
+ },
+ {
+  "i": 86,
+  "label": "supported",
+  "why": "Both describe the same approximate exposure duration in previous work."
+ },
+ {
+  "i": 87,
+  "label": "insufficient",
+  "why": "The improved average and the P25 champion are not unambiguously the same device."
+ },
+ {
+  "i": 88,
+  "label": "supported",
+  "why": "The same absorber and modulation depth accompany identical saturable intensity."
+ },
+ {
+  "i": 89,
+  "label": "supported",
+  "why": "Same steel grade and thickness for testing."
+ },
+ {
+  "i": 90,
+  "label": "insufficient",
+  "why": "The erbium fiber and dispersion compensating fiber are separate components."
+ },
+ {
+  "i": 91,
+  "label": "insufficient",
+  "why": "The selected irradiation groups use different powers."
+ },
+ {
+  "i": 92,
+  "label": "insufficient",
+  "why": "The extent of a monotonic trend does not delimit the whole study."
+ },
+ {
+  "i": 93,
+  "label": "supported",
+  "why": "Same upper endpoint of the longer wavelength response band."
+ },
+ {
+  "i": 94,
+  "label": "insufficient",
+  "why": "A critical temperature and a resistivity reference temperature differ in meaning."
+ },
+ {
+  "i": 95,
+  "label": "insufficient",
+  "why": "The bulk critical field could be rounded. No precision convention is supplied."
+ },
+ {
+  "i": 96,
+  "label": "insufficient",
+  "why": "The specific device A and emitter need not attain the overall maximum."
+ },
+ {
+  "i": 97,
+  "label": "supported",
+  "why": "Matching sensitizer, anode, layer and efficiency."
+ },
+ {
+  "i": 98,
+  "label": "supported",
+  "why": "Same Curie temperature at the stated experimental precision."
+ },
+ {
+  "i": 99,
+  "label": "supported",
+  "why": "Same sensitivity for this diagnostic modality and matching companion metrics."
+ },
+ {
+  "i": 100,
+  "label": "supported",
+  "why": "Same upper efficiency and fill factor for thick polymer film combinations."
+ },
+ {
+  "i": 101,
+  "label": "insufficient",
+  "why": "Voltage enhancement and a contact thickness cannot be compared."
+ },
+ {
+  "i": 102,
+  "label": "supported",
+  "why": "Both diagnostic rates are stated for the same combination before transplant."
+ },
+ {
+  "i": 103,
+  "label": "supported",
+  "why": "Same observed voltage loss for the tin based cells."
+ },
+ {
+  "i": 104,
+  "label": "insufficient",
+  "why": "The selected fluence mantissa is not a percentage improvement."
+ },
+ {
+  "i": 105,
+  "label": "insufficient",
+  "why": "Missing exponent formatting may affect the magnitude of the current ratio."
+ },
+ {
+  "i": 106,
+  "label": "supported",
+  "why": "Same efficiency with the specified atomic doping ratio and relative improvement."
+ },
+ {
+  "i": 107,
+  "label": "supported",
+  "why": "Same distance, modes and data rates in the fiber demonstration."
+ },
+ {
+  "i": 108,
+  "label": "supported",
+  "why": "Same depth in ex vivo cortical imaging under matching power."
+ },
+ {
+  "i": 109,
+  "label": "insufficient",
+  "why": "Bulk substrate reports differ from this device platform."
+ },
+ {
+  "i": 110,
+  "label": "supported",
+  "why": "Same optical absorption bandgap in the same film."
+ },
+ {
+  "i": 111,
+  "label": "insufficient",
+  "why": "Statistical significance and width in pixels are distinct."
+ },
+ {
+  "i": 112,
+  "label": "insufficient",
+  "why": "Relative changes compare different substrates and different layer designs."
+ },
+ {
+  "i": 113,
+  "label": "supported",
+  "why": "Same gain over the polymer only layer with matching peak efficiency."
+ },
+ {
+  "i": 114,
+  "label": "insufficient",
+  "why": "Diagnostic success and a node based false negative rate are distinct."
+ },
+ {
+  "i": 115,
+  "label": "insufficient",
+  "why": "Approximate retained output under a specified illumination does not establish a strict efficiency bound."
+ },
+ {
+  "i": 116,
+  "label": "insufficient",
+  "why": "A constant in a charge collection equation is not the cell efficiency."
+ },
+ {
+  "i": 117,
+  "label": "insufficient",
+  "why": "One selection is a pressure exponent and the other is a resonance frequency."
+ },
+ {
+  "i": 118,
+  "label": "insufficient",
+  "why": "A cell efficiency and a module designated area efficiency differ."
+ },
+ {
+  "i": 119,
+  "label": "supported",
+  "why": "The same four terminal configuration is explicit. The number counts terminals, not field strength."
+ },
+ {
+  "i": 120,
+  "label": "supported",
+  "why": "Same wavelength effect with matching maximum jitter."
+ },
+ {
+  "i": 121,
+  "label": "supported",
+  "why": "Same attainable resolution and tracking bound."
+ },
+ {
+  "i": 122,
+  "label": "supported",
+  "why": "Same control retention, time and environment. The separate initial efficiencies disagree and need checking."
+ },
+ {
+  "i": 123,
+  "label": "supported",
+  "why": "Both sweeps start at the selected temperature. The later endpoint is a separate question."
+ },
+ {
+  "i": 124,
+  "label": "supported",
+  "why": "Same external rib height and cross section under the same mode."
+ },
+ {
+  "i": 125,
+  "label": "insufficient",
+  "why": "The ion treated substrate example need not be the optimum."
+ },
+ {
+  "i": 126,
+  "label": "supported",
+  "why": "Same application time per point with matching power and dose."
+ },
+ {
+  "i": 127,
+  "label": "supported",
+  "why": "Same radioluminescence factor for the silver modified glass."
+ },
+ {
+  "i": 128,
+  "label": "supported",
+  "why": "Same planar spatial resolution for this imaging system."
+ },
+ {
+  "i": 129,
+  "label": "insufficient",
+  "why": "The first selection is in the ozone arm and the second in the laser arm."
+ },
+ {
+  "i": 130,
+  "label": "supported",
+  "why": "Same resolution at the same sensor sensitivity including exponent and unit."
+ },
+ {
+  "i": 131,
+  "label": "supported",
+  "why": "Same harvest multiplier and equal size cell baseline with matching concentrator."
+ },
+ {
+  "i": 132,
+  "label": "insufficient",
+  "why": "A prediction exceeding thirty percent does not specify the more precise target."
+ },
+ {
+  "i": 133,
+  "label": "supported",
+  "why": "Same excitation wavelength for this glass."
+ },
+ {
+  "i": 134,
+  "label": "insufficient",
+  "why": "Terminal voltage and an orbital energy differ in meaning and dimensions."
+ },
+ {
+  "i": 135,
+  "label": "insufficient",
+  "why": "The two marked wavelengths belong to different harmonics."
+ },
+ {
+  "i": 136,
+  "label": "insufficient",
+  "why": "The second sentence omits the explicit reference design for this gain."
+ },
+ {
+  "i": 137,
+  "label": "insufficient",
+  "why": "Sample count and read density are different quantities."
+ },
+ {
+  "i": 138,
+  "label": "supported",
+  "why": "Matching conversion efficiency, electrode pair and explicit reference combination."
+ },
+ {
+  "i": 139,
+  "label": "supported",
+  "why": "Same bending radius in the flexible device stability test."
+ },
+ {
+  "i": 140,
+  "label": "supported",
+  "why": "Same upper relative reproduction increase for this organism."
+ },
+ {
+  "i": 141,
+  "label": "supported",
+  "why": "Same absolute matching bandwidth in frequency units."
+ },
+ {
+  "i": 142,
+  "label": "supported",
+  "why": "Same sodium chloride concentration in the coating corrosion study."
+ },
+ {
+  "i": 143,
+  "label": "supported",
+  "why": "Same average roughness and linked carrier extraction for the film."
+ },
+ {
+  "i": 144,
+  "label": "insufficient",
+  "why": "The cladding and the intervening spacer are different layers."
+ },
+ {
+  "i": 145,
+  "label": "supported",
+  "why": "Same upper resonance in the pair for the modified rings."
+ },
+ {
+  "i": 146,
+  "label": "supported",
+  "why": "Same champion cell and associated transparency, distinct from the module."
+ },
+ {
+  "i": 147,
+  "label": "insufficient",
+  "why": "Typical application range and actual sample inclusion use different boundaries."
+ },
+ {
+  "i": 148,
+  "label": "supported",
+  "why": "Same polymer, current and efficiency."
+ },
+ {
+  "i": 149,
+  "label": "supported",
+  "why": "Same wavelength for the Y polarization, without confirming the loss magnitude."
+ },
+ {
+  "i": 150,
+  "label": "supported",
+  "why": "Same repetition rate to stated precision for a stable pulse train."
+ },
+ {
+  "i": 151,
+  "label": "insufficient",
+  "why": "The second observation reports other groups and different devices."
+ },
+ {
+  "i": 152,
+  "label": "insufficient",
+  "why": "The pressure criterion and follow up time cannot be compared."
+ },
+ {
+  "i": 153,
+  "label": "insufficient",
+  "why": "The second sentence does not identify the combined laser treatment."
+ },
+ {
+  "i": 154,
+  "label": "supported",
+  "why": "Matching grating length supported by the identical inter grating spacing."
+ },
+ {
+  "i": 155,
+  "label": "supported",
+  "why": "Same roll off before calibration and consistent reduction by half."
+ },
+ {
+  "i": 156,
+  "label": "insufficient",
+  "why": "Laser wavelength and membrane thickness are distinct."
+ },
+ {
+  "i": 157,
+  "label": "insufficient",
+  "why": "Estimates differ by the stated uncertainty. Matching wavelength and temperature coverage are unclear."
+ },
+ {
+  "i": 158,
+  "label": "supported",
+  "why": "Same maximum reduction in temperature rise linked to efficiency recovery."
+ },
+ {
+  "i": 159,
+  "label": "insufficient",
+  "why": "The first observation does not specify a module or the same active area."
+ },
+ {
+  "i": 160,
+  "label": "supported",
+  "why": "Same identified laser model, wavelength, pulse duration and repetition rate."
+ },
+ {
+  "i": 161,
+  "label": "supported",
+  "why": "Matching temperature at the onset used to delimit the linear relation."
+ },
+ {
+  "i": 162,
+  "label": "insufficient",
+  "why": "The waveguides have different fabrication processes."
+ },
+ {
+  "i": 163,
+  "label": "supported",
+  "why": "Same color temperature for matching intensity and chromaticity."
+ },
+ {
+  "i": 164,
+  "label": "insufficient",
+  "why": "One temperature for a single dot cannot establish a whole temperature regime."
+ }
+]

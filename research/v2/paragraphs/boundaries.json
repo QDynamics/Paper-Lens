@@ -1,0 +1,178 @@
+{
+  "original/all": {
+    "p05": {
+      "n": 592,
+      "peak": 26,
+      "full": 26,
+      "peakAtFull": 57,
+      "fullAtPeak": 9,
+      "sameInput": 302,
+      "gained": 12,
+      "lost": 12
+    },
+    "p01": {
+      "n": 592,
+      "peak": 3,
+      "full": 2,
+      "peakAtFull": 4,
+      "fullAtPeak": 1,
+      "sameInput": 302,
+      "gained": 1,
+      "lost": 2
+    }
+  },
+  "original/single": {
+    "p05": {
+      "n": 350,
+      "peak": 8,
+      "full": 18,
+      "peakAtFull": 18,
+      "fullAtPeak": 8,
+      "sameInput": 302,
+      "gained": 10,
+      "lost": 0
+    },
+    "p01": {
+      "n": 350,
+      "peak": 0,
+      "full": 1,
+      "peakAtFull": 1,
+      "fullAtPeak": 0,
+      "sameInput": 302,
+      "gained": 1,
+      "lost": 0
+    }
+  },
+  "original/multiple": {
+    "p05": {
+      "n": 242,
+      "peak": 18,
+      "full": 8,
+      "peakAtFull": 39,
+      "fullAtPeak": 1,
+      "sameInput": 0,
+      "gained": 2,
+      "lost": 12
+    },
+    "p01": {
+      "n": 242,
+      "peak": 3,
+      "full": 1,
+      "peakAtFull": 3,
+      "fullAtPeak": 1,
+      "sameInput": 0,
+      "gained": 0,
+      "lost": 2
+    }
+  },
+  "original/identical": {
+    "p05": {
+      "n": 302,
+      "peak": 8,
+      "full": 18,
+      "peakAtFull": 18,
+      "fullAtPeak": 8,
+      "sameInput": 302,
+      "gained": 10,
+      "lost": 0
+    },
+    "p01": {
+      "n": 302,
+      "peak": 0,
+      "full": 1,
+      "peakAtFull": 1,
+      "fullAtPeak": 0,
+      "sameInput": 302,
+      "gained": 1,
+      "lost": 0
+    }
+  },
+  "source/all": {
+    "p05": {
+      "n": 8875,
+      "peak": 2898,
+      "full": 3511,
+      "peakAtFull": 4160,
+      "fullAtPeak": 2410,
+      "sameInput": 4472,
+      "gained": 865,
+      "lost": 252
+    },
+    "p01": {
+      "n": 8875,
+      "peak": 1235,
+      "full": 1103,
+      "peakAtFull": 1368,
+      "fullAtPeak": 984,
+      "sameInput": 4472,
+      "gained": 144,
+      "lost": 276
+    }
+  },
+  "source/single": {
+    "p05": {
+      "n": 5037,
+      "peak": 1275,
+      "full": 1907,
+      "peakAtFull": 1911,
+      "fullAtPeak": 1274,
+      "sameInput": 4472,
+      "gained": 632,
+      "lost": 0
+    },
+    "p01": {
+      "n": 5037,
+      "peak": 492,
+      "full": 562,
+      "peakAtFull": 564,
+      "fullAtPeak": 492,
+      "sameInput": 4472,
+      "gained": 70,
+      "lost": 0
+    }
+  },
+  "source/multiple": {
+    "p05": {
+      "n": 3838,
+      "peak": 1623,
+      "full": 1604,
+      "peakAtFull": 2249,
+      "fullAtPeak": 1136,
+      "sameInput": 0,
+      "gained": 233,
+      "lost": 252
+    },
+    "p01": {
+      "n": 3838,
+      "peak": 743,
+      "full": 541,
+      "peakAtFull": 804,
+      "fullAtPeak": 492,
+      "sameInput": 0,
+      "gained": 74,
+      "lost": 276
+    }
+  },
+  "source/identical": {
+    "p05": {
+      "n": 4472,
+      "peak": 1235,
+      "full": 1806,
+      "peakAtFull": 1806,
+      "fullAtPeak": 1235,
+      "sameInput": 4472,
+      "gained": 571,
+      "lost": 0
+    },
+    "p01": {
+      "n": 4472,
+      "peak": 488,
+      "full": 558,
+      "peakAtFull": 558,
+      "fullAtPeak": 488,
+      "sameInput": 4472,
+      "gained": 70,
+      "lost": 0
+    }
+  }
+}

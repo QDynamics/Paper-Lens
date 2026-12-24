@@ -1,0 +1,354 @@
+{
+  "n": 39,
+  "passed": 39,
+  "unrequestedConflicts": 0,
+  "stats": {
+    "conflict": {
+      "n": 8,
+      "matched": 8,
+      "emitted": 8
+    },
+    "supported": {
+      "n": 11,
+      "matched": 11,
+      "emitted": 11
+    },
+    "insufficient": {
+      "n": 15,
+      "matched": 15,
+      "emitted": 15
+    },
+    "review": {
+      "n": 1,
+      "matched": 1,
+      "emitted": 1
+    },
+    "none": {
+      "n": 4,
+      "matched": 4,
+      "emitted": 4
+    }
+  },
+  "rows": [
+    {
+      "key": "scope-denominator",
+      "rule": "scope-count",
+      "expected": "conflict",
+      "actual": "conflict",
+      "anchor": true,
+      "linked": true,
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "scope-not-all",
+      "rule": "scope-count",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "scope-equality",
+      "rule": "scope-count",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "scope-opposite",
+      "rule": "scope-count",
+      "expected": "conflict",
+      "actual": "conflict",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "scope-strict",
+      "rule": "scope-count",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "scope-missing",
+      "rule": "scope-count",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "scope-near",
+      "rule": "scope-count",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "scope-other",
+      "rule": "scope-count",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "experiment",
+      "rule": "evidence-type",
+      "expected": "conflict",
+      "actual": "conflict",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "experiment-negated",
+      "rule": "evidence-type",
+      "expected": "none",
+      "actual": "none",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "condition-rephrased",
+      "rule": "scope-omission",
+      "expected": "none",
+      "actual": "none",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "value-conversion",
+      "rule": "abstract-value",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "value-wrong-group",
+      "rule": "abstract-value",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "value-limit",
+      "rule": "abstract-value",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "value-limit-fail",
+      "rule": "abstract-value",
+      "expected": "conflict",
+      "actual": "conflict",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "quantity-latex",
+      "rule": "abstract-value",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "gap",
+      "rule": "gap-link",
+      "expected": "review",
+      "actual": "review",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "prior-cue",
+      "rule": "antecedent",
+      "expected": "none",
+      "actual": "none",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "proper-cause",
+      "rule": "inference-strength",
+      "expected": "none",
+      "actual": "none",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "unresolved-cause",
+      "rule": "inference-strength",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "anchor": true,
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "x-first",
+      "rule": "figure-comparison",
+      "expected": "supported",
+      "actual": "supported",
+      "anchor": true,
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "x-falling",
+      "rule": "figure-comparison",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "x-only",
+      "rule": "figure-comparison",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "x-interval",
+      "rule": "figure-comparison",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-axis",
+      "rule": "figure-comparison",
+      "expected": "conflict",
+      "actual": "conflict",
+      "panel": true,
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "missing-axis",
+      "rule": "figure-comparison",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-series",
+      "rule": "figure-link",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-figure-type",
+      "rule": "figure-link",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "significance",
+      "rule": "figure-significance",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "turnover",
+      "rule": "figure-comparison",
+      "expected": "conflict",
+      "actual": "conflict",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "percent-zero",
+      "rule": "figure-comparison",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "explicit-value",
+      "rule": "figure-comparison",
+      "expected": "conflict",
+      "actual": "conflict",
+      "anchor": true,
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "explicit-value-converted",
+      "rule": "figure-comparison",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "explicit-missing-point",
+      "rule": "figure-comparison",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "caption-no-axis",
+      "rule": "figure-link",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "caption-different-quantity",
+      "rule": "figure-comparison",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "schematic",
+      "rule": "figure-link",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "percentage-points",
+      "rule": "figure-comparison",
+      "expected": "supported",
+      "actual": "supported",
+      "otherConflicts": [],
+      "pass": true
+    },
+    {
+      "key": "opposite-trend-prose",
+      "rule": "figure-comparison",
+      "expected": "conflict",
+      "actual": "conflict",
+      "anchor": true,
+      "panel": true,
+      "otherConflicts": [],
+      "pass": true
+    }
+  ]
+}

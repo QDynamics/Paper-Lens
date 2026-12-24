@@ -1,0 +1,302 @@
+[
+  {
+    "paper": "PMC6411987",
+    "role": "abstract",
+    "digest": "44c69d58f4f2a1edca98071d6c939d123a5e8bfabf661edb7644faa2e0014bc0"
+  },
+  {
+    "paper": "PMC6411987",
+    "role": "introduction",
+    "digest": "259b7c1e5d1d15497ba1567a0a0defb8ce6cafcffa854a41fe6e3f09bbd534ed"
+  },
+  {
+    "paper": "PMC6411987",
+    "role": "figure",
+    "digest": "cb161e18f251e21f893b6c284446bbc0732be0a5315382a689315eed1870b245"
+  },
+  {
+    "paper": "PMC4883295",
+    "role": "abstract",
+    "digest": "ca670b813515b8f11f0c8bc0385de1eea1ac78a47ca8c9b2465ea75807f4a210"
+  },
+  {
+    "paper": "PMC4883295",
+    "role": "introduction",
+    "digest": "a3784d087ebcda2340bad38a7c29f59d2d32e5114027072631e3e244c91cb973"
+  },
+  {
+    "paper": "PMC4883295",
+    "role": "figure",
+    "digest": "3e297f2cc4b0d9b0f92ce692655222cf5d25c1add03b5fa45e3513c9e6acb949"
+  },
+  {
+    "paper": "PMC5375841",
+    "role": "abstract",
+    "digest": "27fff0c5a521c502012c6f0ee4c2d84ec44953a3c6fcaa576d2c6f30484e13f7"
+  },
+  {
+    "paper": "PMC5375841",
+    "role": "introduction",
+    "digest": "e644b6bd7305cf5891461029f3756d838139f500fc36844042abce9c2f8d9f90"
+  },
+  {
+    "paper": "PMC5375841",
+    "role": "figure",
+    "digest": "2e15a329589912d073387bd09857dff0c7e21e3b6a9d59de2d8a91d88913dfd9"
+  },
+  {
+    "paper": "PMC6562409",
+    "role": "abstract",
+    "digest": "ef7dd2db6dcb649ac1b0d558aad643e62d7bd60557ce2d79139ce77d3e8b311c"
+  },
+  {
+    "paper": "PMC6562409",
+    "role": "introduction",
+    "digest": "0e9fcaebf5729f2ceef039997d2ec790b9fcf5a5ccd6250c1f09afe22b57f702"
+  },
+  {
+    "paper": "PMC6562409",
+    "role": "figure",
+    "digest": "b3e48d893d9326e3a25e3b290f96675973e2f77327ec60cd870c681dcaf817da"
+  },
+  {
+    "paper": "PMC8434403",
+    "role": "abstract",
+    "digest": "122eda7341807d8167e03dbcdb4c2addc3a8406888c90532427828e9dece78ff"
+  },
+  {
+    "paper": "PMC8434403",
+    "role": "introduction",
+    "digest": "76496c07ceabf91e51bfdf1644040f93721cce3352d3264fa46a505cce161aed"
+  },
+  {
+    "paper": "PMC8434403",
+    "role": "figure",
+    "digest": "97258106c8a5f4f3a61e3c6584b4af4568e7385ee3f676794fa5977ba218f389"
+  },
+  {
+    "paper": "PMC7118124",
+    "role": "abstract",
+    "digest": "6c716961bd635b0efe898e8dc1db17a7d5900f0633e342cf4be172d51218ac0c"
+  },
+  {
+    "paper": "PMC7118124",
+    "role": "introduction",
+    "digest": "0bcbc7d0156fcea87c522de1e073fa6af4df372edc4f6e881e24edd0be9c96e5"
+  },
+  {
+    "paper": "PMC7118124",
+    "role": "figure",
+    "digest": "534e29543b94648d82b012a44df2059868c903e82fe14cabfb89d2ffaaaa8ab2"
+  },
+  {
+    "paper": "PMC9218127",
+    "role": "abstract",
+    "digest": "1fa172f208155709b54512462facb68cd6f28eff0694b7519b3abaf5b8ef1de4"
+  },
+  {
+    "paper": "PMC9218127",
+    "role": "introduction",
+    "digest": "dadea38bca657a1fdba45b658d2335b0f7d362712346493d7e0b033858c07376"
+  },
+  {
+    "paper": "PMC9218127",
+    "role": "figure",
+    "digest": "a62e4b6ec19338597250b81f8044bdacdeda47cb49b00d7a9871a2ddc22b6c5c"
+  },
+  {
+    "paper": "PMC9370496",
+    "role": "abstract",
+    "digest": "97caf5bea04f01d38d6d24e6e9df1f233808bdab01e9426f0d07962889637d63"
+  },
+  {
+    "paper": "PMC9370496",
+    "role": "introduction",
+    "digest": "cb0af38f917a968b4b986e45f4a0f732fb585a84270bea2211d3ac9a5ba3f252"
+  },
+  {
+    "paper": "PMC9370496",
+    "role": "figure",
+    "digest": "7781e640a6ecb95fcdd80e636118ec0fd4a0be9f39f3dfb1acb7b5444cb66359"
+  },
+  {
+    "paper": "PMC5753057",
+    "role": "abstract",
+    "digest": "ba070ab4e09726e4f599325593ad6d30eb1bb86d12befda21250c606fae09d03"
+  },
+  {
+    "paper": "PMC5753057",
+    "role": "introduction",
+    "digest": "9116f4fed6774a3296c78c4d255bbdc8904ba726186b9c216abda1f48cb56f9d"
+  },
+  {
+    "paper": "PMC5753057",
+    "role": "figure",
+    "digest": "db444ac08a3510f77be07c39572f7f618879f98b79478cc1e7d6df30ccf5eb0d"
+  },
+  {
+    "paper": "PMC8748738",
+    "role": "abstract",
+    "digest": "441ff8d9ea59a87436db44e37ac84db450371541dc233d575d38d618555b3c8c"
+  },
+  {
+    "paper": "PMC8748738",
+    "role": "introduction",
+    "digest": "da8216dca4839ec45996fa22bc9c609a22e5d32f07b3b1b37f0cdb6da9bb24ac"
+  },
+  {
+    "paper": "PMC8748738",
+    "role": "figure",
+    "digest": "28ee27383c557dc67ddc3d58c4a345d57ceaf0d15666360f1a9ab4f999207a41"
+  },
+  {
+    "paper": "PMC8145501",
+    "role": "abstract",
+    "digest": "43b83ee3be4ec5ae9c49f36dc371792c6fb9d2d8c1bf391f019584bcefa05731"
+  },
+  {
+    "paper": "PMC8145501",
+    "role": "introduction",
+    "digest": "51d1b8926b47fe351ba551cbbe3a9c44ced0ef8d6482a7d2434dbe4c72428c15"
+  },
+  {
+    "paper": "PMC8145501",
+    "role": "figure",
+    "digest": "5a74cdf661523938023f6497119bc5d415f163406ca66c7942d04cd934714e54"
+  },
+  {
+    "paper": "PMC9416132",
+    "role": "abstract",
+    "digest": "05c1264f459117d5baf9f107edbb513b981d3d621937a42c63a78136e0996779"
+  },
+  {
+    "paper": "PMC9416132",
+    "role": "introduction",
+    "digest": "2708bbfe26901386b270e3d279af656bf68b016cb05c508ebc153e0b50231346"
+  },
+  {
+    "paper": "PMC9416132",
+    "role": "figure",
+    "digest": "37a7a09baf3d82befdcb0e6aabe92864e2bc29da7aed288ea89f4f0babd759ba"
+  },
+  {
+    "paper": "PMC7181036",
+    "role": "abstract",
+    "digest": "be04ed0d08e5dcaf2bde63b0f8310f5e45c390848bf59dadf22c95de7b6111d4"
+  },
+  {
+    "paper": "PMC7181036",
+    "role": "introduction",
+    "digest": "c10f84911ebaf7deeb09c30e99bd31f61c1a6deeafd23de920bb0d144070c565"
+  },
+  {
+    "paper": "PMC7181036",
+    "role": "figure",
+    "digest": "3ee5291aad822c46866dd1cadd5925b2634e999f885dafd4b960818ad812b0b4"
+  },
+  {
+    "paper": "PMC9572375",
+    "role": "abstract",
+    "digest": "15c20e65444b1829ff24f29c7151ddf2ead8dea6acb05e0a6475be494ec2ccec"
+  },
+  {
+    "paper": "PMC9572375",
+    "role": "introduction",
+    "digest": "242776f6d8ac40c5217bae0f282035c607fda4a705463edfadcb0ead31633937"
+  },
+  {
+    "paper": "PMC9572375",
+    "role": "figure",
+    "digest": "e0fac8804bd9458ff9713f9a62bea8ae99a2e96a74707c2fd6139ff5a68a3522"
+  },
+  {
+    "paper": "PMC7958118",
+    "role": "abstract",
+    "digest": "9d945f61d2a6d9ede5c70b9c27c6517bdee8d9e539707a7eb6e2a76b611e76fd"
+  },
+  {
+    "paper": "PMC7958118",
+    "role": "introduction",
+    "digest": "6204136763efdc4a12c82b0ce52bf053d27d6ecd8a1cdbe7d73f1314d3868018"
+  },
+  {
+    "paper": "PMC7958118",
+    "role": "figure",
+    "digest": "b28e9ffa7fa1df69bb75e4756b6251abe9e716ea9e1480996bb7be2b866936fd"
+  },
+  {
+    "paper": "PMC6895127",
+    "role": "abstract",
+    "digest": "4fd4e3716289b33d2d2be2fdf83514e658112fc32f42d230afa50282644590eb"
+  },
+  {
+    "paper": "PMC6895127",
+    "role": "introduction",
+    "digest": "3f731c4138dbb5f2cd18ec15c858d3a07549badb7b2b68ce4a7f86ab09b6424e"
+  },
+  {
+    "paper": "PMC6895127",
+    "role": "figure",
+    "digest": "0631691fa9827edb0932c3d6e3643c7f54048175c12196f4e8fc3cd35ea32b7f"
+  },
+  {
+    "paper": "PMC6318297",
+    "role": "abstract",
+    "digest": "6be0c9d8ebd637fb91be70927addb22249dba4019f5b14f56969bf845e695144"
+  },
+  {
+    "paper": "PMC6318297",
+    "role": "introduction",
+    "digest": "26bdcac807a4a4237446adb3b01a7ce25f7492a2b46cf9a41718a897ddc607d8"
+  },
+  {
+    "paper": "PMC6318297",
+    "role": "figure",
+    "digest": "cc53e036ab211451e398d1f0065561406ba5ac2f606ba0b9357f3b85b68217c7"
+  },
+  {
+    "paper": "PMC7648838",
+    "role": "abstract",
+    "digest": "6848eab966dfb4292c9b4c36ac2498fc5d7715dec406d1220d8e24024ff88aed"
+  },
+  {
+    "paper": "PMC7648838",
+    "role": "introduction",
+    "digest": "e6c96b850b1d94e9734fe87cda189bb0410159c6f642a846aa3801ec9c739184"
+  },
+  {
+    "paper": "PMC7648838",
+    "role": "figure",
+    "digest": "731703a4a5dfeca8307b85d28cf20ca24b834c0ef18688a427a7ad2f7079be4b"
+  },
+  {
+    "paper": "PMC8839030",
+    "role": "abstract",
+    "digest": "6e359ba5c3248b338ac994c30e918a35db17442e5baa112203ce74dae017b51e"
+  },
+  {
+    "paper": "PMC8839030",
+    "role": "introduction",
+    "digest": "a250ad24d96822533ac163bb3ef39eb0f2a02740f5308b6eb6472c0e17e1e993"
+  },
+  {
+    "paper": "PMC8839030",
+    "role": "figure",
+    "digest": "bb11c23110d959cb6571437dd34b33f70513284dffdad54325d7acadcbb41b01"
+  },
+  {
+    "paper": "PMC6803903",
+    "role": "abstract",
+    "digest": "16d2385f22f4f102f2edd31e8194cd9b0574312effd993ec79bc529d40feb0e5"
+  },
+  {
+    "paper": "PMC6803903",
+    "role": "introduction",
+    "digest": "c50bc539075f18109da80e9fac9765ea00c9ad6245746f68cc4e37cdfa3f9002"
+  },
+  {
+    "paper": "PMC6803903",
+    "role": "figure",
+    "digest": "4583ea1ed79e7ec14a3e34c9a90e0021db46e45e22ec3b10dc01681cf78b0da9"
+  }
+]

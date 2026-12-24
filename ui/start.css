@@ -1,0 +1,56 @@
+:root{--ink:#132e29;--green:#125748;--sub:#495f58;--paper:#f4f6f0;--line:#d6e0d8;color-scheme:light}
+*{box-sizing:border-box}
+body{font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper);max-width:1170px;padding:0 38px 26px;margin:auto}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#8a4519}
+a:focus-visible,summary:focus-visible{outline:3px solid #37739c;outline-offset:5px}
+header,.brand,.actions,.apart,nav span{display:flex;align-items:center;gap:12px}
+header,.apart,nav span{justify-content:space-between}
+header{padding:23px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:22px;font-weight:650;letter-spacing:-.7px}
+.brand span{font-size:14px;color:var(--sub);font-weight:500;letter-spacing:.1px}
+.badge,.apart span{font-size:13px;font-weight:550;color:var(--green);background:#e0ecde;border-radius:50px;padding:4px 12px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5.8vw,80px);align-items:center;margin:34px 0}
+h1,h2,h3,p,blockquote{margin:0}
+h1{font-size:clamp(32px,4vw,52px);line-height:1.25;letter-spacing:-1.3px;margin-bottom:17px}
+h2{font-size:21px;line-height:1.4}
+h3{font-size:17px}
+p{font-size:15px;color:var(--sub)}
+.welcome>p:first-of-type{font-size:18px;line-height:1.75;max-width:460px}
+.actions{gap:12px;margin:25px 0 16px;flex-wrap:wrap}
+.actions a{border:1px solid #bfd0c7;background:#fff;border-radius:10px;padding:11px 22px;text-decoration:none;font-weight:650;font-size:16px}
+.actions a:hover{background:#eff6e9;border-color:var(--green)}
+.actions .primary{background:var(--green);border-color:var(--green);color:white}
+.primary span{margin-left:10px}
+.actions .primary:hover{background:#093c31}
+.sub,.welcome summary{font-size:14px}
+summary{width:fit-content;font-weight:600;cursor:pointer;color:var(--green)}
+details p{margin:9px 0}
+.welcome details{margin-top:14px}
+aside{min-width:0;background:white;border:1px solid #d8e2d7;border-radius:21px;padding:22px 27px 20px;box-shadow:0 10px 34px #18351b07}
+.apart h2{font-size:17px}
+.apart span{background:#f6efdb;color:#77531b}
+blockquote{font:20px/1.4 Georgia,"Times New Roman",serif;margin:14px 0 5px}
+mark{color:#83350f;background:#ffead6;border-bottom:2px solid #bc5822}
+.chart{display:block;width:100%;max-width:430px;margin:4px auto}
+aside>p{font-size:14px;border-top:1px solid #e4e9df;margin-top:11px;padding-top:11px}
+.start{border-top:1px solid var(--line);padding-top:23px}
+ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:31px;margin:16px 0 24px;list-style:none;padding:0;counter-reset:step}
+li{counter-increment:step;position:relative;padding-left:35px}
+li:before{content:counter(step);position:absolute;display:grid;place-items:center;top:3px;left:0;width:24px;height:24px;font:600 14px/1 "Segoe UI",sans-serif;color:#fff;background:#1b6554;border-radius:50%}
+li p,nav p{font-size:14px;line-height:1.65;margin-top:5px}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+nav a{display:block;background:#e7efe5;border:1px solid #d5e5d6;text-decoration:none;border-radius:14px;padding:17px 22px}
+nav span{font-weight:650;font-size:17px}
+nav a:hover{background:#e1ebdb;border-color:#adbeac}
+.more{margin-top:22px}
+.more details{border-top:1px solid var(--line);padding:12px 0}
+.more summary{font-size:15px}
+code,pre{font-family:Consolas,"Courier New",monospace;font-size:14px;overflow-wrap:anywhere}
+pre{background:#173e36;color:#fff;padding:11px 16px;border-radius:9px;white-space:pre-wrap}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub);padding:17px 0 4px}
+@media(max-width:850px){body{padding:0 24px 20px}.hero{gap:24px}.actions a{font-size:14px;padding:11px 14px}aside{padding:16px 20px}ol{gap:18px}li{padding-left:30px}blockquote{font-size:18px}.welcome>p:first-of-type{font-size:16px}}
+@media(max-width:715px){body{padding:0 17px 12px}header{padding:14px 0}.brand{font-size:19px;gap:8px}.brand svg{height:33px;width:33px}
+.hero,nav,ol{grid-template-columns:minmax(0,1fr)}.hero{margin:20px 0;gap:19px}.actions{margin-top:16px}
+h1{margin-bottom:10px}.start{padding-top:18px}nav{gap:10px}li,ol{gap:11px}aside,nav a{padding:15px 16px}.more{margin-top:17px}}
+@media(max-width:362px){.actions a{padding:11px 9px}.primary span{display:none}.actions{gap:8px}.brand span{display:none}}

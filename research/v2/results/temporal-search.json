@@ -1,0 +1,16 @@
+{
+  "early": {
+    "query": "(ABSTRACT:qubit* OR ABSTRACT:entangle* OR ABSTRACT:decoheren* OR ABSTRACT:\"quantum sensing\" OR ABSTRACT:\"quantum control\" OR ABSTRACT:\"quantum information\" OR ABSTRACT:\"quantum simulation\" OR ABSTRACT:\"quantum metrology\" OR ABSTRACT:\"quantum computing\" OR ABSTRACT:\"quantum gate\" OR ABSTRACT:\"quantum memory\" OR ABSTRACT:\"quantum teleportation\" OR ABSTRACT:\"quantum coherence\" OR ABSTRACT:\"quantum optics\" OR ABSTRACT:\"quantum error correction\" OR ABSTRACT:\"quantum circuit\" OR ABSTRACT:\"quantum interference\" OR ABSTRACT:\"quantum measurement\" OR ABSTRACT:\"coherent control\") AND FIRST_PDATE:[2005-01-01 TO 2021-12-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 3561,
+    "priorIDs": 1553,
+    "eligible": 2301,
+    "selected": 1600
+  },
+  "later": {
+    "query": "(ABSTRACT:qubit* OR ABSTRACT:entangle* OR ABSTRACT:decoheren* OR ABSTRACT:\"quantum sensing\" OR ABSTRACT:\"quantum control\" OR ABSTRACT:\"quantum information\" OR ABSTRACT:\"quantum simulation\" OR ABSTRACT:\"quantum metrology\" OR ABSTRACT:\"quantum computing\" OR ABSTRACT:\"quantum gate\" OR ABSTRACT:\"quantum memory\" OR ABSTRACT:\"quantum teleportation\" OR ABSTRACT:\"quantum coherence\" OR ABSTRACT:\"quantum optics\" OR ABSTRACT:\"quantum error correction\" OR ABSTRACT:\"quantum circuit\" OR ABSTRACT:\"quantum interference\" OR ABSTRACT:\"quantum measurement\" OR ABSTRACT:\"coherent control\") AND FIRST_PDATE:[2022-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 761,
+    "priorIDs": 1553,
+    "eligible": 758,
+    "selected": 758
+  }
+}

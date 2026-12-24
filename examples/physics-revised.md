@@ -1,0 +1,3 @@
+# Abstract
+
+A slow drift of the trap voltage changes the frequency inferred from two pulses applied to a single ion. Which frequency does a phase measurement return? We show that the phase difference divided by the pulse separation gives the midpoint frequency for a linear ramp. The two pulses must have equal durations. In simulations at separations below three milliseconds, the inferred frequency stays within two hertz of the midpoint value. We find a systematic shift when we lengthen the reference pulse alone. This shift limits the use of the midpoint estimate when the two pulses have different durations.

@@ -1,0 +1,6808 @@
+{
+  "lock": "e995e8a57dadbc345b47647674342daa515953bf3715141bad7774ce99823e9a",
+  "method": "3dd4719fe52a2db94cff4555adbf4a28a100547d0f78fa1218f132d0b9dcaa28",
+  "code": {
+    "lib/version-comparison.js": "3a039671b45be0056efbce5d79d3334d2265173e5f4fb2375350b6816d642298",
+    "lib/version-reference.js": "2c766968fa8b23106b1585f64a9326d0bd196959cbbd387fa82c83eb0b932ac7",
+    "lib/version-words.js": "ec171d733e85a80907adbd22686b1600a137ce74f065fe62759b212733e1e567",
+    "research/v2/new-revision-application.cjs": "787939e508cefa6f8c99d46c43ecbad49abf56ae6395ea76edc41b33885707b6",
+    "lib/revision.js": "835dba531ff5b83932ada0b941159e8426a8eb5ffb2a37c4f96649955d59a546"
+  },
+  "items": [
+    {
+      "number": 1,
+      "edits": {
+        "original": {
+          "amount": 0.03759398496240601,
+          "half": 0.022525298469750734,
+          "final": 0.04539319192751778,
+          "initial": 0.04573578691553409,
+          "a": 132,
+          "b": 134,
+          "words": 38,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.08461538461538462,
+          "half": 0.2164782924975272,
+          "final": 0.23934618595529425,
+          "initial": 0.04573578691553409,
+          "a": 132,
+          "b": 128,
+          "words": 40,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6625514403292181,
+          "half": 0.6508217901498724,
+          "final": 0.6736896836076395,
+          "initial": 0.04573578691553409,
+          "a": 132,
+          "b": 111,
+          "words": 53,
+          "alignment": {
+            "added": 5,
+            "removed": 3,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 2,
+      "edits": {
+        "original": {
+          "amount": 0.058823529411764705,
+          "half": 0.11717731377415679,
+          "final": 0.23750064994606584,
+          "initial": 0.24064667234381812,
+          "a": 167,
+          "b": 156,
+          "words": 42,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.09422492401215805,
+          "half": 0.0035178688146055986,
+          "final": 0.12384120498651466,
+          "initial": 0.24064667234381812,
+          "a": 167,
+          "b": 162,
+          "words": 40,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5774647887323944,
+          "half": -0.33338301056205505,
+          "final": -0.213059674390146,
+          "initial": 0.24064667234381812,
+          "a": 167,
+          "b": 117,
+          "words": 51,
+          "alignment": {
+            "added": 3,
+            "removed": 3,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 3,
+      "edits": {
+        "original": {
+          "amount": 0.07462686567164178,
+          "half": 0.40841876019074425,
+          "final": 0.6943385865317039,
+          "initial": 0.5718396526819193,
+          "a": 167,
+          "b": 168,
+          "words": 44,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Quantity or unit"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.06790123456790123,
+          "half": 0.2222003794066129,
+          "final": 0.5081202057475726,
+          "initial": 0.5718396526819193,
+          "a": 167,
+          "b": 157,
+          "words": 43,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7992565055762082,
+          "half": 0.0350459776252412,
+          "final": 0.32096580396620084,
+          "initial": 0.5718396526819193,
+          "a": 167,
+          "b": 102,
+          "words": 59,
+          "alignment": {
+            "added": 6,
+            "removed": 7,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 4,
+      "edits": {
+        "original": {
+          "amount": 0.12663755458515283,
+          "half": -0.2588715737912175,
+          "final": -0.46518431670784305,
+          "initial": -0.41262548583325115,
+          "a": 120,
+          "b": 109,
+          "words": 42,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.06382978723404255,
+          "half": -0.22998759588229292,
+          "final": -0.4363003387989185,
+          "initial": -0.41262548583325115,
+          "a": 120,
+          "b": 115,
+          "words": 44,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6036866359447005,
+          "half": -0.0225480232238848,
+          "final": -0.22886076614051037,
+          "initial": -0.41262548583325115,
+          "a": 120,
+          "b": 97,
+          "words": 58,
+          "alignment": {
+            "added": 3,
+            "removed": 2,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 5,
+      "edits": {
+        "original": {
+          "amount": 0.42857142857142855,
+          "half": -0.23946062014862576,
+          "final": -0.33617593000588336,
+          "initial": -0.1934306197145152,
+          "a": 128,
+          "b": 110,
+          "words": 60,
+          "alignment": {
+            "added": 2,
+            "removed": 2,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Mathematical expression",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.0967741935483871,
+          "half": -0.16017511898905293,
+          "final": -0.2568904288463105,
+          "initial": -0.1934306197145152,
+          "a": 128,
+          "b": 120,
+          "words": 44,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6403508771929824,
+          "half": -0.41386948211174235,
+          "final": -0.510584791969,
+          "initial": -0.1934306197145152,
+          "a": 128,
+          "b": 100,
+          "words": 53,
+          "alignment": {
+            "added": 6,
+            "removed": 4,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 6,
+      "edits": {
+        "original": {
+          "amount": 0.03592814371257485,
+          "half": -0.14641384782500222,
+          "final": -0.2951037375922564,
+          "initial": -0.29737977953450834,
+          "a": 170,
+          "b": 164,
+          "words": 44,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.1377245508982036,
+          "half": -0.14125905186718818,
+          "final": -0.28994894163444235,
+          "initial": -0.29737977953450834,
+          "a": 170,
+          "b": 164,
+          "words": 49,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6993006993006993,
+          "half": 0.23364406941917384,
+          "final": 0.08495417965191968,
+          "initial": -0.29737977953450834,
+          "a": 170,
+          "b": 116,
+          "words": 52,
+          "alignment": {
+            "added": 7,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 7,
+      "edits": {
+        "original": {
+          "amount": 0.032,
+          "half": -0.05095531588315544,
+          "final": -0.3727404450130646,
+          "initial": -0.6435702582598183,
+          "a": 121,
+          "b": 129,
+          "words": 36,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.10460251046025104,
+          "half": -0.27741487070004517,
+          "final": -0.5991999998299543,
+          "initial": -0.6435702582598183,
+          "a": 121,
+          "b": 118,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6713615023474179,
+          "half": 0.49980698599901024,
+          "final": 0.1780218568691011,
+          "initial": -0.6435702582598183,
+          "a": 121,
+          "b": 92,
+          "words": 43,
+          "alignment": {
+            "added": 6,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 8,
+      "edits": {
+        "original": {
+          "amount": 0.708502024291498,
+          "half": -0.3299802785996403,
+          "final": -0.16938050932908685,
+          "initial": 0.32119953854110694,
+          "a": 117,
+          "b": 130,
+          "words": 57,
+          "alignment": {
+            "added": 6,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.030042918454935622,
+          "half": 0.1553257650206214,
+          "final": 0.31592553429117487,
+          "initial": 0.32119953854110694,
+          "a": 117,
+          "b": 116,
+          "words": 30,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5849056603773585,
+          "half": -0.11988122105337769,
+          "final": 0.040718548217175785,
+          "initial": 0.32119953854110694,
+          "a": 117,
+          "b": 95,
+          "words": 42,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 9,
+      "edits": {
+        "original": {
+          "amount": 0.4105263157894737,
+          "half": 0.13222872548508502,
+          "final": 0.17582139797960658,
+          "initial": 0.08718534498904312,
+          "a": 122,
+          "b": 163,
+          "words": 44,
+          "alignment": {
+            "added": 2,
+            "removed": 1,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.19658119658119658,
+          "half": 0.14645421976353346,
+          "final": 0.19004689225805502,
+          "initial": 0.08718534498904312,
+          "a": 122,
+          "b": 112,
+          "words": 34,
+          "alignment": {
+            "added": 2,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6578947368421053,
+          "half": 0.15181776743957356,
+          "final": 0.19541043993409513,
+          "initial": 0.08718534498904312,
+          "a": 122,
+          "b": 106,
+          "words": 47,
+          "alignment": {
+            "added": 6,
+            "removed": 3,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 10,
+      "edits": {
+        "original": {
+          "amount": 0.7378048780487805,
+          "half": 0.8731254298756428,
+          "final": 0.8068357942729836,
+          "initial": -0.13257927120531834,
+          "a": 129,
+          "b": 199,
+          "words": 72,
+          "alignment": {
+            "added": 7,
+            "removed": 4,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              true,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.18487394957983194,
+          "half": -0.30008619984837764,
+          "final": -0.3663758354510368,
+          "initial": -0.13257927120531834,
+          "a": 129,
+          "b": 109,
+          "words": 38,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Quantity or unit"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7130044843049327,
+          "half": -0.16895558767262447,
+          "final": -0.23524522327528363,
+          "initial": -0.13257927120531834,
+          "a": 129,
+          "b": 94,
+          "words": 48,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Quantity or unit",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 11,
+      "edits": {
+        "original": {
+          "amount": 0.046413502109704644,
+          "half": -0.2848167942147678,
+          "final": -0.3190191856969922,
+          "initial": -0.0684047829644488,
+          "a": 118,
+          "b": 119,
+          "words": 45,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.20930232558139536,
+          "half": -0.07786240549714925,
+          "final": -0.11206479697937365,
+          "initial": -0.0684047829644488,
+          "a": 118,
+          "b": 97,
+          "words": 51,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7222222222222222,
+          "half": 0.2388260179721363,
+          "final": 0.2046236264899119,
+          "initial": -0.0684047829644488,
+          "a": 118,
+          "b": 98,
+          "words": 58,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 12,
+      "edits": {
+        "original": {
+          "amount": 0.42168674698795183,
+          "half": 0.11938423982465168,
+          "final": 0.2038572152462552,
+          "initial": 0.16894595084320702,
+          "a": 104,
+          "b": 145,
+          "words": 51,
+          "alignment": {
+            "added": 2,
+            "removed": 1,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.11219512195121951,
+          "half": -0.023654553229446172,
+          "final": 0.060818422192157336,
+          "initial": 0.16894595084320702,
+          "a": 104,
+          "b": 101,
+          "words": 37,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6487804878048781,
+          "half": -0.12796534749737357,
+          "final": -0.04349237207577005,
+          "initial": 0.16894595084320702,
+          "a": 104,
+          "b": 101,
+          "words": 47,
+          "alignment": {
+            "added": 5,
+            "removed": 2,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 13,
+      "edits": {
+        "original": {
+          "amount": 0.015384615384615385,
+          "half": -0.1824075680681578,
+          "final": -0.3672552947845691,
+          "initial": -0.36969545343282256,
+          "a": 163,
+          "b": 162,
+          "words": 53,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.14193548387096774,
+          "half": -0.18200311112700004,
+          "final": -0.3668508378434113,
+          "initial": -0.36969545343282256,
+          "a": 163,
+          "b": 147,
+          "words": 53,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7354085603112841,
+          "half": 0.020608330937222863,
+          "final": -0.16423939577918842,
+          "initial": -0.36969545343282256,
+          "a": 163,
+          "b": 94,
+          "words": 58,
+          "alignment": {
+            "added": 6,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 14,
+      "edits": {
+        "original": {
+          "amount": 0.5728813559322034,
+          "half": 0.3162741270093615,
+          "final": 0.5206077894519621,
+          "initial": 0.408667324885201,
+          "a": 123,
+          "b": 172,
+          "words": 54,
+          "alignment": {
+            "added": 3,
+            "removed": 2,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.09623430962343096,
+          "half": 0.05545794815277358,
+          "final": 0.2597916105953741,
+          "initial": 0.408667324885201,
+          "a": 123,
+          "b": 116,
+          "words": 41,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6513761467889908,
+          "half": 0.08421020707762192,
+          "final": 0.28854386952022243,
+          "initial": 0.408667324885201,
+          "a": 123,
+          "b": 95,
+          "words": 48,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 15,
+      "edits": {
+        "original": {
+          "amount": 0.627906976744186,
+          "half": 0.6124509122629198,
+          "final": 0.579300666538741,
+          "initial": -0.06630049144835766,
+          "a": 119,
+          "b": 139,
+          "words": 58,
+          "alignment": {
+            "added": 4,
+            "removed": 3,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.09956709956709957,
+          "half": -0.18725018132837876,
+          "final": -0.22040042705255758,
+          "initial": -0.06630049144835766,
+          "a": 119,
+          "b": 112,
+          "words": 41,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5746606334841629,
+          "half": 0.04588264608219628,
+          "final": 0.012732400358017449,
+          "initial": -0.06630049144835766,
+          "a": 119,
+          "b": 102,
+          "words": 42,
+          "alignment": {
+            "added": 5,
+            "removed": 3,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Mathematical expression",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 16,
+      "edits": {
+        "original": {
+          "amount": 0.008849557522123894,
+          "half": -0.19907012908681512,
+          "final": -0.3993199355903536,
+          "initial": -0.400499613007077,
+          "a": 169,
+          "b": 170,
+          "words": 38,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.09309309309309309,
+          "half": -0.3389198532562774,
+          "final": -0.5391696597598159,
+          "initial": -0.400499613007077,
+          "a": 169,
+          "b": 164,
+          "words": 44,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5714285714285714,
+          "half": -0.35453442460222906,
+          "final": -0.5547842311057676,
+          "initial": -0.400499613007077,
+          "a": 169,
+          "b": 111,
+          "words": 47,
+          "alignment": {
+            "added": 5,
+            "removed": 3,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 17,
+      "edits": {
+        "original": {
+          "amount": 0.2556390977443609,
+          "half": 0.12057741119105242,
+          "final": 0.02929609336257515,
+          "initial": -0.18256263565695455,
+          "a": 117,
+          "b": 149,
+          "words": 48,
+          "alignment": {
+            "added": 2,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.1583710407239819,
+          "half": -0.0964748127522886,
+          "final": -0.18775613058076587,
+          "initial": -0.18256263565695455,
+          "a": 117,
+          "b": 104,
+          "words": 37,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5813953488372093,
+          "half": 0.18088318931694336,
+          "final": 0.08960187148846607,
+          "initial": -0.18256263565695455,
+          "a": 117,
+          "b": 98,
+          "words": 46,
+          "alignment": {
+            "added": 4,
+            "removed": 4,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 18,
+      "edits": {
+        "original": {
+          "amount": 0.0847457627118644,
+          "half": -0.14880373803225702,
+          "final": 0.10514641718122311,
+          "initial": 0.5079003104269603,
+          "a": 108,
+          "b": 128,
+          "words": 33,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.11320754716981132,
+          "half": 0.3265527078883082,
+          "final": 0.5805028631017883,
+          "initial": 0.5079003104269603,
+          "a": 108,
+          "b": 104,
+          "words": 32,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7128712871287128,
+          "half": -0.14429187005728566,
+          "final": 0.10965828515619447,
+          "initial": 0.5079003104269603,
+          "a": 108,
+          "b": 94,
+          "words": 44,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 19,
+      "edits": {
+        "original": {
+          "amount": 0.1504424778761062,
+          "half": -0.09227020913467122,
+          "final": -0.11090825382741637,
+          "initial": -0.03727608938549029,
+          "a": 157,
+          "b": 182,
+          "words": 55,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [
+            "Reference or object"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.0784313725490196,
+          "half": -0.11946077048188077,
+          "final": -0.1380988151746259,
+          "initial": -0.03727608938549029,
+          "a": 157,
+          "b": 149,
+          "words": 50,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7307692307692307,
+          "half": 0.0834348268916911,
+          "final": 0.06479678219894595,
+          "initial": -0.03727608938549029,
+          "a": 157,
+          "b": 103,
+          "words": 58,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 20,
+      "edits": {
+        "original": {
+          "amount": 0.14106583072100312,
+          "half": 0.042946419304328506,
+          "final": 0.13721632458530758,
+          "initial": 0.18853981056195815,
+          "a": 150,
+          "b": 169,
+          "words": 46,
+          "alignment": {
+            "added": 2,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.09219858156028368,
+          "half": -0.3098288267225894,
+          "final": -0.2155589214416103,
+          "initial": 0.18853981056195815,
+          "a": 150,
+          "b": 132,
+          "words": 40,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6498054474708171,
+          "half": -0.3345244059875272,
+          "final": -0.24025450070654814,
+          "initial": 0.18853981056195815,
+          "a": 150,
+          "b": 107,
+          "words": 56,
+          "alignment": {
+            "added": 6,
+            "removed": 3,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 21,
+      "edits": {
+        "original": {
+          "amount": 0.46511627906976744,
+          "half": -0.013403065034615805,
+          "final": 0.031027125369215095,
+          "initial": 0.0888603808076618,
+          "a": 149,
+          "b": 109,
+          "words": 50,
+          "alignment": {
+            "added": 1,
+            "removed": 2,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.11188811188811189,
+          "half": 0.2207316705674669,
+          "final": 0.2651618609712978,
+          "initial": 0.0888603808076618,
+          "a": 149,
+          "b": 137,
+          "words": 49,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6484375,
+          "half": 0.11990096481116647,
+          "final": 0.16433115521499736,
+          "initial": 0.0888603808076618,
+          "a": 149,
+          "b": 107,
+          "words": 57,
+          "alignment": {
+            "added": 3,
+            "removed": 3,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 22,
+      "edits": {
+        "original": {
+          "amount": 0.1590909090909091,
+          "half": 0.05203284925346102,
+          "final": -0.3006593593920374,
+          "initial": -0.7053844172909969,
+          "a": 127,
+          "b": 137,
+          "words": 40,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.15126050420168066,
+          "half": -0.3578396644571116,
+          "final": -0.71053187310261,
+          "initial": -0.7053844172909969,
+          "a": 127,
+          "b": 111,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7142857142857143,
+          "half": 0.13139055249815787,
+          "final": -0.22130165614734057,
+          "initial": -0.7053844172909969,
+          "a": 127,
+          "b": 90,
+          "words": 55,
+          "alignment": {
+            "added": 6,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 23,
+      "edits": {
+        "original": {
+          "amount": 0.13314447592067988,
+          "half": 0.5520627619001435,
+          "final": 0.9779779841298414,
+          "initial": 0.8518304444593958,
+          "a": 166,
+          "b": 187,
+          "words": 54,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 6
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              true
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.09779179810725552,
+          "half": 0.2659802686876025,
+          "final": 0.6918954909173004,
+          "initial": 0.8518304444593958,
+          "a": 166,
+          "b": 151,
+          "words": 46,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 6
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7368421052631579,
+          "half": -0.20661928465299792,
+          "final": 0.2192959375767,
+          "initial": 0.8518304444593958,
+          "a": 166,
+          "b": 100,
+          "words": 68,
+          "alignment": {
+            "added": 6,
+            "removed": 8,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 24,
+      "edits": {
+        "original": {
+          "amount": 0.34185303514376997,
+          "half": -0.11802222336678014,
+          "final": -0.299718985701549,
+          "initial": -0.36339352466953767,
+          "a": 111,
+          "b": 202,
+          "words": 55,
+          "alignment": {
+            "added": 3,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.17209302325581396,
+          "half": -0.25890115723311014,
+          "final": -0.44059791956787897,
+          "initial": -0.36339352466953767,
+          "a": 111,
+          "b": 104,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6354679802955665,
+          "half": -0.3834198799015345,
+          "final": -0.5651166422363033,
+          "initial": -0.36339352466953767,
+          "a": 111,
+          "b": 92,
+          "words": 47,
+          "alignment": {
+            "added": 5,
+            "removed": 3,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 25,
+      "edits": {
+        "original": {
+          "amount": 0.028846153846153848,
+          "half": 0.21612402304788841,
+          "final": 0.4281508148594073,
+          "initial": 0.4240535836230378,
+          "a": 105,
+          "b": 103,
+          "words": 32,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "skip": "current/length"
+        },
+        "rewrite": {
+          "amount": 0.7305699481865285,
+          "half": -0.4448882986941446,
+          "final": -0.23286150688262566,
+          "initial": 0.4240535836230378,
+          "a": 105,
+          "b": 88,
+          "words": 57,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 26,
+      "edits": {
+        "original": {
+          "amount": 0.21904761904761905,
+          "half": -0.09382030479782547,
+          "final": -0.15849794629334593,
+          "initial": -0.12935528299104093,
+          "a": 114,
+          "b": 96,
+          "words": 32,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Quantity or unit",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.035398230088495575,
+          "half": 0.03980794846481997,
+          "final": -0.024869693030700493,
+          "initial": -0.12935528299104093,
+          "a": 114,
+          "b": 112,
+          "words": 30,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5925925925925926,
+          "half": 0.10326827046413294,
+          "final": 0.03859062896861247,
+          "initial": -0.12935528299104093,
+          "a": 114,
+          "b": 102,
+          "words": 37,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 27,
+      "edits": {
+        "original": {
+          "amount": 0.6674937965260546,
+          "half": 0.6622793557984187,
+          "final": 0.8336473247290437,
+          "initial": 0.34273593786124995,
+          "a": 149,
+          "b": 254,
+          "words": 73,
+          "alignment": {
+            "added": 8,
+            "removed": 3,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Quantity or unit",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.09278350515463918,
+          "half": 0.16981935591395694,
+          "final": 0.3411873248445819,
+          "initial": 0.34273593786124995,
+          "a": 149,
+          "b": 142,
+          "words": 41,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5736434108527132,
+          "half": 0.21406388696341308,
+          "final": 0.38543185589403806,
+          "initial": 0.34273593786124995,
+          "a": 149,
+          "b": 109,
+          "words": 55,
+          "alignment": {
+            "added": 3,
+            "removed": 2,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Quantity or unit",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 28,
+      "edits": {
+        "original": {
+          "amount": 0.11578947368421053,
+          "half": -0.05558029074418393,
+          "final": -0.008714340934879624,
+          "initial": 0.0937318996186086,
+          "a": 157,
+          "b": 128,
+          "words": 33,
+          "alignment": {
+            "added": 0,
+            "removed": 1,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.05063291139240506,
+          "half": 0.20461756002521053,
+          "final": 0.25148350983451484,
+          "initial": 0.0937318996186086,
+          "a": 157,
+          "b": 159,
+          "words": 37,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5984848484848485,
+          "half": -0.04006665136436371,
+          "final": 0.006799298444940593,
+          "initial": 0.0937318996186086,
+          "a": 157,
+          "b": 107,
+          "words": 43,
+          "alignment": {
+            "added": 4,
+            "removed": 3,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 29,
+      "edits": {
+        "original": {
+          "amount": 0.012195121951219513,
+          "half": -0.37822747647591576,
+          "final": -0.7564549529518315,
+          "initial": -0.7564549529518315,
+          "a": 164,
+          "b": 164,
+          "words": 59,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.0914826498422713,
+          "half": -0.2545043870327192,
+          "final": -0.632731863508635,
+          "initial": -0.7564549529518315,
+          "a": 164,
+          "b": 153,
+          "words": 64,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7272727272727273,
+          "half": -0.3906731500634843,
+          "final": -0.7689006265394001,
+          "initial": -0.7564549529518315,
+          "a": 164,
+          "b": 100,
+          "words": 71,
+          "alignment": {
+            "added": 5,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 30,
+      "edits": {
+        "original": {
+          "amount": 0.4716981132075472,
+          "half": 0.5428714957025857,
+          "final": 0.36591574858229997,
+          "initial": -0.35391149424057167,
+          "a": 118,
+          "b": 147,
+          "words": 54,
+          "alignment": {
+            "added": 3,
+            "removed": 3,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.17050691244239632,
+          "half": -0.2868413970264197,
+          "final": -0.46379714414670553,
+          "initial": -0.35391149424057167,
+          "a": 118,
+          "b": 99,
+          "words": 34,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.616822429906542,
+          "half": 0.13661480019904096,
+          "final": -0.04034094692124488,
+          "initial": -0.35391149424057167,
+          "a": 118,
+          "b": 96,
+          "words": 48,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 31,
+      "edits": {
+        "original": {
+          "amount": 0.010830324909747292,
+          "half": 0.46923678137465863,
+          "final": 0.9418800115230798,
+          "initial": 0.9452864602968423,
+          "a": 138,
+          "b": 139,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.06367041198501873,
+          "half": 0.5292153489910068,
+          "final": 1.0018585791394279,
+          "initial": 0.9452864602968423,
+          "a": 138,
+          "b": 129,
+          "words": 37,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              true
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5815899581589958,
+          "half": -0.4078784878793615,
+          "final": 0.06476474226905964,
+          "initial": 0.9452864602968423,
+          "a": 138,
+          "b": 101,
+          "words": 43,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 32,
+      "edits": {
+        "original": {
+          "amount": 0.0916030534351145,
+          "half": -0.0612857362528621,
+          "final": -0.2422175396810078,
+          "initial": -0.3618636068562914,
+          "a": 119,
+          "b": 143,
+          "words": 37,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.17094017094017094,
+          "half": -0.07700295877801333,
+          "final": -0.257934762206159,
+          "initial": -0.3618636068562914,
+          "a": 119,
+          "b": 115,
+          "words": 34,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7339449541284404,
+          "half": 0.5452046483310721,
+          "final": 0.3642728449029264,
+          "initial": -0.3618636068562914,
+          "a": 119,
+          "b": 99,
+          "words": 54,
+          "alignment": {
+            "added": 6,
+            "removed": 5,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 33,
+      "edits": {
+        "original": {
+          "amount": 0.02456140350877193,
+          "half": -0.0008235301353175795,
+          "final": 0.050417144777176785,
+          "initial": 0.10248134982498873,
+          "a": 139,
+          "b": 146,
+          "words": 35,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.0695970695970696,
+          "half": -0.25166263042378667,
+          "final": -0.2004219555112923,
+          "initial": 0.10248134982498873,
+          "a": 139,
+          "b": 134,
+          "words": 41,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.680672268907563,
+          "half": 0.005120688211018853,
+          "final": 0.05636136312351322,
+          "initial": 0.10248134982498873,
+          "a": 139,
+          "b": 99,
+          "words": 51,
+          "alignment": {
+            "added": 6,
+            "removed": 8,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 34,
+      "edits": {
+        "original": {
+          "amount": 0.2236842105263158,
+          "half": 0.019153388210874478,
+          "final": 0.30269387867868014,
+          "initial": 0.5670809809356113,
+          "a": 163,
+          "b": 141,
+          "words": 57,
+          "alignment": {
+            "added": 0,
+            "removed": 2,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.16233766233766234,
+          "half": 0.242347836159374,
+          "final": 0.5258883266271797,
+          "initial": 0.5670809809356113,
+          "a": 163,
+          "b": 145,
+          "words": 54,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.71875,
+          "half": -0.31706039775649686,
+          "final": -0.033519907288691204,
+          "initial": 0.5670809809356113,
+          "a": 163,
+          "b": 93,
+          "words": 63,
+          "alignment": {
+            "added": 4,
+            "removed": 6,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 35,
+      "edits": {
+        "original": {
+          "amount": 0.5946666666666667,
+          "half": 0.040547795660258554,
+          "final": 0.04873823760156796,
+          "initial": 0.016380883882618807,
+          "a": 151,
+          "b": 224,
+          "words": 71,
+          "alignment": {
+            "added": 9,
+            "removed": 3,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.18248175182481752,
+          "half": -0.4086740836135705,
+          "final": -0.4004836416722611,
+          "initial": 0.016380883882618807,
+          "a": 151,
+          "b": 123,
+          "words": 37,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.8016528925619835,
+          "half": -0.36286222879318575,
+          "final": -0.35467178685187634,
+          "initial": 0.016380883882618807,
+          "a": 151,
+          "b": 91,
+          "words": 47,
+          "alignment": {
+            "added": 6,
+            "removed": 5,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 36,
+      "edits": {
+        "original": {
+          "amount": 0.6440129449838188,
+          "half": -0.3352656432436916,
+          "final": 0.07367325456857704,
+          "initial": 0.8178777956245373,
+          "a": 135,
+          "b": 174,
+          "words": 48,
+          "alignment": {
+            "added": 5,
+            "removed": 3,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.20622568093385213,
+          "half": 0.05211720527306346,
+          "final": 0.4610561030853321,
+          "initial": 0.8178777956245373,
+          "a": 135,
+          "b": 122,
+          "words": 34,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.606694560669456,
+          "half": -0.6565244955971217,
+          "final": -0.247585597784853,
+          "initial": 0.8178777956245373,
+          "a": 135,
+          "b": 104,
+          "words": 46,
+          "alignment": {
+            "added": 4,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 37,
+      "edits": {
+        "original": {
+          "amount": 0.03289473684210526,
+          "half": -0.03743463702420409,
+          "final": -0.0974566963058668,
+          "initial": -0.12004411856332542,
+          "a": 157,
+          "b": 147,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Mathematical expression",
+            "Quantity or unit",
+            "Reference or object"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.06796116504854369,
+          "half": 0.08689251401859668,
+          "final": 0.026870454736933978,
+          "initial": -0.12004411856332542,
+          "a": 157,
+          "b": 152,
+          "words": 39,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [
+            "Quantity or unit"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6363636363636364,
+          "half": -0.06141185723171198,
+          "final": -0.12143391651337469,
+          "initial": -0.12004411856332542,
+          "a": 157,
+          "b": 96,
+          "words": 46,
+          "alignment": {
+            "added": 6,
+            "removed": 7,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Mathematical expression",
+            "Quantity or unit"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 38,
+      "edits": {
+        "original": {
+          "amount": 0.012658227848101266,
+          "half": 0.0672156214981196,
+          "final": 0.1344312429962392,
+          "initial": 0.1344312429962392,
+          "a": 158,
+          "b": 158,
+          "words": 42,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.1564625850340136,
+          "half": 0.19118940614342206,
+          "final": 0.25840502764154166,
+          "initial": 0.1344312429962392,
+          "a": 158,
+          "b": 136,
+          "words": 43,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5967741935483871,
+          "half": 0.12912364386784667,
+          "final": 0.19633926536596627,
+          "initial": 0.1344312429962392,
+          "a": 158,
+          "b": 90,
+          "words": 49,
+          "alignment": {
+            "added": 3,
+            "removed": 4,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 39,
+      "edits": {
+        "original": {
+          "amount": 0.04727272727272727,
+          "half": 0.12043561393276847,
+          "final": 0.15532248103481938,
+          "initial": 0.06977373420410184,
+          "a": 138,
+          "b": 137,
+          "words": 49,
+          "alignment": {
+            "added": 0,
+            "removed": 1,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.07865168539325842,
+          "half": -0.013264016423925398,
+          "final": 0.02162285067812552,
+          "initial": 0.06977373420410184,
+          "a": 138,
+          "b": 129,
+          "words": 48,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6331877729257642,
+          "half": -0.3668504363630957,
+          "final": -0.3319635692610448,
+          "initial": 0.06977373420410184,
+          "a": 138,
+          "b": 91,
+          "words": 60,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 40,
+      "edits": {
+        "original": {
+          "amount": 0.17681159420289855,
+          "half": 0.12693720900819896,
+          "final": 0.2515865196795311,
+          "initial": 0.24929862134266428,
+          "a": 153,
+          "b": 192,
+          "words": 69,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.056856187290969896,
+          "half": 0.10594561976905162,
+          "final": 0.23059493044038376,
+          "initial": 0.24929862134266428,
+          "a": 153,
+          "b": 146,
+          "words": 53,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7142857142857143,
+          "half": 0.0059908859406703485,
+          "final": 0.1306401966120025,
+          "initial": 0.24929862134266428,
+          "a": 153,
+          "b": 106,
+          "words": 66,
+          "alignment": {
+            "added": 4,
+            "removed": 5,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Mathematical expression",
+            "Quantity or unit",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 41,
+      "edits": {
+        "original": {
+          "amount": 0.06306306306306306,
+          "half": 0.21050702132355187,
+          "final": 0.3607529144694632,
+          "initial": 0.3004917862918227,
+          "a": 165,
+          "b": 168,
+          "words": 48,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.05198776758409786,
+          "half": 0.10009382525860844,
+          "final": 0.2503397184045198,
+          "initial": 0.3004917862918227,
+          "a": 165,
+          "b": 162,
+          "words": 47,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6754716981132075,
+          "half": -0.3615123960585113,
+          "final": -0.21126650291259996,
+          "initial": 0.3004917862918227,
+          "a": 165,
+          "b": 100,
+          "words": 56,
+          "alignment": {
+            "added": 7,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 42,
+      "edits": {
+        "original": {
+          "amount": 0.1608832807570978,
+          "half": 0.008802643708993751,
+          "final": 0.13457945640554922,
+          "initial": 0.25155362539311094,
+          "a": 160,
+          "b": 157,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.06369426751592357,
+          "half": 0.35466433748640347,
+          "final": 0.4804411501829589,
+          "initial": 0.25155362539311094,
+          "a": 160,
+          "b": 154,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6168582375478927,
+          "half": -0.027043666609088662,
+          "final": 0.0987331460874668,
+          "initial": 0.25155362539311094,
+          "a": 160,
+          "b": 101,
+          "words": 42,
+          "alignment": {
+            "added": 5,
+            "removed": 6,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 43,
+      "edits": {
+        "original": {
+          "amount": 0.02681992337164751,
+          "half": -0.06560407818085633,
+          "final": -0.1337963329491077,
+          "initial": -0.13638450953650275,
+          "a": 128,
+          "b": 133,
+          "words": 41,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.2542372881355932,
+          "half": -0.2963390713666827,
+          "final": -0.36453132613493405,
+          "initial": -0.13638450953650275,
+          "a": 128,
+          "b": 108,
+          "words": 48,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7444933920704846,
+          "half": 0.08305346016004915,
+          "final": 0.01486120539179778,
+          "initial": -0.13638450953650275,
+          "a": 128,
+          "b": 99,
+          "words": 52,
+          "alignment": {
+            "added": 6,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 44,
+      "edits": {
+        "original": {
+          "amount": 0.203125,
+          "half": -0.048327889667703974,
+          "final": -0.13211451704886404,
+          "initial": -0.16757325476232013,
+          "a": 128,
+          "b": 128,
+          "words": 30,
+          "alignment": {
+            "added": 0,
+            "removed": 1,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [
+            "Mathematical expression",
+            "Quantity or unit"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.11475409836065574,
+          "half": -0.23419531823020856,
+          "final": -0.3179819456113686,
+          "initial": -0.16757325476232013,
+          "a": 128,
+          "b": 116,
+          "words": 27,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6545454545454545,
+          "half": 0.23764823329987672,
+          "final": 0.15386160591871667,
+          "initial": -0.16757325476232013,
+          "a": 128,
+          "b": 92,
+          "words": 40,
+          "alignment": {
+            "added": 3,
+            "removed": 3,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 45,
+      "edits": {
+        "original": {
+          "amount": 0.08108108108108109,
+          "half": 0.199298874389638,
+          "final": 0.5156947602779052,
+          "initial": 0.6327917717765343,
+          "a": 104,
+          "b": 118,
+          "words": 35,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.15306122448979592,
+          "half": 0.2273062571111949,
+          "final": 0.5437021429994621,
+          "initial": 0.6327917717765343,
+          "a": 104,
+          "b": 92,
+          "words": 35,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6787564766839378,
+          "half": -0.29191864996807404,
+          "final": 0.024477235920193102,
+          "initial": 0.6327917717765343,
+          "a": 104,
+          "b": 89,
+          "words": 51,
+          "alignment": {
+            "added": 3,
+            "removed": 2,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 46,
+      "edits": {
+        "original": {
+          "amount": 0.10714285714285714,
+          "half": 0.3287850635325094,
+          "final": 0.6579566530368002,
+          "initial": 0.6583431790085815,
+          "a": 165,
+          "b": 171,
+          "words": 43,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 6
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.14556962025316456,
+          "half": -0.1926432094496627,
+          "final": 0.13652838005462806,
+          "initial": 0.6583431790085815,
+          "a": 165,
+          "b": 151,
+          "words": 45,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6988416988416989,
+          "half": -0.3738639668126946,
+          "final": -0.04469237730840386,
+          "initial": 0.6583431790085815,
+          "a": 165,
+          "b": 94,
+          "words": 52,
+          "alignment": {
+            "added": 6,
+            "removed": 7,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 47,
+      "edits": {
+        "original": {
+          "amount": 0.042682926829268296,
+          "half": 0.16013137760395477,
+          "final": 0.36540997199263203,
+          "initial": 0.41055718877735453,
+          "a": 167,
+          "b": 161,
+          "words": 39,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.08761329305135952,
+          "half": 0.07064215306988383,
+          "final": 0.2759207474585611,
+          "initial": 0.41055718877735453,
+          "a": 167,
+          "b": 164,
+          "words": 42,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6678445229681979,
+          "half": -0.28981910915265363,
+          "final": -0.08454051476397637,
+          "initial": 0.41055718877735453,
+          "a": 167,
+          "b": 116,
+          "words": 54,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 48,
+      "edits": {
+        "original": {
+          "amount": 0.18181818181818182,
+          "half": -0.45349963428382845,
+          "final": -0.5063397230418503,
+          "initial": -0.1056801775160437,
+          "a": 145,
+          "b": 185,
+          "words": 63,
+          "alignment": {
+            "added": 2,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.16129032258064516,
+          "half": 0.046057461542526566,
+          "final": -0.006782627215495281,
+          "initial": -0.1056801775160437,
+          "a": 145,
+          "b": 134,
+          "words": 52,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7061224489795919,
+          "half": 0.17171739175072176,
+          "final": 0.11887730299269991,
+          "initial": -0.1056801775160437,
+          "a": 145,
+          "b": 100,
+          "words": 57,
+          "alignment": {
+            "added": 6,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 49,
+      "edits": {
+        "original": {
+          "amount": 0.7303370786516854,
+          "half": -0.3220958379508581,
+          "final": -0.12080102567364559,
+          "initial": 0.40258962455442504,
+          "a": 139,
+          "b": 128,
+          "words": 58,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.12177121771217712,
+          "half": 0.17429842169374826,
+          "final": 0.3755932339709608,
+          "initial": 0.40258962455442504,
+          "a": 139,
+          "b": 132,
+          "words": 42,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 6
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.7317073170731707,
+          "half": -0.19493476160905812,
+          "final": 0.006360050668154407,
+          "initial": 0.40258962455442504,
+          "a": 139,
+          "b": 107,
+          "words": 42,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 50,
+      "edits": {
+        "original": {
+          "amount": 0.014492753623188406,
+          "half": 0.16156919066412181,
+          "final": 0.3215885479799531,
+          "initial": 0.3200387146316626,
+          "a": 104,
+          "b": 103,
+          "words": 35,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.07177033492822966,
+          "half": 0.1625528982358875,
+          "final": 0.3225722555517188,
+          "initial": 0.3200387146316626,
+          "a": 104,
+          "b": 105,
+          "words": 35,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6517412935323383,
+          "half": -0.7251876776179986,
+          "final": -0.5651683203021673,
+          "initial": 0.3200387146316626,
+          "a": 104,
+          "b": 97,
+          "words": 52,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 51,
+      "edits": {
+        "original": {
+          "amount": 0.046875,
+          "half": 0.10249802447703621,
+          "final": 0.24019347360012933,
+          "initial": 0.27539089824618623,
+          "a": 125,
+          "b": 131,
+          "words": 35,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.18487394957983194,
+          "half": 0.54422219635163,
+          "final": 0.6819176454747232,
+          "initial": 0.27539089824618623,
+          "a": 125,
+          "b": 113,
+          "words": 38,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.634703196347032,
+          "half": -0.7089603383016372,
+          "final": -0.5712648891785441,
+          "initial": 0.27539089824618623,
+          "a": 125,
+          "b": 94,
+          "words": 51,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 52,
+      "edits": {
+        "original": {
+          "amount": 0.1111111111111111,
+          "half": 0.044948517250781125,
+          "final": 0.10884077856215264,
+          "initial": 0.12778452262274304,
+          "a": 161,
+          "b": 181,
+          "words": 54,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.05466237942122187,
+          "half": 0.020465638188961563,
+          "final": 0.08435789950033308,
+          "initial": 0.12778452262274304,
+          "a": 161,
+          "b": 150,
+          "words": 50,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6296296296296297,
+          "half": -0.38862710176786897,
+          "final": -0.3247348404564975,
+          "initial": 0.12778452262274304,
+          "a": 161,
+          "b": 109,
+          "words": 58,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 53,
+      "edits": {
+        "original": {
+          "amount": 0.013333333333333334,
+          "half": -0.007451649036764256,
+          "final": -0.03214404522699813,
+          "initial": -0.04938479238046775,
+          "a": 113,
+          "b": 112,
+          "words": 35,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.16037735849056603,
+          "half": -0.4393747386189477,
+          "final": -0.4640671348091816,
+          "initial": -0.04938479238046775,
+          "a": 113,
+          "b": 99,
+          "words": 37,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.755868544600939,
+          "half": -0.08758433132336606,
+          "final": -0.11227672751359993,
+          "initial": -0.04938479238046775,
+          "a": 113,
+          "b": 100,
+          "words": 50,
+          "alignment": {
+            "added": 6,
+            "removed": 3,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 54,
+      "edits": {
+        "original": {
+          "amount": 0.1111111111111111,
+          "half": -0.02396687524926394,
+          "final": 0.08542721143902786,
+          "initial": 0.2187881733765836,
+          "a": 140,
+          "b": 175,
+          "words": 44,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.06569343065693431,
+          "half": 0.10068241883519564,
+          "final": 0.21007650552348744,
+          "initial": 0.2187881733765836,
+          "a": 140,
+          "b": 134,
+          "words": 40,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6326530612244898,
+          "half": -0.1292444624791773,
+          "final": -0.0198503757908855,
+          "initial": 0.2187881733765836,
+          "a": 140,
+          "b": 105,
+          "words": 51,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 55,
+      "edits": {
+        "original": {
+          "amount": 0.26666666666666666,
+          "half": 0.5101227954763804,
+          "final": 0.7179082300679999,
+          "initial": 0.4155708691832389,
+          "a": 149,
+          "b": 121,
+          "words": 50,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.0896551724137931,
+          "half": 0.3996894998755406,
+          "final": 0.60747493446716,
+          "initial": 0.4155708691832389,
+          "a": 149,
+          "b": 141,
+          "words": 51,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6065573770491803,
+          "half": -0.3428701582685102,
+          "final": -0.13508472367689073,
+          "initial": 0.4155708691832389,
+          "a": 149,
+          "b": 95,
+          "words": 58,
+          "alignment": {
+            "added": 5,
+            "removed": 3,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 56,
+      "edits": {
+        "original": {
+          "amount": 0.00641025641025641,
+          "half": 0.10764188902522182,
+          "final": 0.21667721501578632,
+          "initial": 0.21807065198112902,
+          "a": 155,
+          "b": 157,
+          "words": 64,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.0457516339869281,
+          "half": 0.11148104957466845,
+          "final": 0.22051637556523296,
+          "initial": 0.21807065198112902,
+          "a": 155,
+          "b": 151,
+          "words": 64,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5555555555555556,
+          "half": -0.3523975697658677,
+          "final": -0.24336224377530322,
+          "initial": 0.21807065198112902,
+          "a": 155,
+          "b": 97,
+          "words": 80,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 57,
+      "edits": {
+        "original": {
+          "amount": 0.039473684210526314,
+          "half": 0.2893688946961642,
+          "final": 0.5266697209058838,
+          "initial": 0.47460165241943925,
+          "a": 149,
+          "b": 155,
+          "words": 35,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.0896551724137931,
+          "half": 0.3376026272002127,
+          "final": 0.5749034534099323,
+          "initial": 0.47460165241943925,
+          "a": 149,
+          "b": 141,
+          "words": 32,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.6984126984126984,
+          "half": -0.32004350190844943,
+          "final": -0.08274267569872984,
+          "initial": 0.47460165241943925,
+          "a": 149,
+          "b": 103,
+          "words": 41,
+          "alignment": {
+            "added": 6,
+            "removed": 7,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 58,
+      "edits": {
+        "original": {
+          "amount": 0.011673151750972763,
+          "half": 0.020898959019759026,
+          "final": 0.04196151129657296,
+          "initial": 0.04212510455362787,
+          "a": 128,
+          "b": 129,
+          "words": 34,
+          "alignment": {
+            "added": 0,
+            "removed": 1,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.058823529411764705,
+          "half": -0.02283703853515085,
+          "final": -0.001774486258336916,
+          "initial": 0.04212510455362787,
+          "a": 128,
+          "b": 127,
+          "words": 37,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.680365296803653,
+          "half": 0.2953889930653896,
+          "final": 0.31645154534220354,
+          "initial": 0.04212510455362787,
+          "a": 128,
+          "b": 91,
+          "words": 46,
+          "alignment": {
+            "added": 5,
+            "removed": 5,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 59,
+      "edits": {
+        "original": {
+          "amount": 0.09285714285714286,
+          "half": -0.007708930146570463,
+          "final": 0.023957830287499895,
+          "initial": 0.06333352086814072,
+          "a": 129,
+          "b": 151,
+          "words": 35,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "amount": 0.096,
+          "half": -0.3974910698210705,
+          "final": -0.36582430938700017,
+          "initial": 0.06333352086814072,
+          "a": 129,
+          "b": 121,
+          "words": 33,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "rewrite": {
+          "amount": 0.5733333333333334,
+          "half": -0.39750000865970736,
+          "final": -0.365833248225637,
+          "initial": 0.06333352086814072,
+          "a": 129,
+          "b": 96,
+          "words": 45,
+          "alignment": {
+            "added": 2,
+            "removed": 2,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 60,
+      "edits": {
+        "original": {
+          "amount": 0.7117903930131004,
+          "half": -0.22493198730413905,
+          "final": -0.04820953081346888,
+          "initial": 0.35344491298134034,
+          "a": 102,
+          "b": 127,
+          "words": 52,
+          "alignment": {
+            "added": 6,
+            "removed": 4,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        },
+        "light": {
+          "skip": "current/length"
+        },
+        "rewrite": {
+          "amount": 0.6938775510204082,
+          "half": -0.04742960696129753,
+          "final": 0.12929284952937264,
+          "initial": 0.35344491298134034,
+          "a": 102,
+          "b": 94,
+          "words": 42,
+          "alignment": {
+            "added": 5,
+            "removed": 4,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 61,
+      "edits": {
+        "original": {
+          "amount": 0.024844720496894408,
+          "half": -0.0349377139087911,
+          "final": -0.062048793822393505,
+          "initial": -0.05422215982720481,
+          "a": 165,
+          "b": 157,
+          "words": 38,
+          "alignment": {
+            "added": 0,
+            "removed": 1,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 62,
+      "edits": {
+        "original": {
+          "amount": 0.7957957957957958,
+          "half": -0.34401984548500264,
+          "final": -0.2960219491772143,
+          "initial": 0.09599579261557672,
+          "a": 137,
+          "b": 196,
+          "words": 59,
+          "alignment": {
+            "added": 5,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 63,
+      "edits": {
+        "original": {
+          "amount": 0.10601719197707736,
+          "half": 0.3411361034441441,
+          "final": 0.4154770644742005,
+          "initial": 0.14868192206011285,
+          "a": 162,
+          "b": 187,
+          "words": 66,
+          "alignment": {
+            "added": 2,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 64,
+      "edits": {
+        "original": {
+          "amount": 0.008,
+          "half": 0.014567761716360046,
+          "final": 0.029135523432720092,
+          "initial": 0.029135523432720092,
+          "a": 125,
+          "b": 125,
+          "words": 43,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 65,
+      "edits": {
+        "original": {
+          "amount": 0.03765690376569038,
+          "half": -0.11952347987480236,
+          "final": -0.26430932110247174,
+          "initial": -0.28957168245533876,
+          "a": 119,
+          "b": 120,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 66,
+      "edits": {
+        "original": {
+          "amount": 0.056962025316455694,
+          "half": 0.4456939714126462,
+          "final": 0.7499182559178458,
+          "initial": 0.6084485690103991,
+          "a": 161,
+          "b": 155,
+          "words": 49,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 67,
+      "edits": {
+        "original": {
+          "amount": 0.25245901639344265,
+          "half": 0.5264119839263853,
+          "final": 0.7566343183041121,
+          "initial": 0.4604446687554535,
+          "a": 160,
+          "b": 145,
+          "words": 56,
+          "alignment": {
+            "added": 0,
+            "removed": 1,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [
+            "Mathematical expression",
+            "Quantity or unit"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 68,
+      "edits": {
+        "original": {
+          "amount": 0.012738853503184714,
+          "half": -0.06369423996299316,
+          "final": -0.1282077068355726,
+          "initial": -0.12902693374515886,
+          "a": 156,
+          "b": 158,
+          "words": 44,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 69,
+      "edits": {
+        "original": {
+          "amount": 0.30218068535825543,
+          "half": 0.17273769690468488,
+          "final": 0.2284329602763397,
+          "initial": 0.11139052674330964,
+          "a": 161,
+          "b": 160,
+          "words": 43,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 70,
+      "edits": {
+        "original": {
+          "amount": 0.10943396226415095,
+          "half": -0.03301824799768738,
+          "final": -0.19341249784989717,
+          "initial": -0.3207884997044196,
+          "a": 120,
+          "b": 145,
+          "words": 37,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 71,
+      "edits": {
+        "original": {
+          "amount": 0.6151202749140894,
+          "half": 0.2504029909196205,
+          "final": 0.2584641491808477,
+          "initial": 0.01612231652245441,
+          "a": 129,
+          "b": 162,
+          "words": 60,
+          "alignment": {
+            "added": 4,
+            "removed": 1,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 72,
+      "edits": {
+        "original": {
+          "amount": 0.006944444444444444,
+          "half": 0.037996667359500004,
+          "final": 0.09417740882608333,
+          "initial": 0.11236148293316665,
+          "a": 144,
+          "b": 144,
+          "words": 31,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 73,
+      "edits": {
+        "original": {
+          "amount": 0.11355311355311355,
+          "half": 0.45446706883513793,
+          "final": 0.5948196367532975,
+          "initial": 0.2807051358363192,
+          "a": 138,
+          "b": 135,
+          "words": 37,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Quantity or unit"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 74,
+      "edits": {
+        "original": {
+          "amount": 0.05928853754940711,
+          "half": -0.024231689774241193,
+          "final": -0.011175316663747442,
+          "initial": 0.026112746220987502,
+          "a": 122,
+          "b": 131,
+          "words": 44,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 75,
+      "edits": {
+        "original": {
+          "amount": 0.10931174089068826,
+          "half": -0.09533804267024591,
+          "final": 0.07778642673752649,
+          "initial": 0.3462489388155448,
+          "a": 120,
+          "b": 127,
+          "words": 44,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 76,
+      "edits": {
+        "original": {
+          "amount": 0.013513513513513514,
+          "half": 0.2096157067515816,
+          "final": 0.37468283588645407,
+          "initial": 0.33013425826974496,
+          "a": 148,
+          "b": 148,
+          "words": 42,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 77,
+      "edits": {
+        "original": {
+          "amount": 0.009174311926605505,
+          "half": -0.0065370617984970986,
+          "final": 0.04090656257060083,
+          "initial": 0.09488724873819586,
+          "a": 109,
+          "b": 109,
+          "words": 27,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 78,
+      "edits": {
+        "original": {
+          "amount": 0.19166666666666668,
+          "half": -0.002334282006381026,
+          "final": -0.01468185000956187,
+          "initial": -0.02469513600636169,
+          "a": 112,
+          "b": 128,
+          "words": 40,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 79,
+      "edits": {
+        "original": {
+          "amount": 0.29914529914529914,
+          "half": -0.21562228601184955,
+          "final": -0.15633415723940006,
+          "initial": 0.11857625754489899,
+          "a": 134,
+          "b": 100,
+          "words": 40,
+          "alignment": {
+            "added": 0,
+            "removed": 1,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Mathematical expression",
+            "Reference or object",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 80,
+      "edits": {
+        "original": {
+          "amount": 0.31448763250883394,
+          "half": -0.006158819295407625,
+          "final": 0.33999452283146175,
+          "initial": 0.6923066842537388,
+          "a": 142,
+          "b": 141,
+          "words": 49,
+          "alignment": {
+            "added": 3,
+            "removed": 2,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 81,
+      "edits": {
+        "original": {
+          "amount": 0.7639751552795031,
+          "half": -0.34871407884544714,
+          "final": -0.2799735368509531,
+          "initial": 0.13748108398898803,
+          "a": 147,
+          "b": 175,
+          "words": 61,
+          "alignment": {
+            "added": 8,
+            "removed": 5,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 82,
+      "edits": {
+        "original": {
+          "amount": 0.35064935064935066,
+          "half": 0.4848620939523155,
+          "final": 0.73018451736567,
+          "initial": 0.490644846826709,
+          "a": 140,
+          "b": 168,
+          "words": 74,
+          "alignment": {
+            "added": 2,
+            "removed": 1,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 83,
+      "edits": {
+        "original": {
+          "amount": 0.39591836734693875,
+          "half": 0.3661420881374401,
+          "final": 0.4461017479088,
+          "initial": 0.15991931954271982,
+          "a": 108,
+          "b": 137,
+          "words": 53,
+          "alignment": {
+            "added": 2,
+            "removed": 1,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 84,
+      "edits": {
+        "original": {
+          "amount": 0.14563106796116504,
+          "half": 0.007081348038320945,
+          "final": -0.32643977229961535,
+          "initial": -0.6670422406758726,
+          "a": 140,
+          "b": 169,
+          "words": 42,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 85,
+      "edits": {
+        "original": {
+          "amount": 0.13304721030042918,
+          "half": 0.13901092975921497,
+          "final": 0.26278150148574575,
+          "initial": 0.24754114345306158,
+          "a": 117,
+          "b": 116,
+          "words": 37,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 86,
+      "edits": {
+        "original": {
+          "amount": 0.0661764705882353,
+          "half": 0.651701135743985,
+          "final": 1.2137679399226515,
+          "initial": 1.124133608357333,
+          "a": 135,
+          "b": 137,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              true
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 87,
+      "edits": {
+        "original": {
+          "amount": 0.08955223880597014,
+          "half": 0.013257048785523418,
+          "final": 0.0968925956496806,
+          "initial": 0.16727109372831436,
+          "a": 122,
+          "b": 146,
+          "words": 23,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Quantity or unit"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 88,
+      "edits": {
+        "original": {
+          "amount": 0.19786096256684493,
+          "half": -0.07362497032183879,
+          "final": 0.15772294951134092,
+          "initial": 0.4626958396663594,
+          "a": 161,
+          "b": 213,
+          "words": 66,
+          "alignment": {
+            "added": 3,
+            "removed": 1,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 89,
+      "edits": {
+        "original": {
+          "amount": 0.010676156583629894,
+          "half": 0.10810116094126351,
+          "final": 0.18723693837430802,
+          "initial": 0.15827155486608901,
+          "a": 142,
+          "b": 139,
+          "words": 49,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 90,
+      "edits": {
+        "original": {
+          "amount": 0.3744075829383886,
+          "half": 0.45024325571842555,
+          "final": 0.8006197970271293,
+          "initial": 0.7007530826174074,
+          "a": 161,
+          "b": 261,
+          "words": 80,
+          "alignment": {
+            "added": 5,
+            "removed": 0,
+            "moved": 0,
+            "revised": 6
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 91,
+      "edits": {
+        "original": {
+          "amount": 0.4763636363636364,
+          "half": 0.2495260034434516,
+          "final": 0.45907483859820175,
+          "initial": 0.4190976703095003,
+          "a": 138,
+          "b": 137,
+          "words": 50,
+          "alignment": {
+            "added": 2,
+            "removed": 3,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 92,
+      "edits": {
+        "original": {
+          "amount": 0.23322683706070288,
+          "half": 0.1499658795466513,
+          "final": 0.41247868345206473,
+          "initial": 0.5250256078108269,
+          "a": 132,
+          "b": 181,
+          "words": 56,
+          "alignment": {
+            "added": 2,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 93,
+      "edits": {
+        "original": {
+          "amount": 0.6756756756756757,
+          "half": -0.05721470750521633,
+          "final": 0.09227862212035139,
+          "initial": 0.29898665925113543,
+          "a": 106,
+          "b": 153,
+          "words": 58,
+          "alignment": {
+            "added": 6,
+            "removed": 5,
+            "moved": 0,
+            "revised": 0
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 94,
+      "edits": {
+        "original": {
+          "amount": 0.16447368421052633,
+          "half": 0.13345586064732945,
+          "final": -0.06552859432311678,
+          "initial": -0.39796890994089246,
+          "a": 147,
+          "b": 157,
+          "words": 46,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 7
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 95,
+      "edits": {
+        "original": {
+          "amount": 0.05,
+          "half": -0.0021186392681101012,
+          "final": -0.0042372785362202025,
+          "initial": -0.0042372785362202025,
+          "a": 160,
+          "b": 160,
+          "words": 39,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 96,
+      "edits": {
+        "original": {
+          "amount": 0.3697478991596639,
+          "half": 0.21431466543768132,
+          "final": -0.20536153614645267,
+          "initial": -0.839352403168268,
+          "a": 102,
+          "b": 136,
+          "words": 45,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Quantity or unit"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 97,
+      "edits": {
+        "original": {
+          "amount": 0.40606060606060607,
+          "half": 0.05657741255099924,
+          "final": 0.013050569779610232,
+          "initial": -0.08705368554277802,
+          "a": 160,
+          "b": 170,
+          "words": 55,
+          "alignment": {
+            "added": 3,
+            "removed": 3,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 98,
+      "edits": {
+        "original": {
+          "amount": 0.007407407407407408,
+          "half": 0.15946959202969507,
+          "final": 0.31893918405939015,
+          "initial": 0.31893918405939015,
+          "a": 135,
+          "b": 135,
+          "words": 29,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 99,
+      "edits": {
+        "original": {
+          "amount": 0.6824034334763949,
+          "half": 0.05044791397789666,
+          "final": -0.16229997478013683,
+          "initial": -0.425495777516067,
+          "a": 123,
+          "b": 110,
+          "words": 52,
+          "alignment": {
+            "added": 3,
+            "removed": 4,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 100,
+      "edits": {
+        "original": {
+          "amount": 0.0058823529411764705,
+          "half": -0.03991917378831718,
+          "final": -0.025479753839815992,
+          "initial": 0.02887883989700238,
+          "a": 170,
+          "b": 170,
+          "words": 51,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 101,
+      "edits": {
+        "original": {
+          "amount": 0.02145922746781116,
+          "half": -0.26518784022072006,
+          "final": -0.5249041606622139,
+          "initial": -0.5194326408829877,
+          "a": 116,
+          "b": 117,
+          "words": 38,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 102,
+      "edits": {
+        "original": {
+          "amount": 0.0125,
+          "half": 0.1648183404114235,
+          "final": 0.3275955670761335,
+          "initial": 0.32555445332942007,
+          "a": 161,
+          "b": 159,
+          "words": 37,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 103,
+      "edits": {
+        "original": {
+          "amount": 0.06542056074766354,
+          "half": -0.11255990163347711,
+          "final": -0.18049816544180625,
+          "initial": -0.13587652761665828,
+          "a": 161,
+          "b": 160,
+          "words": 44,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 104,
+      "edits": {
+        "original": {
+          "amount": 0.046511627906976744,
+          "half": -0.08018933164280151,
+          "final": -0.0911611932538233,
+          "initial": -0.021943723222043587,
+          "a": 124,
+          "b": 134,
+          "words": 48,
+          "alignment": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 105,
+      "edits": {
+        "original": {
+          "amount": 0.03821656050955414,
+          "half": 0.3246697344206184,
+          "final": 0.6493394688412365,
+          "initial": 0.6493394688412362,
+          "a": 157,
+          "b": 157,
+          "words": 41,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 106,
+      "edits": {
+        "original": {
+          "amount": 0.013215859030837005,
+          "half": 0.5655565526465031,
+          "final": 1.1584059429018345,
+          "initial": 1.185698780510663,
+          "a": 113,
+          "b": 114,
+          "words": 35,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              true,
+              true
+            ],
+            "p01": [
+              false,
+              true
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 107,
+      "edits": {
+        "original": {
+          "amount": 0.4198473282442748,
+          "half": -0.0943163833108137,
+          "final": 0.014527876335893307,
+          "initial": 0.217688519293414,
+          "a": 136,
+          "b": 126,
+          "words": 50,
+          "alignment": {
+            "added": 2,
+            "removed": 1,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 108,
+      "edits": {
+        "original": {
+          "amount": 0.6444444444444445,
+          "half": 0.3767390696704077,
+          "final": 0.7188847139917833,
+          "initial": 0.6842912886427512,
+          "a": 114,
+          "b": 111,
+          "words": 45,
+          "alignment": {
+            "added": 3,
+            "removed": 3,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              true
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 109,
+      "edits": {
+        "original": {
+          "amount": 0.05415162454873646,
+          "half": -0.029768092491965603,
+          "final": -0.07522757444491063,
+          "initial": -0.09091896390589005,
+          "a": 140,
+          "b": 137,
+          "words": 35,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Mathematical expression",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 110,
+      "edits": {
+        "original": {
+          "amount": 0.33073929961089493,
+          "half": -0.09689343745004744,
+          "final": -0.3041012776689982,
+          "initial": -0.4144156804379015,
+          "a": 138,
+          "b": 119,
+          "words": 44,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 5
+          },
+          "hints": [
+            "Mathematical expression",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 111,
+      "edits": {
+        "original": {
+          "amount": 0.2,
+          "half": -0.15863046539828546,
+          "final": -0.27048124844545285,
+          "initial": -0.22370156609433478,
+          "a": 120,
+          "b": 110,
+          "words": 26,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Mathematical expression"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 112,
+      "edits": {
+        "original": {
+          "amount": 0.15654952076677317,
+          "half": -0.31184529040180775,
+          "final": -0.3092444114544261,
+          "initial": 0.005201757894763343,
+          "a": 153,
+          "b": 160,
+          "words": 51,
+          "alignment": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 2
+          },
+          "hints": [
+            "Mathematical expression",
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 113,
+      "edits": {
+        "original": {
+          "amount": 0.08108108108108109,
+          "half": -0.1573704747492896,
+          "final": -0.3436196726974453,
+          "initial": -0.3724983958963114,
+          "a": 109,
+          "b": 113,
+          "words": 36,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 4
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 114,
+      "edits": {
+        "original": {
+          "amount": 0.0867579908675799,
+          "half": 0.19547401181601526,
+          "final": 0.393944255396979,
+          "initial": 0.39694048716192754,
+          "a": 110,
+          "b": 109,
+          "words": 34,
+          "alignment": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "number": 115,
+      "edits": {
+        "original": {
+          "amount": 0.7809187279151943,
+          "half": 0.1351180918008037,
+          "final": -0.022917416456005084,
+          "initial": -0.3160710165136176,
+          "a": 106,
+          "b": 177,
+          "words": 61,
+          "alignment": {
+            "added": 4,
+            "removed": 1,
+            "moved": 0,
+            "revised": 3
+          },
+          "hints": [
+            "Scope or interpretation"
+          ],
+          "settings": {
+            "p05": [
+              false,
+              false
+            ],
+            "p01": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

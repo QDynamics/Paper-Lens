@@ -4,11 +4,17 @@ const {local,remote,calibration,explain,painted,batches}=require('../lib/detect'
 const {imported,parse}=require('../lib/report');
 const labels={clear:'Unflagged',weak:'Weak',moderate:'Moderate',strong:'Strong',flagged:'Flagged'};
 const percent=n=>n>0&&n<.5?'<1%':n>99.5&&n<100?'>99%':Math.round(n)+'%';
-function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show}) {
+function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show,markUp,localOnly=()=>false}) {
   let source,lang,estimate,official,report,focus,filter='',analysis,task=null,seq=0;
   const summary=$('detectorSummary'),nav=$('navigator'),list=$('passageList');
   const online=$('checkOnline'),cancel=$('cancelCheck'),status=$('onlineStatus');
   const dialog=$('reportDialog'),input=$('reportInput'),file=$('reportFile'),info=$('reportStatus');
+  let archive=false;
+  const switcher=$('archiveView');
+  switcher.onclick=()=>{
+    archive=!archive;
+    show('detector');
+  };
   let ocr=false,reading=0,savedReport='',prior='';
   const visible=()=>!$('detector-view').hidden;
   const group=()=>filter?report.flagged.filter(c=>c.level===filter):report.flagged;
@@ -16,7 +22,7 @@ function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show}
     status.hidden=!msg;status.textContent=msg;
   }
   function busy() {
-    online.hidden=!host || !!task;
+    online.hidden=!host || !!task || localOnly();
     cancel.hidden=!task;
     online.disabled=!source?.trim()||source.trim().split(/\s+/).length<30;
     online.textContent=(official?.kind==='grammarly'?'Recheck':'Check')+' with Grammarly · requires MCP';
@@ -28,16 +34,20 @@ function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show}
   function reset(r){
     report=r;filter='';focus=r.flagged[0];analysis=null;
   }
-  function update(text,format){
+  function update(text,format,prepared){
     if(source!==text || lang!==format) {
       const last=focus?.start;
       const hadLive=!!official;
       if(savedReport)prior=savedReport;
       source=text;lang=format;official=null;savedReport='';
-      estimate=local(text,format);
+      estimate=prepared||local(text,format);
       reset(estimate);
       if(last!=null && estimate.flagged.length) focus=estimate.flagged.reduce((best,p)=>Math.abs(p.start-last)<Math.abs(best.start-last)?p:best);
       if(!task)say(hadLive?'The draft changed. The previous Grammarly result was cleared.':'');
+    }else if(prepared&&prepared.withheld!==estimate?.withheld){
+      const localVisible=report===estimate;
+      estimate=prepared;
+      if(localVisible)reset(estimate);
     }
     if(visible())render();
     busy();
@@ -82,7 +92,7 @@ function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show}
     const p=report.flagged.find(c=>c.start<=offset&&offset<c.end);
     if(p){if(p.level!==filter)filter='';choose(p,false);}
   }
-  function use(r){reset(r);render();paint();scroller.scrollTop=0;}
+  function use(r){reset(r);render();markUp();scroller.scrollTop=0;}
   function enableImages(enabled){
     ocr=enabled && !!host;
     if(!ocr)return;
@@ -158,12 +168,24 @@ function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show}
     if(!report)return;
     const real=report.kind==='grammarly';
     const web=report.kind==='import';
+    if(report.withheld)archive=false;
+    const primary=!real&&!web&&!archive;
+    $('researchPanel').hidden=!primary;
+    switcher.hidden=real||web||!!report.withheld;
+    const ranked=Number.isFinite(report.meanRank);
+    switcher.textContent=archive?'← Back to research scan':(ranked?'Archive rank '+report.meanRank.toFixed(1)+' · ':'')+'Open legacy highlighter';
+    switcher.title=archive?'Return to the selected reference and detector.':ranked?
+      'Separate 1.1 comparison, weighted by word count. Mean margin '+report.meanMargin.toFixed(3)+'. The active detector can use a different reference.':
+      'Separate 1.1 comparison, weighted by word count.';
+    switcher.setAttribute('aria-pressed',String(archive));
+    nav.hidden=list.hidden=$('method').hidden=primary;
+    summary.hidden=primary&&!official&&!prior&&!report.withheld;
     const all=report.flagged,showing=group();
-    analysis=focus?explain(report,focus):null;
+    analysis=!primary&&focus?explain(report,focus):null;
     summary.replaceChildren();nav.replaceChildren();list.replaceChildren();
     busy();
     const top=el('div','row');
-    top.append(el('span','reportLabel',report.prior?'Earlier report · Reference':web?'Grammarly · Imported':real?'Grammarly · Official connector':'Local style scan · Experimental'),spacer());
+    top.append(el('span','reportLabel',report.prior?'Earlier report · Reference':web?'Grammarly · Imported':real?'Grammarly · Official connector':primary?'Local research scan · Experimental':'Archive highlighter · Experimental'),spacer());
     if(official)top.append(button(report===official?'View local':official.prior?'Prior previews':official.kind==='import'?'View import':'View Grammarly','link',()=>use(report===official?estimate:official)));
     else if(prior)top.append(button('Find prior previews','link',()=>{
       const old=imported(source,prior);
@@ -171,6 +193,11 @@ function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show}
       use(official);say('');jump();
     }));
     summary.append(top);
+    if(report.withheld){
+      summary.append(el('p','fine','Archive highlights are off for '+(report.withheld==='proof'?'documents containing marked proofs.':'raw-score review.')+' Use Inspect windows for individual scores.'));
+      return;
+    }
+    if(primary)return;
     const number=el('div','row result');
     const value=real ? report.score.toFixed(1).replace(/\.0$/,'') : report.score==null?'—':web?report.score+'%':percent(report.score);
     number.append(el('strong','',value),el('span','',web?(report.score==null?'No score imported':'possible AI text'):real?(report.scores.length===1?'AI score / 100':'Combined score / 100'):'of prose flagged locally'));
@@ -264,14 +291,14 @@ function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show}
     }
     $('explainScore').textContent=web?'This is a snapshot of the report you imported. Check OCR digits and labels against the original. Matching ignores case, spaces and punctuation. It cannot recover missing passages or prove that this draft is the same revision.':real?'This score comes from Grammarly’s check_ai_generated tool. A multi-part result is the character-weighted average of the returned scores. Text without a flag can still be AI-assisted.':
       'A local model compares 30–89 word passages to the public RAID archive. Weak, moderate and strong start at ranks '+calibration.levels.map(x=>x.toFixed(1)).join(', ')+'. These are local thresholds. A score is never proof of authorship.';
-    $('sourceNote').textContent=host?'Grammarly is optional. Checking sends the text after confirmation. Editing clears a previous remote result. The Style reference stays local.':'This HTML file works offline. Use Paper Lens in VS Code for the optional official Grammarly check.';
+    $('sourceNote').textContent=localOnly()?'Direct online checks are off in this view. Imported reports stay on this device.':host?'Grammarly is optional. Checking sends the text after confirmation. Editing clears a previous remote result. The Style reference stays local.':'This HTML file works offline. Use Paper Lens in VS Code for the optional official Grammarly check.';
   }
   $('webDetector').onclick=()=>{
     if(host)host.postMessage({action:'openDetector'});
     else window.open('https://www.grammarly.com/ai-detector','_blank','noopener,noreferrer');
   };
   online.onclick=()=>{
-    if(task||!host)return;
+    if(task||!host||localOnly())return;
     const text=draft.value;
     task={id:++seq,text};
     busy();
@@ -297,6 +324,6 @@ function create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show}
       official=remote(snapshot,msg.results);savedReport='';prior='';say('');use(official);show('detector');
     }catch{say('The returned report could not be aligned with this draft.');}
   }
-  return {paint,locate,update,message,enableImages,reset(){source=undefined;official=null;focus=null;savedReport=prior='';}};
+  return {paint,locate,update,message,enableImages,reset(){archive=false;source=undefined;official=null;focus=null;savedReport=prior='';}};
 }
 module.exports={create};

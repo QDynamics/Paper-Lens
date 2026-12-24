@@ -1,0 +1,4 @@
+figure,panel,series,x,y,error,xLabel,xUnit,yLabel,yUnit,xScale,yScale
+2,a,echo,1,0.81,0.02,delay,ms,visibility,,linear,linear
+2,a,echo,2,0.62,0.02,delay,ms,visibility,,linear,linear
+2,a,echo,4,0.43,0.02,delay,ms,visibility,,linear,linear

@@ -1,0 +1,28 @@
+{
+  "n": 344,
+  "papers": "3ac852098f4c1a0b6ab39117b53a143e60e66a1fefebd41cbec9de6db65c968a",
+  "scores": "43dc79fc7fb506e3524163394d5a74de165ccc976da88bc69e2b17cb423b7d66",
+  "code": {
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/phrasing.js": "2a934cd97b1a2bfa24af32f586a9ff0eb361030789e79631e97a65c1610dd871",
+    "lib/revision.js": "835dba531ff5b83932ada0b941159e8426a8eb5ffb2a37c4f96649955d59a546",
+    "research/v2/revision-language.cjs": "93e534a54e46e927102d836528e6b8f8e36d4ea831745576a04919cdcba20558",
+    "lib/abstract-language.json": "ea959a68c7f7ed7d68ec395061c58d02720603907bf00d0319dd51d508dad207",
+    "lib/body-language.json": "53405ffeda79c66b1f7c125ad3402dbfbb743b580401dde0da31a99694cdb33d",
+    "lib/cross-reference.json": "4381bf9c9c657595b78a7dc4d49a5c7f82c781a2b87ac4400972e461593e8684"
+  },
+  "cuts": {
+    "newOnly": {
+      "p05": 1.3536275839671874,
+      "p01": 1.9899077803476355
+    },
+    "paired": {
+      "p05": 0.9345869229953834,
+      "p01": 1.3437815973608571
+    },
+    "amount": {
+      "p05": 0.6153846153846154,
+      "p01": 0.71875
+    }
+  }
+}

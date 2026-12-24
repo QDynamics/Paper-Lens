@@ -1,0 +1,70 @@
+{
+  "screen": "a3f6a90cded49f8c4d3d7883fcad8c5bd4acd5fa8cc5548d0a36c348872961ce",
+  "windows": "9232780f6ee684559abf9fa7ccb925a5e0c6aa44bc27f338a2bedd13a9af5699",
+  "counts": {
+    "archive": {
+      "total": 1373,
+      "eligible": 1373,
+      "changed": 1246
+    },
+    "cal": {
+      "total": 10802,
+      "eligible": 10802,
+      "changed": 9309,
+      "overlap": 54
+    },
+    "test": {
+      "total": 30362,
+      "eligible": 30362,
+      "changed": 26115,
+      "overlap": 142
+    },
+    "early": {
+      "total": 612,
+      "eligible": 515,
+      "changed": 182
+    },
+    "later": {
+      "total": 322,
+      "eligible": 273,
+      "changed": 103
+    },
+    "strict": {
+      "total": 631,
+      "eligible": 534,
+      "changed": 250
+    },
+    "physics2": {
+      "total": 221,
+      "eligible": 173,
+      "changed": 60
+    },
+    "physics1": {
+      "total": 160,
+      "eligible": 135,
+      "changed": 50
+    },
+    "optics": {
+      "total": 510,
+      "eligible": 458,
+      "changed": 50
+    },
+    "devices": {
+      "total": 508,
+      "eligible": 443,
+      "changed": 69
+    },
+    "expert": {
+      "total": 281,
+      "eligible": 6,
+      "changed": 1
+    },
+    "paragraphs": {
+      "total": 2636,
+      "eligible": 482,
+      "changed": 1052
+    }
+  },
+  "requests": "430f3448ed57c09dbebf03e7939c2cdbebb98d3ce590ca9707ec0239be49168f",
+  "rows": 86905
+}

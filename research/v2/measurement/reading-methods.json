@@ -1,0 +1,38 @@
+{
+  "roles": {
+    "abstract": [
+      "Question",
+      "Method",
+      "Mechanism",
+      "Baseline",
+      "Quantitative result",
+      "Scope",
+      "Result"
+    ],
+    "introduction": [
+      "Prior work",
+      "Gap",
+      "Limitation",
+      "Mechanism",
+      "Contribution"
+    ],
+    "figure": [
+      "Observation",
+      "Comparison",
+      "Interpretation",
+      "Causal claim"
+    ]
+  },
+  "sha256": {
+    "lib/reading.js": "edec443b408c0ef760d60afcb5caf17fa63b37ddd63d4fca7434f6a4f610f57d",
+    "lib/reading-links.js": "0bbcfd5db467a50ed556a46ec429974c042e9636e6099f7ea2002a39bf9760a0",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/science.js": "2c4f19225b69aae1d9a37a7ac7c09e58e54bd7bc4fb823024e2f5230fda8cd19",
+    "research/v2/reading-history.cjs": "ad4288c44e4c4810900601f63a4ee8d866a9e347ea5bdef44d8f6da658e874b3",
+    "research/v2/reader-eval.cjs": "df5f75d2f680182829ed9e1e0c3b5f0f27d23a28c020ff82199f904e18ae3c1e",
+    "research/v2/reader.cjs": "e9ea29074fd5b0fa2afe0487713ad7d188c51a27e726a1164d380c277b9669f0",
+    "research/v2/measurement/reading-instrument-ranges.json": "a43cbff66ba37d4cc97e22e1d7275cf6a70621999003536292bf3dbe3ae98a35",
+    "research/v2/measurement/reading-set.json": "fd5c0290cff2244bb3f82cdef91a70cc3a41692309a4bc4c7cbfb7635f19a59a"
+  },
+  "config": "20 papers · 16 prompts · one coding session · document-paired differences · 10000 resamples · seed 20261223"
+}

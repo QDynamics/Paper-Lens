@@ -1,0 +1,69 @@
+{
+  "sourceIDM": 4000,
+  "withAnySavedExcerpt": 3999,
+  "missingAllExcerptsByDomain": {
+    "quant-ph": 0,
+    "other": 1
+  },
+  "order": [
+    "required lengths",
+    "duplicate or overlap",
+    "clipped"
+  ],
+  "panels": {
+    "idm-edit-introduction120": {
+      "initial": 3000,
+      "lengthExcluded": 231,
+      "duplicateOrOverlapExcluded": 57,
+      "clippedExcluded": 0,
+      "paired": 2712,
+      "initialIDs": "0c7bc5b28261d97cee70567eaac28da0c27638918898852c568fcc1626ca4ed8",
+      "pairedIDs": "c09527c44c600589f76d68c8e7d3630f98d17160000b4902472f5f5765e3fe3c"
+    },
+    "idm-quant-introduction120": {
+      "initial": 158,
+      "lengthExcluded": 11,
+      "duplicateOrOverlapExcluded": 1,
+      "clippedExcluded": 0,
+      "paired": 146,
+      "initialIDs": "eba61b98026049c81a03457ea188d8e7b2a6becf6ab1833ddb1eb0cbcda0dee9",
+      "pairedIDs": "642975e3c6fa3e6527b0de13790720fb0999295e9fabc5ee27a3bbe511372e56"
+    },
+    "idm-edit-abstract0": {
+      "initial": 1000,
+      "lengthExcluded": 111,
+      "duplicateOrOverlapExcluded": 21,
+      "clippedExcluded": 0,
+      "paired": 868,
+      "initialIDs": "77a6643385a96c62747c3b6d1fc237b8ef9a840f1d14932e26b70dcbbdeb0b14",
+      "pairedIDs": "54c13fe0fd2d1bbecbde1f831ee47365115e3a5af41ccbc2cc6faab5d80523ae"
+    },
+    "idm-quant-abstract0": {
+      "initial": 65,
+      "lengthExcluded": 11,
+      "duplicateOrOverlapExcluded": 1,
+      "clippedExcluded": 0,
+      "paired": 53,
+      "initialIDs": "1030ecf0a82849d1d90b6c8e55b296f72518e86e8b2b73ed980dd5556f0052b1",
+      "pairedIDs": "f19ae08d139e7c81ee70d1e0804e309fc29c52e37a58988634ad39f54b54d2aa"
+    },
+    "aig-edit-introduction120": {
+      "initial": 3607,
+      "lengthExcluded": 519,
+      "duplicateOrOverlapExcluded": 3,
+      "clippedExcluded": 0,
+      "paired": 3085,
+      "initialIDs": "495b2aa49aba285e2b05b40bd6fce8cd7224f834c3f80576c8ef5ad3a4d32d86",
+      "pairedIDs": "f9cc57b00c6bbb5d23a99785c2a5fb4a762cbdec570f7da95dbc2937d9678e4c"
+    },
+    "aig-mixed-introduction120": {
+      "initial": 3607,
+      "lengthExcluded": 519,
+      "duplicateOrOverlapExcluded": 3,
+      "clippedExcluded": 0,
+      "paired": 3085,
+      "initialIDs": "495b2aa49aba285e2b05b40bd6fce8cd7224f834c3f80576c8ef5ad3a4d32d86",
+      "pairedIDs": "f9cc57b00c6bbb5d23a99785c2a5fb4a762cbdec570f7da95dbc2937d9678e4c"
+    }
+  }
+}

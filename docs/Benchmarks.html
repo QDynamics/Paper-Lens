@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-rbIxA3tHpTIGNDgFoydlD5q1DyJsPhygGIv8T8li0rg='; style-src 'sha256-+f16WgFYrajDxgt3XdZT0/18Uc+ulluYJIsz6uRD0Uo='; connect-src 'none'; img-src data:">
+<link rel="icon" href="data:,">
+<title>科研写作检测实测 · Paper Lens 2.0</title>
+<style>:root{color-scheme:light;--fg:#172f31;--muted:#53676b;--green:#10685e;--dark:#114d48;--teal:#14786e;--sea:#e8f3ef;--rust:#a74720;--line:#d7e1df;--paper:#fbfcfa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--fg);font:15px/1.6 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+button,select{color:inherit;font:inherit;cursor:pointer}
+button{border:0;padding:0;background:transparent;line-height:1.45}
+button:hover,a:hover,summary:hover{color:var(--green)}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,#notes:focus-visible{outline:3px solid #1c62b8;outline-offset:3px;z-index:1}
+:focus:not(:focus-visible){outline:none}
+[hidden]{display:none!important}
+a{color:var(--dark);text-underline-offset:4px}
+.wrap{width:min(1260px,92%);margin-inline:auto}
+header{background:white;border-bottom:1px solid var(--line)}
+.bar,.brand,.tools,.heading,.filters,.budget,.switch,#role,.legend,.legend span,.contrast,footer,.charthead{display:flex;align-items:center}
+.bar,.heading,.contrast,.charthead,footer{justify-content:space-between;gap:16px}
+.bar{min-height:72px}
+.brand{gap:8px;font-size:21px;letter-spacing:-.45px;font-weight:700}
+.brand small{font-size:12px;letter-spacing:.4px;align-self:center;font-weight:600;color:var(--green);background:var(--sea);padding:1px 6px;border-radius:4px}
+.tools{gap:8px}
+.tools button{border:1px solid var(--line);border-radius:7px;display:flex;align-items:center;gap:7px;padding:8px 11px;font-size:14px;font-weight:500;background:#fff}
+.tools button:hover,select:hover{border-color:var(--teal)}
+.tools svg{stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round;fill:none}
+#source{align-self:stretch;gap:26px}
+#source button{height:100%;padding:0 4px;border-bottom:3px solid transparent;color:var(--muted)}
+#source button span{margin-left:7px;font-size:12px}
+#source [aria-pressed="true"]{border-color:var(--green);color:var(--green);font-weight:700}
+.heading{align-items:flex-end;margin:34px 0 19px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(25px,2.25vw,34px);line-height:1.4;letter-spacing:.25px}
+h2{font-size:18px;font-weight:650;line-height:1.45}
+h3{font-size:15px}
+.overline{color:var(--green);font-size:12px;font-weight:700;letter-spacing:1px;margin-bottom:5px}
+#role,#budget{padding:3px;gap:2px;background:#eaf0ed;border-radius:9px}
+#role button,#budget button{color:#385453;font-weight:550;border-radius:6px;padding:7px 21px}
+#role [aria-pressed="true"],#budget [aria-pressed="true"]{background:var(--dark);color:white}
+#role button:hover:not([aria-pressed="true"]),#budget button:hover:not([aria-pressed="true"]){background:white}
+.filters{border-block:1px solid var(--line);padding:15px 0;gap:24px}
+.filters label,.budget{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;white-space:nowrap}
+select{background:white;color:var(--fg);border-radius:6px;border:1px solid #c8d5d1;padding:7px 25px 7px 11px;height:39px;min-width:121px;font-weight:550}
+.group select{min-width:192px}
+.group select:disabled{cursor:default;opacity:1;color:var(--fg);border-color:var(--line)}
+#budget button{font-weight:600;padding:6px 16px}
+#how{margin-left:auto;font-size:14px;text-decoration:none;white-space:nowrap}
+#scope{font-size:14px;color:var(--muted);margin:13px 0 19px;display:flex;gap:6px 22px;flex-wrap:wrap}
+#scope b{font-weight:650;color:var(--fg)}
+.grid{display:grid;grid-template-columns:minmax(0,2.43fr) minmax(278px,1fr);gap:20px}
+.chart,aside{background:#fff;border:1px solid var(--line);border-radius:13px;padding:23px 25px;min-width:0}
+.charthead{margin-bottom:20px}
+.legend{gap:15px}
+.legend,.axis,.foot{font-size:12px;color:var(--muted)}
+.legend span{gap:6px;white-space:nowrap}
+.legend i{display:block;width:2px;height:12px;border-left:2px dashed var(--rust)}
+.columns,.axis,#rows button{display:grid;grid-template-columns:1.03fr 2fr 2fr;gap:25px;align-items:center;width:100%;text-align:left;padding:0 14px}
+.columns{color:var(--muted);font-size:13px;margin-bottom:5px}
+.columns span:nth-child(2),.fpr .rate{color:var(--rust)}
+.columns span:nth-child(3),.tpr .rate{color:var(--green)}
+#rows button{position:relative;border-top:1px solid #e1e8e6;min-height:69px;padding-block:8px}
+#rows button[aria-pressed="true"]{background:#eaf6f2;border-radius:5px;color:var(--dark);border-color:transparent;box-shadow:inset 3px 0 var(--green)}
+#rows button:hover{background:#f1f7f5;color:var(--green)}
+#rows button[aria-pressed="true"]+button{border-color:transparent}
+.method{font-weight:650;font-size:15px}
+.method small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.numeric{display:flex;align-items:baseline;justify-content:space-between;gap:4px}
+.rate{font-size:17px;font-weight:670;letter-spacing:.1px}
+.counts{font-size:13px;color:var(--muted)}
+.metric{position:relative;min-width:0}
+.metric svg{display:block;width:100%;height:21px;overflow:visible}
+.fpr svg{color:#bb5127}
+.tpr svg{color:var(--teal)}
+.axis{margin-top:4px}
+.axis div{display:flex;justify-content:space-between;position:relative}
+.foot{margin:15px 0 0;border-top:1px solid var(--line);padding-top:12px;line-height:1.7}
+aside{background:#eff6f2;border-color:#d3e6de;padding:24px}
+aside .overline{margin:0 0 7px}
+aside h2{font-size:18px}
+.big{font-size:clamp(34px,3vw,49px);letter-spacing:-1.3px;font-weight:600;line-height:1.15;margin:18px 0 4px;color:var(--green)}
+.big small{font-size:14px;font-weight:500;letter-spacing:0;margin-left:8px}
+.bounds{font-size:14px;color:#365c56}
+.bounds strong{color:var(--rust)}
+.facts{margin:16px 0 12px;border-top:1px solid #cbded8}
+.fact{display:flex;align-items:baseline;justify-content:space-between;gap:8px;color:#345255;border-bottom:1px solid #d2e3dc;padding:7px 0;font-size:13px}
+.fact b{font-size:15px;color:var(--fg);text-align:right}
+.interpret{font-size:14px;line-height:1.75;color:#305550}
+.contrast{margin:22px 0 36px;border-left:3px solid #be592e;background:#faf2e8;padding:17px 22px;gap:25px}
+.contrast h2{font-size:16px;color:#843518}
+.contrast p{font-size:14px;color:#59493e;line-height:1.75;margin-top:4px}
+.contrast button{font-size:14px;color:#863817;white-space:nowrap;padding:6px 0;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+#notes{scroll-margin:20px}
+#why{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:16px 0 26px}
+#why p,#values p,#provenance{font-size:14px;color:var(--muted);line-height:1.8;margin-top:6px}
+details{border-top:1px solid var(--line)}
+summary{padding:14px 0;cursor:pointer;color:var(--dark);font-size:15px;font-weight:600}
+#values,#provenance{padding:0 0 18px}
+#values .table{overflow-x:auto;margin-bottom:14px}
+#values p+.table{margin-top:14px}
+table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:13px;color:var(--fg)}
+th,td{border-bottom:1px solid var(--line);padding:8px 12px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{background:var(--sea);font-weight:600}
+#provenance code{font-size:12px;display:block;overflow-wrap:anywhere;line-height:1.6;margin-bottom:10px;color:var(--fg)}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--muted);padding:20px 0 33px}
+.sr{position:absolute;height:1px;width:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+@media(max-width:1160px){
+ .wrap{width:94%}
+ .grid{grid-template-columns:minmax(0,2fr) minmax(255px,1fr);gap:14px}
+ .chart,aside{padding:20px 17px}
+ .columns,.axis,#rows button{padding-inline:10px;gap:20px}
+ .charthead{flex-wrap:wrap;gap:7px;margin-bottom:13px}
+ .axis span{font-size:11px}
+ .filters{gap:18px}
+}
+@media(max-width:960px){
+ .grid{grid-template-columns:100%}
+ #delta{display:grid;grid-template-columns:1fr 1.1fr;gap:5px 25px}
+ .facts{grid-column:2;grid-row:1/4;margin:0}
+ .interpret{grid-column:1/-1}
+ .big{margin-top:8px}
+ .filters{flex-wrap:wrap;gap:12px 20px}
+ .filters label,.budget{gap:7px}
+ #source{gap:12px}
+ .wrap{width:93%}
+ #why{grid-template-columns:1fr;gap:12px}
+}
+@media(max-width:760px){
+ .bar,.heading,.contrast,footer{flex-wrap:wrap;gap:11px}
+ .bar{padding-top:12px}
+ #source{order:3;width:100%;justify-content:space-around;gap:15px}
+ #source button{padding:6px 4px 12px;flex:1}
+ .heading{margin:20px 0 14px}
+ .heading>div:first-child,#role{width:100%}
+ #role button{flex:1;padding-inline:5px}
+ .axis,.columns,#rows button{gap:14px;padding-inline:9px;grid-template-columns:1fr 1.85fr 1.85fr}
+ .method{font-size:14px}
+ .counts{font-size:12px}
+ .chart,aside{padding:17px 15px}
+ #scope{font-size:13px;gap:4px 13px}
+ .contrast{margin:15px 0 25px;padding:13px 15px;gap:7px}
+}
+@media(max-width:570px){
+ .brand{gap:6px;font-size:18px}
+ .brand svg{width:25px}
+ .tools{gap:5px}
+ .tools button{font-size:13px;padding:7px}
+ #source button{font-size:14px;white-space:nowrap}
+ select,.group select{min-width:0;max-width:100%;height:36px;padding:6px}
+ .filters label,.budget{font-size:13px}
+ .filters label{display:block}
+ .filters select{display:block;width:100%;font-size:14px;margin-top:3px}
+ .filters{display:grid;grid-template-columns:1.24fr 1fr;gap:12px}
+ .filters .group:has(+.task[hidden]){grid-column:1/-1}
+ .budget{white-space:nowrap}
+ #budget button{padding:5px 12px}
+ .charthead h2{width:100%}
+ .axis,.columns,#rows button{padding-inline:8px;gap:4px 18px;grid-template-columns:1fr 1fr}
+ .columns span:first-child,.axis span{display:none}
+ #rows .method{display:flex;align-items:center;gap:12px;grid-column:1/-1}
+ .counts{font-size:11px}
+ .rate{font-size:15px}
+ .columns span{font-size:12px}
+ .axis{font-size:11px}
+ .legend{flex-wrap:wrap;gap:5px 12px}
+ #delta{display:block}
+ .facts{margin:14px 0}
+ h2{font-size:17px}
+ footer{gap:2px}
+}
+@media(max-width:369px){
+ .wrap{width:94%}
+ .numeric{display:block}
+ .counts{display:block}
+ .chart{padding:13px 10px}
+ .brand small{display:none}
+ #budget button{padding:5px 8px}
+}
+@media print{
+ @page{size:landscape;margin:12mm}
+ .wrap{width:100%}
+ body{background:white;print-color-adjust:exact}
+ header,.filters,.tools,#role,.contrast button,#how,details:not([open]){display:none}
+ .heading{margin-top:0}
+ .heading h1{font-size:24px}
+ .grid{display:grid;grid-template-columns:2.2fr 1fr;gap:12px;break-inside:avoid}
+ #delta{display:block}
+ .big{font-size:32px}
+ .facts{margin-block:12px}
+ .chart,aside{padding:14px}
+ #rows button{min-height:52px;padding-block:5px}
+ .contrast{break-inside:avoid;margin:12px 0;padding:12px}
+ #why{grid-template-columns:repeat(3,1fr)}
+ #notes{break-before:page}
+ #values .table{overflow:visible}
+ table{font-size:11px}
+ th,td{padding:5px}
+ tr{break-inside:avoid}
+}</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <div class="brand">
+   <svg width="32" height="35" viewBox="0 0 32 35" fill="none" aria-hidden="true">
+    <path d="M3 2H22L28 8V31H3Z" fill="#e2f1ec" stroke="#155852" stroke-width="2"/>
+    <path d="M9 8H19M9 13H15" stroke="#155852" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="19" cy="20" r="7.5" fill="white" stroke="#155852" stroke-width="2.5"/>
+    <path d="M24 26L30 32" stroke="#155852" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="19" cy="20" r="3" fill="#c55831"/>
+   </svg>
+   <span>Paper Lens</span><small>2.0</small>
+  </div>
+  <div id="source" role="group" aria-label="实验来源" class="switch">
+    <button type="button" data-family="archive" aria-pressed="true">历史语料<span>16</span></button>
+    <button type="button" data-family="fresh" aria-pressed="false">新稿压力测试<span>5</span></button>
+  </div>
+  <div class="tools">
+   <button type="button" id="export" title="下载本组记录和区间（CSV）">
+    <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 13v4h14v-4M10 2v10M5 8l5 5 5-5"/></svg>
+    导出本组
+   </button>
+   <button type="button" id="print" title="打印本组结果" aria-label="打印本组结果">
+    <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7V2h10v5M5 15H2V7h16v8h-3M5 12h10v6H5zM14 9.5h1"/></svg>
+   </button>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <noscript>本地可视化需要 JavaScript。可直接阅读 research/v2/CALIBRATION.md 和 REPORT.md 中的静态表格。</noscript>
+ <section class="heading" aria-labelledby="headline">
+  <div><div id="overline" class="overline"></div><h1 id="headline">科研写作检测实测</h1></div>
+  <div id="role" role="group" aria-label="论文部分">
+   <button type="button" data-role="abstract" aria-pressed="true">摘要</button>
+   <button type="button" data-role="introduction" aria-pressed="false">引言</button>
+   <button type="button" data-role="figure" aria-pressed="false">图解读</button>
+  </div>
+ </section>
+ <div class="filters">
+   <label class="group" for="cohort">测试组<select id="cohort"></select></label>
+   <label class="task" for="task">写作任务<select id="task"></select></label>
+   <div class="budget">
+    <span id="bl">校准目标</span>
+    <div class="switch" id="budget" role="group" aria-labelledby="bl">
+      <button data-budget="p05" type="button" aria-pressed="true">5%</button>
+      <button data-budget="p01" type="button" aria-pressed="false">1%</button>
+    </div>
+   </div>
+   <a href="#notes" id="how">如何读图 <span aria-hidden="true">↓</span></a>
+ </div>
+ <div id="scope"></div>
+ <div class="grid">
+  <section class="chart" aria-labelledby="ctitle">
+   <div class="charthead">
+    <h2 id="ctitle">按原校准线的实测结果</h2>
+    <div class="legend">
+     <span><svg width="29" height="12" viewBox="0 0 29 12" aria-hidden="true"><path d="M2 2v8m0-4h25m0-4v8" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="6" r="3.5" fill="currentColor"/></svg>点估计与 95% 区间</span>
+     <span><i></i>校准目标</span>
+    </div>
+   </div>
+   <div class="columns" aria-hidden="true"><span>方法</span><span id="origLabel"></span><span id="altLabel"></span></div>
+   <div id="rows" role="group" aria-label="选择方法查看详情"></div>
+   <div class="axis" aria-hidden="true"><span>选择一行查看详情</span><div id="originalAxis"></div><div id="variantAxis"></div></div>
+   <p class="foot" id="plotNote"></p>
+  </section>
+  <aside aria-labelledby="dtitle">
+   <div class="overline" id="detailLabel"></div>
+   <h2 id="dtitle"></h2>
+   <div id="delta"></div>
+  </aside>
+ </div>
+ <p class="sr" id="status" role="status" aria-atomic="true"></p>
+ <section class="contrast">
+   <div><h2 id="warning"></h2><p id="context"></p></div>
+   <button id="other" type="button"></button>
+ </section>
+ <section id="notes" tabindex="-1" aria-label="统计说明">
+  <h2>怎样解释这组数字</h2>
+  <div id="why"></div>
+  <details id="precision">
+   <summary>查看各方法的精确区间和定线敏感性</summary>
+   <div id="values"></div>
+  </details>
+  <details id="files">
+   <summary>查看分组标识与原始结果文件</summary>
+   <div id="provenance"></div>
+  </details>
+ </section>
+</main>
+<footer class="wrap">Paper Lens 2.0　·　离线实测记录<span>任何一项率都不能解释为某段文字的作者身份概率。</span></footer>
+<script>(() => {
+  'use strict';
+  const source = {"files":{"cutoff-audit.json":"740a3c9304c9e8067f11ef02e40fde6f558ea79e4db7ba1a37b67e6531a82476","results/matched-evaluation.json":"c29759a79fbae83c5794a829a9eff4877d8c7a7d850349b4a4789dd7b821aa19","quantum-revisions/evaluation.json":"10ec8712b029214774dc23a6139ac0f5d1eab59d43eb65c89c50c1d7bfc78961"},"draws":2000,"panels":{"abstract/quantum/test/write":{"source":{"pairs":1114,"cal":1294},"calibration":[1193],"first":"rank","originals":1019,"variants":1019,"paired":true,"p05":{"rank":{"historicalCounts":[46,1010],"thresholdSensitive":[27,3],"joint":{"fpr":[0.045142296,0.028459274,0.064769382],"tpr":[0.991167812,0.984298332,0.996074583],"rocAt":[0.991167812,0.985255152,0.997055937],"meanLowRoc":[0.975296645,0.963757908,0.985078792]},"cut":[58.916050756,57.34480961,60.496827347]},"shift":{"historicalCounts":[52,983],"thresholdSensitive":[31,20],"joint":{"fpr":[0.051030422,0.034347399,0.075564279],"tpr":[0.964671246,0.948969578,0.978410206],"rocAt":[0.964671246,0.945044161,0.976447498],"meanLowRoc":[0.900339092,0.862306991,0.932060502]},"delta":{"fpr":[0.005888126,-0.02060844,0.036334642],"tpr":[-0.026496565,-0.042198234,-0.010794897],"rocAt":[-0.026496565,-0.047105005,-0.01373896],"meanLowRoc":[-0.074957553,-0.113659941,-0.043240886]},"cut":[-0.100410712,-0.159328316,-0.049665758]},"combined":{"historicalCounts":[51,1017],"thresholdSensitive":[23,4],"joint":{"fpr":[0.050049068,0.030421982,0.065750736],"tpr":[0.998037291,0.99313052,1.0],"rocAt":[0.998037291,0.99313052,1.0],"meanLowRoc":[0.987058451,0.97818189,0.994301572]},"delta":{"fpr":[0.004906771,-0.016683023,0.022571148],"tpr":[0.00686948,0.0,0.01373896],"rocAt":[0.00686948,-2.4534e-05,0.01373896],"meanLowRoc":[0.011761805,0.000692413,0.02422226]},"cut":[1.052018441,0.951722755,1.177705331]},"desklib":{"historicalCounts":[55,1019],"thresholdSensitive":[28,0],"joint":{"fpr":[0.053974485,0.038248283,0.074582924],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[1.0,1.0,1.0]},"delta":{"fpr":[0.008832188,-0.015701668,0.036310108],"tpr":[0.008832188,0.003925417,0.015701668],"rocAt":[0.008832188,0.002944063,0.014744848],"meanLowRoc":[0.024703355,0.014921208,0.036242092]},"cut":[6.224761009,5.865336895,6.596520901]},"luca":{"historicalCounts":[55,1019],"thresholdSensitive":[20,0],"joint":{"fpr":[0.053974485,0.034347399,0.067713445],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[0.999961478,0.999807389,1.0]},"delta":{"fpr":[0.008832188,-0.018645731,0.031403337],"tpr":[0.008832188,0.003925417,0.015701668],"rocAt":[0.008832188,0.002944063,0.014744848],"meanLowRoc":[0.024664832,0.01488401,0.036242092]},"cut":[-0.389263153,-0.506076813,-0.225008011]}},"p01":{"rank":{"historicalCounts":[1,945],"thresholdSensitive":[11,123],"joint":{"fpr":[0.000981354,0.0,0.010794897],"tpr":[0.927379784,0.8390579,0.963689892],"rocAt":[0.964671246,0.943081452,0.982335623],"meanLowRoc":[0.938668729,0.911101558,0.963196904]},"cut":[71.823800741,66.956657078,77.480654334]},"shift":{"historicalCounts":[9,890],"thresholdSensitive":[11,76],"joint":{"fpr":[0.008832188,0.003925417,0.019627085],"tpr":[0.873405299,0.83218842,0.91952895],"rocAt":[0.894013739,0.804685967,0.924435721],"meanLowRoc":[0.755044729,0.640523984,0.86447772]},"delta":{"fpr":[0.007850834,-0.001962709,0.017664377],"tpr":[-0.053974485,-0.106967615,0.05986261],"rocAt":[-0.070657507,-0.161923454,-0.033366045],"meanLowRoc":[-0.183624,-0.298595599,-0.076133349]},"cut":[0.188227811,0.090624518,0.264989788]},"combined":{"historicalCounts":[11,1004],"thresholdSensitive":[20,19],"joint":{"fpr":[0.010794897,0.001962709,0.023552502],"tpr":[0.985279686,0.971540726,0.99313052],"rocAt":[0.985279686,0.977428852,0.99313052],"meanLowRoc":[0.962647865,0.930385362,0.986298551]},"delta":{"fpr":[0.009813543,0.0,0.019627085],"tpr":[0.057899902,0.023552502,0.143302257],"rocAt":[0.02060844,0.003925417,0.043179588],"meanLowRoc":[0.023979136,-0.013874341,0.057292045]},"cut":[1.687356887,1.446750415,1.968005136]},"desklib":{"historicalCounts":[9,1019],"thresholdSensitive":[10,0],"joint":{"fpr":[0.008832188,0.002944063,0.018645731],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[1.0,1.0,1.0]},"delta":{"fpr":[0.007850834,-0.001962709,0.016683023],"tpr":[0.072620216,0.036310108,0.1609421],"rocAt":[0.035328754,0.017664377,0.056918548],"meanLowRoc":[0.061331271,0.036803096,0.088898442]},"cut":[8.304593086,7.695621014,8.555586815]},"luca":{"historicalCounts":[8,1019],"thresholdSensitive":[14,0],"joint":{"fpr":[0.007850834,0.000981354,0.017664377],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[0.999807389,0.999036944,1.0]},"delta":{"fpr":[0.00686948,-0.004906771,0.015701668],"tpr":[0.072620216,0.036310108,0.1609421],"rocAt":[0.035328754,0.017664377,0.056918548],"meanLowRoc":[0.06113866,0.036803096,0.088610199]},"cut":[0.333679619,0.07998848,0.550836563]}}},"abstract/quantum/test/complete":{"source":{"pairs":1114,"cal":1294},"calibration":[1193],"first":"rank","originals":1019,"variants":1019,"paired":true,"p05":{"rank":{"historicalCounts":[48,516],"thresholdSensitive":[30,78],"joint":{"fpr":[0.047105005,0.028459274,0.069676153],"tpr":[0.506378803,0.460230618,0.554465162],"rocAt":[0.506378803,0.473994112,0.555446516],"meanLowRoc":[0.403100656,0.360253683,0.447047318]},"cut":[58.916050756,57.04138806,60.501983513]},"shift":{"historicalCounts":[52,575],"thresholdSensitive":[31,106],"joint":{"fpr":[0.051030422,0.034347399,0.077551521],"tpr":[0.564278705,0.516192345,0.644749755],"rocAt":[0.56329735,0.502453386,0.61138371],"meanLowRoc":[0.410633681,0.354770547,0.468258703]},"delta":{"fpr":[0.003925417,-0.022571148,0.037291462],"tpr":[0.057899902,-0.007875368,0.143302257],"rocAt":[0.056918548,-0.014744848,0.110893032],"meanLowRoc":[0.007533026,-0.062860966,0.076014532]},"cut":[-0.100410712,-0.161645015,-0.049665758]},"combined":{"historicalCounts":[51,769],"thresholdSensitive":[24,98],"joint":{"fpr":[0.050049068,0.031403337,0.06673209],"tpr":[0.754661433,0.680078508,0.793915604],"rocAt":[0.753680079,0.698724239,0.803729146],"meanLowRoc":[0.574879064,0.51084423,0.642026641]},"delta":{"fpr":[0.002944063,-0.019627085,0.022571148],"tpr":[0.24828263,0.179587831,0.291486752],"rocAt":[0.247301276,0.183513248,0.295412169],"meanLowRoc":[0.171778408,0.111437978,0.232389915]},"cut":[1.052018441,0.945462831,1.177705331]},"desklib":{"historicalCounts":[56,983],"thresholdSensitive":[29,22],"joint":{"fpr":[0.054955839,0.039254171,0.075564279],"tpr":[0.964671246,0.947988224,0.976447498],"rocAt":[0.957801766,0.938174681,0.974484789],"meanLowRoc":[0.897148487,0.869665752,0.923177705]},"delta":{"fpr":[0.007850834,-0.018645731,0.037291462],"tpr":[0.458292444,0.40922473,0.504440628],"rocAt":[0.451422964,0.398405299,0.488714426],"meanLowRoc":[0.494047831,0.443807163,0.542817142]},"cut":[6.224761009,5.868609428,6.596520901]},"luca":{"historicalCounts":[55,942],"thresholdSensitive":[20,24],"joint":{"fpr":[0.053974485,0.035328754,0.068694799],"tpr":[0.924435721,0.89892051,0.942100098],"rocAt":[0.918547596,0.897939156,0.942100098],"meanLowRoc":[0.864462359,0.837033748,0.89185358]},"delta":{"fpr":[0.00686948,-0.022571148,0.029440628],"tpr":[0.418056919,0.364082434,0.465161923],"rocAt":[0.412168793,0.361138371,0.451422964],"meanLowRoc":[0.461361704,0.411453001,0.509786938]},"cut":[-0.389263153,-0.506226707,-0.225008011]}},"p01":{"rank":{"historicalCounts":[1,215],"thresholdSensitive":[11,179],"joint":{"fpr":[0.000981354,0.0,0.009813543],"tpr":[0.210991168,0.126594701,0.310107949],"rocAt":[0.310107949,0.266928361,0.39548577],"meanLowRoc":[0.257813997,0.215154171,0.316215435]},"cut":[71.823800741,66.956657078,77.480654334]},"shift":{"historicalCounts":[9,307],"thresholdSensitive":[11,144],"joint":{"fpr":[0.008832188,0.002944063,0.018645731],"tpr":[0.301275761,0.242369971,0.398429833],"rocAt":[0.338567223,0.208022571,0.410206084],"meanLowRoc":[0.19218268,0.109121515,0.300552289]},"delta":{"fpr":[0.007850834,-0.001962709,0.017664377],"tpr":[0.090284593,-0.02747792,0.23454367],"rocAt":[0.028459274,-0.134445535,0.113837095],"meanLowRoc":[-0.065631317,-0.165905788,0.051263963]},"cut":[0.188227811,0.090624518,0.264989788]},"combined":{"historicalCounts":[11,474],"thresholdSensitive":[20,231],"joint":{"fpr":[0.010794897,0.001962709,0.023552502],"tpr":[0.465161923,0.3297105,0.561334642],"rocAt":[0.432777233,0.375858685,0.541707556],"meanLowRoc":[0.339553392,0.255644015,0.440996893]},"delta":{"fpr":[0.009813543,0.0,0.019627085],"tpr":[0.254170756,0.138370952,0.353287537],"rocAt":[0.122669284,0.041192345,0.227698724],"meanLowRoc":[0.081739395,-0.010926402,0.177740184]},"cut":[1.687356887,1.446750415,1.968005136]},"desklib":{"historicalCounts":[9,846],"thresholdSensitive":[10,92],"joint":{"fpr":[0.008832188,0.002944063,0.018645731],"tpr":[0.830225711,0.789008832,0.894995093],"rocAt":[0.858684985,0.793915604,0.908734053],"meanLowRoc":[0.791656274,0.753837659,0.843058267]},"delta":{"fpr":[0.007850834,-0.001962709,0.016683023],"tpr":[0.619234544,0.532875368,0.729170756],"rocAt":[0.548577036,0.435721295,0.608464181],"meanLowRoc":[0.533842276,0.467401703,0.60102356]},"cut":[8.304593086,7.714755535,8.555586815]},"luca":{"historicalCounts":[8,822],"thresholdSensitive":[14,129],"joint":{"fpr":[0.007850834,0.000981354,0.016683023],"tpr":[0.806673209,0.730103042,0.861629048],"rocAt":[0.844946026,0.779195289,0.873405299],"meanLowRoc":[0.763086248,0.706123641,0.823112747]},"delta":{"fpr":[0.00686948,-0.003925417,0.015701668],"tpr":[0.595682041,0.482801766,0.700686948],"rocAt":[0.534838077,0.42392051,0.582924436],"meanLowRoc":[0.505272251,0.422827514,0.582435155]},"cut":[0.333679619,0.07998848,0.550836563]}}},"abstract/quantum/test/polish":{"source":{"pairs":1114,"cal":1294},"calibration":[1193],"first":"rank","originals":1015,"variants":1015,"paired":true,"p05":{"rank":{"historicalCounts":[47,559],"thresholdSensitive":[26,55],"joint":{"fpr":[0.046305419,0.028571429,0.066009852],"tpr":[0.550738916,0.508374384,0.593103448],"rocAt":[0.555665025,0.524137931,0.608891626],"meanLowRoc":[0.461821447,0.419655536,0.504146667]},"cut":[58.916050756,57.35258965,60.496827347]},"shift":{"historicalCounts":[52,672],"thresholdSensitive":[31,96],"joint":{"fpr":[0.051231527,0.033497537,0.076847291],"tpr":[0.662068966,0.613793103,0.720221675],"rocAt":[0.660098522,0.603940887,0.701477833],"meanLowRoc":[0.517042394,0.463476182,0.576562887]},"delta":{"fpr":[0.004926108,-0.021674877,0.037438424],"tpr":[0.111330049,0.051206897,0.181280788],"rocAt":[0.104433498,0.033472906,0.15270936],"meanLowRoc":[0.055220947,-0.010798369,0.123635007]},"cut":[-0.100410712,-0.159328316,-0.042049286]},"combined":{"historicalCounts":[51,792],"thresholdSensitive":[23,67],"joint":{"fpr":[0.050246305,0.030541872,0.066009852],"tpr":[0.780295567,0.737931034,0.822660099],"rocAt":[0.777339901,0.745812808,0.833497537],"meanLowRoc":[0.645077532,0.58904499,0.702530637]},"delta":{"fpr":[0.003940887,-0.01773399,0.021674877],"tpr":[0.22955665,0.185221675,0.273891626],"rocAt":[0.221674877,0.17635468,0.273916256],"meanLowRoc":[0.183256085,0.131405154,0.236496275]},"cut":[1.052018441,0.951566257,1.177705331]},"desklib":{"historicalCounts":[56,758],"thresholdSensitive":[29,85],"joint":{"fpr":[0.055172414,0.039408867,0.077832512],"tpr":[0.74679803,0.700492611,0.793103448],"rocAt":[0.724137931,0.678817734,0.777339901],"meanLowRoc":[0.58160596,0.531808586,0.634722512]},"delta":{"fpr":[0.008866995,-0.014778325,0.038423645],"tpr":[0.196059113,0.135960591,0.25320197],"rocAt":[0.168472906,0.099482759,0.226600985],"meanLowRoc":[0.119784513,0.056662137,0.184749448]},"cut":[6.224761009,5.865336895,6.625911236]},"luca":{"historicalCounts":[55,923],"thresholdSensitive":[22,37],"joint":{"fpr":[0.054187192,0.033497537,0.068965517],"tpr":[0.909359606,0.878817734,0.933004926],"rocAt":[0.902463054,0.877832512,0.935960591],"meanLowRoc":[0.824887767,0.789385328,0.859982043]},"delta":{"fpr":[0.007881773,-0.020689655,0.030541872],"tpr":[0.35862069,0.309334975,0.404950739],"rocAt":[0.34679803,0.292586207,0.391133005],"meanLowRoc":[0.36306632,0.308738746,0.418395496]},"cut":[-0.389263153,-0.512072563,-0.222896156]}},"p01":{"rank":{"historicalCounts":[1,289],"thresholdSensitive":[10,203],"joint":{"fpr":[0.000985222,0.0,0.009852217],"tpr":[0.284729064,0.177339901,0.378349754],"rocAt":[0.387192118,0.326108374,0.4591133],"meanLowRoc":[0.323807906,0.27117717,0.388251717]},"cut":[71.823800741,66.956657078,77.480654334]},"shift":{"historicalCounts":[9,429],"thresholdSensitive":[11,133],"joint":{"fpr":[0.008866995,0.003940887,0.017758621],"tpr":[0.422660099,0.367463054,0.516280788],"rocAt":[0.454187192,0.336921182,0.529064039],"meanLowRoc":[0.294610401,0.186905409,0.423497537]},"delta":{"fpr":[0.007881773,-0.001970443,0.016748768],"tpr":[0.137931034,0.03546798,0.297536946],"rocAt":[0.066995074,-0.079802956,0.162561576],"meanLowRoc":[-0.029197505,-0.151158849,0.105195831]},"cut":[0.188227811,0.090624518,0.264989788]},"combined":{"historicalCounts":[11,560],"thresholdSensitive":[20,197],"joint":{"fpr":[0.010837438,0.001970443,0.02364532],"tpr":[0.551724138,0.449261084,0.647315271],"rocAt":[0.526108374,0.477832512,0.622660099],"meanLowRoc":[0.443019729,0.354074595,0.533918076]},"delta":{"fpr":[0.009852217,0.0,0.020689655],"tpr":[0.266995074,0.165517241,0.383275862],"rocAt":[0.138916256,0.068940887,0.235492611],"meanLowRoc":[0.119211823,0.020109078,0.209605426]},"cut":[1.687356887,1.446750415,1.968005136]},"desklib":{"historicalCounts":[9,464],"thresholdSensitive":[10,130],"joint":{"fpr":[0.008866995,0.002955665,0.018719212],"tpr":[0.457142857,0.400985222,0.544852217],"rocAt":[0.496551724,0.409852217,0.571428571],"meanLowRoc":[0.399388483,0.346495426,0.471627921]},"delta":{"fpr":[0.007881773,-0.000985222,0.016773399],"tpr":[0.172413793,0.084704433,0.320221675],"rocAt":[0.109359606,-0.016748768,0.197044335],"meanLowRoc":[0.075580577,-0.005190128,0.159023636]},"cut":[8.304593086,7.695621014,8.555586815]},"luca":{"historicalCounts":[8,760],"thresholdSensitive":[14,199],"joint":{"fpr":[0.007881773,0.000985222,0.016748768],"tpr":[0.748768473,0.624630542,0.822684729],"rocAt":[0.791133005,0.698522167,0.838423645],"meanLowRoc":[0.681836492,0.609095101,0.759911306]},"delta":{"fpr":[0.006896552,-0.003940887,0.014778325],"tpr":[0.464039409,0.319187192,0.59408867],"rocAt":[0.403940887,0.283743842,0.472906404],"meanLowRoc":[0.358028586,0.261504162,0.451410736]},"cut":[0.333679619,0.07998848,0.550836563]}}},"abstract/quantum/later/write":{"source":{"pairs":570,"cal":1294},"calibration":[1193],"first":"rank","originals":540,"variants":540,"paired":true,"p05":{"rank":{"historicalCounts":[22,534],"thresholdSensitive":[7,5],"joint":{"fpr":[0.040740741,0.024074074,0.061111111],"tpr":[0.988888889,0.979583333,0.998148148],"rocAt":[0.994444444,0.981481481,1.0],"meanLowRoc":[0.955006859,0.911244856,0.983676269]},"cut":[58.916050756,57.35258965,60.496827347]},"shift":{"historicalCounts":[19,510],"thresholdSensitive":[19,15],"joint":{"fpr":[0.035185185,0.018518519,0.068518519],"tpr":[0.944444444,0.924074074,0.97037037],"rocAt":[0.951851852,0.931481481,0.974074074],"meanLowRoc":[0.906515775,0.872755487,0.936421468]},"delta":{"fpr":[-0.005555556,-0.02962963,0.035185185],"tpr":[-0.044444444,-0.066666667,-0.018472222],"rocAt":[-0.042592593,-0.061111111,-0.016666667],"meanLowRoc":[-0.048491084,-0.094032922,0.001997599]},"cut":[-0.100410712,-0.159328316,-0.049665758]},"combined":{"historicalCounts":[18,538],"thresholdSensitive":[16,1],"joint":{"fpr":[0.033333333,0.016666667,0.057407407],"tpr":[0.996296296,0.990740741,1.0],"rocAt":[0.998148148,0.992592593,1.0],"meanLowRoc":[0.993484225,0.986762689,0.998628258]},"delta":{"fpr":[-0.007407407,-0.02962963,0.018518519],"tpr":[0.007407407,-0.001851852,0.018518519],"rocAt":[0.003703704,-0.003703704,0.016666667],"meanLowRoc":[0.038477366,0.010217764,0.081757545]},"cut":[1.052018441,0.951722755,1.177705331]},"desklib":{"historicalCounts":[36,539],"thresholdSensitive":[16,0],"joint":{"fpr":[0.066666667,0.042592593,0.088888889],"tpr":[0.998148148,0.994444444,1.0],"rocAt":[0.998148148,0.994444444,1.0],"meanLowRoc":[0.997530864,0.993278464,1.0]},"delta":{"fpr":[0.025925926,-0.003703704,0.053703704],"tpr":[0.009259259,0.0,0.018518519],"rocAt":[0.003703704,-0.001851852,0.016666667],"meanLowRoc":[0.042524005,0.013648834,0.085001715]},"cut":[6.224761009,5.865336895,6.596520901]},"luca":{"historicalCounts":[27,540],"thresholdSensitive":[10,0],"joint":{"fpr":[0.05,0.027777778,0.068518519],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[0.999657064,0.998628258,1.0]},"delta":{"fpr":[0.009259259,-0.02037037,0.033333333],"tpr":[0.011111111,0.001851852,0.020416667],"rocAt":[0.005555556,0.0,0.018518519],"meanLowRoc":[0.044650206,0.016049383,0.088684842]},"cut":[-0.389263153,-0.512072563,-0.225008011]}},"p01":{"rank":{"historicalCounts":[3,496],"thresholdSensitive":[3,57],"joint":{"fpr":[0.005555556,0.0,0.012962963],"tpr":[0.918518519,0.838888889,0.962962963],"rocAt":[0.961111111,0.887037037,0.97962963],"meanLowRoc":[0.847942387,0.667978395,0.960975652]},"cut":[71.823800741,66.956657078,77.480654334]},"shift":{"historicalCounts":[6,472],"thresholdSensitive":[4,28],"joint":{"fpr":[0.011111111,0.003703704,0.022222222],"tpr":[0.874074074,0.824074074,0.909259259],"rocAt":[0.851851852,0.8,0.927777778],"meanLowRoc":[0.81138546,0.760488683,0.877434842]},"delta":{"fpr":[0.005555556,-0.003703704,0.018518519],"tpr":[-0.044444444,-0.107407407,0.042638889],"rocAt":[-0.109259259,-0.161111111,-0.003657407],"meanLowRoc":[-0.036556927,-0.161284294,0.158161866]},"cut":[0.188227811,0.090624518,0.264989788]},"combined":{"historicalCounts":[2,524],"thresholdSensitive":[4,18],"joint":{"fpr":[0.003703704,0.0,0.011111111],"tpr":[0.97037037,0.946296296,0.990740741],"rocAt":[0.994444444,0.975925926,1.0],"meanLowRoc":[0.980041152,0.962208505,0.995404664]},"delta":{"fpr":[-0.001851852,-0.011111111,0.007407407],"tpr":[0.051851852,0.016666667,0.12962963],"rocAt":[0.033333333,0.009212963,0.103703704],"meanLowRoc":[0.132098765,0.01789952,0.311934156]},"cut":[1.687356887,1.446750415,1.968005136]},"desklib":{"historicalCounts":[6,539],"thresholdSensitive":[7,0],"joint":{"fpr":[0.011111111,0.003703704,0.025925926],"tpr":[0.998148148,0.994444444,1.0],"rocAt":[0.998148148,0.992592593,1.0],"meanLowRoc":[0.995061728,0.987585734,1.0]},"delta":{"fpr":[0.005555556,-0.001851852,0.022222222],"tpr":[0.07962963,0.036990741,0.161111111],"rocAt":[0.037037037,0.016666667,0.111111111],"meanLowRoc":[0.147119342,0.033398491,0.329641632]},"cut":[8.304593086,7.695621014,8.555586815]},"luca":{"historicalCounts":[6,540],"thresholdSensitive":[7,0],"joint":{"fpr":[0.011111111,0.001851852,0.022222222],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[0.998285322,0.993141289,1.0]},"delta":{"fpr":[0.005555556,-0.005555556,0.018518519],"tpr":[0.081481481,0.037037037,0.161111111],"rocAt":[0.038888889,0.02037037,0.112962963],"meanLowRoc":[0.150342936,0.037309671,0.330411523]},"cut":[0.333679619,0.07998848,0.550836563]}}},"abstract/quantum/later/complete":{"source":{"pairs":570,"cal":1294},"calibration":[1193],"first":"rank","originals":539,"variants":539,"paired":true,"p05":{"rank":{"historicalCounts":[22,253],"thresholdSensitive":[9,40],"joint":{"fpr":[0.040816327,0.022263451,0.06122449],"tpr":[0.469387755,0.41187384,0.530612245],"rocAt":[0.515769944,0.426716141,0.597402597],"meanLowRoc":[0.363216428,0.291216814,0.444688078]},"cut":[58.916050756,57.04138806,60.496827347]},"shift":{"historicalCounts":[19,287],"thresholdSensitive":[19,53],"joint":{"fpr":[0.035250464,0.018552876,0.070500928],"tpr":[0.532467532,0.469387755,0.604823748],"rocAt":[0.562152134,0.506493506,0.61038961],"meanLowRoc":[0.417377745,0.34216184,0.495627511]},"delta":{"fpr":[-0.005565863,-0.031539889,0.037105751],"tpr":[0.063079777,-0.020408163,0.148423006],"rocAt":[0.046382189,-0.048237477,0.142857143],"meanLowRoc":[0.054161317,-0.059484598,0.158699801]},"cut":[-0.100410712,-0.157862962,-0.049665758]},"combined":{"historicalCounts":[18,388],"thresholdSensitive":[16,53],"joint":{"fpr":[0.033395176,0.016697588,0.059369202],"tpr":[0.719851577,0.630797774,0.764378479],"rocAt":[0.74025974,0.699443414,0.786641929],"meanLowRoc":[0.634243308,0.570749447,0.693663797]},"delta":{"fpr":[-0.00742115,-0.029684601,0.018552876],"tpr":[0.250463822,0.166929499,0.298701299],"rocAt":[0.224489796,0.150231911,0.315445269],"meanLowRoc":[0.271026879,0.179490209,0.356236124]},"cut":[1.052018441,0.945462831,1.177705331]},"desklib":{"historicalCounts":[36,521],"thresholdSensitive":[16,6],"joint":{"fpr":[0.066790353,0.040816327,0.089053803],"tpr":[0.966604824,0.94619666,0.979591837],"rocAt":[0.957328386,0.927643785,0.975881262],"meanLowRoc":[0.881808888,0.831375271,0.928290296]},"delta":{"fpr":[0.025974026,-0.003710575,0.051948052],"tpr":[0.497217069,0.434137291,0.551020408],"rocAt":[0.441558442,0.358024119,0.52690167],"meanLowRoc":[0.51859246,0.433345524,0.595823366]},"cut":[6.224761009,5.865336895,6.596520901]},"luca":{"historicalCounts":[27,488],"thresholdSensitive":[11,17],"joint":{"fpr":[0.050092764,0.027829314,0.070500928],"tpr":[0.905380334,0.868274583,0.929499072],"rocAt":[0.905380334,0.866419295,0.93877551],"meanLowRoc":[0.828208632,0.777753588,0.874633503]},"delta":{"fpr":[0.009276438,-0.018552876,0.033395176],"tpr":[0.435992579,0.369155844,0.493506494],"rocAt":[0.38961039,0.302411874,0.478664193],"meanLowRoc":[0.464992204,0.372294085,0.54842748]},"cut":[-0.389263153,-0.512072563,-0.222896156]}},"p01":{"rank":{"historicalCounts":[3,89],"thresholdSensitive":[3,98],"joint":{"fpr":[0.005565863,0.0,0.012987013],"tpr":[0.165120594,0.081632653,0.27458256],"rocAt":[0.285714286,0.133580705,0.367346939],"meanLowRoc":[0.16799474,0.062202474,0.295760633]},"cut":[71.823800741,66.956657078,77.480654334]},"shift":{"historicalCounts":[6,147],"thresholdSensitive":[4,61],"joint":{"fpr":[0.011131725,0.003710575,0.022263451],"tpr":[0.272727273,0.220779221,0.367346939],"rocAt":[0.248608534,0.192949907,0.428571429],"meanLowRoc":[0.204893966,0.163423212,0.311385752]},"delta":{"fpr":[0.005565863,-0.003710575,0.018552876],"tpr":[0.107606679,-0.005565863,0.248608534],"rocAt":[-0.037105751,-0.133580705,0.192949907],"meanLowRoc":[0.036899226,-0.091960478,0.18714697]},"cut":[0.188227811,0.090624518,0.264989788]},"combined":{"historicalCounts":[2,226],"thresholdSensitive":[4,115],"joint":{"fpr":[0.003710575,0.0,0.011131725],"tpr":[0.419294991,0.304267161,0.519526902],"rocAt":[0.571428571,0.441512059,0.638218924],"meanLowRoc":[0.470919486,0.400525177,0.572161823]},"delta":{"fpr":[-0.001855288,-0.011131725,0.00742115],"tpr":[0.254174397,0.150278293,0.359972171],"rocAt":[0.285714286,0.139146568,0.445269017],"meanLowRoc":[0.302924746,0.160051167,0.457182958]},"cut":[1.687356887,1.446750415,1.968005136]},"desklib":{"historicalCounts":[6,461],"thresholdSensitive":[7,45],"joint":{"fpr":[0.011131725,0.003710575,0.025974026],"tpr":[0.85528757,0.816326531,0.920222635],"rocAt":[0.851576994,0.736549165,0.920222635],"meanLowRoc":[0.714237525,0.594059466,0.855866874]},"delta":{"fpr":[0.005565863,-0.001855288,0.020408163],"tpr":[0.690166976,0.597402597,0.80890538],"rocAt":[0.565862709,0.419248609,0.710575139],"meanLowRoc":[0.546242785,0.368274583,0.717760592]},"cut":[8.304593086,7.695621014,8.555586815]},"luca":{"historicalCounts":[6,426],"thresholdSensitive":[7,72],"joint":{"fpr":[0.011131725,0.001855288,0.024118738],"tpr":[0.790352505,0.706864564,0.851576994],"rocAt":[0.790352505,0.680890538,0.860853432],"meanLowRoc":[0.675730842,0.566721425,0.793123733]},"delta":{"fpr":[0.005565863,-0.005565863,0.020408163],"tpr":[0.625231911,0.497217069,0.730983302],"rocAt":[0.504638219,0.369155844,0.677272727],"meanLowRoc":[0.507736102,0.340261547,0.669928938]},"cut":[0.333679619,0.07998848,0.550836563]}}},"abstract/quantum/later/polish":{"source":{"pairs":570,"cal":1294},"calibration":[1193],"first":"rank","originals":535,"variants":535,"paired":true,"p05":{"rank":{"historicalCounts":[22,304],"thresholdSensitive":[7,42],"joint":{"fpr":[0.041121495,0.022429907,0.059813084],"tpr":[0.568224299,0.510280374,0.622429907],"rocAt":[0.6,0.528925234,0.659813084],"meanLowRoc":[0.458572801,0.386329374,0.534081579]},"cut":[58.916050756,57.35258965,60.703073989]},"shift":{"historicalCounts":[19,353],"thresholdSensitive":[21,42],"joint":{"fpr":[0.035514019,0.018691589,0.071028037],"tpr":[0.659813084,0.614953271,0.723364486],"rocAt":[0.68411215,0.639252336,0.730841121],"meanLowRoc":[0.564485981,0.496740327,0.633069264]},"delta":{"fpr":[-0.005607477,-0.029906542,0.037383178],"tpr":[0.091588785,0.029859813,0.173831776],"rocAt":[0.08411215,0.011214953,0.168224299],"meanLowRoc":[0.10591318,0.003859289,0.200216613]},"cut":[-0.100410712,-0.161645015,-0.042049286]},"combined":{"historicalCounts":[18,411],"thresholdSensitive":[16,39],"joint":{"fpr":[0.03364486,0.018691589,0.057943925],"tpr":[0.768224299,0.708411215,0.81682243],"rocAt":[0.801869159,0.753271028,0.841121495],"meanLowRoc":[0.719556293,0.668568434,0.769342737]},"delta":{"fpr":[-0.007476636,-0.028037383,0.01682243],"tpr":[0.2,0.142056075,0.252336449],"rocAt":[0.201869159,0.134579439,0.272897196],"meanLowRoc":[0.260983492,0.182174862,0.334641017]},"cut":[1.052018441,0.951566257,1.180600119]},"desklib":{"historicalCounts":[35,412],"thresholdSensitive":[16,38],"joint":{"fpr":[0.065420561,0.039252336,0.087850467],"tpr":[0.770093458,0.721495327,0.818691589],"rocAt":[0.736448598,0.669158879,0.796261682],"meanLowRoc":[0.590689143,0.514872041,0.670393047]},"delta":{"fpr":[0.024299065,-0.005607477,0.05046729],"tpr":[0.201869159,0.138317757,0.265420561],"rocAt":[0.136448598,0.048598131,0.218691589],"meanLowRoc":[0.132116342,0.039109092,0.222484933]},"cut":[6.224761009,5.865336895,6.596520901]},"luca":{"historicalCounts":[26,494],"thresholdSensitive":[10,14],"joint":{"fpr":[0.048598131,0.028037383,0.06728972],"tpr":[0.923364486,0.895327103,0.947663551],"rocAt":[0.927102804,0.897196262,0.955140187],"meanLowRoc":[0.833050921,0.772778409,0.890089964]},"delta":{"fpr":[0.007476636,-0.020560748,0.031775701],"tpr":[0.355140187,0.299065421,0.414953271],"rocAt":[0.327102804,0.263504673,0.403738318],"meanLowRoc":[0.37447812,0.283848371,0.468307712]},"cut":[-0.389263153,-0.512072563,-0.225008011]}},"p01":{"rank":{"historicalCounts":[3,153],"thresholdSensitive":[3,101],"joint":{"fpr":[0.005607477,0.0,0.013084112],"tpr":[0.285981308,0.168224299,0.377570093],"rocAt":[0.385046729,0.254205607,0.476635514],"meanLowRoc":[0.251934667,0.108926107,0.396267796]},"cut":[71.823800741,66.956657078,77.480654334]},"shift":{"historicalCounts":[6,247],"thresholdSensitive":[4,64],"joint":{"fpr":[0.011214953,0.003738318,0.022429907],"tpr":[0.461682243,0.388785047,0.536448598],"rocAt":[0.41682243,0.360700935,0.588831776],"meanLowRoc":[0.363717355,0.306712377,0.474880339]},"delta":{"fpr":[0.005607477,-0.003738318,0.018691589],"tpr":[0.175700935,0.065373832,0.327102804],"rocAt":[0.031775701,-0.072897196,0.235514019],"meanLowRoc":[0.111782688,-0.042067866,0.298366233]},"cut":[0.188227811,0.090624518,0.264989788]},"combined":{"historicalCounts":[2,306],"thresholdSensitive":[4,105],"joint":{"fpr":[0.003738318,0.0,0.011214953],"tpr":[0.571962617,0.446728972,0.654205607],"rocAt":[0.682242991,0.585046729,0.738317757],"meanLowRoc":[0.605729758,0.541266923,0.689315661]},"delta":{"fpr":[-0.001869159,-0.011214953,0.007476636],"tpr":[0.285981308,0.175700935,0.401869159],"rocAt":[0.297196262,0.170046729,0.429906542],"meanLowRoc":[0.353795091,0.195466853,0.528330859]},"cut":[1.687356887,1.446750415,1.968005136]},"desklib":{"historicalCounts":[6,265],"thresholdSensitive":[4,78],"joint":{"fpr":[0.011214953,0.003738318,0.024299065],"tpr":[0.495327103,0.43364486,0.618691589],"rocAt":[0.491588785,0.360700935,0.622429907],"meanLowRoc":[0.340658573,0.23381518,0.514226133]},"delta":{"fpr":[0.005607477,-0.001869159,0.018691589],"tpr":[0.209345794,0.127102804,0.386915888],"rocAt":[0.106542056,-0.061728972,0.269205607],"meanLowRoc":[0.088723906,-0.08162809,0.288860162]},"cut":[8.304593086,7.714277172,8.555586815]},"luca":{"historicalCounts":[6,411],"thresholdSensitive":[6,90],"joint":{"fpr":[0.011214953,0.001869159,0.020560748],"tpr":[0.768224299,0.661682243,0.841121495],"rocAt":[0.760747664,0.637383178,0.876682243],"meanLowRoc":[0.631478732,0.518206394,0.77836929]},"delta":{"fpr":[0.005607477,-0.005607477,0.018691589],"tpr":[0.482242991,0.360747664,0.61682243],"rocAt":[0.375700935,0.21682243,0.553364486],"meanLowRoc":[0.379544065,0.195573849,0.591726352]},"cut":[0.333679619,0.07998848,0.550836563]}}},"abstract/physics/test/write":{"source":{"pairs":1170,"cal":1415},"calibration":[1361],"first":"rank","originals":1100,"variants":1100,"paired":true,"p05":{"rank":{"historicalCounts":[63,1089],"thresholdSensitive":[25,5],"joint":{"fpr":[0.057272727,0.039090909,0.076363636],"tpr":[0.99,0.984545455,0.996363636],"rocAt":[0.99,0.982727273,0.995454545],"meanLowRoc":[0.962809917,0.942841736,0.978100413]},"cut":[54.619819777,53.466118344,56.412240325]},"shift":{"historicalCounts":[53,1054],"thresholdSensitive":[13,16],"joint":{"fpr":[0.048181818,0.033636364,0.060931818],"tpr":[0.958181818,0.943636364,0.970909091],"rocAt":[0.962727273,0.945454545,0.98],"meanLowRoc":[0.924297521,0.904115289,0.943208678]},"delta":{"fpr":[-0.009090909,-0.033636364,0.011818182],"tpr":[-0.031818182,-0.047272727,-0.018181818],"rocAt":[-0.027272727,-0.045454545,-0.009090909],"meanLowRoc":[-0.038512397,-0.063770248,-0.01097438]},"cut":[-0.027615383,-0.057894883,0.015197665]},"combined":{"historicalCounts":[43,1097],"thresholdSensitive":[28,1],"joint":{"fpr":[0.039090909,0.025454545,0.058181818],"tpr":[0.997272727,0.993636364,1.0],"rocAt":[0.998181818,0.995454545,1.0],"meanLowRoc":[0.993107438,0.988015702,0.997090909]},"delta":{"fpr":[-0.018181818,-0.035454545,0.000909091],"tpr":[0.007272727,0.000909091,0.01275],"rocAt":[0.008181818,0.002727273,0.015454545],"meanLowRoc":[0.030297521,0.01626405,0.048281818]},"cut":[1.097665517,0.976211014,1.195888587]},"desklib":{"historicalCounts":[65,1099],"thresholdSensitive":[31,0],"joint":{"fpr":[0.059090909,0.040909091,0.083636364],"tpr":[0.999090909,0.997272727,1.0],"rocAt":[0.999090909,0.997272727,1.0],"meanLowRoc":[0.998347107,0.995900413,0.999933884]},"delta":{"fpr":[0.001818182,-0.021818182,0.030909091],"tpr":[0.009090909,0.002727273,0.014545455],"rocAt":[0.009090909,0.003636364,0.016363636],"meanLowRoc":[0.03553719,0.020511983,0.054845868]},"cut":[5.013284683,4.673966885,5.26957655]},"luca":{"historicalCounts":[51,1100],"thresholdSensitive":[29,0],"joint":{"fpr":[0.046363636,0.03,0.067272727],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[0.999140496,0.997966942,0.999867769]},"delta":{"fpr":[-0.010909091,-0.033659091,0.014545455],"tpr":[0.01,0.003636364,0.015454545],"rocAt":[0.01,0.004545455,0.017272727],"meanLowRoc":[0.036330579,0.021123554,0.056]},"cut":[-0.757214546,-0.954334259,-0.570129395]}},"p01":{"rank":{"historicalCounts":[12,1061],"thresholdSensitive":[11,51],"joint":{"fpr":[0.010909091,0.003636364,0.018181818],"tpr":[0.964545455,0.93,0.977272727],"rocAt":[0.964545455,0.919977273,0.979090909],"meanLowRoc":[0.884545455,0.809907025,0.944710744]},"cut":[66.376869129,63.136406563,71.022640736]},"shift":{"historicalCounts":[9,996],"thresholdSensitive":[12,70],"joint":{"fpr":[0.008181818,0.001818182,0.018181818],"tpr":[0.905454545,0.860909091,0.932727273],"rocAt":[0.910909091,0.882704545,0.937272727],"meanLowRoc":[0.850909091,0.796018595,0.900010331]},"delta":{"fpr":[-0.002727273,-0.012727273,0.01],"tpr":[-0.059090909,-0.104545455,-0.020909091],"rocAt":[-0.053636364,-0.084545455,-0.001818182],"meanLowRoc":[-0.033636364,-0.115291322,0.053144628]},"cut":[0.217896357,0.148927005,0.328273347]},"combined":{"historicalCounts":[10,1094],"thresholdSensitive":[7,7],"joint":{"fpr":[0.009090909,0.003636364,0.017272727],"tpr":[0.994545455,0.989068182,0.998181818],"rocAt":[0.994545455,0.980909091,0.998204545],"meanLowRoc":[0.977933884,0.96206405,0.990745868]},"delta":{"fpr":[-0.001818182,-0.007272727,0.005454545],"tpr":[0.03,0.017272727,0.062727273],"rocAt":[0.03,0.015454545,0.068181818],"meanLowRoc":[0.09338843,0.038342975,0.161582645]},"cut":[1.539838589,1.425320314,1.75557975]},"desklib":{"historicalCounts":[11,1099],"thresholdSensitive":[12,1],"joint":{"fpr":[0.01,0.002727273,0.019090909],"tpr":[0.999090909,0.997272727,1.0],"rocAt":[0.999090909,0.997272727,1.0],"meanLowRoc":[0.995371901,0.988677686,0.999669421]},"delta":{"fpr":[-0.000909091,-0.009090909,0.01],"tpr":[0.034545455,0.021818182,0.069090909],"rocAt":[0.034545455,0.02,0.079113636],"meanLowRoc":[0.110826446,0.052892562,0.18414876]},"cut":[7.043166637,6.657021999,7.742699146]},"luca":{"historicalCounts":[10,1099],"thresholdSensitive":[14,3],"joint":{"fpr":[0.009090909,0.001818182,0.018181818],"tpr":[0.999090909,0.995454545,1.0],"rocAt":[0.999090909,0.996363636,1.0],"meanLowRoc":[0.996033058,0.991154959,0.999338843]},"delta":{"fpr":[-0.001818182,-0.011818182,0.009090909],"tpr":[0.034545455,0.020909091,0.067295455],"rocAt":[0.034545455,0.02,0.079113636],"meanLowRoc":[0.111487603,0.051640496,0.186033058]},"cut":[0.243759155,-0.060364723,0.55280304]}}},"abstract/physics/test/complete":{"source":{"pairs":1170,"cal":1415},"calibration":[1361],"first":"rank","originals":1049,"variants":1049,"paired":true,"p05":{"rank":{"historicalCounts":[63,560],"thresholdSensitive":[23,72],"joint":{"fpr":[0.060057197,0.040038132,0.077216397],"tpr":[0.533841754,0.482364156,0.579599619],"rocAt":[0.497616778,0.461391802,0.557673975],"meanLowRoc":[0.343981876,0.291696073,0.399654194]},"cut":[54.619819777,53.574347331,56.412240325]},"shift":{"historicalCounts":[48,620],"thresholdSensitive":[12,84],"joint":{"fpr":[0.045757865,0.030505243,0.059103908],"tpr":[0.591039085,0.532888465,0.632030505],"rocAt":[0.617731173,0.539561487,0.672068637],"meanLowRoc":[0.457916705,0.40655845,0.518074843]},"delta":{"fpr":[-0.014299333,-0.037178265,0.0085796],"tpr":[0.057197331,-0.015252622,0.120114395],"rocAt":[0.120114395,0.02478551,0.179218303],"meanLowRoc":[0.113934829,0.040645865,0.193901042]},"cut":[-0.027615383,-0.057894883,0.011581993]},"combined":{"historicalCounts":[42,778],"thresholdSensitive":[26,97],"joint":{"fpr":[0.040038132,0.025738799,0.05815062],"tpr":[0.741658723,0.687321258,0.795042898],"rocAt":[0.775977121,0.726406101,0.824618684],"meanLowRoc":[0.617543968,0.555491566,0.67852935]},"delta":{"fpr":[-0.020019066,-0.037178265,0.0],"tpr":[0.207816969,0.154432793,0.26406101],"rocAt":[0.278360343,0.219256435,0.327955195],"meanLowRoc":[0.273562092,0.222447453,0.324202064]},"cut":[1.097665517,0.980280695,1.195888587]},"desklib":{"historicalCounts":[63,1015],"thresholdSensitive":[27,11],"joint":{"fpr":[0.060057197,0.041944709,0.084842707],"tpr":[0.967588179,0.954242135,0.978074357],"rocAt":[0.961868446,0.947569113,0.97521449],"meanLowRoc":[0.90136323,0.86752886,0.929838145]},"delta":{"fpr":[0.0,-0.022902765,0.029551954],"tpr":[0.433746425,0.387988561,0.484270734],"rocAt":[0.464251668,0.405123928,0.502383222],"meanLowRoc":[0.557381355,0.502951129,0.611430129]},"cut":[5.013284683,4.673966885,5.247806072]},"luca":{"historicalCounts":[52,979],"thresholdSensitive":[33,32],"joint":{"fpr":[0.04957102,0.03336511,0.070543375],"tpr":[0.933269781,0.910390848,0.95042898],"rocAt":[0.933269781,0.911344137,0.948522402],"meanLowRoc":[0.850336377,0.812583367,0.883887465]},"delta":{"fpr":[-0.010486177,-0.032411821,0.017183031],"tpr":[0.399428027,0.349857007,0.452812202],"rocAt":[0.435653003,0.375595806,0.47092469],"meanLowRoc":[0.506354502,0.442568323,0.56435688]},"cut":[-0.757214546,-0.959152756,-0.524932442]}},"p01":{"rank":{"historicalCounts":[12,249],"thresholdSensitive":[9,133],"joint":{"fpr":[0.011439466,0.004766444,0.018112488],"tpr":[0.237368923,0.160152526,0.291706387],"rocAt":[0.21448999,0.142040038,0.306959009],"meanLowRoc":[0.131338485,0.08779629,0.210223364]},"cut":[66.376869129,63.90301402,71.022640736]},"shift":{"historicalCounts":[9,386],"thresholdSensitive":[11,151],"joint":{"fpr":[0.0085796,0.001906578,0.019065777],"tpr":[0.367969495,0.267874166,0.436606292],"rocAt":[0.386081983,0.296472831,0.452812202],"meanLowRoc":[0.262672426,0.183908139,0.354290709]},"delta":{"fpr":[-0.002859867,-0.012392755,0.009532888],"tpr":[0.130600572,0.013322212,0.226882745],"rocAt":[0.171591992,0.033341277,0.26599142],"meanLowRoc":[0.131333941,0.02362198,0.231044342]},"cut":[0.217896357,0.146762501,0.302190342]},"combined":{"historicalCounts":[10,552],"thresholdSensitive":[6,189],"joint":{"fpr":[0.009532888,0.004766444,0.018112488],"tpr":[0.526215443,0.436487131,0.605338418],"rocAt":[0.557673975,0.352716873,0.620614871],"meanLowRoc":[0.345478603,0.266210545,0.487224066]},"delta":{"fpr":[-0.001906578,-0.007626311,0.005719733],"tpr":[0.28884652,0.215443279,0.379408961],"rocAt":[0.343183985,0.146758818,0.408984747],"meanLowRoc":[0.214140118,0.135526753,0.318097153]},"cut":[1.539838589,1.425320314,1.75557975]},"desklib":{"historicalCounts":[12,928],"thresholdSensitive":[12,68],"joint":{"fpr":[0.011439466,0.002859867,0.020972355],"tpr":[0.88465205,0.832221163,0.911344137],"rocAt":[0.870352717,0.825548141,0.908484271],"meanLowRoc":[0.777750111,0.673166759,0.860464435]},"delta":{"fpr":[0.0,-0.0085796,0.011439466],"tpr":[0.647283127,0.576739752,0.722592946],"rocAt":[0.655862726,0.55386082,0.733079123],"meanLowRoc":[0.646411626,0.546331269,0.728784938]},"cut":[7.043166637,6.67668581,7.742699146]},"luca":{"historicalCounts":[11,836],"thresholdSensitive":[15,187],"joint":{"fpr":[0.010486177,0.001906578,0.020019066],"tpr":[0.796949476,0.675881792,0.858937083],"rocAt":[0.783603432,0.71877979,0.862726406],"meanLowRoc":[0.691727834,0.61648081,0.77776915]},"delta":{"fpr":[-0.000953289,-0.012392755,0.010486177],"tpr":[0.559580553,0.425142993,0.65300286],"rocAt":[0.569113441,0.458531935,0.674928503],"meanLowRoc":[0.560389349,0.458603023,0.645504048]},"cut":[0.243759155,-0.060364723,0.542273521]}}},"abstract/physics/test/polish":{"source":{"pairs":1170,"cal":1415},"calibration":[1361],"first":"rank","originals":1105,"variants":1105,"paired":true,"p05":{"rank":{"historicalCounts":[64,558],"thresholdSensitive":[24,66],"joint":{"fpr":[0.057918552,0.038914027,0.0760181],"tpr":[0.504977376,0.456085973,0.54300905],"rocAt":[0.481447964,0.444343891,0.526696833],"meanLowRoc":[0.362891833,0.322965337,0.409485371]},"cut":[54.619819777,53.568056629,56.412240325]},"shift":{"historicalCounts":[53,701],"thresholdSensitive":[12,69],"joint":{"fpr":[0.047963801,0.034366516,0.061538462],"tpr":[0.63438914,0.590045249,0.667895928],"rocAt":[0.647963801,0.58821267,0.696832579],"meanLowRoc":[0.51247108,0.465545853,0.562167339]},"delta":{"fpr":[-0.009954751,-0.033484163,0.011764706],"tpr":[0.129411765,0.073303167,0.185520362],"rocAt":[0.166515837,0.093190045,0.222624434],"meanLowRoc":[0.149579247,0.086909052,0.211708708]},"cut":[-0.027615383,-0.057894883,0.011581993]},"combined":{"historicalCounts":[43,791],"thresholdSensitive":[27,80],"joint":{"fpr":[0.038914027,0.024434389,0.057013575],"tpr":[0.715837104,0.667873303,0.758371041],"rocAt":[0.742986425,0.704977376,0.77918552],"meanLowRoc":[0.618549989,0.571726418,0.664942159]},"delta":{"fpr":[-0.019004525,-0.037104072,0.000904977],"tpr":[0.210859729,0.167420814,0.256108597],"rocAt":[0.261538462,0.214457014,0.300475113],"meanLowRoc":[0.255658156,0.213218095,0.294897627]},"cut":[1.097665517,0.980280695,1.195888587]},"desklib":{"historicalCounts":[66,865],"thresholdSensitive":[29,64],"joint":{"fpr":[0.059728507,0.041628959,0.083257919],"tpr":[0.78280543,0.741176471,0.819004525],"rocAt":[0.753846154,0.721266968,0.798190045],"meanLowRoc":[0.599516799,0.545404476,0.655409287]},"delta":{"fpr":[0.001809955,-0.021719457,0.030769231],"tpr":[0.277828054,0.228959276,0.335746606],"rocAt":[0.27239819,0.2189819,0.3239819],"meanLowRoc":[0.236624967,0.172787822,0.298102823]},"cut":[5.013284683,4.673966885,5.26957655]},"luca":{"historicalCounts":[52,966],"thresholdSensitive":[32,54],"joint":{"fpr":[0.047058824,0.031674208,0.066085973],"tpr":[0.874208145,0.842533937,0.900452489],"rocAt":[0.876923077,0.850656109,0.903190045],"meanLowRoc":[0.759005753,0.711821625,0.803656354]},"delta":{"fpr":[-0.010859729,-0.033484163,0.016289593],"tpr":[0.369230769,0.3239819,0.421719457],"rocAt":[0.395475113,0.346606335,0.437104072],"meanLowRoc":[0.396113921,0.334331811,0.45042495]},"cut":[-0.757214546,-0.954334259,-0.524932442]}},"p01":{"rank":{"historicalCounts":[12,317],"thresholdSensitive":[7,114],"joint":{"fpr":[0.010859729,0.00361991,0.01719457],"tpr":[0.286877828,0.218099548,0.337556561],"rocAt":[0.282352941,0.212669683,0.356561086],"meanLowRoc":[0.187350791,0.137521959,0.267485309]},"cut":[66.376869129,63.90301402,70.078506714]},"shift":{"historicalCounts":[9,474],"thresholdSensitive":[12,152],"joint":{"fpr":[0.008144796,0.001809955,0.018099548],"tpr":[0.428959276,0.342963801,0.495022624],"rocAt":[0.452488688,0.377375566,0.505882353],"meanLowRoc":[0.339878381,0.262106529,0.424098913]},"delta":{"fpr":[-0.002714932,-0.012669683,0.009049774],"tpr":[0.142081448,0.035294118,0.230791855],"rocAt":[0.170135747,0.057918552,0.264276018],"meanLowRoc":[0.15252759,0.040831781,0.250240167]},"cut":[0.217896357,0.148927005,0.328273347]},"combined":{"historicalCounts":[10,601],"thresholdSensitive":[5,85],"joint":{"fpr":[0.009049774,0.004524887,0.01719457],"tpr":[0.543891403,0.487782805,0.599117647],"rocAt":[0.568325792,0.43800905,0.61178733],"meanLowRoc":[0.420417272,0.350851232,0.517290596]},"delta":{"fpr":[-0.001809955,-0.006334842,0.005429864],"tpr":[0.257013575,0.206312217,0.32760181],"rocAt":[0.285972851,0.161063348,0.34841629],"meanLowRoc":[0.233066481,0.161536005,0.306941606]},"cut":[1.539838589,1.425320314,1.643208428]},"desklib":{"historicalCounts":[12,564],"thresholdSensitive":[12,177],"joint":{"fpr":[0.010859729,0.00361991,0.02081448],"tpr":[0.51040724,0.399072398,0.574683258],"rocAt":[0.498642534,0.418099548,0.580995475],"meanLowRoc":[0.358596261,0.26870232,0.464260662]},"delta":{"fpr":[0.0,-0.009049774,0.010882353],"tpr":[0.223529412,0.103167421,0.307714932],"rocAt":[0.216289593,0.107669683,0.311312217],"meanLowRoc":[0.17124547,0.071799206,0.274758297]},"cut":[7.043166637,6.67668581,7.742699146]},"luca":{"historicalCounts":[11,729],"thresholdSensitive":[15,281],"joint":{"fpr":[0.009954751,0.001809955,0.019004525],"tpr":[0.659728507,0.501334842,0.756561086],"rocAt":[0.660633484,0.574660633,0.76561086],"meanLowRoc":[0.538195369,0.455087734,0.640414713]},"delta":{"fpr":[-0.000904977,-0.011764706,0.010859729],"tpr":[0.372850679,0.213552036,0.495950226],"rocAt":[0.378280543,0.267850679,0.515837104],"meanLowRoc":[0.350844577,0.249162794,0.453095453]},"cut":[0.243759155,-0.060364723,0.55280304]}}},"abstract/physics/later/write":{"source":{"pairs":609,"cal":1415},"calibration":[1361],"first":"rank","originals":589,"variants":589,"paired":true,"p05":{"rank":{"historicalCounts":[30,585],"thresholdSensitive":[12,0],"joint":{"fpr":[0.050933786,0.028862479,0.071307301],"tpr":[0.993208829,0.986417657,0.998302207],"rocAt":[0.993208829,0.986417657,0.998302207],"meanLowRoc":[0.977816275,0.954357404,0.993492106]},"cut":[54.619819777,53.466118344,56.412240325]},"shift":{"historicalCounts":[38,580],"thresholdSensitive":[13,3],"joint":{"fpr":[0.064516129,0.044142615,0.088285229],"tpr":[0.984719864,0.974533107,0.994906621],"rocAt":[0.983022071,0.967741935,0.993208829],"meanLowRoc":[0.947855564,0.925713779,0.967910274]},"delta":{"fpr":[0.013582343,-0.015280136,0.0475382],"tpr":[-0.008488964,-0.020373514,0.003395586],"rocAt":[-0.010186757,-0.025466893,0.001697793],"meanLowRoc":[-0.029960712,-0.057358159,0.001208272]},"cut":[-0.027615383,-0.057894883,0.015197665]},"combined":{"historicalCounts":[23,589],"thresholdSensitive":[15,0],"joint":{"fpr":[0.039049236,0.020373514,0.05942275],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[0.997693999,0.994177349,0.999828491]},"delta":{"fpr":[-0.01188455,-0.032258065,0.010186757],"tpr":[0.006791171,0.001697793,0.013582343],"rocAt":[0.006791171,0.001697793,0.013582343],"meanLowRoc":[0.019877724,0.005591907,0.040461013]},"cut":[1.097665517,0.980280695,1.195888587]},"desklib":{"historicalCounts":[40,589],"thresholdSensitive":[18,0],"joint":{"fpr":[0.067911715,0.044142615,0.105263158],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[0.9998847,0.99948115,1.0]},"delta":{"fpr":[0.016977929,-0.01188455,0.057724958],"tpr":[0.006791171,0.001697793,0.013582343],"rocAt":[0.006791171,0.001697793,0.013582343],"meanLowRoc":[0.022068425,0.006220436,0.0456106]},"cut":[5.013284683,4.661651134,5.247806072]},"luca":{"historicalCounts":[27,589],"thresholdSensitive":[21,0],"joint":{"fpr":[0.045840407,0.022028862,0.067911715],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[0.99959645,0.99855875,1.0]},"delta":{"fpr":[-0.005093379,-0.03565365,0.025466893],"tpr":[0.006791171,0.001697793,0.013582343],"rocAt":[0.006791171,0.001697793,0.013582343],"meanLowRoc":[0.021780175,0.006020751,0.045386269]},"cut":[-0.757214546,-0.954454721,-0.524932442]}},"p01":{"rank":{"historicalCounts":[2,570],"thresholdSensitive":[4,25],"joint":{"fpr":[0.003395586,0.0,0.010186757],"tpr":[0.967741935,0.937181664,0.986417657],"rocAt":[0.986417657,0.966044143,0.994906621],"meanLowRoc":[0.926173394,0.820432606,0.987795492]},"cut":[66.376869129,63.136406563,71.022640736]},"shift":{"historicalCounts":[7,548],"thresholdSensitive":[12,37],"joint":{"fpr":[0.01188455,0.0,0.027164686],"tpr":[0.930390492,0.882852292,0.957555178],"rocAt":[0.920203735,0.886205433,0.9524618],"meanLowRoc":[0.89800848,0.866361434,0.934462961]},"delta":{"fpr":[0.008488964,-0.005093379,0.0237691],"tpr":[-0.037351443,-0.089983022,0.0],"rocAt":[-0.066213922,-0.100169779,-0.025466893],"meanLowRoc":[-0.028164914,-0.103961204,0.089870316]},"cut":[0.217896357,0.146762501,0.328273347]},"combined":{"historicalCounts":[4,587],"thresholdSensitive":[2,4],"joint":{"fpr":[0.006791171,0.0,0.013582343],"tpr":[0.996604414,0.989813243,1.0],"rocAt":[0.998302207,0.98811545,1.0],"meanLowRoc":[0.989654705,0.975530452,0.999142456]},"delta":{"fpr":[0.003395586,-0.003438031,0.010186757],"tpr":[0.028862479,0.01188455,0.057724958],"rocAt":[0.01188455,0.003395586,0.028862479],"meanLowRoc":[0.063481311,0.008195093,0.158734698]},"cut":[1.539838589,1.425320314,1.75557975]},"desklib":{"historicalCounts":[8,589],"thresholdSensitive":[11,0],"joint":{"fpr":[0.013582343,0.001697793,0.027164686],"tpr":[1.0,1.0,1.0],"rocAt":[1.0,1.0,1.0],"meanLowRoc":[0.9994235,0.997405749,1.0]},"delta":{"fpr":[0.010186757,-0.003395586,0.0237691],"tpr":[0.032258065,0.013582343,0.062818336],"rocAt":[0.013582343,0.005093379,0.033955857],"meanLowRoc":[0.073250106,0.011914672,0.179455625]},"cut":[7.043166637,6.67668581,7.742699146]},"luca":{"historicalCounts":[4,589],"thresholdSensitive":[3,1],"joint":{"fpr":[0.006791171,0.0,0.013582343],"tpr":[1.0,0.994906621,1.0],"rocAt":[1.0,0.998302207,1.0],"meanLowRoc":[0.99798225,0.993081998,1.0]},"delta":{"fpr":[0.003395586,-0.006791171,0.01188455],"tpr":[0.032258065,0.01188455,0.062818336],"rocAt":[0.013582343,0.005093379,0.032300509],"meanLowRoc":[0.071808856,0.009576892,0.178316029]},"cut":[0.243759155,-0.060364723,0.55280304]}}},"abstract/physics/later/complete":{"source":{"pairs":609,"cal":1415},"calibration":[1361],"first":"rank","originals":522,"variants":522,"paired":true,"p05":{"rank":{"historicalCounts":[28,258],"thresholdSensitive":[10,34],"joint":{"fpr":[0.053639847,0.03256705,0.074712644],"tpr":[0.494252874,0.431034483,0.544061303],"rocAt":[0.478927203,0.413793103,0.580507663],"meanLowRoc":[0.352754657,0.294491236,0.422503156]},"cut":[54.619819777,53.466118344,56.287429263]},"shift":{"historicalCounts":[37,322],"thresholdSensitive":[12,41],"joint":{"fpr":[0.070881226,0.04789272,0.099616858],"tpr":[0.616858238,0.545977011,0.668582375],"rocAt":[0.545977011,0.478927203,0.61302682],"meanLowRoc":[0.427658138,0.374209495,0.48815068]},"delta":{"fpr":[0.017241379,-0.013409962,0.055555556],"tpr":[0.122605364,0.04401341,0.203065134],"rocAt":[0.067049808,-0.049808429,0.153256705],"meanLowRoc":[0.074903481,-0.005993379,0.15422245]},"cut":[-0.027615383,-0.057894883,0.011581993]},"combined":{"historicalCounts":[22,391],"thresholdSensitive":[15,45],"joint":{"fpr":[0.042145594,0.021072797,0.067049808],"tpr":[0.749042146,0.691570881,0.810344828],"rocAt":[0.772030651,0.712643678,0.837164751],"meanLowRoc":[0.637417243,0.555982003,0.717387443]},"delta":{"fpr":[-0.011494253,-0.034482759,0.011494253],"tpr":[0.254789272,0.206896552,0.319923372],"rocAt":[0.293103448,0.203065134,0.365900383],"meanLowRoc":[0.284662586,0.222657844,0.350392684]},"cut":[1.097665517,0.980280695,1.195888587]},"desklib":{"historicalCounts":[36,512],"thresholdSensitive":[16,8],"joint":{"fpr":[0.068965517,0.045977011,0.107279693],"tpr":[0.980842912,0.961685824,0.994252874],"rocAt":[0.961685824,0.944444444,0.986590038],"meanLowRoc":[0.919334713,0.884909206,0.95012753]},"delta":{"fpr":[0.01532567,-0.01532567,0.059386973],"tpr":[0.486590038,0.4348659,0.549808429],"rocAt":[0.482758621,0.381226054,0.551724138],"meanLowRoc":[0.566580056,0.490593393,0.633923643]},"cut":[5.013284683,4.673966885,5.26957655]},"luca":{"historicalCounts":[23,476],"thresholdSensitive":[15,6],"joint":{"fpr":[0.044061303,0.022988506,0.0651341],"tpr":[0.911877395,0.88697318,0.938697318],"rocAt":[0.917624521,0.890804598,0.942528736],"meanLowRoc":[0.86301581,0.810022056,0.906192657]},"delta":{"fpr":[-0.009578544,-0.040229885,0.021072797],"tpr":[0.417624521,0.369731801,0.480842912],"rocAt":[0.438697318,0.335249042,0.501915709],"meanLowRoc":[0.510261153,0.424234817,0.581359272]},"cut":[-0.757214546,-0.967341423,-0.524932442]}},"p01":{"rank":{"historicalCounts":[3,125],"thresholdSensitive":[3,79],"joint":{"fpr":[0.005747126,0.0,0.013409962],"tpr":[0.239463602,0.139846743,0.304597701],"rocAt":[0.293103448,0.191570881,0.362068966],"meanLowRoc":[0.193648067,0.095283393,0.30509296]},"cut":[66.376869129,63.883848833,71.022640736]},"shift":{"historicalCounts":[8,202],"thresholdSensitive":[12,72],"joint":{"fpr":[0.01532567,0.001915709,0.03256705],"tpr":[0.38697318,0.289272031,0.465517241],"rocAt":[0.348659004,0.291187739,0.427203065],"meanLowRoc":[0.302417757,0.257664854,0.364124499]},"delta":{"fpr":[0.009578544,-0.005747126,0.026819923],"tpr":[0.147509579,0.026819923,0.2625],"rocAt":[0.055555556,-0.034482759,0.162835249],"meanLowRoc":[0.108769689,-0.002938705,0.23022471]},"cut":[0.217896357,0.148927005,0.302842417]},"combined":{"historicalCounts":[5,280],"thresholdSensitive":[2,85],"joint":{"fpr":[0.009578544,0.001915709,0.017241379],"tpr":[0.536398467,0.461685824,0.630268199],"rocAt":[0.636015326,0.402250958,0.701149425],"meanLowRoc":[0.352695938,0.183687116,0.591714192]},"delta":{"fpr":[0.003831418,-0.003831418,0.011494253],"tpr":[0.296934866,0.231800766,0.408045977],"rocAt":[0.342911877,0.090038314,0.423371648],"meanLowRoc":[0.159047871,0.051075659,0.341213796]},"cut":[1.539838589,1.425320314,1.75557975]},"desklib":{"historicalCounts":[8,479],"thresholdSensitive":[9,34],"joint":{"fpr":[0.01532567,0.003831418,0.028735632],"tpr":[0.917624521,0.865900383,0.946360153],"rocAt":[0.900383142,0.833333333,0.942528736],"meanLowRoc":[0.826250349,0.741070301,0.905023965]},"delta":{"fpr":[0.009578544,-0.003831418,0.023036398],"tpr":[0.67816092,0.601532567,0.772030651],"rocAt":[0.607279693,0.505747126,0.722270115],"meanLowRoc":[0.632602281,0.489780684,0.772933824]},"cut":[7.043166637,6.67668581,7.742699146]},"luca":{"historicalCounts":[4,419],"thresholdSensitive":[4,95],"joint":{"fpr":[0.007662835,0.0,0.01532567],"tpr":[0.802681992,0.67816092,0.877394636],"rocAt":[0.87164751,0.741331418,0.908045977],"meanLowRoc":[0.713106091,0.54583682,0.862254848]},"delta":{"fpr":[0.001915709,-0.009578544,0.011494253],"tpr":[0.563218391,0.421455939,0.685823755],"rocAt":[0.578544061,0.41954023,0.683908046],"meanLowRoc":[0.519458023,0.320715161,0.699321795]},"cut":[0.243759155,-0.080635071,0.542273521]}}},"abstract/physics/later/polish":{"source":{"pairs":609,"cal":1415},"calibration":[1361],"first":"rank","originals":587,"variants":587,"paired":true,"p05":{"rank":{"historicalCounts":[31,270],"thresholdSensitive":[12,22],"joint":{"fpr":[0.052810903,0.032367973,0.073253833],"tpr":[0.459965928,0.410562181,0.507666099],"rocAt":[0.456558773,0.410519591,0.534923339],"meanLowRoc":[0.351209772,0.297491431,0.408233184]},"cut":[54.619819777,53.568056629,56.290549539]},"shift":{"historicalCounts":[39,371],"thresholdSensitive":[13,44],"joint":{"fpr":[0.066439523,0.045954003,0.091993186],"tpr":[0.632027257,0.572402044,0.68483816],"rocAt":[0.577512777,0.52806644,0.645655877],"meanLowRoc":[0.479767478,0.42722343,0.533516001]},"delta":{"fpr":[0.01362862,-0.015332198,0.045996593],"tpr":[0.172061329,0.103918228,0.240204429],"rocAt":[0.120954003,0.039182283,0.194207836],"meanLowRoc":[0.128557705,0.057515476,0.19698239]},"cut":[-0.027615383,-0.057894883,0.011581993]},"combined":{"historicalCounts":[24,412],"thresholdSensitive":[15,53],"joint":{"fpr":[0.04088586,0.022146508,0.063032368],"tpr":[0.701873935,0.640545145,0.763202726],"rocAt":[0.742759796,0.672913118,0.793867121],"meanLowRoc":[0.609607945,0.539033183,0.677326747]},"delta":{"fpr":[-0.011925043,-0.03407155,0.010221465],"tpr":[0.241908007,0.189097104,0.303236797],"rocAt":[0.286201022,0.206132879,0.337308348],"meanLowRoc":[0.258398173,0.206337337,0.311596153]},"cut":[1.097665517,0.980280695,1.203406752]},"desklib":{"historicalCounts":[40,452],"thresholdSensitive":[17,28],"joint":{"fpr":[0.068143101,0.044293015,0.103918228],"tpr":[0.770017036,0.725681431,0.819420784],"rocAt":[0.734241908,0.660988075,0.781942078],"meanLowRoc":[0.576537646,0.507274015,0.648954491]},"delta":{"fpr":[0.015332198,-0.01362862,0.056218058],"tpr":[0.310051107,0.253833049,0.374787053],"rocAt":[0.277683135,0.175468484,0.337308348],"meanLowRoc":[0.225327873,0.137777847,0.313979203]},"cut":[5.013284683,4.730296612,5.26957655]},"luca":{"historicalCounts":[26,523],"thresholdSensitive":[21,27],"joint":{"fpr":[0.044293015,0.02044293,0.068143101],"tpr":[0.890971039,0.855195911,0.923339012],"rocAt":[0.904599659,0.870528109,0.933560477],"meanLowRoc":[0.814458062,0.751937275,0.870327641]},"delta":{"fpr":[-0.008517888,-0.039182283,0.02048552],"tpr":[0.431005111,0.378151618,0.485519591],"rocAt":[0.448040886,0.359454855,0.500851789],"meanLowRoc":[0.46324829,0.378902484,0.538159774]},"cut":[-0.757214546,-0.959152756,-0.524932442]}},"p01":{"rank":{"historicalCounts":[3,141],"thresholdSensitive":[3,73],"joint":{"fpr":[0.005110733,0.0,0.011925043],"tpr":[0.240204429,0.160136286,0.303236797],"rocAt":[0.29471891,0.201022147,0.347529813],"meanLowRoc":[0.21490906,0.115104304,0.304969687]},"cut":[66.376869129,63.90301402,71.022640736]},"shift":{"historicalCounts":[8,257],"thresholdSensitive":[12,102],"joint":{"fpr":[0.01362862,0.001703578,0.028960818],"tpr":[0.437819421,0.327086882,0.512776831],"rocAt":[0.39693356,0.327086882,0.488926746],"meanLowRoc":[0.346145474,0.296529287,0.418476488]},"delta":{"fpr":[0.008517888,-0.005110733,0.023850085],"tpr":[0.197614991,0.062989779,0.296422487],"rocAt":[0.102214651,0.018739353,0.209540034],"meanLowRoc":[0.131236414,0.032208426,0.252600423]},"cut":[0.217896357,0.148927005,0.328273347]},"combined":{"historicalCounts":[5,309],"thresholdSensitive":[2,77],"joint":{"fpr":[0.008517888,0.001703578,0.015332198],"tpr":[0.526405451,0.446294719,0.592844974],"rocAt":[0.580919932,0.386712095,0.640545145],"meanLowRoc":[0.387925205,0.246374601,0.563546271]},"delta":{"fpr":[0.003407155,-0.003407155,0.010221465],"tpr":[0.286201022,0.221465077,0.364565588],"rocAt":[0.286201022,0.095400341,0.357751278],"meanLowRoc":[0.173016145,0.08181373,0.299274819]},"cut":[1.539838589,1.424109335,1.75557975]},"desklib":{"historicalCounts":[8,313],"thresholdSensitive":[11,85],"joint":{"fpr":[0.01362862,0.003407155,0.028960818],"tpr":[0.533219761,0.410519591,0.596252129],"rocAt":[0.492333901,0.378194208,0.575809199],"meanLowRoc":[0.380600112,0.277763525,0.504618161]},"delta":{"fpr":[0.008517888,-0.005110733,0.023850085],"tpr":[0.293015332,0.166908007,0.37653322],"rocAt":[0.197614991,0.068143101,0.323679727],"meanLowRoc":[0.165691052,0.025625346,0.326082149]},"cut":[7.043166637,6.67668581,7.730693817]},"luca":{"historicalCounts":[4,392],"thresholdSensitive":[3,140],"joint":{"fpr":[0.00681431,0.0,0.01362862],"tpr":[0.667802385,0.533219761,0.776873935],"rocAt":[0.778534923,0.592802385,0.862052811],"meanLowRoc":[0.603243472,0.439247219,0.782437407]},"delta":{"fpr":[0.001703578,-0.008517888,0.010221465],"tpr":[0.427597956,0.275979557,0.558773424],"rocAt":[0.483816014,0.286201022,0.606473595],"meanLowRoc":[0.388334412,0.198179465,0.599904301]},"cut":[0.243759155,-0.060364723,0.55280304]}}},"introduction/unseen":{"source":{"originals":7827,"variants":1996},"calibration":[1000,160],"first":"contrast","originals":7337,"variants":1863,"paired":false,"p05":{"contrast":{"historicalCounts":[125,319],"thresholdSensitive":[166,221],"joint":{"fpr":[0.017036936,0.007087365,0.029034346],"tpr":[0.1712292,0.105206656,0.224382716],"rocAt":[0.281266774,0.254428341,0.31078905],"meanLowRoc":[0.188436597,0.169015741,0.208947148]},"cut":[0.284757001,0.108702049,0.526549022]},"edits":{"historicalCounts":[181,582],"thresholdSensitive":[185,215],"joint":{"fpr":[0.024669483,0.016082868,0.044568625],"tpr":[0.312399356,0.26301664,0.39400161],"rocAt":[0.413848631,0.385399893,0.44605475],"meanLowRoc":[0.294692867,0.26920119,0.318561441]},"delta":{"fpr":[0.007632547,-0.003138204,0.02357912],"tpr":[0.141170156,0.085346216,0.220611916],"rocAt":[0.132581857,0.10787708,0.158346753],"meanLowRoc":[0.10625627,0.090937206,0.122750113]},"cut":[1.428599138,1.269706752,1.509644118]}},"p01":{"contrast":{"historicalCounts":[27,115],"thresholdSensitive":[74,204],"joint":{"fpr":[0.003679978,0.001359547,0.012130298],"tpr":[0.061728395,0.026301664,0.140123457],"rocAt":[0.128287708,0.103046162,0.150308642],"meanLowRoc":[0.07414994,0.057349714,0.092992894]},"cut":[0.735895078,0.384139952,1.033696451]},"edits":{"historicalCounts":[51,335],"thresholdSensitive":[119,292],"joint":{"fpr":[0.00695107,0.002453319,0.020171732],"tpr":[0.179817499,0.117552335,0.288794954],"rocAt":[0.205582394,0.177670424,0.23886205],"meanLowRoc":[0.142943533,0.120377893,0.167309576]},"delta":{"fpr":[0.003271092,-0.001226659,0.014178138],"tpr":[0.118089104,0.069779925,0.206119163],"rocAt":[0.077294686,0.053140097,0.105743425],"meanLowRoc":[0.068793593,0.051744416,0.086905656]},"cut":[1.76235469,1.504596792,1.925105473]}}},"introduction/quant-ph":{"source":{"originals":378,"variants":115},"calibration":[1000,160],"first":"contrast","originals":355,"variants":111,"paired":false,"p05":{"contrast":{"historicalCounts":[1,22],"thresholdSensitive":[4,16],"joint":{"fpr":[0.002816901,0.0,0.016901408],"tpr":[0.198198198,0.108108108,0.297297297],"rocAt":[0.486486486,0.36036036,0.585585586],"meanLowRoc":[0.350970689,0.245003807,0.466733283]},"cut":[0.284757001,0.108702049,0.526549022]},"edits":{"historicalCounts":[6,43],"thresholdSensitive":[6,14],"joint":{"fpr":[0.016901408,0.002816901,0.036619718],"tpr":[0.387387387,0.279279279,0.495495495],"rocAt":[0.54954955,0.414414414,0.684684685],"meanLowRoc":[0.42012435,0.316203527,0.549178404]},"delta":{"fpr":[0.014084507,0.0,0.031056338],"tpr":[0.189189189,0.09009009,0.297297297],"rocAt":[0.063063063,-0.027027027,0.189189189],"meanLowRoc":[0.069153661,-0.018163939,0.165971958]},"cut":[1.428599138,1.269706752,1.509644118]}},"p01":{"contrast":{"historicalCounts":[0,8],"thresholdSensitive":[0,20],"joint":{"fpr":[0.0,0.0,0.0],"tpr":[0.072072072,0.0,0.198198198],"rocAt":[0.27027027,0.153153153,0.369369369],"meanLowRoc":[0.222053039,0.144144144,0.331585459]},"cut":[0.735895078,0.359099731,1.033696451]},"edits":{"historicalCounts":[1,21],"thresholdSensitive":[6,26],"joint":{"fpr":[0.002816901,0.0,0.016971831],"tpr":[0.189189189,0.09009009,0.387387387],"rocAt":[0.324324324,0.198198198,0.495495495],"meanLowRoc":[0.276107093,0.153153153,0.41342152]},"delta":{"fpr":[0.002816901,0.0,0.016971831],"tpr":[0.117117117,0.036036036,0.279279279],"rocAt":[0.054054054,-0.072072072,0.207207207],"meanLowRoc":[0.054054054,-0.079580637,0.171177516]},"cut":[1.76235469,1.488472735,1.925105473]}}},"figure/all":{"source":{"beforePairing":4096,"cal":1536},"calibration":[1373],"first":"contrast","originals":600,"variants":600,"paired":true,"p05":{"contrast":{"historicalCounts":[27,53],"thresholdSensitive":[8,19],"joint":{"fpr":[0.045,0.026666667,0.061666667],"tpr":[0.088333333,0.061666667,0.113333333],"rocAt":[0.1,0.063333333,0.153375],"meanLowRoc":[0.044388889,0.027222222,0.070723611]},"cut":[-0.578284223,-0.631952284,-0.485012258]},"edits":{"historicalCounts":[25,108],"thresholdSensitive":[8,47],"joint":{"fpr":[0.041666667,0.023333333,0.058333333],"tpr":[0.18,0.125,0.221666667],"rocAt":[0.225,0.156666667,0.283333333],"meanLowRoc":[0.114611111,0.082109722,0.160915278]},"delta":{"fpr":[-0.003333333,-0.018333333,0.008375],"tpr":[0.091666667,0.049958333,0.13],"rocAt":[0.125,0.065,0.173333333],"meanLowRoc":[0.070222222,0.044111111,0.105181944]},"cut":[0.494941718,0.417006357,0.635361217]},"desklib":{"historicalCounts":[38,165],"thresholdSensitive":[13,43],"joint":{"fpr":[0.063333333,0.043333333,0.086666667],"tpr":[0.275,0.215,0.32],"rocAt":[0.211666667,0.176666667,0.3],"meanLowRoc":[0.142388889,0.105052778,0.1877375]},"delta":{"fpr":[0.018333333,-0.008333333,0.046666667],"tpr":[0.186666667,0.126666667,0.24],"rocAt":[0.111666667,0.051666667,0.208375],"meanLowRoc":[0.098,0.053720833,0.148620833]},"cut":[4.575182915,4.363587081,4.989005566]},"luca":{"historicalCounts":[24,140],"thresholdSensitive":[16,43],"joint":{"fpr":[0.04,0.02,0.058333333],"tpr":[0.233333333,0.188333333,0.291666667],"rocAt":[0.271666667,0.218333333,0.340041667],"meanLowRoc":[0.176833333,0.135166667,0.2295625]},"delta":{"fpr":[-0.005,-0.031666667,0.021666667],"tpr":[0.145,0.095,0.208375],"rocAt":[0.171666667,0.094958333,0.248333333],"meanLowRoc":[0.132444444,0.081554167,0.187555556]},"cut":[-0.047037125,-0.148117065,0.068336487]}},"p01":{"contrast":{"historicalCounts":[4,10],"thresholdSensitive":[9,10],"joint":{"fpr":[0.006666667,0.001666667,0.023333333],"tpr":[0.016666667,0.006666667,0.031666667],"rocAt":[0.016666667,0.008333333,0.033333333],"meanLowRoc":[0.011944444,0.004993056,0.022777778]},"cut":[0.01107248,-0.134471687,0.113692835]},"edits":{"historicalCounts":[8,37],"thresholdSensitive":[6,23],"joint":{"fpr":[0.013333333,0.005,0.025],"tpr":[0.061666667,0.041666667,0.093333333],"rocAt":[0.055,0.035,0.101666667],"meanLowRoc":[0.040555556,0.022777778,0.065555556]},"delta":{"fpr":[0.006666667,-0.008333333,0.018333333],"tpr":[0.045,0.025,0.073333333],"rocAt":[0.038333333,0.018333333,0.08],"meanLowRoc":[0.028611111,0.010833333,0.051118056]},"cut":[0.966823696,0.862258877,1.116944036]},"desklib":{"historicalCounts":[5,43],"thresholdSensitive":[6,32],"joint":{"fpr":[0.008333333,0.001666667,0.020041667],"tpr":[0.071666667,0.05,0.12],"rocAt":[0.083333333,0.045,0.153333333],"meanLowRoc":[0.044722222,0.013611111,0.090277778]},"delta":{"fpr":[0.001666667,-0.016666667,0.015],"tpr":[0.055,0.03,0.103375],"rocAt":[0.066666667,0.024958333,0.136666667],"meanLowRoc":[0.032777778,-0.0005625,0.078333333]},"cut":[6.862755299,6.166453838,7.091344833]},"luca":{"historicalCounts":[5,40],"thresholdSensitive":[6,46],"joint":{"fpr":[0.008333333,0.0,0.018333333],"tpr":[0.066666667,0.036666667,0.131666667],"rocAt":[0.1,0.051666667,0.19],"meanLowRoc":[0.059444444,0.039159722,0.119729167]},"delta":{"fpr":[0.001666667,-0.018333333,0.011708333],"tpr":[0.05,0.016666667,0.116666667],"rocAt":[0.083333333,0.03,0.171708333],"meanLowRoc":[0.0475,0.025277778,0.107229167]},"cut":[0.578045845,0.374574661,0.680624008]}}},"figure/cue":{"source":{"beforePairing":4096,"cal":1536},"calibration":[1034],"first":"contrast","originals":249,"variants":249,"paired":true,"p05":{"contrast":{"historicalCounts":[14,22],"thresholdSensitive":[5,15],"joint":{"fpr":[0.0562249,0.02811245,0.088353414],"tpr":[0.088353414,0.052208835,0.156626506],"rocAt":[0.080321285,0.040160643,0.180722892],"meanLowRoc":[0.041934808,0.018402123,0.089242915]},"cut":[-0.683035365,-0.797500946,-0.615872224]},"edits":{"historicalCounts":[11,54],"thresholdSensitive":[4,22],"joint":{"fpr":[0.044176707,0.016064257,0.072289157],"tpr":[0.21686747,0.15251004,0.285140562],"rocAt":[0.273092369,0.104417671,0.373493976],"meanLowRoc":[0.12019161,0.051981016,0.224662505]},"delta":{"fpr":[-0.012048193,-0.044176707,0.016064257],"tpr":[0.128514056,0.064156627,0.184839357],"rocAt":[0.192771084,0.036144578,0.277108434],"meanLowRoc":[0.078256802,0.020801681,0.163558652]},"cut":[0.438811281,0.325095136,0.544601362]},"desklib":{"historicalCounts":[16,65],"thresholdSensitive":[2,26],"joint":{"fpr":[0.064257028,0.036144578,0.100401606],"tpr":[0.261044177,0.180722892,0.329317269],"rocAt":[0.168674699,0.108433735,0.341365462],"meanLowRoc":[0.110611119,0.071803681,0.183913163]},"delta":{"fpr":[0.008032129,-0.032128514,0.0562249],"tpr":[0.172690763,0.072289157,0.248995984],"rocAt":[0.088353414,-0.036144578,0.253012048],"meanLowRoc":[0.068676312,0.005818051,0.14304608]},"cut":[4.647910595,4.219401836,4.946241856]},"luca":{"historicalCounts":[11,78],"thresholdSensitive":[4,21],"joint":{"fpr":[0.044176707,0.020080321,0.076305221],"tpr":[0.313253012,0.248995984,0.393574297],"rocAt":[0.317269076,0.236947791,0.453815261],"meanLowRoc":[0.239528395,0.179335414,0.33630506]},"delta":{"fpr":[-0.012048193,-0.052208835,0.032128514],"tpr":[0.224899598,0.140562249,0.309236948],"rocAt":[0.236947791,0.108433735,0.385542169],"meanLowRoc":[0.197593587,0.124029451,0.29879881]},"cut":[-0.015089989,-0.161874771,0.089975357]}},"p01":{"contrast":{"historicalCounts":[4,6],"thresholdSensitive":[3,9],"joint":{"fpr":[0.016064257,0.0,0.032128514],"tpr":[0.024096386,0.0,0.052208835],"rocAt":[0.016064257,0.0,0.0562249],"meanLowRoc":[0.006386994,0.0,0.03616111]},"cut":[-0.135460704,-0.363380331,0.041281946]},"edits":{"historicalCounts":[3,20],"thresholdSensitive":[4,11],"joint":{"fpr":[0.012048193,0.0,0.040160643],"tpr":[0.080321285,0.044176707,0.128514056],"rocAt":[0.024096386,0.004016064,0.120481928],"meanLowRoc":[0.014419122,0.001560862,0.084337349]},"delta":{"fpr":[-0.004016064,-0.012048193,0.024096386],"tpr":[0.0562249,0.02811245,0.100401606],"rocAt":[0.008032129,-0.008032129,0.092369478],"meanLowRoc":[0.008032129,-1.8951e-05,0.05752004]},"cut":[0.864554699,0.723427755,0.914008514]},"desklib":{"historicalCounts":[4,19],"thresholdSensitive":[9,21],"joint":{"fpr":[0.016064257,0.0,0.048192771],"tpr":[0.076305221,0.036144578,0.16064257],"rocAt":[0.068273092,0.040160643,0.140562249],"meanLowRoc":[0.061821584,0.037660683,0.110677247]},"delta":{"fpr":[0.0,-0.024196787,0.036144578],"tpr":[0.052208835,0.003915663,0.136546185],"rocAt":[0.052208835,0.008032129,0.128514056],"meanLowRoc":[0.05543459,0.020175481,0.103563652]},"cut":[6.470314503,5.868544102,6.953968048]},"luca":{"historicalCounts":[2,38],"thresholdSensitive":[2,26],"joint":{"fpr":[0.008032129,0.0,0.016064257],"tpr":[0.152610442,0.088353414,0.224899598],"rocAt":[0.212851406,0.104417671,0.281124498],"meanLowRoc":[0.14672344,0.097174239,0.248995984]},"delta":{"fpr":[-0.008032129,-0.02811245,0.012048193],"tpr":[0.128514056,0.0562249,0.204819277],"rocAt":[0.196787149,0.080321285,0.269076305],"meanLowRoc":[0.140336446,0.082818019,0.238629216]},"cut":[0.5327425,0.390352249,0.663924217]}}},"draft/abstract":{"originals":40,"variants":40,"paired":true,"miss":{"p05":[31,40,0.775,0.6249690325769044,0.8768390867645905],"p01":[39,40,0.975,0.8711863103652634,0.9955731684973185]},"anyFP":{"p05":[7,40,0.175,0.08745413746036086,0.31949990331787265],"p01":[2,40,0.05,0.013820667386148802,0.16503877369140524]},"p05":{"rank":{"historicalCounts":[3,0],"joint":{"fpr":[0.075,0.025836025774588905,0.19864233524310101],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.38875,0.28437500000000004,0.49939062499999987]},"combined":{"historicalCounts":[1,3],"joint":{"fpr":[0.025,0.004426831502681583,0.12881368963473658],"tpr":[0.075,0.025836025774588905,0.19864233524310101]},"auc":[0.5125,0.4081250000000001,0.613140625]},"desklib":{"historicalCounts":[2,0],"joint":{"fpr":[0.05,0.013820667386148802,0.16503877369140524],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.2725,0.17812500000000003,0.3693906249999999]},"luca":{"historicalCounts":[2,7],"joint":{"fpr":[0.05,0.013820667386148802,0.16503877369140524],"tpr":[0.175,0.08745413746036086,0.31949990331787265]},"auc":[0.565625,0.4400000000000001,0.6912656249999999]}},"p01":{"rank":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.38875,0.28437500000000004,0.49939062499999987]},"combined":{"historicalCounts":[1,0],"joint":{"fpr":[0.025,0.004426831502681583,0.12881368963473658],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.5125,0.4081250000000001,0.613140625]},"desklib":{"historicalCounts":[1,0],"joint":{"fpr":[0.025,0.004426831502681583,0.12881368963473658],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.2725,0.17812500000000003,0.3693906249999999]},"luca":{"historicalCounts":[0,1],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.025,0.004426831502681583,0.12881368963473658]},"auc":[0.565625,0.4400000000000001,0.6912656249999999]}}},"draft/introduction":{"originals":40,"variants":40,"paired":true,"miss":{"p05":[38,40,0.95,0.8349612263085947,0.9861793326138512],"p01":[39,40,0.975,0.8711863103652634,0.9955731684973185]},"anyFP":{"p05":[4,40,0.1,0.03957952868260732,0.23051775227521848],"p01":[1,40,0.025,0.004426831502681583,0.12881368963473658]},"p05":{"contrast":{"historicalCounts":[2,0],"joint":{"fpr":[0.05,0.013820667386148802,0.16503877369140524],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.205625,0.111875,0.3137500000000001]},"edits":{"historicalCounts":[4,0],"joint":{"fpr":[0.1,0.03957952868260732,0.23051775227521848],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.3675,0.24560937500000005,0.4906250000000001]},"desklib":{"historicalCounts":[1,1],"joint":{"fpr":[0.025,0.004426831502681583,0.12881368963473658],"tpr":[0.025,0.004426831502681583,0.12881368963473658]},"auc":[0.58125,0.4462500000000001,0.716265625]},"luca":{"historicalCounts":[0,1],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.025,0.004426831502681583,0.12881368963473658]},"auc":[0.541875,0.4212500000000001,0.6587500000000001]}},"p01":{"contrast":{"historicalCounts":[1,0],"joint":{"fpr":[0.025,0.004426831502681583,0.12881368963473658],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.205625,0.111875,0.3137500000000001]},"edits":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.3675,0.24560937500000005,0.4906250000000001]},"desklib":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.58125,0.4462500000000001,0.716265625]},"luca":{"historicalCounts":[0,1],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.025,0.004426831502681583,0.12881368963473658]},"auc":[0.541875,0.4212500000000001,0.6587500000000001]}}},"draft/figure":{"originals":40,"variants":40,"paired":true,"miss":{"p05":[28,40,0.7,0.545699811818555,0.8192515477025322],"p01":[38,40,0.95,0.8349612263085947,0.9861793326138512]},"anyFP":{"p05":[2,40,0.05,0.013820667386148802,0.16503877369140524],"p01":[0,40,0.0,6.938893903907228e-18,0.08762160119728224]},"p05":{"contrast":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.6925,0.5537500000000002,0.8112656250000001]},"edits":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.6175,0.49062500000000014,0.7425000000000002]},"desklib":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.20125,0.11500000000000002,0.3037656249999999]},"luca":{"historicalCounts":[2,12],"joint":{"fpr":[0.05,0.013820667386148802,0.16503877369140524],"tpr":[0.3,0.18074845229746792,0.454300188181445]},"auc":[0.725,0.6393750000000004,0.8125000000000002]}},"p01":{"contrast":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.6925,0.5537500000000002,0.8112656250000001]},"edits":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.6175,0.49062500000000014,0.7425000000000002]},"desklib":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.0,6.938893903907228e-18,0.08762160119728224]},"auc":[0.20125,0.11500000000000002,0.3037656249999999]},"luca":{"historicalCounts":[0,2],"joint":{"fpr":[0.0,6.938893903907228e-18,0.08762160119728224],"tpr":[0.05,0.013820667386148802,0.16503877369140524]},"auc":[0.725,0.6393750000000004,0.8125000000000002]}}},"revision/light":{"originals":58,"variants":58,"paired":true,"initial":60,"p05":{"half":{"historicalCounts":[8,3],"joint":{"fpr":[0.13793103448275862,0.07158487019718253,0.2492590943383759],"tpr":[0.05172413793103448,0.017746134659410974,0.14139401190842324]},"auc":[0.4574910820451843,0.364736920332937,0.5546967895362663]},"final":{"historicalCounts":[7,4],"joint":{"fpr":[0.1206896551724138,0.05970966048240832,0.2287935404596052],"tpr":[0.06896551724137931,0.027144247017578976,0.16433666314380008]},"auc":[0.46551724137931033,0.3977407847800238,0.5344901902497027]},"combined":{"historicalCounts":[9,10],"joint":{"fpr":[0.15517241379310345,0.08384491953018179,0.2693398085989214],"tpr":[0.1724137931034483,0.09644292662938957,0.2890825650932585]},"auc":[0.53359096313912,0.47026605231866825,0.5960166468489893]},"desklib":{"historicalCounts":[6,11],"joint":{"fpr":[0.10344827586206896,0.04828140742362995,0.20788102992483876],"tpr":[0.1896551724137931,0.10934251661120432,0.30852373870498856]},"auc":[0.6739001189060642,0.6043400713436385,0.7458457193816884]},"luca":{"historicalCounts":[6,16],"joint":{"fpr":[0.10344827586206896,0.04828140742362995,0.20788102992483876],"tpr":[0.27586206896551724,0.17752352138912747,0.4020465518947896]},"auc":[0.7354340071343638,0.6664684898929846,0.8026307966706302]},"amount":{"historicalCounts":[3,0],"joint":{"fpr":[0.05172413793103448,0.017746134659410974,0.14139401190842324],"tpr":[0.0,0,0.0621178557871997]},"auc":[0.48944708680142684,0.3754347502972652,0.5978225326991675]}},"p01":{"half":{"historicalCounts":[1,0],"joint":{"fpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691],"tpr":[0.0,0,0.0621178557871997]},"auc":[0.4574910820451843,0.364736920332937,0.5546967895362663]},"final":{"historicalCounts":[1,1],"joint":{"fpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691],"tpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691]},"auc":[0.46551724137931033,0.3977407847800238,0.5344901902497027]},"combined":{"historicalCounts":[1,2],"joint":{"fpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691],"tpr":[0.034482758620689655,0.009507928331165712,0.11729145464312365]},"auc":[0.53359096313912,0.47026605231866825,0.5960166468489893]},"desklib":{"historicalCounts":[1,2],"joint":{"fpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691],"tpr":[0.034482758620689655,0.009507928331165712,0.11729145464312365]},"auc":[0.6739001189060642,0.6043400713436385,0.7458457193816884]},"luca":{"historicalCounts":[0,4],"joint":{"fpr":[0.0,0,0.0621178557871997],"tpr":[0.06896551724137931,0.027144247017578976,0.16433666314380008]},"auc":[0.7354340071343638,0.6664684898929846,0.8026307966706302]},"amount":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,0,0.0621178557871997],"tpr":[0.0,0,0.0621178557871997]},"auc":[0.48944708680142684,0.3754347502972652,0.5978225326991675]}}},"revision/rewrite":{"originals":58,"variants":58,"paired":true,"initial":60,"p05":{"half":{"historicalCounts":[8,3],"joint":{"fpr":[0.13793103448275862,0.07158487019718253,0.2492590943383759],"tpr":[0.05172413793103448,0.017746134659410974,0.14139401190842324]},"auc":[0.3555291319857313,0.2514714625445898,0.46406064209274656]},"final":{"historicalCounts":[7,1],"joint":{"fpr":[0.1206896551724138,0.05970966048240832,0.2287935404596052],"tpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691]},"auc":[0.37841854934601665,0.28059601664684897,0.4816067181926276]},"combined":{"historicalCounts":[9,14],"joint":{"fpr":[0.15517241379310345,0.08384491953018179,0.2693398085989214],"tpr":[0.2413793103448276,0.149588743566697,0.36529980253013045]},"auc":[0.6605231866825207,0.5650787752675387,0.7497473246135551]},"desklib":{"historicalCounts":[6,6],"joint":{"fpr":[0.10344827586206896,0.04828140742362995,0.20788102992483876],"tpr":[0.10344827586206896,0.04828140742362995,0.20788102992483876]},"auc":[0.5044589774078477,0.40190249702734837,0.6031510107015458]},"luca":{"historicalCounts":[6,30],"joint":{"fpr":[0.10344827586206896,0.04828140742362995,0.20788102992483876],"tpr":[0.5172413793103449,0.391622617834098,0.6407181457594469]},"auc":[0.8112366230677764,0.7173008323424495,0.8909111177170036]},"amount":{"historicalCounts":[3,24],"joint":{"fpr":[0.05172413793103448,0.017746134659410974,0.14139401190842324],"tpr":[0.41379310344827586,0.29628026374083594,0.5420159182914398]},"auc":[0.9316290130796671,0.8733353151010702,0.9818742568370987]}},"p01":{"half":{"historicalCounts":[1,0],"joint":{"fpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691],"tpr":[0.0,0,0.0621178557871997]},"auc":[0.3555291319857313,0.2514714625445898,0.46406064209274656]},"final":{"historicalCounts":[1,0],"joint":{"fpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691],"tpr":[0.0,0,0.0621178557871997]},"auc":[0.37841854934601665,0.28059601664684897,0.4816067181926276]},"combined":{"historicalCounts":[1,6],"joint":{"fpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691],"tpr":[0.10344827586206896,0.04828140742362995,0.20788102992483876]},"auc":[0.6605231866825207,0.5650787752675387,0.7497473246135551]},"desklib":{"historicalCounts":[1,2],"joint":{"fpr":[0.017241379310344827,0.0030500384460676253,0.09140858093467691],"tpr":[0.034482758620689655,0.009507928331165712,0.11729145464312365]},"auc":[0.5044589774078477,0.40190249702734837,0.6031510107015458]},"luca":{"historicalCounts":[0,13],"joint":{"fpr":[0.0,0,0.0621178557871997],"tpr":[0.22413793103448276,0.1359366061140993,0.3466111763891832]},"auc":[0.8112366230677764,0.7173008323424495,0.8909111177170036]},"amount":{"historicalCounts":[0,0],"joint":{"fpr":[0.0,0,0.0621178557871997],"tpr":[0.0,0,0.0621178557871997]},"auc":[0.9316290130796671,0.8733353151010702,0.9818742568370987]}}}}};
+  const $ = id => document.getElementById(id);
+  const roleNames = {abstract: '摘要', introduction: '引言', figure: '图解读'};
+  const names = {rank:'档案排名', shift:'措辞', combined:'排名加措辞', contrast:'正文对照',
+    edits:'正文加措辞', desklib:'Desklib', luca:'Lukkinen', half:'两稿词表',
+    final:'仅后稿词表', amount:'改动比例'};
+  const abstracts = {
+    'quantum/test':'量子物理 · 主测', 'quantum/later':'量子物理 · 较晚',
+    'physics/test':'其他物理 · 主测', 'physics/later':'其他物理 · 较晚'
+  };
+  const groups = {
+    abstract:abstracts, introduction:{unseen:'全部合格样本','quant-ph':'仅 quant-ph'},
+    figure:{all:'含数字图号', cue:'同时有解读线索'}
+  };
+  const labels = {write:'独立起草', complete:'接写', polish:'润色', light:'轻改', rewrite:'结构重写'};
+  const tasks = {write:labels.write, complete:labels.complete, polish:labels.polish};
+  const prefs = {
+    family:'archive', role:'abstract', budget:'p05',
+    abstract:'quantum/test', introduction:'unseen', figure:'all', task:'polish', fresh:'light',
+    method:null
+  };
+  const int = n => n.toLocaleString('en-US');
+  const pct = x => (x * 100).toFixed(2) + '%';
+  const pp = x => (x < -0.00005 ? '−' : x >= 0.00005 ? '+' : '') + (100 * Math.abs(x)).toFixed(2);
+  const pair = (values, formatter) => '[' + formatter(values[1]) + ', ' + formatter(values[2]) + ']';
+  const vector = (values, formatter) => formatter(values[0]) + ' ' + pair(values, formatter);
+  const span = (tag, text, cls) => {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (cls) node.className = cls;
+    return node;
+  };
+  function svgTag(tag, attrs) {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+    return node;
+  }
+  function choices(id, options, selected, visible=true) {
+    const select = $(id);
+    select.parentElement.hidden = !visible;
+    select.replaceChildren();
+    if (visible) {
+      for (const [key, name] of Object.entries(options)) select.add(new Option(name, key));
+      select.value = selected;
+    }
+  }
+  function current() {
+    const {family, role, budget, task, fresh} = prefs;
+    const historical = family === 'archive';
+    const revision = !historical && role === 'abstract' && fresh !== 'draft';
+    const key = historical ? role + '/' + prefs[role] + (role === 'abstract' ? '/' + task : '') :
+      revision ? 'revision/' + fresh : 'draft/' + role;
+    const z = source.panels[key];
+    const rows = z[budget];
+    const target = budget === 'p05' ? 5 : 1;
+    const label = historical ? (role === 'abstract' ? labels[task] : role === 'figure' ? '局部改写' : '独立生成') :
+      revision ? labels[fresh] : '同题起草';
+    const natural = revision ? '自然修订' : '原稿';
+    const alternate = historical && role === 'abstract' ? labels[task] + '稿' :
+      revision ? labels[fresh] + '稿' : (historical && role === 'figure' ? '改写稿' : '新稿');
+    const dataset = historical ?
+      {abstract:'GPABench2',introduction:'IDMGSP',figure:'DAGPap24'}[role] :
+      revision ? 'arXiv · 量子物理' : 'Europe PMC · 同题';
+    const scope = historical ? groups[role][prefs[role]] :
+      revision ? '58 篇共同可比' : '40 篇同题';
+    if (!Object.hasOwn(rows, prefs.method)) {
+      prefs.method = historical ? {abstract:'combined',introduction:'edits',figure:'desklib'}[role] :
+        (revision ? 'half' : role === 'abstract' ? 'combined' : role === 'introduction' ? 'edits' : 'luca');
+    }
+    return {historical, revision, key, z, rows, target, label, natural, alternate, dataset, scope,
+            role, budget, method:prefs.method, row:rows[prefs.method]};
+  }
+  function filters(c) {
+    for (const key of ['family','role','budget']) {
+      for (const el of document.querySelectorAll('[data-' + key + ']')) {
+        el.setAttribute('aria-pressed', String(el.dataset[key] === prefs[key]));
+      }
+    }
+    const {historical, role} = c;
+    if (historical) {
+      choices('cohort', groups[role], prefs[role]);
+      choices('task', tasks, prefs.task, role === 'abstract');
+    } else {
+      choices('cohort', role === 'abstract' ?
+        {light:'量子摘要 · 轻改',rewrite:'量子摘要 · 结构重写',draft:'同题起草 · 整篇摘要'} :
+        {draft:role === 'figure' ? '同题起草 · 依据原图与图注' : '同题起草 · 引言开头'},
+        role === 'abstract' ? prefs.fresh : 'draft');
+      $('cohort').disabled = role !== 'abstract';
+      choices('task', {}, '', false);
+    }
+    if (historical || role === 'abstract') $('cohort').disabled = false;
+  }
+  function header(c) {
+    const {historical, revision, target, scope, role, z} = c;
+    $('overline').textContent = (historical ? '历史语料' : '新稿压力测试') + '　/　' + c.dataset + '　·　' + scope;
+    $('headline').textContent = roleNames[role] + ' · ' + c.label + '的检出表现';
+    $('origLabel').textContent = c.natural + '报警率';
+    $('altLabel').textContent = c.alternate + '检出率';
+    const info = [['校准目标', target + '%']];
+    if (historical) {
+      info.push(['定线原稿',z.calibration.map(int).join(' + ') + ' 篇']);
+      if (role === 'abstract') info.push(['测试候选', int(z.source.pairs)+' 对']);
+      else if (role === 'figure') info.push(['配对前', int(z.source.beforePairing)+' 篇']);
+      else info.push(['候选原稿 / 生成', int(z.source.originals)+' / '+int(z.source.variants)]);
+    }
+    if (revision) info.push(['初选', z.initial + ' 篇'],['长度不足', (z.initial-z.originals)+' 篇']);
+    if (z.paired) info.push([role === 'figure' && historical ? '同稿两处' : '按篇配对',int(z.originals) + ' 对']);
+    else info.push(['原稿',int(z.originals) + ' 篇'],['独立生成',int(z.variants) + ' 篇']);
+    if (role !== 'abstract') info.push(['取样',role === 'introduction' ? '开头 120 词' : '120 词']);
+    if (!historical) info.push(['起草者', '仅本次主会话']);
+    $('scope').replaceChildren(...info.map(([key,value]) => {
+      const el = span('span',key+'　'); el.append(span('b',value)); return el;
+    }));
+  }
+  function axis(node, max) {
+    node.replaceChildren(...[0,max/2,max].map(n=>span('span',Math.round(n*100)+'%')));
+  }
+  function plot(triple, max, target) {
+    const x = v => 100 * Math.min(max, Math.max(0, v)) / max + '%';
+    const svg = svgTag('svg',{height:21, 'aria-hidden':true});
+    const draw = (x1,y1,x2,y2,stroke,width,attrs={}) => svg.append(svgTag('line',
+      {x1,y1,x2,y2,stroke,'stroke-width':width,...attrs}));
+    draw(0,11,'100%',11,'#d6e0de',1.25);
+    for (const t of [0,0.5,1]) draw(100*t+'%',8,100*t+'%',14,'#c9d6d3',1);
+    if (target) draw(x(target),0,x(target),21,'#ab4723',1.5,{'stroke-dasharray':'3 2'});
+    const [point,lo,hi] = triple.map(x);
+    draw(lo,11,hi,11,'currentColor',2);
+    for (const a of [lo,hi]) draw(a,7,a,15,'currentColor',1.5);
+    svg.append(svgTag('circle',{cx:point,cy:11,r:4.4,stroke:'white','stroke-width':1.2,fill:'currentColor'}));
+    return svg;
+  }
+  function drawTable(c) {
+    const {z, rows, historical, target, method} = c;
+    const max = historical ? 0.12 : 0.30;
+    const list = $('rows');
+    list.replaceChildren();
+    for (const [name,v] of Object.entries(rows)) {
+      const button = span('button');
+      button.type = 'button';
+      button.dataset.method = name;
+      button.setAttribute('aria-pressed',String(method === name));
+      const id = span('span',names[name],'method');
+      if (name === z.first) id.append(span('small','比较基准'));
+      if (name === 'amount') id.append(span('small','修改幅度对照'));
+      button.append(id);
+      for (const [i,key] of ['fpr','tpr'].entries()) {
+        const domain = i ? 1 : max;
+        const a = v.joint[key];
+        const cell = span('span',undefined,'metric ' + key);
+        const val = span('span',undefined,'numeric');
+        const n = i ? z.variants : z.originals;
+        const count = int(v.historicalCounts[i])+' / '+int(n);
+        const label = (i ? c.alternate+'检出率 ' : c.natural+'报警率 ') + vector(a,pct) + '，' + count;
+        cell.title = label;
+        val.append(span('span',pct(a[0]),'rate'),span('span',count,'counts'));
+        val.setAttribute('aria-hidden','true');
+        cell.append(val,plot(a,domain,i ? null : target/100),span('span',label,'sr'));
+        button.append(cell);
+      }
+      list.append(button);
+    }
+    axis($('originalAxis'),max);
+    axis($('variantAxis'),1);
+    $('plotNote').textContent = '左列量程为 0–' + Math.round(max*100) + '%，右列为 0–100%。分数超过原校准线才计入。' +
+      (historical ? '区间同时考虑定线和测试样本的变化。' : '区间按每组实际篇数计算，定线保持不变。');
+  }
+
+  function detail(c) {
+    const {historical,revision,z,method,row,budget,target,rows} = c;
+    $('detailLabel').textContent = historical ? '排序诊断　/　原稿误报同为 ' + target + '%' : '按原校准线　/　' + target + '% 档';
+    const box = $('delta');
+    const facts = span('div',undefined,'facts');
+    const fact = (label,value) => {
+      const el = span('div',undefined,'fact');
+      el.append(span('span',label),span('b',value));
+      facts.append(el);
+    };
+    const bounds = span('div',undefined,'bounds');
+    const big = span('p',undefined,'big');
+    const line = span('p',undefined,'interpret');
+    if (historical) {
+      const base = rows[z.first];
+      $('dtitle').textContent = names[method] + (row.delta ? ' 相对 ' + names[z.first] : ' · 比较基准');
+      const tested = row.delta ? row.delta.rocAt : row.joint.rocAt;
+      if (row.delta) {
+        big.textContent = pp(tested[0]);
+        big.append(span('small','个百分点'));
+        bounds.textContent = '检出差的 95% 区间 ' + pair(tested,pp);
+        fact('基准检出率',pct(base.joint.rocAt[0]));
+        fact('所选方法检出率',pct(row.joint.rocAt[0]));
+        fact('0–' + target + '% 平均检出差',pp(row.delta.meanLowRoc[0])+' 个百分点');
+        const straddles = tested[1] <= 0 && tested[2] >= 0;
+        const conclusion = straddles ? '区间包含零，方向仍有不确定性。' :
+          (tested[1] > 0 ? '这组历史样本上，所选方法检出更多。' : '这组历史样本上，所选方法检出更少。');
+        if (straddles) bounds.append(span('strong','　含零'));
+        line.textContent = conclusion + '按原校准线，检出差为 ' + pp(row.delta.tpr[0]) +
+          ' 个百分点，原稿报警差为 ' + pp(row.delta.fpr[0]) + ' 个百分点。';
+      } else {
+        big.textContent = pct(tested[0]);
+        bounds.textContent = '检出率的 95% 区间 ' + pair(tested,pct);
+        fact('0–' + target + '% 平均检出率',pct(row.joint.meanLowRoc[0]));
+        fact('原校准线下的检出率',pct(row.joint.tpr[0]));
+        fact('原稿实际报警率',pct(row.joint.fpr[0]));
+        line.textContent = '选其他方法可查看相对这一行的检出率差及其区间。所有同误报读数都由测试集的经验 ROC 插值得到。';
+      }
+    } else {
+      $('dtitle').textContent = names[method] + ' · ' + c.alternate + '检出';
+      big.textContent = row.historicalCounts[1] + ' / ' + z.variants;
+      bounds.textContent = '检出率 ' + vector(row.joint.tpr,pct);
+      fact('未检出的新稿', (z.variants-row.historicalCounts[1]) + ' 篇');
+      fact(c.natural+'报警', row.historicalCounts[0] + ' / ' + z.originals);
+      fact('排序 AUC', row.auc[0].toFixed(3));
+      if (revision) {
+        line.textContent = method === 'amount' ?
+          '改动幅度可以区分部分大幅重写。人类作者也会大改，改动量不能证明谁写了这段话。' :
+          '两类新稿均由同一主会话只看第一版后起草。自然修订来自同一批论文。此处没有根据新稿重新选择阈值。';
+      } else {
+        line.textContent = '四种方法同时漏掉 ' + z.miss[budget][0] + ' 份新稿，至少一种方法提示了 ' +
+          z.anyFP[budget][0] + ' 份原稿。各方法可提示同一份稿件，不能将各行相加。';
+      }
+    }
+    box.replaceChildren(big,bounds,facts,line);
+    $('status').textContent = [c.scope,$('headline').textContent,$('detailLabel').textContent,
+      $('dtitle').textContent,big.textContent,bounds.textContent].join('。');
+  }
+  function caution(c) {
+    const {historical, role, budget, target} = c;
+    const revision = role === 'abstract' && prefs.task === 'polish';
+    if (historical && revision) {
+      const z = source.panels['revision/light'];
+      const r = source.panels['revision/rewrite'];
+      $('warning').textContent = '换到新起草的量子摘要，表现会怎样？';
+      $('context').textContent = '另一次两稿词表实验在 ' + target + '% 档只检出 ' +
+        z[budget].half.historicalCounts[1] + '/' + z.variants + ' 份轻改、' +
+        r[budget].half.historicalCounts[1] + '/' + r.variants + ' 份重写，并对 ' +
+        z[budget].half.historicalCounts[0] + ' 份自然修订报警。任务和方法都变了，不能把两组相减。';
+    } else if (historical) {
+      const z = source.panels['draft/' + role];
+      $('warning').textContent = '换成依据研究材料新写的' + roleNames[role] + '，会漏掉多少？';
+      $('context').textContent = '在另一组同题压力测试中，' + target + '% 档下四种方法共同漏掉 ' +
+        z.miss[budget][0] + '/' + z.variants + ' 份新稿，至少一种方法对 ' +
+        z.anyFP[budget][0] + '/' + z.originals + ' 份原稿报警。样本、定线和写作任务均有变化。';
+    } else {
+      $('warning').textContent = '只有一个起草者，不能代表所有写作方式';
+      $('context').textContent = (c.revision ?
+        '另两篇轻改摘要不足 80 词，留在跳过记录中。以往公开版本仅作自然修订对照，无法排除作者外的协助。' :
+        '起草前提供题目、同一论文其他位置的材料、原图和图注。收齐 120 份新稿后才读对应原稿及分数。') +
+        '所有检测方法只看文字。这组实验不能验证图像理解或科学结论的正确性。';
+    }
+    $('other').textContent = historical ? '查看新稿测试 →' : '返回历史语料 →';
+  }
+  function note(container, title, text) {
+    const el = span('div');
+    el.append(span('h3',title),span('p',text));
+    container.append(el);
+  }
+  function notes(c) {
+    const {historical, role, revision, target} = c;
+    const el = $('why');
+    el.replaceChildren();
+    if (historical) {
+      const constraints = {
+        abstract:'量子组仅取首分类为 quant-ph 的论文。其他物理组排除含该分类的交叉稿。只纳入原稿与变体都通过解析、长度和截断筛查的论文。较晚组单独报告。',
+        introduction:'原稿和独立生成来自不同论文。每份取开头 120 词。一般原稿与引言分别定线，取两者中较高者。quant-ph 是全部合格样本的子组。',
+        figure:'同篇论文的原稿与改写取自不同位置。只要求数字图号时也会纳入流程说明。额外要求解读线索仍无法保证每处都在解释图。'
+      };
+      note(el,'哪些论文计入比较',constraints[role]);
+      note(el,'校准目标和实际误报','原稿只提供来源近似。'+target+'% 指定定线目标，图中实测值会偏离目标。按论文重采样 ' +
+        int(source.draws)+' 次，保留同稿及方法间的对应关系，报告 95% 分位区间。各组可能重用同一论文。');
+      note(el,'同误报检出差','对测试分数的经验 ROC 在 '+target+
+        '% 处插值，竖直段取上端。0–'+target+'% 平均值为该段面积除以区间宽度。只重采样测试论文。没有从测试集推导部署阈值，区间未经多重比较校正。');
+    } else {
+      note(el,'比较单位',revision ?
+        '同一论文的初稿分别对应真实后续版本、轻改版本和重写版本。两稿词表用后稿分减去一半前稿分。仅后稿词表只用后稿。改动比例是修改幅度对照。' :
+        '每篇对应一个原稿与一个同题新稿。'+(role==='abstract' ?
+          '采用完整独立摘要，两侧不要求等长。' : '统一比较开头 120 个英文正文词元。编辑器可能因为句界或长度采用不同的窗口。'));
+      note(el,'小样本与漏检','率的 95% 区间采用 Wilson 方法。原稿报警用作误报近似。样本来自公开历史论文，评分组件或起草者可能见过这些论文。没有使用新稿做阈值校准。');
+      note(el,'为什么同时给出 AUC','AUC 衡量分数把新稿排在原稿前面的能力，同分计半。高 AUC 仍可能在指定校准线下漏掉大量新稿。保留原分数方向与按篇重采样的区间。');
+    }
+    const filename = historical ? 'cutoff-audit.json' : revision ? 'quantum-revisions/evaluation.json' : 'results/matched-evaluation.json';
+    const detail = historical ? 'panels / ' + c.key + ' / budgets / ' + c.budget :
+      revision ? 'edits / ' + prefs.fresh + ' / main / methods / 方法 / ' + c.budget :
+      'all / ' + (role==='abstract'?'app':'equal') + ' / roles / ' + role + ' / methods / 方法 / ' + c.budget;
+    const origin = $('provenance');
+    origin.replaceChildren(span('p','完整离线包中的原始文件与 SHA-256'),
+      span('code','research/v2/'+filename), span('code',source.files[filename]),span('p','分组位置'),span('code',detail));
+    origin.append(span('p','本页只读取随附的统计量，不加载检测器，不使用网络。导出表中的率和差值均以小数表示，0.05 等于 5% 或 5 个百分点。空白表示该实验没有这个指标。'));
+    origin.append(span('p','方法代号　' + Object.keys(c.rows).map(k=>k+' = '+names[k]).join('，')+'。'));
+    origin.append(span('p','fpr 是对照原稿报警率，tpr 是变体检出率。rocAt 为同误报检出率，meanLowRoc 为低误报区域的平均检出率。delta 表示相对参考方法的差，cut 表示原校准线，lo95 与 hi95 是 95% 区间端点。'));
+  }
+
+  function exact(c) {
+    const el = $('values');
+    const head = $('precision').querySelector('summary');
+    head.textContent = c.historical ? '查看精确区间和定线敏感性' : '查看各方法的精确区间';
+    el.replaceChildren();
+    function table(title, headings, render) {
+      const frame = span('div',undefined,'table');
+      const table = span('table');
+      table.setAttribute('aria-label',title);
+      const namesRow = table.createTHead().insertRow();
+      for (const heading of headings) {
+        const th = span('th',heading); th.scope='col'; namesRow.append(th);
+      }
+      const body = table.createTBody();
+      for (const [k, v] of Object.entries(c.rows)) {
+        const tr = body.insertRow();
+        const th = span('th',names[k]); th.scope='row'; tr.append(th);
+        for (const value of render(v)) tr.insertCell().textContent = value;
+      }
+      frame.append(table); frame.tabIndex=0;
+      frame.setAttribute('role','region'); frame.setAttribute('aria-label',title);
+      el.append(frame);
+    }
+    const rateHeaders = ['方法', c.natural+'报警率', c.alternate+'检出率'];
+    const rateCells = v => [vector(v.joint.fpr,pct),vector(v.joint.tpr,pct)];
+    if (!c.historical) {
+      table('实际判定与排序',[...rateHeaders,'AUC'],v=>[...rateCells(v),vector(v.auc,n=>n.toFixed(3))]);
+      return;
+    }
+    const fmt = n => n.toFixed(4);
+    table('实际判定与敏感性',[...rateHeaders,'原校准线','提示变化篇数'],v=>[...rateCells(v),vector(v.cut,fmt),
+      v.thresholdSensitive.map(int).join(' / ')]);
+    el.append(span('p','提示变化篇数依次列出原稿与变体。在固定测试分数时，只更换校准样本，比较阈值的第 2.5 和第 97.5 百分位两端有多少提示改变。这些变化不代表误报。各方法分数单位不同，阈值不能横向比较。'));
+    const roc = ['方法','同误报检出率','低误报平均','同误报检出差','低误报平均差'];
+    table('测试排序诊断',roc,v=>[vector(v.joint.rocAt,pct),vector(v.joint.meanLowRoc,pct),
+      ...(v.delta?[vector(v.delta.rocAt,pp),vector(v.delta.meanLowRoc,pp)]:['基准','基准'])]);
+    el.append(span('p','最后两列以百分点给出与首行的差值及区间。差值的区间来自同一次重采样中的方法比较。'));
+  }
+  function refresh() {
+    const c = current();
+    filters(c); header(c); drawTable(c); detail(c); caution(c); notes(c); exact(c);
+  }
+  function exportCsv(c) {
+    const stats = ['fpr','tpr','rocAt','meanLowRoc'];
+    const fields = [...stats,...stats.map(k=>'delta_'+k),'cut','auc'];
+    const data = [['panel','calibration_target','method','reference','original_total','variant_total',
+      'original_alerts','variant_detections','original_sensitive','variant_sensitive',
+      ...fields.flatMap(k=>[k,k+'_lo95',k+'_hi95'])]];
+    for (const [method,v] of Object.entries(c.rows)) {
+      const scores = [...stats.map(k=>v.joint[k]),...stats.map(k=>v.delta?.[k]),v.cut,v.auc];
+      data.push([c.key,c.target/100,method,c.z.first||'',c.z.originals,c.z.variants,...v.historicalCounts,
+        ...(v.thresholdSensitive||['','']), ...scores.flatMap(t=>t||['','',''])]);
+    }
+    const csv = '\ufeff'+data.map(row=>row.join(',')).join('\r\n')+'\r\n';
+    const a = span('a');
+    a.download = 'PaperLens-'+c.key.replaceAll('/','-')+'-'+c.budget+'.csv';
+    a.href = URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+    a.click();
+    setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+  }
+  for (const key of ['family','role','budget']) {
+    for (const el of document.querySelectorAll('[data-'+key+']')) {
+      el.addEventListener('click',()=>{
+        if (prefs[key]===el.dataset[key]) return;
+        if (key==='family' && el.dataset[key]==='fresh' && prefs.role==='abstract') {
+          prefs.fresh=prefs.task==='polish'?'light':'draft';
+        }
+        prefs[key] = el.dataset[key];
+        if (key!=='budget') prefs.method=null;
+        refresh();
+      });
+    }
+  }
+  $('cohort').addEventListener('change',e=>{
+    prefs[prefs.family==='archive'?prefs.role:'fresh']=e.target.value;
+    prefs.method=null; refresh();
+  });
+  $('task').addEventListener('change',e=>{ prefs.task=e.target.value; refresh(); });
+  $('rows').addEventListener('click',e=>{
+    const el = e.target.closest('button[data-method]');
+    if (!el) return;
+    prefs.method=el.dataset.method;
+    for (const btn of $('rows').children) btn.setAttribute('aria-pressed',String(btn===el));
+    detail(current());
+  });
+  $('other').addEventListener('click',()=>{
+    const family = prefs.family==='archive'?'fresh':'archive';
+    const control = document.querySelector('[data-family="'+family+'"]');
+    control.click(); control.focus(); window.scrollTo(0,0);
+  });
+  $('export').addEventListener('click',()=>exportCsv(current()));
+  $('print').addEventListener('click',()=>window.print());
+  refresh();
+})();</script>
+</body>
+</html>

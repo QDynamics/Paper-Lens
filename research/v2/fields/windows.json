@@ -1,0 +1,24 @@
+{
+  "selection": "d50e523b20d8e6f8a95478fc8c392fb28aa329ab322589ab6e05d440a3287786",
+  "sources": "75d6a7cfe778da823c8bef4334e968c1634f87342189dcefebfb3ba1404ea67e",
+  "algorithms": {
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/detect.js": "549b8c70aeebebb0b7179bdaddd7caeddb87829b39529db24b796bd64e4f3b78",
+    "lib/phrasing.js": "2a934cd97b1a2bfa24af32f586a9ff0eb361030789e79631e97a65c1610dd871",
+    "lib/abstract-language.json": "ea959a68c7f7ed7d68ec395061c58d02720603907bf00d0319dd51d508dad207",
+    "lib/physics-guard.json": "3a9a56940d34d94b9a43fcffe6038f4ddc277b174c6abf6320e52aad133cfc20",
+    "lib/budgets.json": "5be230fe7d9a538b99920f3eca7522732aecd135fa2c9bd4d36c69bf2354cae9",
+    "research/v2/field-windows.cjs": "7d323d21a44db71c5f9ab425425d6ac78dae2cd14722e778ce8cc335c2f16842",
+    "research/v2/field-overlap.cjs": "5717bc4be0ee690c9ba11bc7885f2d4218e2121159b2dca31fe02db078ab024a"
+  },
+  "retained": 38847,
+  "skips": {
+    "sections": 509,
+    "length": 807,
+    "no sentence split": 4
+  },
+  "inputs": "d04de7161f5cee6d8e7f1e760fb138ebf7e316ef46251523e9029ba56af39d2f",
+  "texts": "59f8ca1becf934a52dcbe816952eb9933a52d6164da1815e4c8b83f547a5e065"
+}

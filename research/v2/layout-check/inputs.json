@@ -1,0 +1,26 @@
+{
+  "methods": {
+    "research/v2/layout_input.py": "c84e9c571da099dd98218ed25f2c3a33f9ab92661237b6f2393c57ee97f56a27",
+    "research/v2/layout-panels.cjs": "b21da26c8d98486f6acf25f18fbdaa575e5ece0121742b644dc578ec9663266f",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/typesetting.js": "988e3a78fa501426b4fd7e579a5abff8a3af488e1809a512bfc39c2efaf04373"
+  },
+  "pilot": "e078117c7e2a7a6a61db1ab5fa9efb753a5c8f17ebbb4096d30650bba427d2d0",
+  "skips": {
+    "abstract/syntax": 89,
+    "figure/syntax": 82,
+    "introduction/syntax": 18
+  },
+  "requested": "841d0b61cd9a1ca940c274c5a4b6b903019745dc44eaf1b6f406c382e083446c",
+  "ordered": "8a1ebaa99c83f973aee52fc81b7c28bbf6462950fdc23df8f529a7a1a2a11c5b",
+  "rows": 8324,
+  "sample": 2074,
+  "owners": 965,
+  "roles": {
+    "abstract": 874,
+    "introduction": 651,
+    "figure": 549
+  }
+}

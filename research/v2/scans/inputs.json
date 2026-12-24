@@ -1,0 +1,18 @@
+{
+  "panel": "13c5e6e4678549da18564cb76afb31caa1c384d105a962c2f0042ac300a0c338",
+  "methods": {
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/scan-windows.js": "ff6fdc3b6fed6d9cc0005ec2f35bdd0b80a64f048a6a60369b010005378d53d3",
+    "research/v2/scan-windows.cjs": "32da1e7d551571f77e4ff2763824abd87750b4669d2dc94937dfcc67491df50b",
+    "research/v2/scan_prepare.py": "cda4175ed7df1355c2759baab7506de2dcf2bb994a48748a0994f9b8fbc38dbd"
+  },
+  "ordered": "0f958dd1e4d1fdbeaed08ff1fd2a4433152bc625f32982ae01dc180ce5722840",
+  "requested": "f31486d1e0be83df75a8246cef0b1c348621e01bca2cdc6f887f6e480e2ac001",
+  "rows": 24312,
+  "documents": 6348,
+  "counts": {
+    "base": 25864,
+    "sliding": 45232
+  }
+}

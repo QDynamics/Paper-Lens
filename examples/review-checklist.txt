@@ -1,0 +1,88 @@
+PAPER LENS 2.0.0  /  PRIVATE REVIEW
+Quick scan · On device · auto · Plain or Markdown
+Draft 158d19bf1f0e · 263 prose words · 4 sections
+
+0 of 3 windows above cutoff · 0 of 211 compared words (0%)
+211 words scored · 211 compared · 0 without a cutoff · 52 unassessed
+5 scientific items to review · 0 local evidence matches
+Highlights measure coverage. They cannot identify who wrote a passage.
+Separate archive rank · 31.9 across the archive windows, weighted by word count. Its scale differs from coverage.
+
+Writing signals
+───────────────
+Physics setting · 5% reference target per window. A longer paper gives more opportunities for false alarms.
+Windows with a role-specific physics comparison · 3 of 3.
+124 words use nearby reference lengths.
+No window exceeded its cutoff. Brief edits and mixed writing can be missed.
+    W1 · Abstract · L3 C1 · 87 words
+    Archive rank · Raw 26.398 / cutoff 62.551 · at or below
+    W2 · Introduction · L7 C1 · 74 words
+    Body contrast · Raw -2.151 / cutoff 0.727 · at or below · approximate length
+    W3 · Results · L13 C1 · 50 words
+    Body contrast · Raw -2.437 / cutoff 0.071 · at or below · approximate length
+
+By section · scored words, compared words and windows above cutoff
+  Abstract · L1 C1 · 87/87 scored · 87 compared · 0/1 above
+  Introduction · L5 C1 · 74/74 scored · 74 compared · 0/1 above
+  Results · L11 C1 · 50/76 scored · 50 compared · 0/1 above
+  Discussion · L19 C1 · 0/26 scored · 0 compared · no cutoff
+
+Claims and evidence
+───────────────────
+[ ] L3 C328 · Conflict to check · The bound covers a different number of cases
+    3 of 4 reported values meet the bound at 3 percent. The sentence claims 4.
+    L13 C1 · Reported values
+    L3 C372 · Claimed limit
+    L13 C63 · Outside the bound
+    Check the denominator, metric and threshold. State the number of qualifying cases and the tested range.
+[ ] L15 C35 · Conflict to check · Trend and evidence disagree
+    The claim says “rises”. The linked values give 0.81 ± 0.02 → 0.43 ± 0.02 for 1 ms → 4 ms.
+    L17 C14 · Caption figure:2 (a)
+    Series 1 · echo · 3 points · 0.81 → 0.43
+    Check figure:2 (a), the control, units, endpoints and uncertainty. Correct the source or narrow the claim.
+[ ] L21 C44 · Evidence incomplete · The inference needs a discriminating test
+    “confirms” asserts a stronger inference than the nearby unresolved alternative supports.
+    L21 C86 · Open alternative or control
+    Identify the intervention or independent record that separates the mechanisms, or qualify the inference.
+
+Argument and clarity
+────────────────────
+[ ] L7 C12 · Review · Name the premise before referring to it
+    “To resolve this ambiguity” depends on an earlier statement that is unclear in this section.
+    L7 C172 · Possible later premise
+    Name the two effects, assumption or limitation here, or link to the earlier definition.
+[ ] L9 C68 · Review · Connect the contribution to the open question
+    The terms used to describe the gap do not recur around this proposed contribution. An equivalent formulation may still be valid.
+    L7 C1 · Possible research gap
+    Explain which observable, assumption or method distinguishes the alternatives.
+
+Reading map
+───────────
+First candidate sentences only. A missing link does not prove the idea is absent.
+  Abstract
+    Question · S1 · L3 C1
+    Method · S2 · L3 C85
+    Mechanism · S3 · L3 C144
+    Baseline · S2 · L3 C85
+    Result · S7 · L3 C461
+    Quantitative result · S5 · L3 C321
+    Scope · S2 · L3 C85
+  Introduction
+    Prior work · S11 · L9 C1
+    Gap · S10 · L7 C172
+    Limitation · S10 · L7 C172
+    Mechanism · S9 · L7 C78
+    Contribution · S12 · L9 C68
+  Results
+    Observation · S18 · L17 C11
+    Comparison · S18 · L17 C11
+    Interpretation · check manually
+    Causal claim · check manually
+
+Scope and trace
+───────────────
+Positions count from 1 in the reviewed text or selection, in UTF-16 columns. Project entries use the source file where available.
+This short report omits secondary analyses and may limit lists. Save JSON for all measured windows, references and evidence locations.
+Scientific prompts are separate from the detector. Images and cited articles require independent review.
+Draft SHA-256 · 158d19bf1f0eab1af4c0a634bbdc0fe257892399d55647412509b42b31a23cca
+Parsed data SHA-256 · c351ef57471690732ab9e3d308f784e5947b69688fd665496867cb2581c7dd74

@@ -1,0 +1,1966 @@
+group,variant,nOriginal,nVariant,paired,method,contrast,metric,value,low,high
+cc-equal-all,reworded,723,723,1,legacy,observed,auc,0.660076254,0.638530242,0.681877249
+cc-equal-all,reworded,723,723,1,legacy,observed,roc05,0.182572614,0.145228216,0.219917012
+cc-equal-all,reworded,723,723,1,legacy,observed,roc01,0.0675,0.0376875,0.102351314
+cc-equal-all,reworded,723,723,1,legacy,observed,mean05,0.108691119,0.081839538,0.14162238
+cc-equal-all,reworded,723,723,1,legacy,observed,mean01,0.03375,0.01884375,0.063344725
+cc-equal-all,reworded,723,723,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,legacy,minusOldRank,auc,-0.041694645,-0.054142921,-0.028845324
+cc-equal-all,reworded,723,723,1,legacy,minusOldRank,roc05,-0.006915629,-0.047026279,0.026279391
+cc-equal-all,reworded,723,723,1,legacy,minusOldRank,roc01,-0.001656293,-0.037154761,0.029045643
+cc-equal-all,reworded,723,723,1,legacy,minusOldRank,mean05,-0.009402578,-0.034324095,0.015739896
+cc-equal-all,reworded,723,723,1,legacy,minusOldRank,mean01,-0.011110721,-0.035883212,0.015575853
+cc-equal-all,reworded,723,723,1,rank,observed,auc,0.701770898,0.683654054,0.720284794
+cc-equal-all,reworded,723,723,1,rank,observed,roc05,0.189488243,0.154910097,0.225449516
+cc-equal-all,reworded,723,723,1,rank,observed,roc01,0.069156293,0.045643154,0.105117566
+cc-equal-all,reworded,723,723,1,rank,observed,mean05,0.118093697,0.089183592,0.150682667
+cc-equal-all,reworded,723,723,1,rank,observed,mean01,0.044860721,0.022330261,0.073717309
+cc-equal-all,reworded,723,723,1,rank,minusOldCoverage,auc,0.041694645,0.028845324,0.054142921
+cc-equal-all,reworded,723,723,1,rank,minusOldCoverage,roc05,0.006915629,-0.026279391,0.047026279
+cc-equal-all,reworded,723,723,1,rank,minusOldCoverage,roc01,0.001656293,-0.029045643,0.037154761
+cc-equal-all,reworded,723,723,1,rank,minusOldCoverage,mean05,0.009402578,-0.015739896,0.034324095
+cc-equal-all,reworded,723,723,1,rank,minusOldCoverage,mean01,0.011110721,-0.015575853,0.035883212
+cc-equal-all,reworded,723,723,1,rank,minusOldRank,auc,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+cc-equal-all,reworded,723,723,1,quick-p05,observed,auc,0.555420686,0.543728873,0.567578946
+cc-equal-all,reworded,723,723,1,quick-p05,observed,roc05,0.157496464,0.135034446,0.180894886
+cc-equal-all,reworded,723,723,1,quick-p05,observed,roc01,0.053941909,0.030428769,0.130013831
+cc-equal-all,reworded,723,723,1,quick-p05,observed,mean05,0.112197321,0.088846777,0.137156412
+cc-equal-all,reworded,723,723,1,quick-p05,observed,mean01,0.031750678,0.014443957,0.068536326
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldCoverage,auc,-0.104655567,-0.128193242,-0.080716299
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldCoverage,roc05,-0.02507615,-0.066867714,0.017827409
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldCoverage,roc01,-0.013558091,-0.051175657,0.067774637
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldCoverage,mean05,0.003506202,-0.033709926,0.038449383
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldCoverage,mean01,-0.001999322,-0.034608564,0.035391235
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldRank,auc,-0.146350212,-0.16701692,-0.125342505
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldRank,roc05,-0.031991779,-0.072437171,0.006225461
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldRank,roc01,-0.015214385,-0.055325035,0.06362379
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldRank,mean05,-0.005896375,-0.043134781,0.030653184
+cc-equal-all,reworded,723,723,1,quick-p05,minusOldRank,mean01,-0.013110044,-0.045358159,0.026482939
+cc-equal-all,reworded,723,723,1,quick-p01,observed,auc,0.51246535,0.506920412,0.518681764
+cc-equal-all,reworded,723,723,1,quick-p01,observed,roc05,0.07371706,0.063176144,0.085526316
+cc-equal-all,reworded,723,723,1,quick-p01,observed,roc01,0.034715673,0.023730929,0.047022161
+cc-equal-all,reworded,723,723,1,quick-p01,observed,mean05,0.048994936,0.038331687,0.060983676
+cc-equal-all,reworded,723,723,1,quick-p01,observed,mean01,0.028109214,0.017305161,0.040732539
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldCoverage,auc,-0.147610904,-0.169515418,-0.12631648
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldCoverage,roc05,-0.108855554,-0.147859592,-0.06993081
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldCoverage,roc01,-0.032784327,-0.068981988,-0.000287968
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldCoverage,mean05,-0.059696183,-0.092939375,-0.031328761
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldCoverage,mean01,-0.005640786,-0.037506177,0.014072226
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldRank,auc,-0.189305548,-0.208152838,-0.1717393
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldRank,roc05,-0.115771184,-0.152946643,-0.081286737
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldRank,roc01,-0.034440621,-0.073158343,-0.008284776
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldRank,mean05,-0.069098761,-0.104261388,-0.038219501
+cc-equal-all,reworded,723,723,1,quick-p01,minusOldRank,mean01,-0.016751507,-0.048092187,0.008238653
+cc-equal-all,reworded,723,723,1,quick-mean,observed,auc,0.741166073,0.72491817,0.758177253
+cc-equal-all,reworded,723,723,1,quick-mean,observed,roc05,0.233748271,0.185338866,0.298755187
+cc-equal-all,reworded,723,723,1,quick-mean,observed,roc01,0.094052559,0.026279391,0.145228216
+cc-equal-all,reworded,723,723,1,quick-mean,observed,mean05,0.14203727,0.111464832,0.179338051
+cc-equal-all,reworded,723,723,1,quick-mean,observed,mean01,0.037044052,0.018980772,0.09116832
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldCoverage,auc,0.081089819,0.05597585,0.107468545
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldCoverage,roc05,0.051175657,-0.008298755,0.12724758
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldCoverage,roc01,0.026552559,-0.055325035,0.088810889
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldCoverage,mean05,0.033346151,-0.009352504,0.078605453
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldCoverage,mean01,0.003294052,-0.031732073,0.056973525
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldRank,auc,0.039395174,0.016852016,0.062862305
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldRank,roc05,0.044260028,-0.013831259,0.113416321
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldRank,roc01,0.024896266,-0.059474412,0.081604426
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldRank,mean05,0.023943573,-0.019071689,0.067301078
+cc-equal-all,reworded,723,723,1,quick-mean,minusOldRank,mean01,-0.00781667,-0.043454687,0.050249556
+cc-equal-all,reworded,723,723,1,desklib-p05,observed,auc,0.832371076,0.814760827,0.849721055
+cc-equal-all,reworded,723,723,1,desklib-p05,observed,roc05,0.687413555,0.619640387,0.724757953
+cc-equal-all,reworded,723,723,1,desklib-p05,observed,roc01,0.365145228,0.28769018,0.517289073
+cc-equal-all,reworded,723,723,1,desklib-p05,observed,mean05,0.506841977,0.432898309,0.582233977
+cc-equal-all,reworded,723,723,1,desklib-p05,observed,mean01,0.276380304,0.190512178,0.37471289
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldCoverage,auc,0.172294822,0.146007181,0.19860487
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldCoverage,roc05,0.504840941,0.428769018,0.558476687
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldCoverage,roc01,0.297645228,0.218519277,0.447638053
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldCoverage,mean05,0.398150858,0.320206838,0.476273606
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldCoverage,mean01,0.242630304,0.152341014,0.338375852
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldRank,auc,0.130600177,0.107268059,0.153490025
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldRank,roc05,0.497925311,0.423438797,0.544785074
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldRank,roc01,0.295988935,0.217353043,0.445366528
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldRank,mean05,0.388748281,0.312060886,0.467149227
+cc-equal-all,reworded,723,723,1,desklib-p05,minusOldRank,mean01,0.231519583,0.143203032,0.324419564
+cc-equal-all,reworded,723,723,1,desklib-p01,observed,auc,0.669004398,0.652039178,0.686907006
+cc-equal-all,reworded,723,723,1,desklib-p01,observed,roc05,0.373319328,0.340976315,0.407412587
+cc-equal-all,reworded,723,723,1,desklib-p01,observed,roc01,0.343015214,0.225414938,0.377593361
+cc-equal-all,reworded,723,723,1,desklib-p01,observed,mean05,0.333554348,0.296705362,0.372744143
+cc-equal-all,reworded,723,723,1,desklib-p01,observed,mean01,0.228424289,0.146719833,0.323753153
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldCoverage,auc,0.008928144,-0.01617461,0.034475273
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldCoverage,roc05,0.190746714,0.141473478,0.241566317
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldCoverage,roc01,0.275515214,0.153524205,0.319221712
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldCoverage,mean05,0.224863229,0.178011885,0.270112769
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldCoverage,mean01,0.194674289,0.106315212,0.29074784
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldRank,auc,-0.0327665,-0.055416047,-0.00948161
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldRank,roc05,0.183831084,0.13744119,0.228351464
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldRank,roc01,0.273858921,0.152143845,0.31120332
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldRank,mean05,0.215460651,0.169054601,0.262202974
+cc-equal-all,reworded,723,723,1,desklib-p01,minusOldRank,mean01,0.183563567,0.094343819,0.280835093
+cc-equal-all,reworded,723,723,1,desklib-mean,observed,auc,0.950704859,0.941339155,0.960045597
+cc-equal-all,reworded,723,723,1,desklib-mean,observed,roc05,0.742738589,0.683264177,0.814661134
+cc-equal-all,reworded,723,723,1,desklib-mean,observed,roc01,0.463347165,0.359612725,0.567081604
+cc-equal-all,reworded,723,723,1,desklib-mean,observed,mean05,0.575271316,0.502826752,0.650478977
+cc-equal-all,reworded,723,723,1,desklib-mean,observed,mean01,0.343591039,0.254246512,0.455648386
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldCoverage,auc,0.290628605,0.267149302,0.312950257
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldCoverage,roc05,0.560165975,0.495159059,0.647302905
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldCoverage,roc01,0.395847165,0.28769018,0.504865707
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldCoverage,mean05,0.466580197,0.389047432,0.547374596
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldCoverage,mean01,0.309841039,0.213533022,0.420866977
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldRank,auc,0.24893396,0.229328677,0.268565667
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldRank,roc05,0.553250346,0.485477178,0.633471646
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldRank,roc01,0.394190871,0.282157676,0.500726141
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldRank,mean05,0.45717762,0.380789042,0.538084122
+cc-equal-all,reworded,723,723,1,desklib-mean,minusOldRank,mean01,0.298730317,0.20187095,0.410972081
+cc-equal-all,reworded,723,723,1,luca-p05,observed,auc,0.734260009,0.71491179,0.752458109
+cc-equal-all,reworded,723,723,1,luca-p05,observed,roc05,0.508573487,0.469037356,0.542846821
+cc-equal-all,reworded,723,723,1,luca-p05,observed,roc01,0.18395574,0.157673582,0.31120332
+cc-equal-all,reworded,723,723,1,luca-p05,observed,mean05,0.353752044,0.283379103,0.421176394
+cc-equal-all,reworded,723,723,1,luca-p05,observed,mean01,0.162242768,0.131125453,0.211669697
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldCoverage,auc,0.074183755,0.045569334,0.101262198
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldCoverage,roc05,0.326000873,0.270057081,0.378414558
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldCoverage,roc01,0.11645574,0.075945367,0.247797164
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldCoverage,mean05,0.245060925,0.169139506,0.317316888
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldCoverage,mean01,0.128492768,0.092093992,0.177067426
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldRank,auc,0.03248911,0.006740299,0.056834756
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldRank,roc05,0.319085244,0.266940938,0.364530235
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldRank,roc01,0.114799447,0.071922545,0.242373098
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldRank,mean05,0.235658347,0.158027636,0.309136583
+cc-equal-all,reworded,723,723,1,luca-p05,minusOldRank,mean01,0.117382047,0.081329857,0.167306578
+cc-equal-all,reworded,723,723,1,luca-p01,observed,auc,0.594900034,0.580943233,0.60963757
+cc-equal-all,reworded,723,723,1,luca-p01,observed,roc05,0.231773743,0.205020921,0.259640324
+cc-equal-all,reworded,723,723,1,luca-p01,observed,roc01,0.199427374,0.100329633,0.227855153
+cc-equal-all,reworded,723,723,1,luca-p01,observed,mean05,0.196150126,0.165765915,0.226500379
+cc-equal-all,reworded,723,723,1,luca-p01,observed,mean01,0.118348396,0.061231345,0.184460774
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldCoverage,auc,-0.065176219,-0.090622292,-0.040710985
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldCoverage,roc05,0.049201129,0.003391774,0.097754226
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldCoverage,roc01,0.131927374,0.03265808,0.171613637
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldCoverage,mean05,0.087459007,0.044655756,0.128634753
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldCoverage,mean01,0.084598396,0.019904011,0.152015852
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldRank,auc,-0.106870864,-0.129342857,-0.084208548
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldRank,roc05,0.0422855,-0.001043318,0.084605715
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldRank,roc01,0.130271081,0.027662517,0.164376471
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldRank,mean05,0.078056429,0.034913138,0.119536973
+cc-equal-all,reworded,723,723,1,luca-p01,minusOldRank,mean01,0.073487675,0.009051418,0.142239619
+cc-equal-all,reworded,723,723,1,luca-mean,observed,auc,0.910166645,0.897578693,0.923105782
+cc-equal-all,reworded,723,723,1,luca-mean,observed,roc05,0.564315353,0.506224066,0.627939142
+cc-equal-all,reworded,723,723,1,luca-mean,observed,roc01,0.341632089,0.269709544,0.449550484
+cc-equal-all,reworded,723,723,1,luca-mean,observed,mean05,0.435032302,0.376435256,0.497218492
+cc-equal-all,reworded,723,723,1,luca-mean,observed,mean01,0.255354113,0.175139843,0.349189877
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldCoverage,auc,0.250090391,0.226274298,0.27470061
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldCoverage,roc05,0.381742739,0.315352697,0.457814661
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldCoverage,roc01,0.274132089,0.189488243,0.385911134
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldCoverage,mean05,0.326341183,0.258685093,0.393148314
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldCoverage,mean01,0.221604113,0.135896038,0.313336941
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldRank,auc,0.208395746,0.186282208,0.228795705
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldRank,roc05,0.374827109,0.307053942,0.445366528
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldRank,roc01,0.272475795,0.190871369,0.383125864
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldRank,mean05,0.316938605,0.24757006,0.38564653
+cc-equal-all,reworded,723,723,1,luca-mean,minusOldRank,mean01,0.210493391,0.124621123,0.308828093
+cc-introduction-all,reworded,2550,2550,1,legacy,observed,auc,0.679069973,0.668045396,0.690656947
+cc-introduction-all,reworded,2550,2550,1,legacy,observed,roc05,0.201960784,0.173333333,0.227058824
+cc-introduction-all,reworded,2550,2550,1,legacy,observed,roc01,0.08627451,0.073333333,0.097254902
+cc-introduction-all,reworded,2550,2550,1,legacy,observed,mean05,0.123186467,0.107654633,0.141075509
+cc-introduction-all,reworded,2550,2550,1,legacy,observed,mean01,0.055001922,0.04092253,0.070104767
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldRank,auc,-0.031901192,-0.038890992,-0.025463005
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldRank,roc05,-0.008627451,-0.038823529,0.01254902
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldRank,roc01,0.010196078,-0.009803922,0.023921569
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldRank,mean05,-0.007346405,-0.021445252,0.007638293
+cc-introduction-all,reworded,2550,2550,1,legacy,minusOldRank,mean01,0.007512495,-0.007535563,0.020969627
+cc-introduction-all,reworded,2550,2550,1,rank,observed,auc,0.710971165,0.701236194,0.72112203
+cc-introduction-all,reworded,2550,2550,1,rank,observed,roc05,0.210588235,0.191372549,0.236480392
+cc-introduction-all,reworded,2550,2550,1,rank,observed,roc01,0.076078431,0.060392157,0.095686275
+cc-introduction-all,reworded,2550,2550,1,rank,observed,mean05,0.130532872,0.114000269,0.149082391
+cc-introduction-all,reworded,2550,2550,1,rank,observed,mean01,0.047489427,0.034017109,0.064023453
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldCoverage,auc,0.031901192,0.025463005,0.038890992
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldCoverage,roc05,0.008627451,-0.01254902,0.038823529
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldCoverage,roc01,-0.010196078,-0.023921569,0.009803922
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldCoverage,mean05,0.007346405,-0.007638293,0.021445252
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldCoverage,mean01,-0.007512495,-0.020969627,0.007535563
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldRank,auc,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+cc-introduction-all,reworded,2550,2550,1,quick-p05,observed,auc,0.587302807,0.5795249,0.595023222
+cc-introduction-all,reworded,2550,2550,1,quick-p05,observed,roc05,0.217310012,0.202397053,0.231899444
+cc-introduction-all,reworded,2550,2550,1,quick-p05,observed,roc01,0.176078431,0.144313725,0.198823529
+cc-introduction-all,reworded,2550,2550,1,quick-p05,observed,mean05,0.181611018,0.165783053,0.197854966
+cc-introduction-all,reworded,2550,2550,1,quick-p05,observed,mean01,0.101114956,0.06804753,0.138616686
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldCoverage,auc,-0.091767166,-0.10418648,-0.078713372
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldCoverage,roc05,0.015349228,-0.012162242,0.046806107
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldCoverage,roc01,0.089803922,0.056460784,0.116078431
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldCoverage,mean05,0.058424551,0.03502379,0.079505856
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldCoverage,mean01,0.046113033,0.011286813,0.086282968
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldRank,auc,-0.123668358,-0.135349962,-0.111734298
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldRank,roc05,0.006721777,-0.022616032,0.02918138
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldRank,roc01,0.1,0.06264134,0.127058824
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldRank,mean05,0.051078146,0.028533737,0.072575257
+cc-introduction-all,reworded,2550,2550,1,quick-p05,minusOldRank,mean01,0.053625529,0.016777201,0.092926182
+cc-introduction-all,reworded,2550,2550,1,quick-p01,observed,auc,0.532235063,0.527482553,0.537139517
+cc-introduction-all,reworded,2550,2550,1,quick-p01,observed,roc05,0.111290323,0.102275146,0.12063336
+cc-introduction-all,reworded,2550,2550,1,quick-p01,observed,roc01,0.073870968,0.064476204,0.083607396
+cc-introduction-all,reworded,2550,2550,1,quick-p01,observed,mean05,0.087443204,0.078103418,0.097017927
+cc-introduction-all,reworded,2550,2550,1,quick-p01,observed,mean01,0.06689344,0.057314679,0.077024177
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldCoverage,auc,-0.14683491,-0.158394102,-0.13448476
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldCoverage,roc05,-0.090670462,-0.116661151,-0.060985826
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldCoverage,roc01,-0.012403542,-0.02559917,0.003630457
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldCoverage,mean05,-0.035743263,-0.055204131,-0.017949518
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldCoverage,mean01,0.011891518,-0.005519026,0.02917543
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldRank,auc,-0.178736101,-0.189445384,-0.168140171
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldRank,roc05,-0.099297913,-0.126557405,-0.079273574
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldRank,roc01,-0.002207464,-0.023341386,0.01581075
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldRank,mean05,-0.043089668,-0.062772709,-0.0246877
+cc-introduction-all,reworded,2550,2550,1,quick-p01,minusOldRank,mean01,0.019404013,0.001162388,0.035507825
+cc-introduction-all,reworded,2550,2550,1,quick-mean,observed,auc,0.801469973,0.792989116,0.810476826
+cc-introduction-all,reworded,2550,2550,1,quick-mean,observed,roc05,0.388627451,0.345289216,0.414117647
+cc-introduction-all,reworded,2550,2550,1,quick-mean,observed,roc01,0.161176471,0.130779412,0.201960784
+cc-introduction-all,reworded,2550,2550,1,quick-mean,observed,mean05,0.244572088,0.217296694,0.274164129
+cc-introduction-all,reworded,2550,2550,1,quick-mean,observed,mean01,0.095140331,0.06759554,0.131868512
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldCoverage,auc,0.1224,0.109420773,0.136082191
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldCoverage,roc05,0.186666667,0.135686275,0.223921569
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldCoverage,roc01,0.074901961,0.043127451,0.117647059
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldCoverage,mean05,0.121385621,0.089110804,0.153187812
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldCoverage,mean01,0.040138408,0.008927143,0.080870819
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldRank,auc,0.090498808,0.078317053,0.102899369
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldRank,roc05,0.178039216,0.125882353,0.207460784
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldRank,roc01,0.085098039,0.047843137,0.129019608
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldRank,mean05,0.114039216,0.081946328,0.146490388
+cc-introduction-all,reworded,2550,2550,1,quick-mean,minusOldRank,mean01,0.047650903,0.014514994,0.086805844
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,observed,auc,0.890654441,0.882402887,0.89859426
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,observed,roc05,0.802352941,0.785098039,0.816862745
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,observed,roc01,0.657254902,0.601823529,0.696666667
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,observed,mean05,0.709064206,0.680618877,0.73579035
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,observed,mean01,0.525517109,0.462487913,0.593881993
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldCoverage,auc,0.211584468,0.198455325,0.224399516
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldCoverage,roc05,0.600392157,0.570588235,0.631764706
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldCoverage,roc01,0.570980392,0.515294118,0.61254902
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldCoverage,mean05,0.585877739,0.552325798,0.616058824
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldCoverage,mean01,0.470515186,0.404658401,0.540133218
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldRank,auc,0.179683276,0.167144083,0.191564285
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldRank,roc05,0.591764706,0.560784314,0.614901961
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldRank,roc01,0.581176471,0.52195098,0.623529412
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldRank,mean05,0.578531334,0.545322414,0.609255171
+cc-introduction-all,reworded,2550,2550,1,desklib-p05,minusOldRank,mean01,0.478027682,0.412629662,0.545862505
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,observed,auc,0.740038139,0.730757199,0.75006088
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,observed,roc05,0.507393384,0.489772192,0.526705225
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,observed,roc01,0.485882353,0.46745098,0.505882353
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,observed,mean05,0.480525637,0.459438246,0.501279867
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,observed,mean01,0.414471357,0.360561323,0.460118032
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldCoverage,auc,0.060968166,0.047305652,0.075289062
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldCoverage,roc05,0.3054326,0.274781742,0.339771738
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldCoverage,roc01,0.399607843,0.379607843,0.423137255
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldCoverage,mean05,0.357339171,0.330837833,0.382133946
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldCoverage,mean01,0.359469435,0.302935409,0.406836784
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldRank,auc,0.029066974,0.016458437,0.041589856
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldRank,roc05,0.296805149,0.266257857,0.321897118
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldRank,roc01,0.409803922,0.383137255,0.434117647
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldRank,mean05,0.349992765,0.324160728,0.374125434
+cc-introduction-all,reworded,2550,2550,1,desklib-p01,minusOldRank,mean01,0.36698193,0.309457516,0.414444252
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,observed,auc,0.980183083,0.977190525,0.98313302
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,observed,roc05,0.907058824,0.889019608,0.920394608
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,observed,roc01,0.758431373,0.693333333,0.796470588
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,observed,mean05,0.810219146,0.782693003,0.837128874
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,observed,mean01,0.62437524,0.558730873,0.691365629
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldCoverage,auc,0.30111311,0.2897492,0.312359754
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldCoverage,roc05,0.705098039,0.673821078,0.736470588
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldCoverage,roc01,0.672156863,0.607843137,0.71372549
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldCoverage,mean05,0.68703268,0.65431411,0.718207113
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldCoverage,mean01,0.569373318,0.502310073,0.638801999
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldRank,auc,0.269211918,0.259118414,0.279020509
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldRank,roc05,0.696470588,0.664313725,0.718431373
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldRank,roc01,0.682352941,0.614892157,0.722352941
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldRank,mean05,0.679686275,0.646603383,0.711830027
+cc-introduction-all,reworded,2550,2550,1,desklib-mean,minusOldRank,mean01,0.576885813,0.507457901,0.64564629
+cc-introduction-all,reworded,2550,2550,1,luca-p05,observed,auc,0.70586336,0.695361388,0.716390519
+cc-introduction-all,reworded,2550,2550,1,luca-p05,observed,roc05,0.449411765,0.425681373,0.469411765
+cc-introduction-all,reworded,2550,2550,1,luca-p05,observed,roc01,0.240392157,0.182142157,0.273333333
+cc-introduction-all,reworded,2550,2550,1,luca-p05,observed,mean05,0.330063822,0.299128484,0.359635563
+cc-introduction-all,reworded,2550,2550,1,luca-p05,observed,mean01,0.167258747,0.137413687,0.203603133
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldCoverage,auc,0.026793387,0.012228085,0.041487318
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldCoverage,roc05,0.24745098,0.212252451,0.281960784
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldCoverage,roc01,0.154117647,0.095490196,0.189019608
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldCoverage,mean05,0.206877355,0.173242138,0.239772203
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldCoverage,mean01,0.112256824,0.080110919,0.151249904
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldRank,auc,-0.005107805,-0.018893237,0.008727428
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldRank,roc05,0.238823529,0.203129902,0.265490196
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldRank,roc01,0.164313725,0.105098039,0.200919118
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldRank,mean05,0.19953095,0.165099721,0.233533103
+cc-introduction-all,reworded,2550,2550,1,luca-p05,minusOldRank,mean01,0.119769319,0.086809953,0.15821016
+cc-introduction-all,reworded,2550,2550,1,luca-p01,observed,auc,0.57847451,0.570920238,0.586147357
+cc-introduction-all,reworded,2550,2550,1,luca-p01,observed,roc05,0.2,0.185550678,0.214692229
+cc-introduction-all,reworded,2550,2550,1,luca-p01,observed,roc01,0.158823529,0.141176471,0.178039216
+cc-introduction-all,reworded,2550,2550,1,luca-p01,observed,mean05,0.169490196,0.1543038,0.184549399
+cc-introduction-all,reworded,2550,2550,1,luca-p01,observed,mean01,0.115909266,0.090556911,0.141722414
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldCoverage,auc,-0.100595463,-0.113607455,-0.087573676
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldCoverage,roc05,-0.001960784,-0.030432642,0.030292722
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldCoverage,roc01,0.07254902,0.053323529,0.095686275
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldCoverage,mean05,0.046303729,0.023965672,0.06720089
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldCoverage,mean01,0.060907343,0.031175413,0.090021338
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldRank,auc,-0.132496655,-0.14478926,-0.12035955
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldRank,roc05,-0.010588235,-0.040410916,0.012513273
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldRank,roc01,0.082745098,0.056078431,0.108235294
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldRank,mean05,0.038957324,0.015621604,0.060667847
+cc-introduction-all,reworded,2550,2550,1,luca-p01,minusOldRank,mean01,0.068419839,0.038208189,0.09688639
+cc-introduction-all,reworded,2550,2550,1,luca-mean,observed,auc,0.906354787,0.899127957,0.913134692
+cc-introduction-all,reworded,2550,2550,1,luca-mean,observed,roc05,0.572156863,0.543135621,0.613333333
+cc-introduction-all,reworded,2550,2550,1,luca-mean,observed,roc01,0.301960784,0.245098039,0.367068627
+cc-introduction-all,reworded,2550,2550,1,luca-mean,observed,mean05,0.418941945,0.383824221,0.455768137
+cc-introduction-all,reworded,2550,2550,1,luca-mean,observed,mean01,0.206312957,0.162997693,0.260366974
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldCoverage,auc,0.227284814,0.215136434,0.239997662
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldCoverage,roc05,0.370196078,0.331764706,0.422362745
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldCoverage,roc01,0.215686275,0.159215686,0.283529412
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldCoverage,mean05,0.295755479,0.256790734,0.334612111
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldCoverage,mean01,0.151311034,0.10515917,0.207017493
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldRank,auc,0.195383622,0.184230398,0.206661488
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldRank,roc05,0.361568627,0.323529412,0.403921569
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldRank,roc01,0.225882353,0.167833333,0.291764706
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldRank,mean05,0.288409073,0.24980073,0.328708766
+cc-introduction-all,reworded,2550,2550,1,luca-mean,minusOldRank,mean01,0.158823529,0.111647636,0.213418493
+cc-equal-quant,reworded,36,36,1,legacy,observed,auc,0.712191358,0.592592593,0.818296682
+cc-equal-quant,reworded,36,36,1,legacy,observed,roc05,0.138888889,0.027777778,0.388888889
+cc-equal-quant,reworded,36,36,1,legacy,observed,roc01,0.111111111,0.027777778,0.277777778
+cc-equal-quant,reworded,36,36,1,legacy,observed,mean05,0.12345679,0.027777778,0.305555556
+cc-equal-quant,reworded,36,36,1,legacy,observed,mean01,0.111111111,0.027777778,0.277777778
+cc-equal-quant,reworded,36,36,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,legacy,minusOldRank,auc,-0.061728395,-0.151630015,0.028549383
+cc-equal-quant,reworded,36,36,1,legacy,minusOldRank,roc05,-0.166666667,-0.305555556,0.0
+cc-equal-quant,reworded,36,36,1,legacy,minusOldRank,roc01,-0.138888889,-0.277777778,-0.027777778
+cc-equal-quant,reworded,36,36,1,legacy,minusOldRank,mean05,-0.151234568,-0.277777778,-0.027777778
+cc-equal-quant,reworded,36,36,1,legacy,minusOldRank,mean01,-0.138888889,-0.277777778,-0.027777778
+cc-equal-quant,reworded,36,36,1,rank,observed,auc,0.773919753,0.69058642,0.852623457
+cc-equal-quant,reworded,36,36,1,rank,observed,roc05,0.305555556,0.138888889,0.5
+cc-equal-quant,reworded,36,36,1,rank,observed,roc01,0.25,0.111111111,0.444444444
+cc-equal-quant,reworded,36,36,1,rank,observed,mean05,0.274691358,0.138888889,0.456790123
+cc-equal-quant,reworded,36,36,1,rank,observed,mean01,0.25,0.111111111,0.444444444
+cc-equal-quant,reworded,36,36,1,rank,minusOldCoverage,auc,0.061728395,-0.028549383,0.151630015
+cc-equal-quant,reworded,36,36,1,rank,minusOldCoverage,roc05,0.166666667,0.0,0.305555556
+cc-equal-quant,reworded,36,36,1,rank,minusOldCoverage,roc01,0.138888889,0.027777778,0.277777778
+cc-equal-quant,reworded,36,36,1,rank,minusOldCoverage,mean05,0.151234568,0.027777778,0.277777778
+cc-equal-quant,reworded,36,36,1,rank,minusOldCoverage,mean01,0.138888889,0.027777778,0.277777778
+cc-equal-quant,reworded,36,36,1,rank,minusOldRank,auc,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+cc-equal-quant,reworded,36,36,1,quick-p05,observed,auc,0.527777778,0.5,0.569444444
+cc-equal-quant,reworded,36,36,1,quick-p05,observed,roc05,0.102777778,0.05,0.181944444
+cc-equal-quant,reworded,36,36,1,quick-p05,observed,roc01,0.065,0.01,0.1475
+cc-equal-quant,reworded,36,36,1,quick-p05,observed,mean05,0.079166667,0.025,0.160416667
+cc-equal-quant,reworded,36,36,1,quick-p05,observed,mean01,0.060277778,0.005,0.143194444
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldCoverage,auc,-0.18441358,-0.297482639,-0.0609375
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldCoverage,roc05,-0.036111111,-0.259722222,0.073611111
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldCoverage,roc01,-0.046111111,-0.212777778,0.063888889
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldCoverage,mean05,-0.044290123,-0.225711806,0.051388889
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldCoverage,mean01,-0.050833333,-0.2175,0.059722222
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldRank,auc,-0.246141975,-0.334895833,-0.154320988
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldRank,roc05,-0.202777778,-0.422222222,-0.036111111
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldRank,roc01,-0.185,-0.379722222,-0.046111111
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldRank,mean05,-0.195524691,-0.392361111,-0.057312886
+cc-equal-quant,reworded,36,36,1,quick-p05,minusOldRank,mean01,-0.189722222,-0.384305556,-0.050833333
+cc-equal-quant,reworded,36,36,1,quick-p01,observed,auc,0.5,0.5,0.5
+cc-equal-quant,reworded,36,36,1,quick-p01,observed,roc05,0.05,0.05,0.05
+cc-equal-quant,reworded,36,36,1,quick-p01,observed,roc01,0.01,0.01,0.01
+cc-equal-quant,reworded,36,36,1,quick-p01,observed,mean05,0.025,0.025,0.025
+cc-equal-quant,reworded,36,36,1,quick-p01,observed,mean01,0.005,0.005,0.005
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldCoverage,auc,-0.212191358,-0.318296682,-0.092592593
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldCoverage,roc05,-0.088888889,-0.338888889,0.022222222
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldCoverage,roc01,-0.101111111,-0.267777778,-0.017777778
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldCoverage,mean05,-0.09845679,-0.280555556,-0.002777778
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldCoverage,mean01,-0.106111111,-0.272777778,-0.022777778
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldRank,auc,-0.273919753,-0.352623457,-0.19058642
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldRank,roc05,-0.255555556,-0.45,-0.088888889
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldRank,roc01,-0.24,-0.434444444,-0.101111111
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldRank,mean05,-0.249691358,-0.431790123,-0.113888889
+cc-equal-quant,reworded,36,36,1,quick-p01,minusOldRank,mean01,-0.245,-0.439444444,-0.106111111
+cc-equal-quant,reworded,36,36,1,quick-mean,observed,auc,0.812885802,0.733796296,0.892746914
+cc-equal-quant,reworded,36,36,1,quick-mean,observed,roc05,0.472222222,0.083333333,0.666666667
+cc-equal-quant,reworded,36,36,1,quick-mean,observed,roc01,0.166666667,0.055555556,0.611111111
+cc-equal-quant,reworded,36,36,1,quick-mean,observed,mean05,0.302469136,0.083333333,0.620447531
+cc-equal-quant,reworded,36,36,1,quick-mean,observed,mean01,0.166666667,0.055555556,0.611111111
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldCoverage,auc,0.100694444,-0.029320988,0.237673611
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldCoverage,roc05,0.333333333,-0.138888889,0.555555556
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldCoverage,roc01,0.055555556,-0.138888889,0.5
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldCoverage,mean05,0.179012346,-0.111111111,0.5
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldCoverage,mean01,0.055555556,-0.138888889,0.5
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldRank,auc,0.038966049,-0.063290895,0.145071373
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldRank,roc05,0.166666667,-0.333333333,0.444444444
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldRank,roc01,-0.083333333,-0.305555556,0.388888889
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldRank,mean05,0.027777778,-0.277777778,0.39212963
+cc-equal-quant,reworded,36,36,1,quick-mean,minusOldRank,mean01,-0.083333333,-0.305555556,0.388888889
+cc-equal-quant,reworded,36,36,1,desklib-p05,observed,auc,0.809027778,0.726446759,0.888136574
+cc-equal-quant,reworded,36,36,1,desklib-p05,observed,roc05,0.647142857,0.361111111,0.782857143
+cc-equal-quant,reworded,36,36,1,desklib-p05,observed,roc01,0.444444444,0.305555556,0.725
+cc-equal-quant,reworded,36,36,1,desklib-p05,observed,mean05,0.532698413,0.361111111,0.729172068
+cc-equal-quant,reworded,36,36,1,desklib-p05,observed,mean01,0.444444444,0.305555556,0.723611111
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldCoverage,auc,0.09683642,-0.024305556,0.212210648
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldCoverage,roc05,0.508253968,0.166666667,0.651388889
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldCoverage,roc01,0.333333333,0.166666667,0.614444444
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldCoverage,mean05,0.409241623,0.194444444,0.61875
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldCoverage,mean01,0.333333333,0.166666667,0.612777778
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldRank,auc,0.035108025,-0.074864969,0.135030864
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldRank,roc05,0.341587302,-0.027777778,0.5403125
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldRank,roc01,0.194444444,0.0,0.530833333
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldRank,mean05,0.258007055,0.009259259,0.510424383
+cc-equal-quant,reworded,36,36,1,desklib-p05,minusOldRank,mean01,0.194444444,0.0,0.529305556
+cc-equal-quant,reworded,36,36,1,desklib-p01,observed,auc,0.611111111,0.541666667,0.680555556
+cc-equal-quant,reworded,36,36,1,desklib-p01,observed,roc05,0.261111111,0.129166667,0.393055556
+cc-equal-quant,reworded,36,36,1,desklib-p01,observed,roc01,0.23,0.0925,0.3675
+cc-equal-quant,reworded,36,36,1,desklib-p01,observed,mean05,0.241666667,0.10625,0.377083333
+cc-equal-quant,reworded,36,36,1,desklib-p01,observed,mean01,0.226111111,0.087916667,0.364305556
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldCoverage,auc,-0.101080247,-0.212191358,0.014660494
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldCoverage,roc05,0.122222222,-0.123611111,0.256944444
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldCoverage,roc01,0.118888889,-0.074722222,0.255277778
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldCoverage,mean05,0.118209877,-0.074880401,0.240277778
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldCoverage,mean01,0.115,-0.079027778,0.252638889
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldRank,auc,-0.162808642,-0.263117284,-0.064814815
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldRank,roc05,-0.044444444,-0.238888889,0.120868056
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldRank,roc01,-0.02,-0.214166667,0.145277778
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldRank,mean05,-0.033024691,-0.226087963,0.11544946
+cc-equal-quant,reworded,36,36,1,desklib-p01,minusOldRank,mean01,-0.023888889,-0.218194444,0.142083333
+cc-equal-quant,reworded,36,36,1,desklib-mean,observed,auc,0.977623457,0.949826389,0.996141975
+cc-equal-quant,reworded,36,36,1,desklib-mean,observed,roc05,0.833333333,0.638888889,0.972222222
+cc-equal-quant,reworded,36,36,1,desklib-mean,observed,roc01,0.722222222,0.583333333,0.944444444
+cc-equal-quant,reworded,36,36,1,desklib-mean,observed,mean05,0.771604938,0.638888889,0.953780864
+cc-equal-quant,reworded,36,36,1,desklib-mean,observed,mean01,0.722222222,0.583333333,0.944444444
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldCoverage,auc,0.265432099,0.160474537,0.385050154
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldCoverage,roc05,0.694444444,0.415972222,0.888888889
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldCoverage,roc01,0.611111111,0.416666667,0.861111111
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldCoverage,mean05,0.648148148,0.431944444,0.848765432
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldCoverage,mean01,0.611111111,0.416666667,0.861111111
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldRank,auc,0.203703704,0.12189429,0.291685957
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldRank,roc05,0.527777778,0.25,0.777777778
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldRank,roc01,0.472222222,0.277777778,0.75
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldRank,mean05,0.49691358,0.280787037,0.74691358
+cc-equal-quant,reworded,36,36,1,desklib-mean,minusOldRank,mean01,0.472222222,0.277777778,0.75
+cc-equal-quant,reworded,36,36,1,luca-p05,observed,auc,0.699459877,0.603395062,0.788966049
+cc-equal-quant,reworded,36,36,1,luca-p05,observed,roc05,0.25,0.083333333,0.592857143
+cc-equal-quant,reworded,36,36,1,luca-p05,observed,roc01,0.166666667,0.055555556,0.5325
+cc-equal-quant,reworded,36,36,1,luca-p05,observed,mean05,0.203703704,0.083333333,0.539583333
+cc-equal-quant,reworded,36,36,1,luca-p05,observed,mean01,0.166666667,0.055555556,0.530138889
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldCoverage,auc,-0.012731481,-0.127334105,0.103790509
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldCoverage,roc05,0.111111111,-0.138888889,0.493090278
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldCoverage,roc01,0.055555556,-0.138888889,0.421388889
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldCoverage,mean05,0.080246914,-0.114197531,0.419206349
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldCoverage,mean01,0.055555556,-0.138888889,0.419027778
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldRank,auc,-0.074459877,-0.19523534,0.050549769
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldRank,roc05,-0.055555556,-0.305555556,0.344126984
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldRank,roc01,-0.083333333,-0.305555556,0.305555556
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldRank,mean05,-0.070987654,-0.277777778,0.29855517
+cc-equal-quant,reworded,36,36,1,luca-p05,minusOldRank,mean01,-0.083333333,-0.305555556,0.305555556
+cc-equal-quant,reworded,36,36,1,luca-p01,observed,auc,0.632716049,0.551311728,0.719540895
+cc-equal-quant,reworded,36,36,1,luca-p01,observed,roc05,0.083333333,0.0,0.457519841
+cc-equal-quant,reworded,36,36,1,luca-p01,observed,roc01,0.027777778,0.0,0.395
+cc-equal-quant,reworded,36,36,1,luca-p01,observed,mean05,0.052469136,0.0,0.404166667
+cc-equal-quant,reworded,36,36,1,luca-p01,observed,mean01,0.027777778,0.0,0.391944444
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldCoverage,auc,-0.079475309,-0.1875,0.03357446
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldCoverage,roc05,-0.055555556,-0.277777778,0.359756944
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldCoverage,roc01,-0.083333333,-0.25,0.284166667
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldCoverage,mean05,-0.070987654,-0.228395062,0.268080633
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldCoverage,mean01,-0.083333333,-0.25,0.280972222
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldRank,auc,-0.141203704,-0.2515625,-0.023148148
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldRank,roc05,-0.222222222,-0.416666667,0.210580357
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldRank,roc01,-0.222222222,-0.388888889,0.1725
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldRank,mean05,-0.222222222,-0.388888889,0.151388889
+cc-equal-quant,reworded,36,36,1,luca-p01,minusOldRank,mean01,-0.222222222,-0.388888889,0.169583333
+cc-equal-quant,reworded,36,36,1,luca-mean,observed,auc,0.864197531,0.777006173,0.94212963
+cc-equal-quant,reworded,36,36,1,luca-mean,observed,roc05,0.027777778,0.0,0.833333333
+cc-equal-quant,reworded,36,36,1,luca-mean,observed,roc01,0.027777778,0.0,0.611111111
+cc-equal-quant,reworded,36,36,1,luca-mean,observed,mean05,0.027777778,0.0,0.666666667
+cc-equal-quant,reworded,36,36,1,luca-mean,observed,mean01,0.027777778,0.0,0.611111111
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldCoverage,auc,0.152006173,0.040509259,0.260802469
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldCoverage,roc05,-0.111111111,-0.305555556,0.666666667
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldCoverage,roc01,-0.083333333,-0.25,0.444444444
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldCoverage,mean05,-0.095679012,-0.25,0.49382716
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldCoverage,mean01,-0.083333333,-0.25,0.444444444
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldRank,auc,0.090277778,-0.010030864,0.188271605
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldRank,roc05,-0.277777778,-0.472222222,0.583333333
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldRank,roc01,-0.222222222,-0.416666667,0.361111111
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldRank,mean05,-0.24691358,-0.416743827,0.391975309
+cc-equal-quant,reworded,36,36,1,luca-mean,minusOldRank,mean01,-0.222222222,-0.416666667,0.361111111
+cc-introduction-quant,reworded,141,141,1,legacy,observed,auc,0.673180424,0.622274408,0.722600724
+cc-introduction-quant,reworded,141,141,1,legacy,observed,roc05,0.127659574,0.070921986,0.241134752
+cc-introduction-quant,reworded,141,141,1,legacy,observed,roc01,0.078014184,0.026666667,0.134751773
+cc-introduction-quant,reworded,141,141,1,legacy,observed,mean05,0.088929128,0.04667396,0.152110055
+cc-introduction-quant,reworded,141,141,1,legacy,observed,mean01,0.05034958,0.013333333,0.120567376
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldRank,auc,-0.033876566,-0.06714954,-0.001205925
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldRank,roc05,-0.028368794,-0.191489362,0.063829787
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldRank,roc01,0.056737589,-0.04964539,0.09510727
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldRank,mean05,0.009355666,-0.075218802,0.062723203
+cc-introduction-quant,reworded,141,141,1,legacy,minusOldRank,mean01,0.044162768,-0.014235954,0.082842915
+cc-introduction-quant,reworded,141,141,1,rank,observed,auc,0.707056989,0.66364871,0.750922992
+cc-introduction-quant,reworded,141,141,1,rank,observed,roc05,0.156028369,0.078014184,0.333333333
+cc-introduction-quant,reworded,141,141,1,rank,observed,roc01,0.021276596,0.0,0.134929078
+cc-introduction-quant,reworded,141,141,1,rank,observed,mean05,0.079573462,0.022679946,0.188826015
+cc-introduction-quant,reworded,141,141,1,rank,observed,mean01,0.006186812,0.0,0.104572205
+cc-introduction-quant,reworded,141,141,1,rank,minusOldCoverage,auc,0.033876566,0.001205925,0.06714954
+cc-introduction-quant,reworded,141,141,1,rank,minusOldCoverage,roc05,0.028368794,-0.063829787,0.191489362
+cc-introduction-quant,reworded,141,141,1,rank,minusOldCoverage,roc01,-0.056737589,-0.09510727,0.04964539
+cc-introduction-quant,reworded,141,141,1,rank,minusOldCoverage,mean05,-0.009355666,-0.062723203,0.075218802
+cc-introduction-quant,reworded,141,141,1,rank,minusOldCoverage,mean01,-0.044162768,-0.082842915,0.014235954
+cc-introduction-quant,reworded,141,141,1,rank,minusOldRank,auc,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+cc-introduction-quant,reworded,141,141,1,quick-p05,observed,auc,0.596348272,0.564330894,0.631205674
+cc-introduction-quant,reworded,141,141,1,quick-p05,observed,roc05,0.233214286,0.172999615,0.29929078
+cc-introduction-quant,reworded,141,141,1,quick-p05,observed,roc01,0.200928571,0.136382979,0.264571429
+cc-introduction-quant,reworded,141,141,1,quick-p05,observed,mean05,0.21142973,0.14978948,0.279024688
+cc-introduction-quant,reworded,141,141,1,quick-p05,observed,mean01,0.188862936,0.132021277,0.259042553
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldCoverage,auc,-0.076832151,-0.135659046,-0.015941728
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldCoverage,roc05,0.105554711,-0.02118769,0.188303318
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldCoverage,roc01,0.122914387,0.042553191,0.204250773
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldCoverage,mean05,0.122500602,0.036453083,0.196105578
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldCoverage,mean01,0.138513356,0.053908122,0.219045339
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldRank,auc,-0.110708717,-0.164535235,-0.054447085
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldRank,roc05,0.077185917,-0.117771442,0.181214539
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldRank,roc01,0.179651976,0.044322695,0.255319149
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldRank,mean05,0.131856268,0.006958783,0.223598446
+cc-introduction-quant,reworded,141,141,1,quick-p05,minusOldRank,mean01,0.182676125,0.072905984,0.252665546
+cc-introduction-quant,reworded,141,141,1,quick-p01,observed,auc,0.532116091,0.514184397,0.553444243
+cc-introduction-quant,reworded,141,141,1,quick-p01,observed,roc05,0.111071429,0.076950355,0.151785714
+cc-introduction-quant,reworded,141,141,1,quick-p01,observed,roc01,0.073642857,0.038085106,0.115319149
+cc-introduction-quant,reworded,141,141,1,quick-p01,observed,mean05,0.087143243,0.052659574,0.128723404
+cc-introduction-quant,reworded,141,141,1,quick-p01,observed,mean01,0.066287645,0.03322695,0.110851064
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldCoverage,auc,-0.141064333,-0.193403878,-0.087035989
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldCoverage,roc05,-0.016588146,-0.136170213,0.04645827
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldCoverage,roc01,-0.004371327,-0.068439716,0.059878571
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldCoverage,mean05,-0.001785885,-0.073598583,0.051012933
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldCoverage,mean01,0.015938065,-0.056994266,0.073851762
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldRank,auc,-0.174940898,-0.221521805,-0.126400206
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldRank,roc05,-0.04495694,-0.221342452,0.034290843
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldRank,roc01,0.052366261,-0.063829787,0.101928571
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldRank,mean05,0.007569781,-0.103919311,0.072172596
+cc-introduction-quant,reworded,141,141,1,quick-p01,minusOldRank,mean01,0.060100834,-0.035473662,0.100196167
+cc-introduction-quant,reworded,141,141,1,quick-mean,observed,auc,0.860218299,0.826266284,0.895107137
+cc-introduction-quant,reworded,141,141,1,quick-mean,observed,roc05,0.560283688,0.361524823,0.666666667
+cc-introduction-quant,reworded,141,141,1,quick-mean,observed,roc01,0.219858156,0.141843972,0.517730496
+cc-introduction-quant,reworded,141,141,1,quick-mean,observed,mean05,0.364116493,0.214967808,0.538412303
+cc-introduction-quant,reworded,141,141,1,quick-mean,observed,mean01,0.189678588,0.134751773,0.378790051
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldCoverage,auc,0.187037875,0.12564446,0.247277551
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldCoverage,roc05,0.432624113,0.205673759,0.553191489
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldCoverage,roc01,0.141843972,0.04964539,0.460992908
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldCoverage,mean05,0.275187365,0.109946683,0.450028922
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldCoverage,mean01,0.139329008,0.056737589,0.327676025
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldRank,auc,0.15316131,0.101126075,0.207764323
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldRank,roc05,0.404255319,0.141843972,0.531914894
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldRank,roc01,0.19858156,0.063829787,0.496453901
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldRank,mean05,0.284543031,0.102379156,0.466136009
+cc-introduction-quant,reworded,141,141,1,quick-mean,minusOldRank,mean01,0.183491776,0.087777275,0.361846738
+cc-introduction-quant,reworded,141,141,1,desklib-p05,observed,auc,0.896785876,0.860267341,0.929635079
+cc-introduction-quant,reworded,141,141,1,desklib-p05,observed,roc05,0.815602837,0.70212766,0.873333333
+cc-introduction-quant,reworded,141,141,1,desklib-p05,observed,roc01,0.638297872,0.425531915,0.808510638
+cc-introduction-quant,reworded,141,141,1,desklib-p05,observed,mean05,0.699914491,0.579841306,0.814888675
+cc-introduction-quant,reworded,141,141,1,desklib-p05,observed,mean01,0.527639455,0.425531915,0.750497963
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldCoverage,auc,0.223605452,0.167722323,0.278516548
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldCoverage,roc05,0.687943262,0.539007092,0.766002633
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldCoverage,roc01,0.560283688,0.34751773,0.737588652
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldCoverage,mean05,0.610985363,0.476016045,0.725353946
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldCoverage,mean01,0.477289875,0.35892435,0.705564836
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldRank,auc,0.189728887,0.138272723,0.240783914
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldRank,roc05,0.659574468,0.4571843,0.75177305
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldRank,roc01,0.617021277,0.361702128,0.773049645
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldRank,mean05,0.620341029,0.461140298,0.73306549
+cc-introduction-quant,reworded,141,141,1,desklib-p05,minusOldRank,mean01,0.521452643,0.384789498,0.736029375
+cc-introduction-quant,reworded,141,141,1,desklib-p01,observed,auc,0.712765957,0.670212766,0.755319149
+cc-introduction-quant,reworded,141,141,1,desklib-p01,observed,roc05,0.454255319,0.373404255,0.535106383
+cc-introduction-quant,reworded,141,141,1,desklib-p01,observed,roc01,0.431276596,0.347021277,0.515531915
+cc-introduction-quant,reworded,141,141,1,desklib-p01,observed,mean05,0.439893617,0.356914894,0.52287234
+cc-introduction-quant,reworded,141,141,1,desklib-p01,observed,mean01,0.428404255,0.343723404,0.513085106
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldCoverage,auc,0.039585534,-0.02500503,0.100325059
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldCoverage,roc05,0.326595745,0.189007092,0.422703901
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldCoverage,roc01,0.353262411,0.254960993,0.447446809
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldCoverage,mean05,0.350964489,0.249738318,0.434385846
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldCoverage,mean01,0.378054675,0.273907575,0.464461031
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldRank,auc,0.005708968,-0.056184925,0.065065263
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldRank,roc05,0.29822695,0.09998227,0.405673759
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldRank,roc01,0.41,0.268652482,0.49418617
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldRank,mean05,0.360320155,0.231787165,0.457515184
+cc-introduction-quant,reworded,141,141,1,desklib-p01,minusOldRank,mean01,0.422217444,0.302589143,0.494868838
+cc-introduction-quant,reworded,141,141,1,desklib-mean,observed,auc,0.986469493,0.976809517,0.994267139
+cc-introduction-quant,reworded,141,141,1,desklib-mean,observed,roc05,0.936170213,0.85106383,0.978723404
+cc-introduction-quant,reworded,141,141,1,desklib-mean,observed,roc01,0.730496454,0.609929078,0.921985816
+cc-introduction-quant,reworded,141,141,1,desklib-mean,observed,mean05,0.830541723,0.728777476,0.929333283
+cc-introduction-quant,reworded,141,141,1,desklib-mean,observed,mean01,0.680197173,0.602836879,0.884714049
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldCoverage,auc,0.31328907,0.264320834,0.363743021
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldCoverage,roc05,0.808510638,0.680851064,0.879432624
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldCoverage,roc01,0.65248227,0.551551418,0.843971631
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldCoverage,mean05,0.741612595,0.640156431,0.834325487
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldCoverage,mean01,0.629847593,0.564927374,0.802575323
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldRank,auc,0.279412504,0.236454404,0.32362683
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldRank,roc05,0.780141844,0.588652482,0.858156028
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldRank,roc01,0.709219858,0.588652482,0.872340426
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldRank,mean05,0.750968261,0.635396861,0.841976007
+cc-introduction-quant,reworded,141,141,1,desklib-mean,minusOldRank,mean01,0.674010362,0.595744681,0.843971631
+cc-introduction-quant,reworded,141,141,1,luca-p05,observed,auc,0.679794779,0.63261594,0.729943791
+cc-introduction-quant,reworded,141,141,1,luca-p05,observed,roc05,0.418439716,0.219858156,0.510638298
+cc-introduction-quant,reworded,141,141,1,luca-p05,observed,roc01,0.163120567,0.106382979,0.319148936
+cc-introduction-quant,reworded,141,141,1,luca-p05,observed,mean05,0.249434133,0.161810271,0.395259293
+cc-introduction-quant,reworded,141,141,1,luca-p05,observed,mean01,0.153060711,0.106382979,0.269516121
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldCoverage,auc,0.006614355,-0.060388688,0.075223203
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldCoverage,roc05,0.290780142,0.063829787,0.404255319
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldCoverage,roc01,0.085106383,0.007092199,0.248258865
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldCoverage,mean05,0.160505005,0.04702857,0.309346864
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldCoverage,mean01,0.102711131,0.014184397,0.230831183
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldRank,auc,-0.02726221,-0.088712213,0.038171495
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldRank,roc05,0.262411348,-0.028368794,0.382978723
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldRank,roc01,0.141843972,0.014184397,0.290780142
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldRank,mean05,0.169860671,0.034846084,0.325924249
+cc-introduction-quant,reworded,141,141,1,luca-p05,minusOldRank,mean01,0.1468739,0.041618882,0.25713621
+cc-introduction-quant,reworded,141,141,1,luca-p01,observed,auc,0.591972235,0.556486092,0.627232031
+cc-introduction-quant,reworded,141,141,1,luca-p01,observed,roc05,0.228985507,0.160948905,0.294285714
+cc-introduction-quant,reworded,141,141,1,luca-p01,observed,roc01,0.056737589,0.014184397,0.250428571
+cc-introduction-quant,reworded,141,141,1,luca-p01,observed,mean05,0.164082377,0.082299442,0.253191489
+cc-introduction-quant,reworded,141,141,1,luca-p01,observed,mean01,0.041647804,0.014184397,0.217219652
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldCoverage,auc,-0.081208189,-0.140763166,-0.019943665
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldCoverage,roc05,0.101325933,-0.025506283,0.196754422
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldCoverage,roc01,-0.021276596,-0.085106383,0.191505699
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldCoverage,mean05,0.075153249,-0.03001748,0.176044514
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldCoverage,mean01,-0.008701776,-0.077108797,0.176033518
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldRank,auc,-0.115084754,-0.1726177,-0.056987828
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldRank,roc05,0.072957138,-0.122251969,0.172256896
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldRank,roc01,0.035460993,-0.085106383,0.229214286
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldRank,mean05,0.084508915,-0.048374174,0.186067162
+cc-introduction-quant,reworded,141,141,1,luca-p01,minusOldRank,mean01,0.035460993,-0.053524722,0.205114875
+cc-introduction-quant,reworded,141,141,1,luca-mean,observed,auc,0.892409839,0.858653991,0.922496353
+cc-introduction-quant,reworded,141,141,1,luca-mean,observed,roc05,0.602836879,0.411347518,0.723404255
+cc-introduction-quant,reworded,141,141,1,luca-mean,observed,roc01,0.141843972,0.078014184,0.546099291
+cc-introduction-quant,reworded,141,141,1,luca-mean,observed,mean05,0.38252603,0.203904482,0.570899351
+cc-introduction-quant,reworded,141,141,1,luca-mean,observed,mean01,0.126754187,0.078014184,0.463329309
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldCoverage,auc,0.219229415,0.16703951,0.269807228
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldCoverage,roc05,0.475177305,0.262411348,0.602836879
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldCoverage,roc01,0.063829787,-0.021276596,0.468085106
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldCoverage,mean05,0.293596902,0.106027111,0.486597757
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldCoverage,mean01,0.076404607,-0.010059856,0.419809114
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldRank,auc,0.185352849,0.140077209,0.231024596
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldRank,roc05,0.446808511,0.162943262,0.581560284
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldRank,roc01,0.120567376,-0.014184397,0.510638298
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldRank,mean05,0.302952568,0.088590866,0.50069413
+cc-introduction-quant,reworded,141,141,1,luca-mean,minusOldRank,mean01,0.120567376,0.018308938,0.447977969
+cc-abstract-all,reworded,867,867,1,legacy,observed,auc,0.732689317,0.714426312,0.751010142
+cc-abstract-all,reworded,867,867,1,legacy,observed,roc05,0.162643678,0.134955645,0.2
+cc-abstract-all,reworded,867,867,1,legacy,observed,roc01,0.032528736,0.026991129,0.04
+cc-abstract-all,reworded,867,867,1,legacy,observed,mean05,0.081321839,0.067477822,0.1
+cc-abstract-all,reworded,867,867,1,legacy,observed,mean01,0.016264368,0.013495564,0.02
+cc-abstract-all,reworded,867,867,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,legacy,minusOldRank,auc,-0.035086984,-0.046875187,-0.023809864
+cc-abstract-all,reworded,867,867,1,legacy,minusOldRank,roc05,-0.079570855,-0.122783655,-0.03906566
+cc-abstract-all,reworded,867,867,1,legacy,minusOldRank,roc01,-0.067817285,-0.121168879,-0.030936939
+cc-abstract-all,reworded,867,867,1,legacy,minusOldRank,mean05,-0.082030292,-0.113681929,-0.054281868
+cc-abstract-all,reworded,867,867,1,legacy,minusOldRank,mean01,-0.048960745,-0.085263762,-0.02461973
+cc-abstract-all,reworded,867,867,1,rank,observed,auc,0.767776301,0.75179529,0.783626107
+cc-abstract-all,reworded,867,867,1,rank,observed,roc05,0.242214533,0.206459054,0.289504037
+cc-abstract-all,reworded,867,867,1,rank,observed,roc01,0.100346021,0.064590542,0.15455594
+cc-abstract-all,reworded,867,867,1,rank,observed,mean05,0.163352131,0.134058168,0.197820109
+cc-abstract-all,reworded,867,867,1,rank,observed,mean01,0.065225113,0.040816947,0.101526196
+cc-abstract-all,reworded,867,867,1,rank,minusOldCoverage,auc,0.035086984,0.023809864,0.046875187
+cc-abstract-all,reworded,867,867,1,rank,minusOldCoverage,roc05,0.079570855,0.03906566,0.122783655
+cc-abstract-all,reworded,867,867,1,rank,minusOldCoverage,roc01,0.067817285,0.030936939,0.121168879
+cc-abstract-all,reworded,867,867,1,rank,minusOldCoverage,mean05,0.082030292,0.054281868,0.113681929
+cc-abstract-all,reworded,867,867,1,rank,minusOldCoverage,mean01,0.048960745,0.02461973,0.085263762
+cc-abstract-all,reworded,867,867,1,rank,minusOldRank,auc,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,quick-raw,observed,auc,0.767757676,0.751798816,0.783587428
+cc-abstract-all,reworded,867,867,1,quick-raw,observed,roc05,0.242214533,0.206459054,0.289504037
+cc-abstract-all,reworded,867,867,1,quick-raw,observed,roc01,0.100346021,0.064590542,0.15455594
+cc-abstract-all,reworded,867,867,1,quick-raw,observed,mean05,0.163352131,0.134058168,0.197820109
+cc-abstract-all,reworded,867,867,1,quick-raw,observed,mean01,0.065225113,0.040816947,0.101526196
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldCoverage,auc,0.035068359,0.023885443,0.046845521
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldCoverage,roc05,0.079570855,0.03906566,0.122783655
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldCoverage,roc01,0.067817285,0.030936939,0.121168879
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldCoverage,mean05,0.082030292,0.054281868,0.113681929
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldCoverage,mean01,0.048960745,0.02461973,0.085263762
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldRank,auc,-1.8625e-05,-0.0002368,0.000182256
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldRank,roc05,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldRank,roc01,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldRank,mean05,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,quick-raw,minusOldRank,mean01,0.0,0.0,0.0
+cc-abstract-all,reworded,867,867,1,desklib-raw,observed,auc,0.921455549,0.911182583,0.931666986
+cc-abstract-all,reworded,867,867,1,desklib-raw,observed,roc05,0.569780854,0.517877739,0.61594579
+cc-abstract-all,reworded,867,867,1,desklib-raw,observed,roc01,0.340253749,0.281430219,0.417560554
+cc-abstract-all,reworded,867,867,1,desklib-raw,observed,mean05,0.437571921,0.38818963,0.493070073
+cc-abstract-all,reworded,867,867,1,desklib-raw,observed,mean01,0.277328789,0.22719938,0.347886925
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldCoverage,auc,0.188766232,0.168799048,0.20915036
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldCoverage,roc05,0.407137175,0.339671724,0.462964335
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldCoverage,roc01,0.307725013,0.248662197,0.386386817
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldCoverage,mean05,0.356250082,0.301554939,0.414802088
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldCoverage,mean01,0.261064421,0.211046143,0.331636602
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldRank,auc,0.153679248,0.134906823,0.171714
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldRank,roc05,0.327566321,0.256055363,0.387543253
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldRank,roc01,0.239907728,0.162600923,0.328719723
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldRank,mean05,0.27421979,0.214975974,0.337419598
+cc-abstract-all,reworded,867,867,1,desklib-raw,minusOldRank,mean01,0.212103676,0.150121227,0.284193862
+cc-abstract-all,reworded,867,867,1,luca-raw,observed,auc,0.970321503,0.963764835,0.976526496
+cc-abstract-all,reworded,867,867,1,luca-raw,observed,roc05,0.851211073,0.805074971,0.876585928
+cc-abstract-all,reworded,867,867,1,luca-raw,observed,roc01,0.638985006,0.483246828,0.733592849
+cc-abstract-all,reworded,867,867,1,luca-raw,observed,mean05,0.708279621,0.638760079,0.773791023
+cc-abstract-all,reworded,867,867,1,luca-raw,observed,mean01,0.424135513,0.246130281,0.614481787
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldCoverage,auc,0.237632186,0.21824172,0.256532056
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldCoverage,roc05,0.688567395,0.633846232,0.726566702
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldCoverage,roc01,0.60645627,0.451287009,0.701106937
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldCoverage,mean05,0.626957782,0.556714409,0.692046767
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldCoverage,mean01,0.407871146,0.231074311,0.597955937
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldRank,auc,0.202545202,0.185425888,0.219647454
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldRank,roc05,0.60899654,0.545530565,0.652825836
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldRank,roc01,0.538638985,0.349452134,0.643627451
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldRank,mean05,0.54492749,0.466737274,0.617506475
+cc-abstract-all,reworded,867,867,1,luca-raw,minusOldRank,mean01,0.3589104,0.177891987,0.5432799
+cc-abstract-quant,reworded,53,53,1,legacy,observed,auc,0.744393022,0.678528836,0.817016732
+cc-abstract-quant,reworded,53,53,1,legacy,observed,roc05,0.18,0.1,0.471698113
+cc-abstract-quant,reworded,53,53,1,legacy,observed,roc01,0.036,0.02,0.15
+cc-abstract-quant,reworded,53,53,1,legacy,observed,mean05,0.09,0.05,0.309042364
+cc-abstract-quant,reworded,53,53,1,legacy,observed,mean01,0.018,0.01,0.075
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldRank,auc,-0.010323959,-0.053399786,0.031332325
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldRank,roc05,-0.121886792,-0.268474843,0.168201651
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldRank,roc01,-0.077207547,-0.339520597,0.009534198
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldRank,mean05,-0.140687077,-0.286626727,0.044499822
+cc-abstract-quant,reworded,53,53,1,legacy,minusOldRank,mean01,-0.095207547,-0.359045991,-0.021603774
+cc-abstract-quant,reworded,53,53,1,rank,observed,auc,0.754716981,0.689204343,0.825204699
+cc-abstract-quant,reworded,53,53,1,rank,observed,roc05,0.301886792,0.132075472,0.433962264
+cc-abstract-quant,reworded,53,53,1,rank,observed,roc01,0.113207547,0.056603774,0.377358491
+cc-abstract-quant,reworded,53,53,1,rank,observed,mean05,0.230687077,0.113207547,0.391358135
+cc-abstract-quant,reworded,53,53,1,rank,observed,mean01,0.113207547,0.056603774,0.377358491
+cc-abstract-quant,reworded,53,53,1,rank,minusOldCoverage,auc,0.010323959,-0.031332325,0.053399786
+cc-abstract-quant,reworded,53,53,1,rank,minusOldCoverage,roc05,0.121886792,-0.168201651,0.268474843
+cc-abstract-quant,reworded,53,53,1,rank,minusOldCoverage,roc01,0.077207547,-0.009534198,0.339520597
+cc-abstract-quant,reworded,53,53,1,rank,minusOldCoverage,mean05,0.140687077,-0.044499822,0.286626727
+cc-abstract-quant,reworded,53,53,1,rank,minusOldCoverage,mean01,0.095207547,0.021603774,0.359045991
+cc-abstract-quant,reworded,53,53,1,rank,minusOldRank,auc,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,quick-raw,observed,auc,0.754716981,0.689204343,0.825204699
+cc-abstract-quant,reworded,53,53,1,quick-raw,observed,roc05,0.301886792,0.132075472,0.433962264
+cc-abstract-quant,reworded,53,53,1,quick-raw,observed,roc01,0.113207547,0.056603774,0.377358491
+cc-abstract-quant,reworded,53,53,1,quick-raw,observed,mean05,0.230687077,0.113207547,0.391358135
+cc-abstract-quant,reworded,53,53,1,quick-raw,observed,mean01,0.113207547,0.056603774,0.377358491
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldCoverage,auc,0.010323959,-0.031332325,0.053399786
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldCoverage,roc05,0.121886792,-0.168201651,0.268474843
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldCoverage,roc01,0.077207547,-0.009534198,0.339520597
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldCoverage,mean05,0.140687077,-0.044499822,0.286626727
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldCoverage,mean01,0.095207547,0.021603774,0.359045991
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldRank,auc,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldRank,roc05,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldRank,roc01,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldRank,mean05,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,quick-raw,minusOldRank,mean01,0.0,0.0,0.0
+cc-abstract-quant,reworded,53,53,1,desklib-raw,observed,auc,0.927020292,0.885724457,0.963688145
+cc-abstract-quant,reworded,53,53,1,desklib-raw,observed,roc05,0.660377358,0.471698113,0.79245283
+cc-abstract-quant,reworded,53,53,1,desklib-raw,observed,roc01,0.547169811,0.41509434,0.716981132
+cc-abstract-quant,reworded,53,53,1,desklib-raw,observed,mean05,0.5749377,0.452830189,0.74012104
+cc-abstract-quant,reworded,53,53,1,desklib-raw,observed,mean01,0.547169811,0.41509434,0.716981132
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldCoverage,auc,0.182627269,0.104298683,0.25738697
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldCoverage,roc05,0.480377358,0.150943396,0.629716981
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldCoverage,roc01,0.511169811,0.356198113,0.673357049
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldCoverage,mean05,0.4849377,0.275863297,0.645055551
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldCoverage,mean01,0.529169811,0.386692217,0.69573408
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldRank,auc,0.172303311,0.095754717,0.245647917
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldRank,roc05,0.358490566,0.132075472,0.566037736
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldRank,roc01,0.433962264,0.150943396,0.58490566
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldRank,mean05,0.344250623,0.161943752,0.547169811
+cc-abstract-quant,reworded,53,53,1,desklib-raw,minusOldRank,mean01,0.433962264,0.150943396,0.58490566
+cc-abstract-quant,reworded,53,53,1,luca-raw,observed,auc,0.950160199,0.908855465,0.985404058
+cc-abstract-quant,reworded,53,53,1,luca-raw,observed,roc05,0.867924528,0.283018868,0.962264151
+cc-abstract-quant,reworded,53,53,1,luca-raw,observed,roc01,0.283018868,0.188679245,0.943396226
+cc-abstract-quant,reworded,53,53,1,luca-raw,observed,mean05,0.647205411,0.283018868,0.943396226
+cc-abstract-quant,reworded,53,53,1,luca-raw,observed,mean01,0.283018868,0.188679245,0.943396226
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldCoverage,auc,0.205767177,0.129027234,0.276259345
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldCoverage,roc05,0.687924528,0.139033019,0.812028302
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldCoverage,roc01,0.247018868,0.141409198,0.894528302
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldCoverage,mean05,0.557205411,0.201650943,0.845131682
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldCoverage,mean01,0.265018868,0.168679245,0.912531427
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldRank,auc,0.195443218,0.124243503,0.264159843
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldRank,roc05,0.566037736,-0.018867925,0.754716981
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldRank,roc01,0.169811321,-0.094339623,0.811320755
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldRank,mean05,0.416518334,0.019223923,0.750800997
+cc-abstract-quant,reworded,53,53,1,luca-raw,minusOldRank,mean01,0.169811321,-0.094339623,0.811320755
+aig,reworded,2422,2422,1,legacy,observed,auc,0.67688163,0.665348504,0.688909867
+aig,reworded,2422,2422,1,legacy,observed,roc05,0.178364988,0.156895128,0.19818332
+aig,reworded,2422,2422,1,legacy,observed,roc01,0.043417722,0.035624681,0.053907185
+aig,reworded,2422,2422,1,legacy,observed,mean05,0.101482352,0.086940589,0.117628242
+aig,reworded,2422,2422,1,legacy,observed,mean01,0.021708861,0.017812341,0.026953593
+aig,reworded,2422,2422,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+aig,reworded,2422,2422,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+aig,reworded,2422,2422,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+aig,reworded,2422,2422,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+aig,reworded,2422,2422,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+aig,reworded,2422,2422,1,legacy,minusOldRank,auc,-0.020225418,-0.02746161,-0.012886414
+aig,reworded,2422,2422,1,legacy,minusOldRank,roc05,-0.0388109,-0.064409579,-0.016928159
+aig,reworded,2422,2422,1,legacy,minusOldRank,roc01,-0.044939008,-0.070698521,-0.025402864
+aig,reworded,2422,2422,1,legacy,minusOldRank,mean05,-0.03904956,-0.054359365,-0.024805739
+aig,reworded,2422,2422,1,legacy,minusOldRank,mean01,-0.028325881,-0.048607039,-0.011474495
+aig,reworded,2422,2422,1,rank,observed,auc,0.697107048,0.687142536,0.707393864
+aig,reworded,2422,2422,1,rank,observed,roc05,0.217175888,0.192805533,0.242774566
+aig,reworded,2422,2422,1,rank,observed,roc01,0.08835673,0.067299752,0.1164327
+aig,reworded,2422,2422,1,rank,observed,mean05,0.140531912,0.123840709,0.158822598
+aig,reworded,2422,2422,1,rank,observed,mean01,0.050034742,0.032217566,0.071594355
+aig,reworded,2422,2422,1,rank,minusOldCoverage,auc,0.020225418,0.012886414,0.02746161
+aig,reworded,2422,2422,1,rank,minusOldCoverage,roc05,0.0388109,0.016928159,0.064409579
+aig,reworded,2422,2422,1,rank,minusOldCoverage,roc01,0.044939008,0.025402864,0.070698521
+aig,reworded,2422,2422,1,rank,minusOldCoverage,mean05,0.03904956,0.024805739,0.054359365
+aig,reworded,2422,2422,1,rank,minusOldCoverage,mean01,0.028325881,0.011474495,0.048607039
+aig,reworded,2422,2422,1,rank,minusOldRank,auc,0.0,0.0,0.0
+aig,reworded,2422,2422,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+aig,reworded,2422,2422,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+aig,reworded,2422,2422,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+aig,reworded,2422,2422,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+aig,reworded,2422,2422,1,quick-p05,observed,auc,0.618030529,0.609931807,0.626723594
+aig,reworded,2422,2422,1,quick-p05,observed,roc05,0.282754127,0.257638315,0.298023458
+aig,reworded,2422,2422,1,quick-p05,observed,roc01,0.108188825,0.089222337,0.129644922
+aig,reworded,2422,2422,1,quick-p05,observed,mean05,0.174446383,0.152572598,0.196963754
+aig,reworded,2422,2422,1,quick-p05,observed,mean01,0.076344634,0.059886611,0.094867056
+aig,reworded,2422,2422,1,quick-p05,minusOldCoverage,auc,-0.058851101,-0.072116356,-0.045951547
+aig,reworded,2422,2422,1,quick-p05,minusOldCoverage,roc05,0.104389139,0.073492981,0.129264091
+aig,reworded,2422,2422,1,quick-p05,minusOldCoverage,roc01,0.064771103,0.042551059,0.087527582
+aig,reworded,2422,2422,1,quick-p05,minusOldCoverage,mean05,0.072964031,0.047095464,0.099624325
+aig,reworded,2422,2422,1,quick-p05,minusOldCoverage,mean01,0.054635773,0.03707545,0.073700291
+aig,reworded,2422,2422,1,quick-p05,minusOldRank,auc,-0.079076519,-0.090842656,-0.067593573
+aig,reworded,2422,2422,1,quick-p05,minusOldRank,roc05,0.065578239,0.029727498,0.091480378
+aig,reworded,2422,2422,1,quick-p05,minusOldRank,roc01,0.019832095,-0.013766722,0.048356007
+aig,reworded,2422,2422,1,quick-p05,minusOldRank,mean05,0.033914471,0.007080456,0.060350379
+aig,reworded,2422,2422,1,quick-p05,minusOldRank,mean01,0.026309891,-0.000316404,0.052034495
+aig,reworded,2422,2422,1,quick-p01,observed,auc,0.547384081,0.541517218,0.553201699
+aig,reworded,2422,2422,1,quick-p01,observed,roc05,0.140495008,0.129229902,0.151602164
+aig,reworded,2422,2422,1,quick-p01,observed,roc01,0.104305324,0.092190885,0.115837208
+aig,reworded,2422,2422,1,quick-p01,observed,mean05,0.112979043,0.101800947,0.124282785
+aig,reworded,2422,2422,1,quick-p01,observed,mean01,0.075294549,0.058586636,0.091604058
+aig,reworded,2422,2422,1,quick-p01,minusOldCoverage,auc,-0.129497549,-0.142195113,-0.116856565
+aig,reworded,2422,2422,1,quick-p01,minusOldCoverage,roc05,-0.037869979,-0.06020764,-0.014588001
+aig,reworded,2422,2422,1,quick-p01,minusOldCoverage,roc01,0.060887603,0.04503195,0.074132646
+aig,reworded,2422,2422,1,quick-p01,minusOldCoverage,mean05,0.011496691,-0.007954641,0.028631893
+aig,reworded,2422,2422,1,quick-p01,minusOldCoverage,mean01,0.053585689,0.036271269,0.070116158
+aig,reworded,2422,2422,1,quick-p01,minusOldRank,auc,-0.149722967,-0.161241119,-0.138730414
+aig,reworded,2422,2422,1,quick-p01,minusOldRank,roc05,-0.076680879,-0.103706298,-0.051094865
+aig,reworded,2422,2422,1,quick-p01,minusOldRank,roc01,0.015948594,-0.013924082,0.038191836
+aig,reworded,2422,2422,1,quick-p01,minusOldRank,mean05,-0.027552869,-0.047502525,-0.007901969
+aig,reworded,2422,2422,1,quick-p01,minusOldRank,mean01,0.025259807,-0.001430743,0.049431543
+aig,reworded,2422,2422,1,quick-mean,observed,auc,0.761670307,0.753750718,0.770060465
+aig,reworded,2422,2422,1,quick-mean,observed,roc05,0.313790256,0.281172585,0.340214699
+aig,reworded,2422,2422,1,quick-mean,observed,roc01,0.128336086,0.114781173,0.151527663
+aig,reworded,2422,2422,1,quick-mean,observed,mean05,0.197252545,0.176397082,0.220948242
+aig,reworded,2422,2422,1,quick-mean,observed,mean01,0.098517108,0.081628279,0.117305526
+aig,reworded,2422,2422,1,quick-mean,minusOldCoverage,auc,0.084788677,0.072399556,0.097630236
+aig,reworded,2422,2422,1,quick-mean,minusOldCoverage,roc05,0.135425268,0.098669832,0.170520231
+aig,reworded,2422,2422,1,quick-mean,minusOldCoverage,roc01,0.084918364,0.067839706,0.107878404
+aig,reworded,2422,2422,1,quick-mean,minusOldCoverage,mean05,0.095770194,0.070286413,0.122922967
+aig,reworded,2422,2422,1,quick-mean,minusOldCoverage,mean01,0.076808247,0.059422445,0.095389439
+aig,reworded,2422,2422,1,quick-mean,minusOldRank,auc,0.064563259,0.053681095,0.075587707
+aig,reworded,2422,2422,1,quick-mean,minusOldRank,roc05,0.096614368,0.055729769,0.131709331
+aig,reworded,2422,2422,1,quick-mean,minusOldRank,roc01,0.039979356,0.010410611,0.068135838
+aig,reworded,2422,2422,1,quick-mean,minusOldRank,mean05,0.056720633,0.030543306,0.084441776
+aig,reworded,2422,2422,1,quick-mean,minusOldRank,mean01,0.048482366,0.021341247,0.074689345
+aig,reworded,2422,2422,1,desklib-p05,observed,auc,0.781686897,0.771774825,0.791321312
+aig,reworded,2422,2422,1,desklib-p05,observed,roc05,0.600736568,0.577207174,0.618777589
+aig,reworded,2422,2422,1,desklib-p05,observed,roc01,0.289199009,0.252330925,0.338249174
+aig,reworded,2422,2422,1,desklib-p05,observed,mean05,0.426740541,0.387679024,0.465038005
+aig,reworded,2422,2422,1,desklib-p05,observed,mean01,0.215817714,0.17836641,0.25781208
+aig,reworded,2422,2422,1,desklib-p05,minusOldCoverage,auc,0.104805267,0.090605089,0.118980411
+aig,reworded,2422,2422,1,desklib-p05,minusOldCoverage,roc05,0.422371581,0.39310384,0.449546674
+aig,reworded,2422,2422,1,desklib-p05,minusOldCoverage,roc01,0.245781288,0.206742128,0.294417359
+aig,reworded,2422,2422,1,desklib-p05,minusOldCoverage,mean05,0.32525819,0.283796013,0.365551639
+aig,reworded,2422,2422,1,desklib-p05,minusOldCoverage,mean01,0.194108853,0.155979884,0.236054302
+aig,reworded,2422,2422,1,desklib-p05,minusOldRank,auc,0.084579849,0.071965133,0.096754728
+aig,reworded,2422,2422,1,desklib-p05,minusOldRank,roc05,0.383560681,0.349155829,0.413047624
+aig,reworded,2422,2422,1,desklib-p05,minusOldRank,roc01,0.200842279,0.15138589,0.249793559
+aig,reworded,2422,2422,1,desklib-p05,minusOldRank,mean05,0.286208629,0.243441361,0.327411386
+aig,reworded,2422,2422,1,desklib-p05,minusOldRank,mean01,0.165782972,0.123164886,0.211036624
+aig,reworded,2422,2422,1,desklib-p01,observed,auc,0.641835252,0.632958103,0.650810129
+aig,reworded,2422,2422,1,desklib-p01,observed,roc05,0.320977131,0.304251167,0.338287672
+aig,reworded,2422,2422,1,desklib-p01,observed,roc01,0.292386694,0.272215311,0.310411314
+aig,reworded,2422,2422,1,desklib-p01,observed,mean05,0.287422288,0.268188119,0.306734168
+aig,reworded,2422,2422,1,desklib-p01,observed,mean01,0.210383787,0.162521008,0.253190165
+aig,reworded,2422,2422,1,desklib-p01,minusOldCoverage,auc,-0.035046378,-0.049087228,-0.021322924
+aig,reworded,2422,2422,1,desklib-p01,minusOldCoverage,roc05,0.142612143,0.118662433,0.168930243
+aig,reworded,2422,2422,1,desklib-p01,minusOldCoverage,roc01,0.248968973,0.227508038,0.268639098
+aig,reworded,2422,2422,1,desklib-p01,minusOldCoverage,mean05,0.185939936,0.161560665,0.209194378
+aig,reworded,2422,2422,1,desklib-p01,minusOldCoverage,mean01,0.188674926,0.13971156,0.231956986
+aig,reworded,2422,2422,1,desklib-p01,minusOldRank,auc,-0.055271796,-0.067750803,-0.042907779
+aig,reworded,2422,2422,1,desklib-p01,minusOldRank,roc05,0.103801243,0.073800712,0.132424708
+aig,reworded,2422,2422,1,desklib-p01,minusOldRank,roc01,0.204029964,0.17089882,0.227126727
+aig,reworded,2422,2422,1,desklib-p01,minusOldRank,mean05,0.146890376,0.122260491,0.17046588
+aig,reworded,2422,2422,1,desklib-p01,minusOldRank,mean01,0.160349045,0.106649255,0.207348441
+aig,reworded,2422,2422,1,desklib-mean,observed,auc,0.906238983,0.899514112,0.913215573
+aig,reworded,2422,2422,1,desklib-mean,observed,roc05,0.60776218,0.573905863,0.646160198
+aig,reworded,2422,2422,1,desklib-mean,observed,roc01,0.357968621,0.311312964,0.429397192
+aig,reworded,2422,2422,1,desklib-mean,observed,mean05,0.458821251,0.423621381,0.49599017
+aig,reworded,2422,2422,1,desklib-mean,observed,mean01,0.248832782,0.18880276,0.310018523
+aig,reworded,2422,2422,1,desklib-mean,minusOldCoverage,auc,0.229357353,0.216444467,0.24173484
+aig,reworded,2422,2422,1,desklib-mean,minusOldCoverage,roc05,0.429397192,0.390999174,0.47192403
+aig,reworded,2422,2422,1,desklib-mean,minusOldCoverage,roc01,0.314550899,0.26691532,0.385637991
+aig,reworded,2422,2422,1,desklib-mean,minusOldCoverage,mean05,0.357338899,0.318897648,0.395692646
+aig,reworded,2422,2422,1,desklib-mean,minusOldCoverage,mean01,0.227123921,0.166545821,0.287320222
+aig,reworded,2422,2422,1,desklib-mean,minusOldRank,auc,0.209131935,0.197989093,0.220330433
+aig,reworded,2422,2422,1,desklib-mean,minusOldRank,roc05,0.390586292,0.347646573,0.435177539
+aig,reworded,2422,2422,1,desklib-mean,minusOldRank,roc01,0.269611891,0.210982659,0.339399257
+aig,reworded,2422,2422,1,desklib-mean,minusOldRank,mean05,0.318289339,0.279922995,0.357775792
+aig,reworded,2422,2422,1,desklib-mean,minusOldRank,mean01,0.19879804,0.134791778,0.261943249
+aig,reworded,2422,2422,1,luca-p05,observed,auc,0.928517048,0.921453631,0.935589264
+aig,reworded,2422,2422,1,luca-p05,observed,roc05,0.835487201,0.814863233,0.862923204
+aig,reworded,2422,2422,1,luca-p05,observed,roc01,0.658678778,0.623660611,0.691668043
+aig,reworded,2422,2422,1,luca-p05,observed,mean05,0.707030798,0.671040919,0.742117836
+aig,reworded,2422,2422,1,luca-p05,observed,mean01,0.493759128,0.399914202,0.583762014
+aig,reworded,2422,2422,1,luca-p05,minusOldCoverage,auc,0.251635418,0.238204584,0.265092526
+aig,reworded,2422,2422,1,luca-p05,minusOldCoverage,roc05,0.657122213,0.631323287,0.692052539
+aig,reworded,2422,2422,1,luca-p05,minusOldCoverage,roc01,0.615261056,0.578462298,0.648483572
+aig,reworded,2422,2422,1,luca-p05,minusOldCoverage,mean05,0.605548446,0.566752607,0.643015552
+aig,reworded,2422,2422,1,luca-p05,minusOldCoverage,mean01,0.472050267,0.377728358,0.562052891
+aig,reworded,2422,2422,1,luca-p05,minusOldRank,auc,0.23141,0.219665413,0.242953114
+aig,reworded,2422,2422,1,luca-p05,minusOldRank,roc05,0.618311313,0.587118084,0.654921552
+aig,reworded,2422,2422,1,luca-p05,minusOldRank,roc01,0.570322048,0.524679232,0.607274911
+aig,reworded,2422,2422,1,luca-p05,minusOldRank,mean05,0.566498886,0.527932732,0.603316267
+aig,reworded,2422,2422,1,luca-p05,minusOldRank,mean01,0.443724386,0.347240212,0.534097338
+aig,reworded,2422,2422,1,luca-p01,observed,auc,0.850046811,0.841097611,0.85865587
+aig,reworded,2422,2422,1,luca-p01,observed,roc05,0.720777027,0.70360002,0.737140268
+aig,reworded,2422,2422,1,luca-p01,observed,roc01,0.566333609,0.523375013,0.651627581
+aig,reworded,2422,2422,1,luca-p01,observed,mean05,0.653554473,0.624570385,0.680077435
+aig,reworded,2422,2422,1,luca-p01,observed,mean01,0.466302436,0.400642269,0.534852938
+aig,reworded,2422,2422,1,luca-p01,minusOldCoverage,auc,0.173165181,0.159734286,0.18695493
+aig,reworded,2422,2422,1,luca-p01,minusOldCoverage,roc05,0.542412039,0.518039888,0.569724216
+aig,reworded,2422,2422,1,luca-p01,minusOldCoverage,roc01,0.522915887,0.478853161,0.609329144
+aig,reworded,2422,2422,1,luca-p01,minusOldCoverage,mean05,0.552072121,0.519230439,0.582201493
+aig,reworded,2422,2422,1,luca-p01,minusOldCoverage,mean01,0.444593575,0.378301807,0.513556986
+aig,reworded,2422,2422,1,luca-p01,minusOldRank,auc,0.152939764,0.140503234,0.165460896
+aig,reworded,2422,2422,1,luca-p01,minusOldRank,roc05,0.503601139,0.473414909,0.532067434
+aig,reworded,2422,2422,1,luca-p01,minusOldRank,roc01,0.477976879,0.426423898,0.565425062
+aig,reworded,2422,2422,1,luca-p01,minusOldRank,mean05,0.513022561,0.480502592,0.543540013
+aig,reworded,2422,2422,1,luca-p01,minusOldRank,mean01,0.416267694,0.34706361,0.486238506
+aig,reworded,2422,2422,1,luca-mean,observed,auc,0.971070905,0.967296055,0.974905676
+aig,reworded,2422,2422,1,luca-mean,observed,roc05,0.864574732,0.842681668,0.883980182
+aig,reworded,2422,2422,1,luca-mean,observed,roc01,0.676300578,0.612303881,0.723781998
+aig,reworded,2422,2422,1,luca-mean,observed,mean05,0.748106914,0.712774483,0.781346585
+aig,reworded,2422,2422,1,luca-mean,observed,mean01,0.527845493,0.442470258,0.612712893
+aig,reworded,2422,2422,1,luca-mean,minusOldCoverage,auc,0.294189275,0.282387923,0.306309209
+aig,reworded,2422,2422,1,luca-mean,minusOldCoverage,roc05,0.686209744,0.658133774,0.71552436
+aig,reworded,2422,2422,1,luca-mean,minusOldCoverage,roc01,0.632882857,0.567212458,0.681569033
+aig,reworded,2422,2422,1,luca-mean,minusOldCoverage,mean05,0.646624562,0.607115369,0.682139047
+aig,reworded,2422,2422,1,luca-mean,minusOldCoverage,mean01,0.506136632,0.42119766,0.591546488
+aig,reworded,2422,2422,1,luca-mean,minusOldRank,auc,0.273963857,0.26360467,0.284159874
+aig,reworded,2422,2422,1,luca-mean,minusOldRank,roc05,0.647398844,0.614368291,0.67717692
+aig,reworded,2422,2422,1,luca-mean,minusOldRank,roc01,0.587943848,0.513697564,0.637489678
+aig,reworded,2422,2422,1,luca-mean,minusOldRank,mean05,0.607575002,0.56957893,0.642941876
+aig,reworded,2422,2422,1,luca-mean,minusOldRank,mean01,0.477810751,0.391759085,0.564417276
+aig,mixed,2422,2422,1,legacy,observed,auc,0.597281338,0.587374599,0.607554198
+aig,mixed,2422,2422,1,legacy,observed,roc05,0.095375723,0.083815029,0.109413708
+aig,mixed,2422,2422,1,legacy,observed,roc01,0.021772152,0.018089695,0.026912304
+aig,mixed,2422,2422,1,legacy,observed,mean05,0.052606134,0.045045255,0.06098317
+aig,mixed,2422,2422,1,legacy,observed,mean01,0.010886076,0.009044848,0.013456152
+aig,mixed,2422,2422,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+aig,mixed,2422,2422,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+aig,mixed,2422,2422,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+aig,mixed,2422,2422,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+aig,mixed,2422,2422,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+aig,mixed,2422,2422,1,legacy,minusOldRank,auc,-0.011408377,-0.017743909,-0.004827595
+aig,mixed,2422,2422,1,legacy,minusOldRank,roc05,-0.020644096,-0.039636664,-0.007421552
+aig,mixed,2422,2422,1,legacy,minusOldRank,roc01,-0.010432638,-0.023564516,-0.002533638
+aig,mixed,2422,2422,1,legacy,minusOldRank,mean05,-0.015574274,-0.024765994,-0.007350696
+aig,mixed,2422,2422,1,legacy,minusOldRank,mean01,-0.00747643,-0.015054661,-0.001375864
+aig,mixed,2422,2422,1,rank,observed,auc,0.608689715,0.6010079,0.616656783
+aig,mixed,2422,2422,1,rank,observed,roc05,0.116019818,0.103220479,0.136251032
+aig,mixed,2422,2422,1,rank,observed,roc01,0.032204789,0.024360033,0.045829893
+aig,mixed,2422,2422,1,rank,observed,mean05,0.068180408,0.059189717,0.078268722
+aig,mixed,2422,2422,1,rank,observed,mean01,0.018362506,0.012263582,0.02644934
+aig,mixed,2422,2422,1,rank,minusOldCoverage,auc,0.011408377,0.004827595,0.017743909
+aig,mixed,2422,2422,1,rank,minusOldCoverage,roc05,0.020644096,0.007421552,0.039636664
+aig,mixed,2422,2422,1,rank,minusOldCoverage,roc01,0.010432638,0.002533638,0.023564516
+aig,mixed,2422,2422,1,rank,minusOldCoverage,mean05,0.015574274,0.007350696,0.024765994
+aig,mixed,2422,2422,1,rank,minusOldCoverage,mean01,0.00747643,0.001375864,0.015054661
+aig,mixed,2422,2422,1,rank,minusOldRank,auc,0.0,0.0,0.0
+aig,mixed,2422,2422,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+aig,mixed,2422,2422,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+aig,mixed,2422,2422,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+aig,mixed,2422,2422,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+aig,mixed,2422,2422,1,quick-p05,observed,auc,0.563103767,0.556415291,0.569883546
+aig,mixed,2422,2422,1,quick-p05,observed,roc05,0.17586881,0.152393683,0.188056867
+aig,mixed,2422,2422,1,quick-p05,observed,roc01,0.043520506,0.033027044,0.05821635
+aig,mixed,2422,2422,1,quick-p05,observed,mean05,0.091321655,0.077040366,0.106227656
+aig,mixed,2422,2422,1,quick-p05,observed,mean01,0.025857933,0.017377574,0.035688793
+aig,mixed,2422,2422,1,quick-p05,minusOldCoverage,auc,-0.034177571,-0.045362206,-0.023288863
+aig,mixed,2422,2422,1,quick-p05,minusOldCoverage,roc05,0.080493087,0.052517547,0.09671857
+aig,mixed,2422,2422,1,quick-p05,minusOldCoverage,roc01,0.021748355,0.01021961,0.036662271
+aig,mixed,2422,2422,1,quick-p05,minusOldCoverage,mean05,0.038715521,0.022606191,0.055293668
+aig,mixed,2422,2422,1,quick-p05,minusOldCoverage,mean01,0.014971857,0.006438237,0.024805294
+aig,mixed,2422,2422,1,quick-p05,minusOldRank,auc,-0.045585948,-0.054712716,-0.036512998
+aig,mixed,2422,2422,1,quick-p05,minusOldRank,roc05,0.059848991,0.02807597,0.0758281
+aig,mixed,2422,2422,1,quick-p05,minusOldRank,roc01,0.011315717,-0.005600853,0.027019488
+aig,mixed,2422,2422,1,quick-p05,minusOldRank,mean05,0.023141247,0.006357493,0.039856294
+aig,mixed,2422,2422,1,quick-p05,minusOldRank,mean01,0.007495427,-0.00383697,0.018995609
+aig,mixed,2422,2422,1,quick-p01,observed,auc,0.518996574,0.515056574,0.523294335
+aig,mixed,2422,2422,1,quick-p01,observed,roc05,0.086356073,0.078823475,0.094525093
+aig,mixed,2422,2422,1,quick-p01,observed,roc01,0.047886855,0.039636664,0.056399834
+aig,mixed,2422,2422,1,quick-p01,observed,mean05,0.059548789,0.051996375,0.067622806
+aig,mixed,2422,2422,1,quick-p01,observed,mean01,0.029258086,0.020076306,0.039282445
+aig,mixed,2422,2422,1,quick-p01,minusOldCoverage,auc,-0.078284764,-0.088954987,-0.067883756
+aig,mixed,2422,2422,1,quick-p01,minusOldCoverage,roc05,-0.009019649,-0.024621338,0.004702356
+aig,mixed,2422,2422,1,quick-p01,minusOldCoverage,roc01,0.026114703,0.016273579,0.035166156
+aig,mixed,2422,2422,1,quick-p01,minusOldCoverage,mean05,0.006942655,-0.00421777,0.017853871
+aig,mixed,2422,2422,1,quick-p01,minusOldCoverage,mean01,0.01837201,0.008755539,0.028428067
+aig,mixed,2422,2422,1,quick-p01,minusOldRank,auc,-0.089693141,-0.09843882,-0.081369426
+aig,mixed,2422,2422,1,quick-p01,minusOldRank,roc05,-0.029663745,-0.050399259,-0.014994333
+aig,mixed,2422,2422,1,quick-p01,minusOldRank,roc01,0.015682066,-0.000412908,0.026897721
+aig,mixed,2422,2422,1,quick-p01,minusOldRank,mean05,-0.008631619,-0.020794536,0.003301857
+aig,mixed,2422,2422,1,quick-p01,minusOldRank,mean01,0.010895581,-0.001159183,0.022541538
+aig,mixed,2422,2422,1,quick-mean,observed,auc,0.650238046,0.643475023,0.656925604
+aig,mixed,2422,2422,1,quick-mean,observed,roc05,0.149463254,0.128406276,0.166391412
+aig,mixed,2422,2422,1,quick-mean,observed,roc01,0.034269199,0.027663088,0.047296759
+aig,mixed,2422,2422,1,quick-mean,observed,mean05,0.078761913,0.068609161,0.090610388
+aig,mixed,2422,2422,1,quick-mean,observed,mean01,0.024117623,0.01848868,0.030954356
+aig,mixed,2422,2422,1,quick-mean,minusOldCoverage,auc,0.052956708,0.042380995,0.064403514
+aig,mixed,2422,2422,1,quick-mean,minusOldCoverage,roc05,0.054087531,0.029311003,0.073492981
+aig,mixed,2422,2422,1,quick-mean,minusOldCoverage,roc01,0.012497047,0.004795639,0.025197316
+aig,mixed,2422,2422,1,quick-mean,minusOldCoverage,mean05,0.02615578,0.013098619,0.040325446
+aig,mixed,2422,2422,1,quick-mean,minusOldCoverage,mean01,0.013231547,0.007339437,0.0201768
+aig,mixed,2422,2422,1,quick-mean,minusOldRank,auc,0.041548331,0.032783436,0.050617582
+aig,mixed,2422,2422,1,quick-mean,minusOldRank,roc05,0.033443435,0.004128819,0.052848885
+aig,mixed,2422,2422,1,quick-mean,minusOldRank,roc01,0.00206441,-0.012799339,0.015689513
+aig,mixed,2422,2422,1,quick-mean,minusOldRank,mean05,0.010581505,-0.003731442,0.024394818
+aig,mixed,2422,2422,1,quick-mean,minusOldRank,mean01,0.005755117,-0.00400111,0.014637085
+aig,mixed,2422,2422,1,desklib-p05,observed,auc,0.658981443,0.649883623,0.668656756
+aig,mixed,2422,2422,1,desklib-p05,observed,roc05,0.366117851,0.340214699,0.384161119
+aig,mixed,2422,2422,1,desklib-p05,observed,roc01,0.076564822,0.057021005,0.113955409
+aig,mixed,2422,2422,1,desklib-p05,observed,mean05,0.201509279,0.169682412,0.234593315
+aig,mixed,2422,2422,1,desklib-p05,observed,mean01,0.042502774,0.029852107,0.06200868
+aig,mixed,2422,2422,1,desklib-p05,minusOldCoverage,auc,0.061700105,0.04849411,0.075030274
+aig,mixed,2422,2422,1,desklib-p05,minusOldCoverage,roc05,0.270742128,0.241306978,0.292321736
+aig,mixed,2422,2422,1,desklib-p05,minusOldCoverage,roc01,0.054792671,0.034470045,0.091936308
+aig,mixed,2422,2422,1,desklib-p05,minusOldCoverage,mean05,0.148903145,0.115446003,0.183920661
+aig,mixed,2422,2422,1,desklib-p05,minusOldCoverage,mean01,0.031616698,0.01836741,0.051305739
+aig,mixed,2422,2422,1,desklib-p05,minusOldRank,auc,0.050291728,0.03867278,0.061964713
+aig,mixed,2422,2422,1,desklib-p05,minusOldRank,roc05,0.250098033,0.217171759,0.271069402
+aig,mixed,2422,2422,1,desklib-p05,minusOldRank,roc01,0.044360033,0.019830873,0.081199112
+aig,mixed,2422,2422,1,desklib-p05,minusOldRank,mean05,0.133328871,0.10057315,0.167707533
+aig,mixed,2422,2422,1,desklib-p05,minusOldRank,mean01,0.024140268,0.009403253,0.044623662
+aig,mixed,2422,2422,1,desklib-p01,observed,auc,0.565828669,0.558880177,0.572847972
+aig,mixed,2422,2422,1,desklib-p01,observed,roc05,0.176008316,0.162717899,0.189312606
+aig,mixed,2422,2422,1,desklib-p01,observed,roc01,0.141313929,0.126131448,0.155128738
+aig,mixed,2422,2422,1,desklib-p01,observed,mean05,0.144494371,0.130561775,0.158464062
+aig,mixed,2422,2422,1,desklib-p01,observed,mean01,0.087827366,0.058149362,0.11578886
+aig,mixed,2422,2422,1,desklib-p01,minusOldCoverage,auc,-0.031452669,-0.043521008,-0.019797705
+aig,mixed,2422,2422,1,desklib-p01,minusOldCoverage,roc05,0.080632593,0.061503775,0.097664682
+aig,mixed,2422,2422,1,desklib-p01,minusOldCoverage,roc01,0.119541777,0.104159585,0.133895978
+aig,mixed,2422,2422,1,desklib-p01,minusOldCoverage,mean05,0.091888237,0.076019672,0.108069019
+aig,mixed,2422,2422,1,desklib-p01,minusOldCoverage,mean01,0.07694129,0.046767107,0.104794589
+aig,mixed,2422,2422,1,desklib-p01,minusOldRank,auc,-0.042861047,-0.053032136,-0.033104425
+aig,mixed,2422,2422,1,desklib-p01,minusOldRank,roc05,0.059988498,0.036225624,0.077585489
+aig,mixed,2422,2422,1,desklib-p01,minusOldRank,roc01,0.10910914,0.08810825,0.124381335
+aig,mixed,2422,2422,1,desklib-p01,minusOldRank,mean05,0.076313963,0.059169924,0.093298626
+aig,mixed,2422,2422,1,desklib-p01,minusOldRank,mean01,0.06946486,0.038474889,0.098416231
+aig,mixed,2422,2422,1,desklib-mean,observed,auc,0.750640461,0.742301623,0.75982393
+aig,mixed,2422,2422,1,desklib-mean,observed,roc05,0.206028076,0.184558216,0.232039637
+aig,mixed,2422,2422,1,desklib-mean,observed,roc01,0.064409579,0.053257914,0.089598404
+aig,mixed,2422,2422,1,desklib-mean,observed,mean05,0.119554715,0.104253016,0.13709669
+aig,mixed,2422,2422,1,desklib-mean,observed,mean01,0.039384366,0.027743585,0.053759815
+aig,mixed,2422,2422,1,desklib-mean,minusOldCoverage,auc,0.153359123,0.140935247,0.165969857
+aig,mixed,2422,2422,1,desklib-mean,minusOldCoverage,roc05,0.110652353,0.085053675,0.137912882
+aig,mixed,2422,2422,1,desklib-mean,minusOldCoverage,roc01,0.042637427,0.030628369,0.067981461
+aig,mixed,2422,2422,1,desklib-mean,minusOldCoverage,mean05,0.066948581,0.049340511,0.085873318
+aig,mixed,2422,2422,1,desklib-mean,minusOldCoverage,mean01,0.02849829,0.01650587,0.0428133
+aig,mixed,2422,2422,1,desklib-mean,minusOldRank,auc,0.141950746,0.13076744,0.152868125
+aig,mixed,2422,2422,1,desklib-mean,minusOldRank,roc05,0.090008258,0.060307597,0.117802436
+aig,mixed,2422,2422,1,desklib-mean,minusOldRank,roc01,0.032204789,0.013625103,0.05739967
+aig,mixed,2422,2422,1,desklib-mean,minusOldRank,mean05,0.051374307,0.032672512,0.070894527
+aig,mixed,2422,2422,1,desklib-mean,minusOldRank,mean01,0.021021861,0.006732993,0.036378073
+aig,mixed,2422,2422,1,luca-p05,observed,auc,0.785009471,0.774529443,0.79494355
+aig,mixed,2422,2422,1,luca-p05,observed,roc05,0.475041288,0.42903334,0.545195603
+aig,mixed,2422,2422,1,luca-p05,observed,roc01,0.110693642,0.075629686,0.159407927
+aig,mixed,2422,2422,1,luca-p05,observed,mean05,0.257165777,0.215095731,0.30424268
+aig,mixed,2422,2422,1,luca-p05,observed,mean01,0.05632993,0.037434566,0.085953966
+aig,mixed,2422,2422,1,luca-p05,minusOldCoverage,auc,0.187728133,0.17348317,0.201367838
+aig,mixed,2422,2422,1,luca-p05,minusOldCoverage,roc05,0.379665566,0.331254645,0.449266102
+aig,mixed,2422,2422,1,luca-p05,minusOldCoverage,roc01,0.08892149,0.053905222,0.13807584
+aig,mixed,2422,2422,1,luca-p05,minusOldCoverage,mean05,0.204559643,0.161596814,0.253259736
+aig,mixed,2422,2422,1,luca-p05,minusOldCoverage,mean01,0.045443854,0.026270563,0.075066254
+aig,mixed,2422,2422,1,luca-p05,minusOldRank,auc,0.176319756,0.16381517,0.18861128
+aig,mixed,2422,2422,1,luca-p05,minusOldRank,roc05,0.35902147,0.308232349,0.427656379
+aig,mixed,2422,2422,1,luca-p05,minusOldRank,roc01,0.078488852,0.040061468,0.125339492
+aig,mixed,2422,2422,1,luca-p05,minusOldRank,mean05,0.188985369,0.146259623,0.237147399
+aig,mixed,2422,2422,1,luca-p05,minusOldRank,mean01,0.037967424,0.017845343,0.068678477
+aig,mixed,2422,2422,1,luca-p01,observed,auc,0.706249007,0.696438834,0.715756114
+aig,mixed,2422,2422,1,luca-p01,observed,roc05,0.448775338,0.429997994,0.466837041
+aig,mixed,2422,2422,1,luca-p01,observed,roc01,0.235202312,0.176666524,0.342558423
+aig,mixed,2422,2422,1,luca-p01,observed,mean05,0.361614431,0.331897653,0.390378398
+aig,mixed,2422,2422,1,luca-p01,observed,mean01,0.13791573,0.096246884,0.203715187
+aig,mixed,2422,2422,1,luca-p01,minusOldCoverage,auc,0.108967669,0.095230104,0.122214762
+aig,mixed,2422,2422,1,luca-p01,minusOldCoverage,roc05,0.353399615,0.329346669,0.374224478
+aig,mixed,2422,2422,1,luca-p01,minusOldCoverage,roc01,0.21343016,0.154494287,0.321433027
+aig,mixed,2422,2422,1,luca-p01,minusOldCoverage,mean05,0.309008297,0.277962151,0.338952021
+aig,mixed,2422,2422,1,luca-p01,minusOldCoverage,mean01,0.127029655,0.085132658,0.192654597
+aig,mixed,2422,2422,1,luca-p01,minusOldRank,auc,0.097559292,0.085243859,0.10894734
+aig,mixed,2422,2422,1,luca-p01,minusOldRank,roc05,0.33275552,0.305425977,0.354842812
+aig,mixed,2422,2422,1,luca-p01,minusOldRank,roc01,0.202997523,0.142911483,0.310418662
+aig,mixed,2422,2422,1,luca-p01,minusOldRank,mean05,0.293434023,0.262102184,0.322997033
+aig,mixed,2422,2422,1,luca-p01,minusOldRank,mean01,0.119553225,0.076656542,0.185353256
+aig,mixed,2422,2422,1,luca-mean,observed,auc,0.797939221,0.789662865,0.806289432
+aig,mixed,2422,2422,1,luca-mean,observed,roc05,0.253922378,0.220055739,0.28241123
+aig,mixed,2422,2422,1,luca-mean,observed,roc01,0.080511974,0.055739059,0.106936416
+aig,mixed,2422,2422,1,luca-mean,observed,mean05,0.149554626,0.131446933,0.171188923
+aig,mixed,2422,2422,1,luca-mean,observed,mean01,0.044150408,0.031413231,0.064210911
+aig,mixed,2422,2422,1,luca-mean,minusOldCoverage,auc,0.200657884,0.188349114,0.213427891
+aig,mixed,2422,2422,1,luca-mean,minusOldCoverage,roc05,0.158546656,0.121800165,0.188687036
+aig,mixed,2422,2422,1,luca-mean,minusOldCoverage,roc01,0.058739822,0.034078539,0.085232909
+aig,mixed,2422,2422,1,luca-mean,minusOldCoverage,mean05,0.096948492,0.077162824,0.119845897
+aig,mixed,2422,2422,1,luca-mean,minusOldCoverage,mean01,0.033264332,0.020326027,0.05346839
+aig,mixed,2422,2422,1,luca-mean,minusOldRank,auc,0.189249506,0.178287325,0.200416837
+aig,mixed,2422,2422,1,luca-mean,minusOldRank,roc05,0.13790256,0.09702725,0.168455822
+aig,mixed,2422,2422,1,luca-mean,minusOldRank,roc01,0.048307184,0.018573562,0.074731627
+aig,mixed,2422,2422,1,luca-mean,minusOldRank,mean05,0.081374218,0.060743377,0.104041427
+aig,mixed,2422,2422,1,luca-mean,minusOldRank,mean01,0.025787902,0.011083007,0.04633754
+aig-equal,reworded,2183,2183,1,legacy,observed,auc,0.675545364,0.663726912,0.687410492
+aig-equal,reworded,2183,2183,1,legacy,observed,roc05,0.178195144,0.158486028,0.199278516
+aig-equal,reworded,2183,2183,1,legacy,observed,roc01,0.0428,0.034615385,0.054482759
+aig-equal,reworded,2183,2183,1,legacy,observed,mean05,0.101497874,0.085450911,0.118695353
+aig-equal,reworded,2183,2183,1,legacy,observed,mean01,0.0214,0.017307692,0.027241379
+aig-equal,reworded,2183,2183,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,legacy,minusOldRank,auc,-0.018935832,-0.026856971,-0.011351117
+aig-equal,reworded,2183,2183,1,legacy,minusOldRank,roc05,-0.048098946,-0.06779661,-0.019697664
+aig-equal,reworded,2183,2183,1,legacy,minusOldRank,roc01,-0.045610444,-0.070134275,-0.023045386
+aig-equal,reworded,2183,2183,1,legacy,minusOldRank,mean05,-0.040729293,-0.056364001,-0.025537678
+aig-equal,reworded,2183,2183,1,legacy,minusOldRank,mean01,-0.029154938,-0.051427703,-0.011184758
+aig-equal,reworded,2183,2183,1,rank,observed,auc,0.694481196,0.684173188,0.705016403
+aig-equal,reworded,2183,2183,1,rank,observed,roc05,0.226294091,0.196976638,0.246907925
+aig-equal,reworded,2183,2183,1,rank,observed,roc01,0.088410444,0.062299588,0.114979386
+aig-equal,reworded,2183,2183,1,rank,observed,mean05,0.142227167,0.123982885,0.162150044
+aig-equal,reworded,2183,2183,1,rank,observed,mean01,0.050554938,0.03101188,0.074913351
+aig-equal,reworded,2183,2183,1,rank,minusOldCoverage,auc,0.018935832,0.011351117,0.026856971
+aig-equal,reworded,2183,2183,1,rank,minusOldCoverage,roc05,0.048098946,0.019697664,0.06779661
+aig-equal,reworded,2183,2183,1,rank,minusOldCoverage,roc01,0.045610444,0.023045386,0.070134275
+aig-equal,reworded,2183,2183,1,rank,minusOldCoverage,mean05,0.040729293,0.025537678,0.056364001
+aig-equal,reworded,2183,2183,1,rank,minusOldCoverage,mean01,0.029154938,0.011184758,0.051427703
+aig-equal,reworded,2183,2183,1,rank,minusOldRank,auc,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+aig-equal,reworded,2183,2183,1,quick-p05,observed,auc,0.615133725,0.606268541,0.623629506
+aig-equal,reworded,2183,2183,1,quick-p05,observed,roc05,0.276886112,0.255611544,0.292992919
+aig-equal,reworded,2183,2183,1,quick-p05,observed,roc01,0.107874485,0.084090796,0.129026225
+aig-equal,reworded,2183,2183,1,quick-p05,observed,mean05,0.172256432,0.148846811,0.194293984
+aig-equal,reworded,2183,2183,1,quick-p05,observed,mean01,0.074744131,0.05841853,0.093711313
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldCoverage,auc,-0.060411639,-0.074325801,-0.046407619
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldCoverage,roc05,0.098690968,0.069723726,0.123314428
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldCoverage,roc01,0.065074485,0.03937887,0.0875523
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldCoverage,mean05,0.070758558,0.042020403,0.097555866
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldCoverage,mean01,0.053344131,0.035464845,0.072612698
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldRank,auc,-0.079347471,-0.091665171,-0.067313396
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldRank,roc05,0.050592022,0.022042984,0.082620628
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldRank,roc01,0.01946404,-0.017028974,0.05010327
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldRank,mean05,0.030029265,0.000491909,0.058258721
+aig-equal,reworded,2183,2183,1,quick-p05,minusOldRank,mean01,0.024189193,-0.004076674,0.051018382
+aig-equal,reworded,2183,2183,1,quick-p01,observed,auc,0.545918897,0.539680739,0.55202751
+aig-equal,reworded,2183,2183,1,quick-p01,observed,roc05,0.137678819,0.125752088,0.149332606
+aig-equal,reworded,2183,2183,1,quick-p01,observed,roc01,0.101370558,0.087951386,0.113394258
+aig-equal,reworded,2183,2183,1,quick-p01,observed,mean05,0.110429169,0.098527119,0.122608213
+aig-equal,reworded,2183,2183,1,quick-p01,observed,mean01,0.074047091,0.056898063,0.090970859
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldCoverage,auc,-0.129626466,-0.142720595,-0.11630019
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldCoverage,roc05,-0.040516326,-0.06435984,-0.018281673
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldCoverage,roc01,0.058570558,0.041051117,0.072323208
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldCoverage,mean05,0.008931295,-0.011504644,0.027630446
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldCoverage,mean01,0.052647091,0.034854404,0.06982389
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldRank,auc,-0.148562299,-0.159936488,-0.137062469
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldRank,roc05,-0.088615272,-0.112057756,-0.057218451
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldRank,roc01,0.012960114,-0.018279494,0.03899895
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldRank,mean05,-0.031797998,-0.054791644,-0.011359621
+aig-equal,reworded,2183,2183,1,quick-p01,minusOldRank,mean01,0.023492153,-0.005551097,0.048419022
+aig-equal,reworded,2183,2183,1,quick-mean,observed,auc,0.758330257,0.7496238,0.767177859
+aig-equal,reworded,2183,2183,1,quick-mean,observed,roc05,0.312414109,0.279431974,0.338095081
+aig-equal,reworded,2183,2183,1,quick-mean,observed,roc01,0.124940449,0.109023305,0.152543232
+aig-equal,reworded,2183,2183,1,quick-mean,observed,mean05,0.196365158,0.174843059,0.220697821
+aig-equal,reworded,2183,2183,1,quick-mean,observed,mean01,0.094714554,0.077670227,0.115330205
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldCoverage,auc,0.082784894,0.069593653,0.096137951
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldCoverage,roc05,0.134218965,0.095739808,0.166814399
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldCoverage,roc01,0.082140449,0.062930731,0.109887366
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldCoverage,mean05,0.094867284,0.06797101,0.124965418
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldCoverage,mean01,0.073314554,0.054938742,0.093408697
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldRank,auc,0.063849061,0.052610524,0.075230173
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldRank,roc05,0.086120018,0.047182776,0.12607106
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldRank,roc01,0.036530005,0.004961063,0.069182318
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldRank,mean05,0.054137991,0.025302393,0.083930462
+aig-equal,reworded,2183,2183,1,quick-mean,minusOldRank,mean01,0.044159617,0.014340527,0.070964218
+aig-equal,reworded,2183,2183,1,desklib-p05,observed,auc,0.780576663,0.770186667,0.79086263
+aig-equal,reworded,2183,2183,1,desklib-p05,observed,roc05,0.598199712,0.574878376,0.617455763
+aig-equal,reworded,2183,2183,1,desklib-p05,observed,roc01,0.293476867,0.256318541,0.339859883
+aig-equal,reworded,2183,2183,1,desklib-p05,observed,mean05,0.428635991,0.388168132,0.466669265
+aig-equal,reworded,2183,2183,1,desklib-p05,observed,mean01,0.223189245,0.185864922,0.266021307
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldCoverage,auc,0.105031299,0.090502976,0.120301049
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldCoverage,roc05,0.420004568,0.390317472,0.446254586
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldCoverage,roc01,0.250676867,0.212282805,0.297632691
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldCoverage,mean05,0.327138118,0.284639278,0.368206312
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldCoverage,mean01,0.201789245,0.164684082,0.244806207
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldRank,auc,0.086095467,0.072796522,0.098875115
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldRank,roc05,0.371905621,0.342807241,0.4047763
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldRank,roc01,0.205066422,0.155852468,0.257133475
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldRank,mean05,0.286408824,0.243441195,0.328042599
+aig-equal,reworded,2183,2183,1,desklib-p05,minusOldRank,mean01,0.172634307,0.127748588,0.219016383
+aig-equal,reworded,2183,2183,1,desklib-p01,observed,auc,0.641050058,0.631579786,0.650657157
+aig-equal,reworded,2183,2183,1,desklib-p01,observed,roc05,0.319115615,0.301172308,0.337231929
+aig-equal,reworded,2183,2183,1,desklib-p01,observed,roc01,0.290446799,0.271655904,0.309323516
+aig-equal,reworded,2183,2183,1,desklib-p01,observed,mean05,0.289402819,0.270415947,0.308955908
+aig-equal,reworded,2183,2183,1,desklib-p01,observed,mean01,0.227889267,0.185731914,0.267368284
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldCoverage,auc,-0.034495306,-0.048831007,-0.019615668
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldCoverage,roc05,0.140920471,0.114567373,0.166560245
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldCoverage,roc01,0.247646799,0.225518067,0.268168431
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldCoverage,mean05,0.187904945,0.161870515,0.212383611
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldCoverage,mean01,0.206489267,0.163619236,0.245990926
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldRank,auc,-0.053431138,-0.066469262,-0.040560077
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldRank,roc05,0.092821524,0.066081303,0.126751401
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldRank,roc01,0.202036354,0.168595683,0.229063704
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldRank,mean05,0.147175652,0.120848967,0.172253213
+aig-equal,reworded,2183,2183,1,desklib-p01,minusOldRank,mean01,0.177334329,0.1277063,0.219588713
+aig-equal,reworded,2183,2183,1,desklib-mean,observed,auc,0.900625413,0.893097369,0.908429728
+aig-equal,reworded,2183,2183,1,desklib-mean,observed,roc05,0.586807146,0.551992671,0.629420522
+aig-equal,reworded,2183,2183,1,desklib-mean,observed,roc01,0.34768667,0.294548786,0.412288136
+aig-equal,reworded,2183,2183,1,desklib-mean,observed,mean05,0.443411579,0.407989815,0.480655553
+aig-equal,reworded,2183,2183,1,desklib-mean,observed,mean01,0.244318474,0.187053092,0.305799032
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldCoverage,auc,0.225080049,0.211955667,0.238485329
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldCoverage,roc05,0.408612002,0.369685639,0.45489006
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldCoverage,roc01,0.30488667,0.250205659,0.366957923
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldCoverage,mean05,0.341913705,0.304092696,0.381974557
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldCoverage,mean01,0.222918474,0.165281353,0.284856189
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldRank,auc,0.206144217,0.194399599,0.217819255
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldRank,roc05,0.360513055,0.322483967,0.413204306
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldRank,roc01,0.259276225,0.196053911,0.321125286
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldRank,mean05,0.301184412,0.261523844,0.342617993
+aig-equal,reworded,2183,2183,1,desklib-mean,minusOldRank,mean01,0.193763536,0.131625653,0.258828716
+aig-equal,reworded,2183,2183,1,luca-p05,observed,auc,0.930048102,0.922759907,0.936789936
+aig-equal,reworded,2183,2183,1,luca-p05,observed,roc05,0.835547412,0.815847801,0.865658211
+aig-equal,reworded,2183,2183,1,luca-p05,observed,roc01,0.655554283,0.615502119,0.686819629
+aig-equal,reworded,2183,2183,1,luca-p05,observed,mean05,0.702343873,0.664166715,0.73930101
+aig-equal,reworded,2183,2183,1,luca-p05,observed,mean01,0.477410212,0.372101953,0.573220614
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldCoverage,auc,0.254502738,0.241180902,0.268067933
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldCoverage,roc05,0.657352268,0.629867155,0.692506967
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldCoverage,roc01,0.612754283,0.571592959,0.644704019
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldCoverage,mean05,0.600845999,0.559254202,0.640622373
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldCoverage,mean01,0.456010212,0.349707579,0.552462608
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldRank,auc,0.235566906,0.223808281,0.247335323
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldRank,roc05,0.609253321,0.581310124,0.651017522
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldRank,roc01,0.567143839,0.516172297,0.602341331
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldRank,mean05,0.560116706,0.516337177,0.600055574
+aig-equal,reworded,2183,2183,1,luca-p05,minusOldRank,mean01,0.426855274,0.317430062,0.524464863
+aig-equal,reworded,2183,2183,1,luca-p01,observed,auc,0.854701165,0.844977884,0.864620973
+aig-equal,reworded,2183,2183,1,luca-p01,observed,roc05,0.729840973,0.711430937,0.748804501
+aig-equal,reworded,2183,2183,1,luca-p01,observed,roc01,0.569948694,0.529495476,0.656951197
+aig-equal,reworded,2183,2183,1,luca-p01,observed,mean05,0.660534057,0.628676087,0.689164823
+aig-equal,reworded,2183,2183,1,luca-p01,observed,mean01,0.470357463,0.399507267,0.544933061
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldCoverage,auc,0.179155801,0.164190975,0.193812185
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldCoverage,roc05,0.551645829,0.52487702,0.57849031
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldCoverage,roc01,0.527148694,0.48462,0.613273559
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldCoverage,mean05,0.559036184,0.524161318,0.592005876
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldCoverage,mean01,0.448957463,0.377574475,0.524585909
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldRank,auc,0.160219969,0.147155242,0.172512855
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldRank,roc05,0.503546882,0.4762649,0.537122282
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldRank,roc01,0.48153825,0.432087196,0.570242671
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldRank,mean05,0.51830689,0.481563206,0.550696101
+aig-equal,reworded,2183,2183,1,luca-p01,minusOldRank,mean01,0.419802525,0.344831805,0.497413254
+aig-equal,reworded,2183,2183,1,luca-mean,observed,auc,0.971380901,0.967310414,0.975080215
+aig-equal,reworded,2183,2183,1,luca-mean,observed,roc05,0.86408612,0.839670179,0.884104443
+aig-equal,reworded,2183,2183,1,luca-mean,observed,roc01,0.660100779,0.60742098,0.719651855
+aig-equal,reworded,2183,2183,1,luca-mean,observed,mean05,0.742605523,0.706075048,0.777843035
+aig-equal,reworded,2183,2183,1,luca-mean,observed,mean01,0.518415424,0.43311561,0.605134877
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldCoverage,auc,0.295835538,0.283665656,0.308439847
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldCoverage,roc05,0.685890976,0.655061842,0.715540541
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldCoverage,roc01,0.617300779,0.562813311,0.677171094
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldCoverage,mean05,0.641107649,0.601200417,0.679210302
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldCoverage,mean01,0.497015424,0.410123129,0.58337023
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldRank,auc,0.276899705,0.266166625,0.287751115
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldRank,roc05,0.637792029,0.60742098,0.674759505
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldRank,roc01,0.571690334,0.506914682,0.633085204
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldRank,mean05,0.600378356,0.558311613,0.640182418
+aig-equal,reworded,2183,2183,1,luca-mean,minusOldRank,mean01,0.467860486,0.377740254,0.556079927
+aig-equal,mixed,2183,2183,1,legacy,observed,auc,0.595687137,0.585711044,0.606174157
+aig-equal,mixed,2183,2183,1,legacy,observed,roc05,0.093907467,0.084287678,0.11177279
+aig-equal,mixed,2183,2183,1,legacy,observed,roc01,0.022,0.018042973,0.027463619
+aig-equal,mixed,2183,2183,1,legacy,observed,mean05,0.05303653,0.044836449,0.062491355
+aig-equal,mixed,2183,2183,1,legacy,observed,mean01,0.011,0.009021486,0.01373181
+aig-equal,mixed,2183,2183,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,legacy,minusOldRank,auc,-0.012153737,-0.018859046,-0.005253029
+aig-equal,mixed,2183,2183,1,legacy,minusOldRank,roc05,-0.026568942,-0.041685754,-0.007787448
+aig-equal,mixed,2183,2183,1,legacy,minusOldRank,roc01,-0.010982135,-0.024071616,-0.001414146
+aig-equal,mixed,2183,2183,1,legacy,minusOldRank,mean05,-0.016055855,-0.025841619,-0.007155341
+aig-equal,mixed,2183,2183,1,legacy,minusOldRank,mean01,-0.00744008,-0.016131664,-0.000644102
+aig-equal,mixed,2183,2183,1,rank,observed,auc,0.607840874,0.600005236,0.616032825
+aig-equal,mixed,2183,2183,1,rank,observed,roc05,0.120476409,0.105817682,0.138811269
+aig-equal,mixed,2183,2183,1,rank,observed,roc01,0.032982135,0.023362345,0.046736143
+aig-equal,mixed,2183,2183,1,rank,observed,mean05,0.069092385,0.059135977,0.080658244
+aig-equal,mixed,2183,2183,1,rank,observed,mean01,0.01844008,0.011416961,0.027814354
+aig-equal,mixed,2183,2183,1,rank,minusOldCoverage,auc,0.012153737,0.005253029,0.018859046
+aig-equal,mixed,2183,2183,1,rank,minusOldCoverage,roc05,0.026568942,0.007787448,0.041685754
+aig-equal,mixed,2183,2183,1,rank,minusOldCoverage,roc01,0.010982135,0.001414146,0.024071616
+aig-equal,mixed,2183,2183,1,rank,minusOldCoverage,mean05,0.016055855,0.007155341,0.025841619
+aig-equal,mixed,2183,2183,1,rank,minusOldCoverage,mean01,0.00744008,0.000644102,0.016131664
+aig-equal,mixed,2183,2183,1,rank,minusOldRank,auc,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+aig-equal,mixed,2183,2183,1,quick-p05,observed,auc,0.561887248,0.554495748,0.56927154
+aig-equal,mixed,2183,2183,1,quick-p05,observed,roc05,0.173258049,0.153458543,0.187464183
+aig-equal,mixed,2183,2183,1,quick-p05,observed,roc01,0.044853413,0.030934929,0.059961712
+aig-equal,mixed,2183,2183,1,quick-p05,observed,mean05,0.091793496,0.076481695,0.107294848
+aig-equal,mixed,2183,2183,1,quick-p05,observed,mean01,0.026059177,0.018073574,0.036557746
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldCoverage,auc,-0.033799889,-0.045665815,-0.022669145
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldCoverage,roc05,0.079350582,0.051851382,0.094815531
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldCoverage,roc01,0.022853413,0.008423752,0.038714382
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldCoverage,mean05,0.038756966,0.021357042,0.056275327
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldCoverage,mean01,0.015059177,0.006498323,0.025530957
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldRank,auc,-0.045953626,-0.056223354,-0.03616627
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldRank,roc05,0.05278164,0.026459207,0.072293672
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldRank,roc01,0.011871278,-0.007368495,0.029007902
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldRank,mean05,0.022701111,0.004870116,0.040752428
+aig-equal,mixed,2183,2183,1,quick-p05,minusOldRank,mean01,0.007619097,-0.004686781,0.02005836
+aig-equal,mixed,2183,2183,1,quick-p01,observed,auc,0.518106536,0.514002036,0.522452074
+aig-equal,mixed,2183,2183,1,quick-p01,observed,roc05,0.084633133,0.076779113,0.092883464
+aig-equal,mixed,2183,2183,1,quick-p01,observed,roc01,0.046091371,0.037373272,0.054648466
+aig-equal,mixed,2183,2183,1,quick-p01,observed,mean05,0.058115961,0.050466418,0.066291405
+aig-equal,mixed,2183,2183,1,quick-p01,observed,mean01,0.029130796,0.020100471,0.038950358
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldCoverage,auc,-0.077580601,-0.088440808,-0.067234519
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldCoverage,roc05,-0.009274333,-0.028989858,0.002907772
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldCoverage,roc01,0.024091371,0.01368169,0.033263973
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldCoverage,mean05,0.005079431,-0.006836386,0.01684508
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldCoverage,mean01,0.018130796,0.008604344,0.028311108
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldRank,auc,-0.089734338,-0.098980294,-0.081068115
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldRank,roc05,-0.035843275,-0.055817361,-0.019234292
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldRank,roc01,0.013109236,-0.00421416,0.025062038
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldRank,mean05,-0.010976424,-0.024710965,0.001767358
+aig-equal,mixed,2183,2183,1,quick-p01,minusOldRank,mean01,0.010690716,-0.001987512,0.023218336
+aig-equal,mixed,2183,2183,1,quick-mean,observed,auc,0.648410583,0.641388331,0.655788703
+aig-equal,mixed,2183,2183,1,quick-mean,observed,roc05,0.153458543,0.131928539,0.170865781
+aig-equal,mixed,2183,2183,1,quick-mean,observed,roc01,0.032065964,0.025652771,0.048557032
+aig-equal,mixed,2183,2183,1,quick-mean,observed,mean05,0.080974901,0.070056982,0.094358234
+aig-equal,mixed,2183,2183,1,quick-mean,observed,mean01,0.02286439,0.017443,0.030153076
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldCoverage,auc,0.052723446,0.041774139,0.064075282
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldCoverage,roc05,0.059551077,0.031149794,0.078791085
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldCoverage,roc01,0.010065964,0.001814639,0.026953386
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldCoverage,mean05,0.027938371,0.013948296,0.043792935
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldCoverage,mean01,0.01186439,0.005918837,0.019146009
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldRank,auc,0.040569709,0.031344889,0.049893332
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldRank,roc05,0.032982135,0.005497022,0.055850664
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldRank,roc01,-0.00091617,-0.015586349,0.016797297
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldRank,mean05,0.011882516,-0.003307672,0.028678159
+aig-equal,mixed,2183,2183,1,quick-mean,minusOldRank,mean01,0.00442431,-0.00593203,0.014304728
+aig-equal,mixed,2183,2183,1,desklib-p05,observed,auc,0.65761415,0.647693558,0.667117215
+aig-equal,mixed,2183,2183,1,desklib-p05,observed,roc05,0.362866059,0.340035135,0.381109425
+aig-equal,mixed,2183,2183,1,desklib-p05,observed,roc01,0.080009162,0.061763628,0.117674416
+aig-equal,mixed,2183,2183,1,desklib-p05,observed,mean05,0.205055452,0.172019622,0.238404897
+aig-equal,mixed,2183,2183,1,desklib-p05,observed,mean01,0.047094409,0.032746675,0.068170848
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldCoverage,auc,0.061927013,0.048335011,0.075132875
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldCoverage,roc05,0.268958592,0.239256836,0.288890495
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldCoverage,roc01,0.058009162,0.038689099,0.096605648
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldCoverage,mean05,0.152018922,0.118571756,0.185979527
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldCoverage,mean01,0.036094409,0.021393018,0.057377576
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldRank,auc,0.049773276,0.037509354,0.062013004
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldRank,roc05,0.24238965,0.212547761,0.26407062
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldRank,roc01,0.047027027,0.021752519,0.084202302
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldRank,mean05,0.135963067,0.10198691,0.169034218
+aig-equal,mixed,2183,2183,1,desklib-p05,minusOldRank,mean01,0.028654329,0.011158845,0.050879824
+aig-equal,mixed,2183,2183,1,desklib-p01,observed,auc,0.565036453,0.557928963,0.572401709
+aig-equal,mixed,2183,2183,1,desklib-p01,observed,roc05,0.174274528,0.160657106,0.1882058
+aig-equal,mixed,2183,2183,1,desklib-p01,observed,roc01,0.13950714,0.125232715,0.154024991
+aig-equal,mixed,2183,2183,1,desklib-p01,observed,mean05,0.14512104,0.131082842,0.159663364
+aig-equal,mixed,2183,2183,1,desklib-p01,observed,mean01,0.098041863,0.072111005,0.123426858
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldCoverage,auc,-0.030650685,-0.042445523,-0.019124535
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldCoverage,roc05,0.080367061,0.057237173,0.096491222
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldCoverage,roc01,0.11750714,0.101871589,0.132453663
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldCoverage,mean05,0.09208451,0.075335741,0.108874594
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldCoverage,mean01,0.087041863,0.060869569,0.112811128
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldRank,auc,-0.042804422,-0.053083356,-0.032764594
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldRank,roc05,0.053798119,0.030707196,0.073052398
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldRank,roc01,0.106525005,0.086771023,0.123204002
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldRank,mean05,0.076028655,0.058196062,0.093317422
+aig-equal,mixed,2183,2183,1,desklib-p01,minusOldRank,mean01,0.079601782,0.05143364,0.105959197
+aig-equal,mixed,2183,2183,1,desklib-mean,observed,auc,0.745783801,0.737018882,0.755150316
+aig-equal,mixed,2183,2183,1,desklib-mean,observed,roc05,0.198350893,0.17268667,0.228852783
+aig-equal,mixed,2183,2183,1,desklib-mean,observed,roc01,0.065506184,0.050389372,0.086578104
+aig-equal,mixed,2183,2183,1,desklib-mean,observed,mean05,0.115725585,0.09989114,0.13422878
+aig-equal,mixed,2183,2183,1,desklib-mean,observed,mean01,0.039999882,0.028139206,0.054789404
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldCoverage,auc,0.150096664,0.137463878,0.163217455
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldCoverage,roc05,0.104443426,0.072367728,0.134218965
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldCoverage,roc01,0.043506184,0.027779757,0.064746189
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldCoverage,mean05,0.062689055,0.045242603,0.082334499
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldCoverage,mean01,0.028999882,0.016985758,0.044108859
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldRank,auc,0.137942927,0.126762576,0.149403298
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldRank,roc05,0.077874485,0.046266606,0.111314705
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldRank,roc01,0.032524049,0.010994045,0.054054054
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldRank,mean05,0.0466332,0.027098903,0.067512043
+aig-equal,mixed,2183,2183,1,desklib-mean,minusOldRank,mean01,0.021559802,0.00682142,0.038184455
+aig-equal,mixed,2183,2183,1,luca-p05,observed,auc,0.785915779,0.775042168,0.796502292
+aig-equal,mixed,2183,2183,1,luca-p05,observed,roc05,0.475492442,0.430332398,0.552776397
+aig-equal,mixed,2183,2183,1,luca-p05,observed,roc01,0.107070545,0.068479157,0.154675676
+aig-equal,mixed,2183,2183,1,luca-p05,observed,mean05,0.252461815,0.209576464,0.303020005
+aig-equal,mixed,2183,2183,1,luca-p05,observed,mean01,0.05278472,0.034376279,0.08165866
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldCoverage,auc,0.190228642,0.176053292,0.20409916
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldCoverage,roc05,0.381584975,0.332247481,0.456586693
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldCoverage,roc01,0.085070545,0.046250174,0.13249185
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldCoverage,mean05,0.199425285,0.154065182,0.251734054
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldCoverage,mean01,0.04178472,0.023242305,0.070530733
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldRank,auc,0.178074905,0.165197889,0.190111125
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldRank,roc05,0.355016033,0.304624227,0.43257587
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldRank,roc01,0.07408841,0.032064017,0.121396244
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldRank,mean05,0.18336943,0.138163924,0.234789745
+aig-equal,mixed,2183,2183,1,luca-p05,minusOldRank,mean01,0.03434464,0.013603211,0.063427865
+aig-equal,mixed,2183,2183,1,luca-p01,observed,auc,0.708409148,0.69800249,0.718585163
+aig-equal,mixed,2183,2183,1,luca-p01,observed,roc05,0.453016838,0.433284437,0.472619266
+aig-equal,mixed,2183,2183,1,luca-p01,observed,roc01,0.22927989,0.180131216,0.346937185
+aig-equal,mixed,2183,2183,1,luca-p01,observed,mean05,0.364522988,0.332716896,0.395823322
+aig-equal,mixed,2183,2183,1,luca-p01,observed,mean01,0.139360325,0.095787182,0.208758666
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldCoverage,auc,0.11272201,0.098982274,0.126419466
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldCoverage,roc05,0.359109371,0.331813467,0.380670017
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldCoverage,roc01,0.20727989,0.157133725,0.324062606
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldCoverage,mean05,0.311486458,0.27795529,0.343567311
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldCoverage,mean01,0.128360325,0.08484592,0.198197192
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldRank,auc,0.100568273,0.087834575,0.112887313
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldRank,roc05,0.33254043,0.305178224,0.356206686
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldRank,roc01,0.196297755,0.143129384,0.31485264
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldRank,mean05,0.295430603,0.261439185,0.328504578
+aig-equal,mixed,2183,2183,1,luca-p01,minusOldRank,mean01,0.120920245,0.075905122,0.190926588
+aig-equal,mixed,2183,2183,1,luca-mean,observed,auc,0.800129011,0.79147843,0.808767125
+aig-equal,mixed,2183,2183,1,luca-mean,observed,roc05,0.248625744,0.214830508,0.281733852
+aig-equal,mixed,2183,2183,1,luca-mean,observed,roc01,0.07833257,0.05542831,0.106275767
+aig-equal,mixed,2183,2183,1,luca-mean,observed,mean05,0.146357934,0.128115121,0.168852196
+aig-equal,mixed,2183,2183,1,luca-mean,observed,mean01,0.043110581,0.030079232,0.06309939
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldCoverage,auc,0.204441874,0.191407298,0.217533316
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldCoverage,roc05,0.154718278,0.116353642,0.187680944
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldCoverage,roc01,0.05633257,0.032603893,0.084316921
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldCoverage,mean05,0.093321404,0.072125089,0.118021152
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldCoverage,mean01,0.032110581,0.018764117,0.051804404
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldRank,auc,0.192288137,0.180861245,0.203641292
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldRank,roc05,0.128149336,0.089776683,0.165826844
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldRank,roc01,0.045350435,0.016491067,0.074667888
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldRank,mean05,0.077265549,0.054709034,0.10265031
+aig-equal,mixed,2183,2183,1,luca-mean,minusOldRank,mean01,0.024670501,0.008577577,0.044848204
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,observed,auc,0.651248785,0.624548275,0.679345229
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,observed,roc05,0.136690647,0.095923261,0.184652278
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,observed,roc01,0.046,0.0225,0.098321343
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,observed,mean05,0.086141159,0.058650921,0.122096424
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,observed,mean01,0.023,0.01125,0.061420504
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldRank,auc,-0.018152385,-0.036202046,-0.000881741
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldRank,roc05,-0.033573141,-0.086330935,0.004856115
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldRank,roc01,-0.054719424,-0.091016112,0.025602158
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldRank,mean05,-0.038231285,-0.066738408,-0.012714577
+field/Astrophysics and Astronomy,reworded,417,417,1,legacy,minusOldRank,mean01,-0.011585281,-0.066372817,0.015423912
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,observed,auc,0.66940117,0.644985522,0.69407244
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,observed,roc05,0.170263789,0.136690647,0.225419664
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,observed,roc01,0.100719424,0.007194245,0.151079137
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,observed,mean05,0.124372444,0.092950675,0.162910391
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,observed,mean01,0.034585281,0.00458094,0.108805042
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldCoverage,auc,0.018152385,0.000881741,0.036202046
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldCoverage,roc05,0.033573141,-0.004856115,0.086330935
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldCoverage,roc01,0.054719424,-0.025602158,0.091016112
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldCoverage,mean05,0.038231285,0.012714577,0.066738408
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldCoverage,mean01,0.011585281,-0.015423912,0.066372817
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldRank,auc,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,observed,auc,0.539551093,0.527560541,0.552714735
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,observed,roc05,0.125542169,0.102524038,0.150480769
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,observed,roc01,0.088722892,0.050359712,0.114711538
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,observed,mean05,0.098371256,0.075326679,0.123288757
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,observed,mean01,0.063326161,0.034764828,0.098521496
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldCoverage,auc,-0.111697692,-0.141606571,-0.082890378
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldCoverage,roc05,-0.011148479,-0.063545035,0.034981381
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldCoverage,roc01,0.042722892,-0.021570509,0.079587517
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldCoverage,mean05,0.012230097,-0.029604508,0.049076657
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldCoverage,mean01,0.040326161,-0.008471358,0.077366522
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldRank,auc,-0.129850077,-0.156999724,-0.103345094
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldRank,roc05,-0.04472162,-0.102458075,-0.005857053
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldRank,roc01,-0.011996533,-0.074258877,0.088672734
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldRank,mean05,-0.026001188,-0.069707062,0.014012497
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p05,minusOldRank,mean01,0.02874088,-0.051701204,0.08003587
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,observed,auc,0.509592326,0.503597122,0.516786571
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,observed,roc05,0.06822542,0.056834532,0.081894484
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,observed,roc01,0.028992806,0.017122302,0.04323741
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,observed,mean05,0.043705036,0.032014388,0.057733813
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,observed,mean01,0.024088729,0.012158273,0.038405276
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldCoverage,auc,-0.141656459,-0.170722055,-0.113329121
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldCoverage,roc05,-0.068465228,-0.116426859,-0.02793765
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldCoverage,roc01,-0.017007194,-0.071584532,0.011346865
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldCoverage,mean05,-0.042436123,-0.077889634,-0.013774423
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldCoverage,mean01,0.001088729,-0.039447554,0.02050948
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldRank,auc,-0.159808844,-0.185880217,-0.134027526
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldRank,roc05,-0.102038369,-0.157314149,-0.068345324
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldRank,roc01,-0.071726619,-0.12443705,0.021901079
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldRank,mean05,-0.080667409,-0.119708323,-0.048553567
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-p01,minusOldRank,mean01,-0.010496552,-0.084724627,0.024738795
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,observed,auc,0.797672653,0.776301621,0.818287241
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,observed,roc05,0.395683453,0.299760192,0.455635492
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,observed,roc01,0.163069544,0.112709832,0.285371703
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,observed,mean05,0.262265008,0.204502441,0.331246514
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,observed,mean01,0.118788422,0.080223303,0.201785191
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldCoverage,auc,0.146423868,0.114483449,0.1794082
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldCoverage,roc05,0.258992806,0.153477218,0.328579137
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldCoverage,roc01,0.117069544,0.040707434,0.239063292
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldCoverage,mean05,0.176123849,0.109602534,0.249108627
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldCoverage,mean01,0.095788422,0.041237514,0.179156046
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldRank,auc,0.128271484,0.100366829,0.156686378
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldRank,roc05,0.225419664,0.115047962,0.292565947
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldRank,roc01,0.06235012,-0.011990408,0.23501199
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldRank,mean05,0.137892564,0.071165226,0.21249849
+field/Astrophysics and Astronomy,reworded,417,417,1,quick-mean,minusOldRank,mean01,0.084203141,0.001332028,0.176979711
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,observed,auc,0.674643019,0.652297011,0.697742238
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,observed,roc05,0.386797066,0.344089422,0.430461165
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,observed,roc01,0.229136691,0.153477218,0.376793083
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,observed,mean05,0.318288261,0.261747989,0.374128217
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,observed,mean01,0.1665009,0.120907906,0.28424654
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldCoverage,auc,0.023394234,-0.010807829,0.056747839
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldCoverage,roc05,0.250106419,0.187959131,0.30926556
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldCoverage,roc01,0.183136691,0.083921942,0.32397155
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldCoverage,mean05,0.232147102,0.167783248,0.29174295
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldCoverage,mean01,0.1435009,0.085272214,0.253943272
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldRank,auc,0.00524185,-0.025315,0.035849809
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldRank,roc05,0.216533277,0.145116838,0.268677371
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldRank,roc01,0.128417266,0.03117506,0.294964029
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldRank,mean05,0.193915816,0.125347708,0.254194828
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p05,minusOldRank,mean01,0.131915619,0.046030657,0.241155832
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,observed,auc,0.553953959,0.539568345,0.568345324
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,observed,roc05,0.152764423,0.125179856,0.180168269
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,observed,roc01,0.117091346,0.086337349,0.145331873
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,observed,mean05,0.127817163,0.099820144,0.155935252
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,observed,mean01,0.099374279,0.063597346,0.136235012
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldCoverage,auc,-0.097294826,-0.128522434,-0.067384294
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldCoverage,roc05,0.016073776,-0.037940684,0.063500482
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldCoverage,roc01,0.071091346,0.009280287,0.108207734
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldCoverage,mean05,0.041676004,-0.00121159,0.079683438
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldCoverage,mean01,0.076374279,0.025964998,0.11287637
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldRank,auc,-0.115447211,-0.144111258,-0.088274416
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldRank,roc05,-0.017499366,-0.078515335,0.024463429
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldRank,roc01,0.016371922,-0.043452657,0.114865735
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldRank,mean05,0.003444719,-0.042070908,0.045537408
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-p01,minusOldRank,mean01,0.064788997,-0.016531199,0.113315597
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,observed,auc,0.853449614,0.833646608,0.87467889
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,observed,roc05,0.477218225,0.409836631,0.568345324
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,observed,roc01,0.242206235,0.143884892,0.376498801
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,observed,mean05,0.333908413,0.257462232,0.421966599
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,observed,mean01,0.145305338,0.055671434,0.257035523
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldCoverage,auc,0.202200829,0.17076648,0.233466249
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldCoverage,roc05,0.340527578,0.258949341,0.436450839
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldCoverage,roc01,0.196206235,0.083068585,0.315453687
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldCoverage,mean05,0.247767254,0.16359186,0.339094767
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldCoverage,mean01,0.122305338,0.019141458,0.227715216
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldRank,auc,0.184048445,0.155367936,0.212736717
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldRank,roc05,0.306954436,0.220623501,0.398081535
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldRank,roc01,0.141486811,0.026378897,0.278177458
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldRank,mean05,0.209535968,0.125591326,0.297940497
+field/Astrophysics and Astronomy,reworded,417,417,1,desklib-mean,minusOldRank,mean01,0.110720057,-0.008052119,0.215190581
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,observed,auc,0.920199093,0.901832994,0.937038067
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,observed,roc05,0.779376499,0.704316547,0.863309353
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,observed,roc01,0.592733813,0.503097272,0.714628297
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,observed,mean05,0.660507565,0.582578316,0.740933153
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,observed,mean01,0.47473069,0.292934297,0.638899632
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldCoverage,auc,0.268950307,0.237727947,0.300055208
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldCoverage,roc05,0.642685851,0.553021326,0.738609113
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldCoverage,roc01,0.546733813,0.435608094,0.669064748
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldCoverage,mean05,0.574366406,0.49301537,0.658313781
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldCoverage,mean01,0.45173069,0.26267766,0.614909446
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldRank,auc,0.250797923,0.220731329,0.279233879
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldRank,roc05,0.60911271,0.514810209,0.697841727
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldRank,roc01,0.492014388,0.385501699,0.657074341
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldRank,mean05,0.536135121,0.4477431,0.620397064
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p05,minusOldRank,mean01,0.440145409,0.237660479,0.609114004
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,observed,auc,0.797922813,0.774193235,0.822022813
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,observed,roc05,0.627543424,0.574870522,0.671703053
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,observed,roc01,0.387823741,0.342925659,0.505995204
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,observed,mean05,0.496793726,0.407480059,0.575881183
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,observed,mean01,0.313091347,0.159191026,0.429552329
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldCoverage,auc,0.146674028,0.108914092,0.181911881
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldCoverage,roc05,0.490852777,0.420009779,0.549833603
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldCoverage,roc01,0.341823741,0.270983213,0.460898681
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldCoverage,mean05,0.410652567,0.315411414,0.495482923
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldCoverage,mean01,0.290091347,0.122175951,0.406990341
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldRank,auc,0.128521643,0.095062655,0.161118084
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldRank,roc05,0.457279635,0.380032414,0.512703996
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldRank,roc01,0.287104317,0.21822542,0.438100719
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldRank,mean05,0.372421281,0.273187428,0.458136934
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-p01,minusOldRank,mean01,0.278506066,0.101364951,0.407413521
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,observed,auc,0.975265831,0.965891459,0.983460713
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,observed,roc05,0.872901679,0.824940048,0.928057554
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,observed,roc01,0.664268585,0.465167866,0.805755396
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,observed,mean05,0.728671739,0.616768168,0.822313516
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,observed,mean01,0.413246381,0.18966884,0.688307196
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldCoverage,auc,0.324017045,0.296713277,0.351273298
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldCoverage,roc05,0.736211031,0.666666667,0.803357314
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldCoverage,roc01,0.618268585,0.400479616,0.757546591
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldCoverage,mean05,0.64253058,0.527246836,0.741404862
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldCoverage,mean01,0.390246381,0.150881166,0.664863377
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldRank,auc,0.305864661,0.28084252,0.331220707
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldRank,roc05,0.70263789,0.630695444,0.762589928
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldRank,roc01,0.563549161,0.352517986,0.736211031
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldRank,mean05,0.604299294,0.487120376,0.701364951
+field/Astrophysics and Astronomy,reworded,417,417,1,luca-mean,minusOldRank,mean01,0.3786611,0.122887158,0.652527906
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,observed,auc,0.573331263,0.551933561,0.596627949
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,observed,roc05,0.091127098,0.069544365,0.127098321
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,observed,roc01,0.03,0.015555556,0.069544365
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,observed,mean05,0.06162552,0.04383141,0.08473739
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,observed,mean01,0.015,0.007777778,0.040602195
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldRank,auc,-0.019943757,-0.03640699,-0.004005213
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldRank,roc05,-0.021582734,-0.047961631,0.016786571
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldRank,roc01,-0.020359712,-0.045563549,0.024009592
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldRank,mean05,-0.012208938,-0.033328733,0.005908367
+field/Astrophysics and Astronomy,mixed,417,417,1,legacy,minusOldRank,mean01,0.000295217,-0.029754269,0.016080783
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,observed,auc,0.59327502,0.575499025,0.612182484
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,observed,roc05,0.112709832,0.083932854,0.143884892
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,observed,roc01,0.050359712,0.0,0.088729017
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,observed,mean05,0.073834458,0.053923624,0.098862924
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,observed,mean01,0.014704783,0.0,0.057299772
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldCoverage,auc,0.019943757,0.004005213,0.03640699
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldCoverage,roc05,0.021582734,-0.016786571,0.047961631
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldCoverage,roc01,0.020359712,-0.024009592,0.045563549
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldCoverage,mean05,0.012208938,-0.005908367,0.033328733
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldCoverage,mean01,-0.000295217,-0.016080783,0.029754269
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldRank,auc,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldRank,roc05,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldRank,roc01,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldRank,mean05,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,rank,minusOldRank,mean01,0.0,0.0,0.0
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,observed,auc,0.514371237,0.507185618,0.522781775
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,observed,roc05,0.07746988,0.063701923,0.093599034
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,observed,roc01,0.038626506,0.021582734,0.055325301
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,observed,mean05,0.051460881,0.03825813,0.067097673
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,observed,mean01,0.025111634,0.012767209,0.043177458
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldCoverage,auc,-0.058960026,-0.081443047,-0.036839377
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldCoverage,roc05,-0.013657219,-0.052341423,0.01278803
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldCoverage,roc01,0.008626506,-0.033455036,0.030436053
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldCoverage,mean05,-0.010164639,-0.036456436,0.01384433
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldCoverage,mean01,0.010111634,-0.018239453,0.029498366
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldRank,auc,-0.078903783,-0.098250464,-0.0604231
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldRank,roc05,-0.035239953,-0.068595244,-0.002190555
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldRank,roc01,-0.011733206,-0.054868243,0.038563809
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldRank,mean05,-0.022373577,-0.049838817,0.002433213
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p05,minusOldRank,mean01,0.010406851,-0.033095142,0.035237077
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,observed,auc,0.502398082,0.5,0.505995204
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,observed,roc05,0.054556355,0.05,0.061390887
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,observed,roc01,0.014748201,0.01,0.021870504
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,observed,mean05,0.029676259,0.025,0.036690647
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,observed,mean01,0.009772182,0.005,0.016930456
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldCoverage,auc,-0.070933182,-0.094221242,-0.049058739
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldCoverage,roc05,-0.036570743,-0.07470024,-0.014619305
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldCoverage,roc01,-0.015251799,-0.054796163,0.001569272
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldCoverage,mean05,-0.031949261,-0.056059298,-0.012606587
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldCoverage,mean01,-0.005227818,-0.031669702,0.005794371
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldRank,auc,-0.090876939,-0.110766998,-0.072931511
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldRank,roc05,-0.058153477,-0.091486811,-0.027455036
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldRank,roc01,-0.035611511,-0.074028777,0.014748201
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldRank,mean05,-0.044158199,-0.069985799,-0.022958673
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-p01,minusOldRank,mean01,-0.004932601,-0.048649943,0.012158273
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,observed,auc,0.68632576,0.666443033,0.706453686
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,observed,roc05,0.201438849,0.129496403,0.263788969
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,observed,roc01,0.033573141,0.021582734,0.100719424
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,observed,mean05,0.103962873,0.073267573,0.151120686
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,observed,mean01,0.022646631,0.014778249,0.054149917
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldCoverage,auc,0.112994496,0.084997757,0.140207546
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldCoverage,roc05,0.110311751,0.026378897,0.170263789
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldCoverage,roc01,0.003573141,-0.035971223,0.071950764
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldCoverage,mean05,0.042337353,0.00458094,0.092812081
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldCoverage,mean01,0.007646631,-0.018048151,0.038222199
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldRank,auc,0.093050739,0.070032966,0.115831364
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldRank,roc05,0.088729017,0.011930456,0.1558753
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldRank,roc01,-0.016786571,-0.055155875,0.074340528
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldRank,mean05,0.030128415,-0.009834435,0.081342121
+field/Astrophysics and Astronomy,mixed,417,417,1,quick-mean,minusOldRank,mean01,0.007941848,-0.032336721,0.042321395
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,observed,auc,0.604284917,0.585125928,0.624711885
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,observed,roc05,0.25207824,0.215722131,0.291564792
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,observed,roc01,0.12,0.057540767,0.232929782
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,observed,mean05,0.190955072,0.146078656,0.237558518
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,observed,mean01,0.066900954,0.043337642,0.152511014
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldCoverage,auc,0.030953654,0.00247428,0.06047838
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldCoverage,roc05,0.160951141,0.105819543,0.203890109
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldCoverage,roc01,0.09,0.009592326,0.198958453
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldCoverage,mean05,0.129329552,0.080053089,0.178994589
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldCoverage,mean01,0.051900954,0.018891362,0.135729197
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldRank,auc,0.011009897,-0.015198129,0.037484545
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldRank,roc05,0.139368407,0.091070469,0.187893236
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldRank,roc01,0.069640288,-0.009592326,0.186853144
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldRank,mean05,0.117120614,0.065981712,0.165848262
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p05,minusOldRank,mean01,0.052196171,0.004685524,0.136391894
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,observed,auc,0.531149181,0.520354939,0.543165468
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,observed,roc05,0.109375,0.088729017,0.132409639
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,observed,roc01,0.071875,0.048258565,0.095879518
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,observed,mean05,0.083921127,0.062426695,0.108282105
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,observed,mean01,0.057105637,0.032339465,0.086127098
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldCoverage,auc,-0.042182082,-0.067161666,-0.01770943
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldCoverage,roc05,0.018247902,-0.024348303,0.048321343
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldCoverage,roc01,0.041875,-0.004699215,0.067954051
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldCoverage,mean05,0.022295608,-0.007730544,0.04997406
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldCoverage,mean01,0.042105637,0.007702003,0.070293765
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldRank,auc,-0.062125839,-0.08306779,-0.041516787
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldRank,roc05,-0.003334832,-0.041453006,0.032017177
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldRank,roc01,0.021515288,-0.026245688,0.076634615
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldRank,mean05,0.01008667,-0.02141455,0.038808485
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-p01,minusOldRank,mean01,0.042400854,-0.006047247,0.075972771
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,observed,auc,0.698724474,0.678550685,0.721106927
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,observed,roc05,0.179856115,0.129496403,0.244604317
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,observed,roc01,0.064748201,0.028776978,0.117505995
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,observed,mean05,0.10423316,0.073260528,0.149797141
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,observed,mean01,0.032831289,0.009126512,0.07051783
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldCoverage,auc,0.125393211,0.097047398,0.156192887
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldCoverage,roc05,0.088729017,0.021582734,0.158273381
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldCoverage,roc01,0.034748201,-0.019184652,0.081917611
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldCoverage,mean05,0.042607641,0.003375717,0.093808838
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldCoverage,mean01,0.017831289,-0.015819826,0.05299634
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldRank,auc,0.105449453,0.079825276,0.131742592
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldRank,roc05,0.067146283,0.007194245,0.139148681
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldRank,roc01,0.014388489,-0.038369305,0.074340528
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldRank,mean05,0.030398703,-0.00774819,0.077158705
+field/Astrophysics and Astronomy,mixed,417,417,1,desklib-mean,minusOldRank,mean01,0.018126506,-0.028015861,0.053921323
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,observed,auc,0.769053822,0.744033766,0.794095946
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,observed,roc05,0.394604317,0.295089792,0.54676259
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,observed,roc01,0.117913669,0.055961031,0.277429257
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,observed,mean05,0.2370229,0.172021924,0.325812156
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,observed,mean01,0.069207627,0.029481882,0.165675375
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldCoverage,auc,0.195722559,0.16234365,0.229418911
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldCoverage,roc05,0.303477218,0.188255146,0.448467026
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldCoverage,roc01,0.087913669,0.009993205,0.247005456
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldCoverage,mean05,0.17539738,0.104768929,0.266400117
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldCoverage,mean01,0.054207627,0.006850627,0.146320635
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldRank,auc,0.175778801,0.145645857,0.205396618
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldRank,roc05,0.281894484,0.176067646,0.434103717
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldRank,roc01,0.067553957,-0.007219125,0.23501199
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldRank,mean05,0.163188442,0.091969252,0.253394827
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p05,minusOldRank,mean01,0.054502844,-0.004757361,0.149829715
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,observed,auc,0.66372226,0.641696283,0.685952389
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,observed,roc05,0.370595533,0.321428571,0.413385137
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,observed,roc01,0.147913669,0.115107914,0.254196643
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,observed,mean05,0.253787624,0.183316081,0.319224005
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,observed,mean01,0.109223585,0.038333666,0.179689444
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldCoverage,auc,0.090390997,0.059041616,0.123386399
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldCoverage,roc05,0.279468435,0.215827338,0.323921903
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldCoverage,roc01,0.117913669,0.064748201,0.225419664
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldCoverage,mean05,0.192162104,0.117518852,0.261136106
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldCoverage,mean01,0.094223585,0.012023187,0.164136151
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldRank,auc,0.070447239,0.042274094,0.098685009
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldRank,roc05,0.257885701,0.198476268,0.311268393
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldRank,roc01,0.097553957,0.046828965,0.213429257
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldRank,mean05,0.179953166,0.105781844,0.248093765
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-p01,minusOldRank,mean01,0.094518802,0.007565699,0.16674824
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,observed,auc,0.81706721,0.796286352,0.838046757
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,observed,roc05,0.270983213,0.199040767,0.369304556
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,observed,roc01,0.086330935,0.033573141,0.165467626
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,observed,mean05,0.158957726,0.111271558,0.223794633
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,observed,mean01,0.036299018,0.013945247,0.103352138
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldCoverage,auc,0.243735946,0.214919863,0.272188077
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldCoverage,roc05,0.179856115,0.095923261,0.273532674
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldCoverage,roc01,0.056330935,-0.016786571,0.135069544
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldCoverage,mean05,0.097332206,0.044188678,0.163588697
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldCoverage,mean01,0.021299018,-0.01093945,0.089089376
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldRank,auc,0.223792189,0.196549882,0.250564225
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldRank,roc05,0.158273381,0.081534772,0.254256595
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldRank,roc01,0.035971223,-0.038369305,0.129496403
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldRank,mean05,0.085123268,0.032215235,0.149780895
+field/Astrophysics and Astronomy,mixed,417,417,1,luca-mean,minusOldRank,mean01,0.021594235,-0.022857685,0.089990597
+idm,generated,892,736,0,legacy,observed,auc,0.761904581,0.73904624,0.784363843
+idm,generated,892,736,0,legacy,observed,roc05,0.316032609,0.254076087,0.361413043
+idm,generated,892,736,0,legacy,observed,roc01,0.20923913,0.179347826,0.237771739
+idm,generated,892,736,0,legacy,observed,mean05,0.232543503,0.196156506,0.273585479
+idm,generated,892,736,0,legacy,observed,mean01,0.162324527,0.107715391,0.211618371
+idm,generated,892,736,0,legacy,minusOldCoverage,auc,0.0,0.0,0.0
+idm,generated,892,736,0,legacy,minusOldCoverage,roc05,0.0,0.0,0.0
+idm,generated,892,736,0,legacy,minusOldCoverage,roc01,0.0,0.0,0.0
+idm,generated,892,736,0,legacy,minusOldCoverage,mean05,0.0,0.0,0.0
+idm,generated,892,736,0,legacy,minusOldCoverage,mean01,0.0,0.0,0.0
+idm,generated,892,736,0,legacy,minusOldRank,auc,-0.045823229,-0.058171766,-0.033518066
+idm,generated,892,736,0,legacy,minusOldRank,roc05,-0.076630435,-0.133152174,-0.028532609
+idm,generated,892,736,0,legacy,minusOldRank,roc01,0.035326087,-0.042119565,0.082304438
+idm,generated,892,736,0,legacy,minusOldRank,mean05,-0.032262015,-0.070700993,0.003145563
+idm,generated,892,736,0,legacy,minusOldRank,mean01,0.045531536,-0.020070006,0.085626005
+idm,generated,892,736,0,rank,observed,auc,0.80772781,0.78615905,0.828836525
+idm,generated,892,736,0,rank,observed,roc05,0.392663043,0.327445652,0.463315217
+idm,generated,892,736,0,rank,observed,roc01,0.173913043,0.126358696,0.255434783
+idm,generated,892,736,0,rank,observed,mean05,0.264805518,0.215934819,0.320607087
+idm,generated,892,736,0,rank,observed,mean01,0.116792991,0.06438816,0.191145935
+idm,generated,892,736,0,rank,minusOldCoverage,auc,0.045823229,0.033518066,0.058171766
+idm,generated,892,736,0,rank,minusOldCoverage,roc05,0.076630435,0.028532609,0.133152174
+idm,generated,892,736,0,rank,minusOldCoverage,roc01,-0.035326087,-0.082304438,0.042119565
+idm,generated,892,736,0,rank,minusOldCoverage,mean05,0.032262015,-0.003145563,0.070700993
+idm,generated,892,736,0,rank,minusOldCoverage,mean01,-0.045531536,-0.085626005,0.020070006
+idm,generated,892,736,0,rank,minusOldRank,auc,0.0,0.0,0.0
+idm,generated,892,736,0,rank,minusOldRank,roc05,0.0,0.0,0.0
+idm,generated,892,736,0,rank,minusOldRank,roc01,0.0,0.0,0.0
+idm,generated,892,736,0,rank,minusOldRank,mean05,0.0,0.0,0.0
+idm,generated,892,736,0,rank,minusOldRank,mean01,0.0,0.0,0.0
+idm,generated,892,736,0,quick-p05,observed,auc,0.564181614,0.550195769,0.578385924
+idm,generated,892,736,0,quick-p05,observed,roc05,0.171340454,0.144205066,0.198538156
+idm,generated,892,736,0,quick-p05,observed,roc01,0.152173913,0.126358696,0.179347826
+idm,generated,892,736,0,quick-p05,observed,mean05,0.155897971,0.129990146,0.182671702
+idm,generated,892,736,0,quick-p05,observed,mean01,0.149736791,0.124198948,0.176176673
+idm,generated,892,736,0,quick-p05,minusOldCoverage,auc,-0.197722966,-0.22194185,-0.173411815
+idm,generated,892,736,0,quick-p05,minusOldCoverage,roc05,-0.144692154,-0.194773632,-0.081647234
+idm,generated,892,736,0,quick-p05,minusOldCoverage,roc01,-0.057065217,-0.092391304,-0.023097826
+idm,generated,892,736,0,quick-p05,minusOldCoverage,mean05,-0.076645532,-0.121099106,-0.035504259
+idm,generated,892,736,0,quick-p05,minusOldCoverage,mean01,-0.012587736,-0.065775111,0.04613678
+idm,generated,892,736,0,quick-p05,minusOldRank,auc,-0.243546196,-0.266223199,-0.220226877
+idm,generated,892,736,0,quick-p05,minusOldRank,roc05,-0.221322589,-0.290752757,-0.153334642
+idm,generated,892,736,0,quick-p05,minusOldRank,roc01,-0.02173913,-0.105978261,0.03125
+idm,generated,892,736,0,quick-p05,minusOldRank,mean05,-0.108907547,-0.167431863,-0.055954886
+idm,generated,892,736,0,quick-p05,minusOldRank,mean01,0.0329438,-0.045089656,0.09001115
+idm,generated,892,736,0,quick-p01,observed,auc,0.523390281,0.515762088,0.531878854
+idm,generated,892,736,0,quick-p01,observed,roc05,0.094436981,0.079946811,0.110552383
+idm,generated,892,736,0,quick-p01,observed,roc01,0.056308012,0.041207729,0.073101957
+idm,generated,892,736,0,quick-p01,observed,mean05,0.070654296,0.055747057,0.087262228
+idm,generated,892,736,0,quick-p01,observed,mean01,0.051781495,0.036800105,0.068638738
+idm,generated,892,736,0,quick-p01,minusOldCoverage,auc,-0.2385143,-0.261183973,-0.214910504
+idm,generated,892,736,0,quick-p01,minusOldCoverage,roc05,-0.221595628,-0.268326417,-0.158888131
+idm,generated,892,736,0,quick-p01,minusOldCoverage,roc01,-0.152931119,-0.183626799,-0.119768139
+idm,generated,892,736,0,quick-p01,minusOldCoverage,mean05,-0.161889207,-0.204343913,-0.122595433
+idm,generated,892,736,0,quick-p01,minusOldCoverage,mean01,-0.110543032,-0.160567072,-0.054895662
+idm,generated,892,736,0,quick-p01,minusOldRank,auc,-0.284337529,-0.305889611,-0.262158079
+idm,generated,892,736,0,quick-p01,minusOldRank,roc05,-0.298226063,-0.368412024,-0.232112002
+idm,generated,892,736,0,quick-p01,minusOldRank,roc01,-0.117605032,-0.201061141,-0.067717089
+idm,generated,892,736,0,quick-p01,minusOldRank,mean05,-0.194151222,-0.250962592,-0.143492104
+idm,generated,892,736,0,quick-p01,minusOldRank,mean01,-0.065011496,-0.138515933,-0.008598249
+idm,generated,892,736,0,quick-mean,observed,auc,0.784291072,0.762282868,0.806295449
+idm,generated,892,736,0,quick-mean,observed,roc05,0.385869565,0.313824728,0.426630435
+idm,generated,892,736,0,quick-mean,observed,roc01,0.182065217,0.105978261,0.225543478
+idm,generated,892,736,0,quick-mean,observed,mean05,0.255026565,0.206936278,0.307763986
+idm,generated,892,736,0,quick-mean,observed,mean01,0.121746442,0.086068952,0.175475239
+idm,generated,892,736,0,quick-mean,minusOldCoverage,auc,0.022386491,-0.004552544,0.049763771
+idm,generated,892,736,0,quick-mean,minusOldCoverage,roc05,0.069836957,-0.00951087,0.135869565
+idm,generated,892,736,0,quick-mean,minusOldCoverage,roc01,-0.027173913,-0.108695652,0.019021739
+idm,generated,892,736,0,quick-mean,minusOldCoverage,mean05,0.022483062,-0.033169538,0.080998215
+idm,generated,892,736,0,quick-mean,minusOldCoverage,mean01,-0.040578085,-0.100446146,0.030522272
+idm,generated,892,736,0,quick-mean,minusOldRank,auc,-0.023436738,-0.048750099,0.001655034
+idm,generated,892,736,0,quick-mean,minusOldRank,roc05,-0.006793478,-0.096467391,0.061141304
+idm,generated,892,736,0,quick-mean,minusOldRank,roc01,0.008152174,-0.116847826,0.069293478
+idm,generated,892,736,0,quick-mean,minusOldRank,mean05,-0.009778953,-0.076722269,0.055295105
+idm,generated,892,736,0,quick-mean,minusOldRank,mean01,0.004953451,-0.076686489,0.07897586
+idm,generated,892,736,0,desklib-p05,observed,auc,0.99022257,0.984829295,0.994882367
+idm,generated,892,736,0,desklib-p05,observed,roc05,0.983695652,0.974184783,0.991847826
+idm,generated,892,736,0,desklib-p05,observed,roc01,0.955326087,0.89515625,0.985054348
+idm,generated,892,736,0,desklib-p05,observed,mean05,0.965813268,0.949672892,0.979577982
+idm,generated,892,736,0,desklib-p05,observed,mean01,0.90100641,0.870512192,0.949269168
+idm,generated,892,736,0,desklib-p05,minusOldCoverage,auc,0.22831799,0.205178751,0.251730052
+idm,generated,892,736,0,desklib-p05,minusOldCoverage,roc05,0.667663043,0.622248641,0.729619565
+idm,generated,892,736,0,desklib-p05,minusOldCoverage,roc01,0.746086957,0.675271739,0.792119565
+idm,generated,892,736,0,desklib-p05,minusOldCoverage,mean05,0.733269765,0.690502443,0.770761616
+idm,generated,892,736,0,desklib-p05,minusOldCoverage,mean01,0.738681882,0.681474087,0.813869133
+idm,generated,892,736,0,desklib-p05,minusOldRank,auc,0.18249476,0.161108556,0.204296018
+idm,generated,892,736,0,desklib-p05,minusOldRank,roc05,0.591032609,0.520380435,0.65625
+idm,generated,892,736,0,desklib-p05,minusOldRank,roc01,0.781413043,0.667119565,0.84375
+idm,generated,892,736,0,desklib-p05,minusOldRank,mean05,0.70100775,0.643469883,0.752326538
+idm,generated,892,736,0,desklib-p05,minusOldRank,mean01,0.784213419,0.704988408,0.857184713
+idm,generated,892,736,0,desklib-p01,observed,auc,0.932961621,0.92038767,0.944915896
+idm,generated,892,736,0,desklib-p01,observed,roc05,0.872654739,0.848848671,0.895333998
+idm,generated,892,736,0,desklib-p01,observed,roc01,0.868206522,0.84375,0.891304348
+idm,generated,892,736,0,desklib-p01,observed,mean05,0.869012403,0.844273924,0.892506037
+idm,generated,892,736,0,desklib-p01,observed,mean01,0.864855479,0.839814048,0.889649665
+idm,generated,892,736,0,desklib-p01,minusOldCoverage,auc,0.171057041,0.147524874,0.194543474
+idm,generated,892,736,0,desklib-p01,minusOldCoverage,roc05,0.556622131,0.506493298,0.621018367
+idm,generated,892,736,0,desklib-p01,minusOldCoverage,roc01,0.658967391,0.620923913,0.695652174
+idm,generated,892,736,0,desklib-p01,minusOldCoverage,mean05,0.636468901,0.589534895,0.678607945
+idm,generated,892,736,0,desklib-p01,minusOldCoverage,mean01,0.702530951,0.647612001,0.762521114
+idm,generated,892,736,0,desklib-p01,minusOldRank,auc,0.125233811,0.103468787,0.146696614
+idm,generated,892,736,0,desklib-p01,minusOldRank,roc05,0.479991696,0.408845087,0.548703081
+idm,generated,892,736,0,desklib-p01,minusOldRank,roc01,0.694293478,0.608695652,0.748641304
+idm,generated,892,736,0,desklib-p01,minusOldRank,mean05,0.604206886,0.545048778,0.656676668
+idm,generated,892,736,0,desklib-p01,minusOldRank,mean01,0.748062488,0.670174498,0.806371095
+idm,generated,892,736,0,desklib-mean,observed,auc,0.998133317,0.997007652,0.99909221
+idm,generated,892,736,0,desklib-mean,observed,roc05,0.997282609,0.993206522,1.0
+idm,generated,892,736,0,desklib-mean,observed,roc01,0.949728261,0.850543478,0.987771739
+idm,generated,892,736,0,desklib-mean,observed,mean05,0.965402003,0.944031031,0.983866555
+idm,generated,892,736,0,desklib-mean,observed,mean01,0.864809783,0.805922436,0.93794904
+idm,generated,892,736,0,desklib-mean,minusOldCoverage,auc,0.236228736,0.213779527,0.258901113
+idm,generated,892,736,0,desklib-mean,minusOldCoverage,roc05,0.68125,0.635869565,0.743206522
+idm,generated,892,736,0,desklib-mean,minusOldCoverage,roc01,0.74048913,0.633152174,0.79076087
+idm,generated,892,736,0,desklib-mean,minusOldCoverage,mean05,0.732858501,0.68489723,0.773479464
+idm,generated,892,736,0,desklib-mean,minusOldCoverage,mean01,0.702485255,0.624348222,0.79491106
+idm,generated,892,736,0,desklib-mean,minusOldRank,auc,0.190405507,0.169353797,0.211764694
+idm,generated,892,736,0,desklib-mean,minusOldRank,roc05,0.604619565,0.535326087,0.669836957
+idm,generated,892,736,0,desklib-mean,minusOldRank,roc01,0.775815217,0.635869565,0.841032609
+idm,generated,892,736,0,desklib-mean,minusOldRank,mean05,0.700596486,0.640713041,0.752629046
+idm,generated,892,736,0,desklib-mean,minusOldRank,mean01,0.748016792,0.65039885,0.837695731
+idm,generated,892,736,0,luca-p05,observed,auc,0.892155056,0.876378497,0.907149469
+idm,generated,892,736,0,luca-p05,observed,roc05,0.80298913,0.773097826,0.830163043
+idm,generated,892,736,0,luca-p05,observed,roc01,0.764945652,0.497177989,0.805706522
+idm,generated,892,736,0,luca-p05,observed,mean05,0.753134748,0.707051585,0.796912548
+idm,generated,892,736,0,luca-p05,observed,mean01,0.578886601,0.445201008,0.723958663
+idm,generated,892,736,0,luca-p05,minusOldCoverage,auc,0.130250475,0.104990408,0.155373512
+idm,generated,892,736,0,luca-p05,minusOldCoverage,roc05,0.486956522,0.433423913,0.55298913
+idm,generated,892,736,0,luca-p05,minusOldCoverage,roc01,0.555706522,0.287932065,0.604653533
+idm,generated,892,736,0,luca-p05,minusOldCoverage,mean05,0.520591246,0.458901284,0.578235965
+idm,generated,892,736,0,luca-p05,minusOldCoverage,mean01,0.416562074,0.273958898,0.572912757
+idm,generated,892,736,0,luca-p05,minusOldRank,auc,0.084427246,0.060410815,0.108197185
+idm,generated,892,736,0,luca-p05,minusOldRank,roc05,0.410326087,0.339673913,0.479619565
+idm,generated,892,736,0,luca-p05,minusOldRank,roc01,0.591032609,0.307674592,0.654891304
+idm,generated,892,736,0,luca-p05,minusOldRank,mean05,0.488329231,0.420313414,0.553446167
+idm,generated,892,736,0,luca-p05,minusOldRank,mean01,0.46209361,0.307919599,0.616941198
+idm,generated,892,736,0,luca-p01,observed,auc,0.643415505,0.626007065,0.660412167
+idm,generated,892,736,0,luca-p01,observed,roc05,0.32303768,0.289862178,0.355134699
+idm,generated,892,736,0,luca-p01,observed,roc01,0.296195652,0.260869565,0.328804348
+idm,generated,892,736,0,luca-p01,observed,mean05,0.299452144,0.264533363,0.333449223
+idm,generated,892,736,0,luca-p01,observed,mean01,0.261923621,0.197333027,0.312783163
+idm,generated,892,736,0,luca-p01,minusOldCoverage,auc,-0.118489076,-0.144861918,-0.092196392
+idm,generated,892,736,0,luca-p01,minusOldCoverage,roc05,0.007005071,-0.04559129,0.076795573
+idm,generated,892,736,0,luca-p01,minusOldCoverage,roc01,0.086956522,0.042119565,0.129076087
+idm,generated,892,736,0,luca-p01,minusOldCoverage,mean05,0.066908641,0.014729602,0.11536749
+idm,generated,892,736,0,luca-p01,minusOldCoverage,mean01,0.099599093,0.02019628,0.176643687
+idm,generated,892,736,0,luca-p01,minusOldRank,auc,-0.164312305,-0.189178796,-0.139985922
+idm,generated,892,736,0,luca-p01,minusOldRank,roc05,-0.069625364,-0.141494182,0.000961547
+idm,generated,892,736,0,luca-p01,minusOldRank,roc01,0.122282609,0.032608696,0.17798913
+idm,generated,892,736,0,luca-p01,minusOldRank,mean05,0.034646626,-0.026547328,0.090670841
+idm,generated,892,736,0,luca-p01,minusOldRank,mean01,0.14513063,0.047724337,0.221275773
+idm,generated,892,736,0,luca-mean,observed,auc,0.994596443,0.991911629,0.996748879
+idm,generated,892,736,0,luca-mean,observed,roc05,0.97826087,0.966032609,0.99048913
+idm,generated,892,736,0,luca-mean,observed,roc01,0.851902174,0.766304348,0.942934783
+idm,generated,892,736,0,luca-mean,observed,mean05,0.91602286,0.873996363,0.950015384
+idm,generated,892,736,0,luca-mean,observed,mean01,0.742383993,0.637388806,0.865266286
+idm,generated,892,736,0,luca-mean,minusOldCoverage,auc,0.232691862,0.210195796,0.255427414
+idm,generated,892,736,0,luca-mean,minusOldCoverage,roc05,0.662228261,0.618172554,0.724184783
+idm,generated,892,736,0,luca-mean,minusOldCoverage,roc01,0.642663043,0.554282156,0.745923913
+idm,generated,892,736,0,luca-mean,minusOldCoverage,mean05,0.683479358,0.626820606,0.735286636
+idm,generated,892,736,0,luca-mean,minusOldCoverage,mean01,0.580059466,0.465747694,0.715486236
+idm,generated,892,736,0,luca-mean,minusOldRank,auc,0.186868633,0.165988188,0.208604279
+idm,generated,892,736,0,luca-mean,minusOldRank,roc05,0.585597826,0.516304348,0.650815217
+idm,generated,892,736,0,luca-mean,minusOldRank,roc01,0.67798913,0.554347826,0.792153533
+idm,generated,892,736,0,luca-mean,minusOldRank,mean05,0.651217343,0.588893577,0.712110441
+idm,generated,892,736,0,luca-mean,minusOldRank,mean01,0.625591002,0.498110926,0.759973237

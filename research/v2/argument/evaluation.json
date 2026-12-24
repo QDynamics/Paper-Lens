@@ -1,0 +1,2530 @@
+{
+ "confirmation": {
+  "bothLevels": 317,
+  "eligible": 180,
+  "examples": {
+   "givenPair": {
+    "fn": [
+     5,
+     12,
+     29,
+     30,
+     33
+    ],
+    "fp": [
+     27,
+     45,
+     55,
+     109,
+     111
+    ],
+    "tp": [
+     9,
+     15,
+     24,
+     46,
+     60
+    ]
+   },
+   "matchedCause": {
+    "fn": [
+     5,
+     12,
+     29,
+     30,
+     33
+    ],
+    "fp": [
+     27,
+     45,
+     142,
+     181,
+     228
+    ],
+    "tp": [
+     9,
+     15,
+     24,
+     46,
+     60
+    ]
+   }
+  },
+  "matched": 115,
+  "methods": {
+   "afterOnly": {
+    "falsePerK": 10.314382374783397,
+    "fn": 81,
+    "fp": 125,
+    "interval": [
+     [
+      0.18233957219251337,
+      0.31351591236206616
+     ],
+     [
+      0.25,
+      0.4227720450281425
+     ],
+     [
+      0.2398284515585183,
+      0.32599617159639177
+     ],
+     [
+      0.21427912493410647,
+      0.3525429161234246
+     ]
+    ],
+    "rates": [
+     0.2469879518072289,
+     0.3360655737704918,
+     0.2834467120181406,
+     0.2847222222222222
+    ],
+    "tn": 316,
+    "tp": 41
+   },
+   "givenPair": {
+    "falsePerK": 1.9803614159584124,
+    "fn": 93,
+    "fp": 24,
+    "interval": [
+     [
+      0.40425531914893614,
+      0.6808510638297872
+     ],
+     [
+      0.1625906394199077,
+      0.31707903377110686
+     ],
+     [
+      0.03409090909090909,
+      0.07744914819211396
+     ],
+     [
+      0.23333333333333334,
+      0.41964561287477953
+     ]
+    ],
+    "rates": [
+     0.5471698113207547,
+     0.23770491803278687,
+     0.05442176870748299,
+     0.3314285714285714
+    ],
+    "tn": 417,
+    "tp": 29
+   },
+   "matchedCause": {
+    "falsePerK": 1.3202409439722749,
+    "fn": 100,
+    "fp": 16,
+    "interval": [
+     [
+      0.4166273584905661,
+      0.7368421052631579
+     ],
+     [
+      0.1151063220220284,
+      0.25217391304347825
+     ],
+     [
+      0.02022358542852824,
+      0.05482626240422055
+     ],
+     [
+      0.18404907975460122,
+      0.36477987421383645
+     ]
+    ],
+    "rates": [
+     0.5789473684210527,
+     0.18032786885245902,
+     0.036281179138321996,
+     0.275
+    ],
+    "tn": 425,
+    "tp": 22
+   },
+   "priorCheck": {
+    "falsePerK": 17.65822262562918,
+    "fn": 59,
+    "fp": 214,
+    "interval": [
+     [
+      0.1797730863764045,
+      0.2779664076362969
+     ],
+     [
+      0.4260829307568438,
+      0.6046558514628656
+     ],
+     [
+      0.4393508957972875,
+      0.5306157314862163
+     ],
+     [
+      0.25706584732537735,
+      0.3741402063732237
+     ]
+    ],
+    "rates": [
+     0.22743682310469315,
+     0.5163934426229508,
+     0.4852607709750567,
+     0.3157894736842105
+    ],
+    "tn": 227,
+    "tp": 63
+   }
+  },
+  "n": 563,
+  "order": [
+   "precision",
+   "recall",
+   "fpr",
+   "f1"
+  ],
+  "pairedIntervals": {
+   "givenPair - afterOnly": [
+    [
+     0.1959516957830582,
+     0.40746977332483464
+    ],
+    [
+     -0.15702479338842976,
+     -0.04878048780487804
+    ],
+    [
+     -0.2684563758389262,
+     -0.18881001021450464
+    ],
+    [
+     -0.015737724920792194,
+     0.10543234272559703
+    ]
+   ],
+   "givenPair - priorCheck": [
+    [
+     0.18574829445160063,
+     0.4480329413997782
+    ],
+    [
+     -0.39286477411477405,
+     -0.16153846153846152
+    ],
+    [
+     -0.48214680783817954,
+     -0.3795376308229018
+    ],
+    [
+     -0.09019171693782363,
+     0.12090152836120577
+    ]
+   ],
+   "matchedCause - givenPair": [
+    [
+     -0.054545454545454564,
+     0.12377282041728767
+    ],
+    [
+     -0.10169491525423727,
+     -0.017391304347826098
+    ],
+    [
+     -0.031892480835439614,
+     -0.006787330316742085
+    ],
+    [
+     -0.11084929261142733,
+     -0.006992123836418564
+    ]
+   ],
+   "matchedCause - priorCheck": [
+    [
+     0.19466079716079718,
+     0.5055056123870556
+    ],
+    [
+     -0.44628099173553715,
+     -0.22499515503875975
+    ],
+    [
+     -0.49885057471264366,
+     -0.39953810623556585
+    ],
+    [
+     -0.143681294741818,
+     0.06799164352930842
+    ]
+   ]
+  },
+  "positive": 122,
+  "words": 15089
+ },
+ "dev": {
+  "bothLevels": 47,
+  "eligible": 39,
+  "examples": {
+   "givenPair": {
+    "fn": [
+     6,
+     14,
+     17,
+     22,
+     36
+    ],
+    "fp": [
+     60,
+     74,
+     96
+    ],
+    "tp": [
+     1,
+     3,
+     4,
+     19,
+     71
+    ]
+   },
+   "matchedCause": {
+    "fn": [
+     4,
+     6,
+     14,
+     17,
+     19
+    ],
+    "fp": [
+     60,
+     74,
+     96
+    ],
+    "tp": [
+     1,
+     3,
+     71,
+     95,
+     98
+    ]
+   }
+  },
+  "matched": 19,
+  "methods": {
+   "afterOnly": {
+    "falsePerK": 8.865248226950355,
+    "fn": 8,
+    "fp": 20,
+    "rates": [
+     0.4117647058823529,
+     0.6363636363636364,
+     0.2564102564102564,
+     0.5
+    ],
+    "tn": 58,
+    "tp": 14
+   },
+   "givenPair": {
+    "falsePerK": 1.3297872340425532,
+    "fn": 14,
+    "fp": 3,
+    "rates": [
+     0.7272727272727273,
+     0.36363636363636365,
+     0.038461538461538464,
+     0.48484848484848486
+    ],
+    "tn": 75,
+    "tp": 8
+   },
+   "matchedCause": {
+    "falsePerK": 1.3297872340425532,
+    "fn": 17,
+    "fp": 3,
+    "rates": [
+     0.625,
+     0.22727272727272727,
+     0.038461538461538464,
+     0.3333333333333333
+    ],
+    "tn": 75,
+    "tp": 5
+   },
+   "priorCheck": {
+    "falsePerK": 15.957446808510639,
+    "fn": 8,
+    "fp": 36,
+    "rates": [
+     0.28,
+     0.6363636363636364,
+     0.46153846153846156,
+     0.3888888888888889
+    ],
+    "tn": 42,
+    "tp": 14
+   }
+  },
+  "n": 100,
+  "order": [
+   "precision",
+   "recall",
+   "fpr",
+   "f1"
+  ],
+  "pairedIntervals": {},
+  "positive": 22,
+  "words": 2805
+ },
+ "manual": {
+  "byType": {
+   "cause": {
+    "alerts": 11,
+    "exact": 0,
+    "line": 0,
+    "markers": 6
+   },
+   "certainty": {
+    "alerts": 14,
+    "exact": 2,
+    "line": 4,
+    "markers": 16
+   },
+   "experiment": {
+    "alerts": 2,
+    "exact": 0,
+    "line": 0
+   },
+   "priority": {
+    "alerts": 4,
+    "exact": 4,
+    "line": 4,
+    "markers": 4
+   },
+   "proof": {
+    "alerts": 2,
+    "exact": 2,
+    "line": 2,
+    "markers": 2
+   },
+   "rank": {
+    "alerts": 3,
+    "exact": 2,
+    "line": 2,
+    "markers": 5
+   },
+   "scope": {
+    "alerts": 10,
+    "exact": 2,
+    "line": 3,
+    "markers": 17
+   }
+  },
+  "counts": {
+   "alerts": 46,
+   "ambiguousExact": 0,
+   "both": 9,
+   "controlPool": 20,
+   "controlPoolMarkers": 8,
+   "controlPoolPositive": 6,
+   "controlPoolUnknown": 3,
+   "exact": 12,
+   "hitPool": 40,
+   "hitPoolMarkers": 42,
+   "hitPoolPositive": 28,
+   "hitPoolUnknown": 0,
+   "line": 15,
+   "newOnly": 15,
+   "papersWithExact": 12,
+   "papersWithLine": 15,
+   "unsure": 4,
+   "withFormer": 35
+  },
+  "records": [
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 1,
+    "observations": [
+     {
+      "anchor": [
+       447,
+       472
+      ],
+      "key": "cause",
+      "new": [
+       3
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "1802.06523"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 1,
+      "distant": false,
+      "key": "cause",
+      "previous": 1,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       647,
+       653
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 2,
+    "observations": [],
+    "source": "1204.1346"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 2,
+      "distant": false,
+      "key": "scope",
+      "previous": 2,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       501,
+       518
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 3,
+    "observations": [
+     {
+      "anchor": [
+       505,
+       532
+      ],
+      "key": "scope",
+      "new": [
+       2
+      ],
+      "old": [
+       4
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0704.3142"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 4,
+    "observations": [],
+    "source": "0704.2941"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 5,
+    "observations": [],
+    "source": "0705.3456"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 6,
+    "observations": [
+     {
+      "anchor": [
+       468,
+       484
+      ],
+      "key": "cause",
+      "new": [
+       2
+      ],
+      "old": [
+       4
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       1182,
+       1202
+      ],
+      "key": "certainty",
+      "new": [
+       5
+      ],
+      "old": [
+       4
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0805.3850"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 0,
+      "distant": true,
+      "key": "cause",
+      "previous": 5,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       113,
+       118
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 7,
+    "observations": [
+     {
+      "anchor": [
+       1050,
+       1071
+      ],
+      "key": "rank",
+      "new": [
+       5
+      ],
+      "old": [
+       3
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0812.2378"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 8,
+    "observations": [
+     {
+      "anchor": [
+       258,
+       268
+      ],
+      "key": "scope",
+      "new": [
+       1
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0710.1928"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 2,
+      "distant": false,
+      "key": "cause",
+      "previous": 4,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       449,
+       456
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 9,
+    "observations": [],
+    "source": "1207.5485"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 10,
+    "observations": [
+     {
+      "anchor": [
+       515,
+       533
+      ],
+      "key": "proof",
+      "new": [
+       4
+      ],
+      "old": null,
+      "truth": "unsure"
+     }
+    ],
+    "source": "0804.4374"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 11,
+    "observations": [],
+    "source": "1203.1322"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 12,
+    "observations": [],
+    "source": "0706.2401"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 13,
+    "observations": [
+     {
+      "anchor": [
+       1411,
+       1423
+      ],
+      "key": "certainty",
+      "new": [
+       7
+      ],
+      "old": [
+       6
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       1255,
+       1283
+      ],
+      "key": "certainty",
+      "new": [
+       6
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0711.2267"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 6,
+      "distant": false,
+      "key": "experiment",
+      "previous": 6,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       1230,
+       1255
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 14,
+    "observations": [
+     {
+      "anchor": [
+       986,
+       1013
+      ],
+      "key": "certainty",
+      "new": [
+       5
+      ],
+      "old": [
+       5
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       1230,
+       1263
+      ],
+      "key": "certainty",
+      "new": [
+       6
+      ],
+      "old": [
+       6
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "1809.09264"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 3,
+      "distant": false,
+      "key": "scope",
+      "previous": 3,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       743,
+       752
+      ]
+     },
+     {
+      "bothLines": false,
+      "current": 4,
+      "distant": false,
+      "key": "experiment",
+      "previous": 6,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       785,
+       801
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 15,
+    "observations": [],
+    "source": "1801.07913"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 16,
+    "observations": [
+     {
+      "anchor": [
+       299,
+       315
+      ],
+      "key": "scope",
+      "new": [
+       2
+      ],
+      "old": [
+       1
+      ],
+      "truth": "unsure"
+     }
+    ],
+    "source": "0801.4833"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 17,
+    "observations": [
+     {
+      "anchor": [
+       763,
+       778
+      ],
+      "key": "certainty",
+      "new": [
+       4
+      ],
+      "old": [
+       4
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0707.4345"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 18,
+    "observations": [],
+    "source": "0810.4157"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 4,
+      "distant": true,
+      "key": "proof",
+      "previous": 3,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       883,
+       891
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 19,
+    "observations": [
+     {
+      "anchor": [
+       883,
+       891
+      ],
+      "key": "proof",
+      "new": [
+       4
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0905.3354"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 4,
+      "distant": false,
+      "key": "cause",
+      "previous": 4,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       935,
+       941
+      ]
+     }
+    ],
+    "dataset": "B",
+    "n": 20,
+    "observations": [],
+    "source": "1907.00608"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": true,
+      "current": 3,
+      "distant": false,
+      "key": "priority",
+      "previous": 2,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       418,
+       436
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 21,
+    "observations": [
+     {
+      "anchor": [
+       418,
+       436
+      ],
+      "key": "priority",
+      "new": [
+       3
+      ],
+      "old": [
+       2
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0903.4308"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 0,
+      "distant": false,
+      "key": "scope",
+      "previous": 0,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       138,
+       157
+      ]
+     },
+     {
+      "bothLines": false,
+      "current": 12,
+      "distant": true,
+      "key": "cause",
+      "previous": 6,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       1318,
+       1323
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 22,
+    "observations": [
+     {
+      "anchor": [
+       1156,
+       1201
+      ],
+      "key": "scope",
+      "new": [
+       10
+      ],
+      "old": [
+       4
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0809.4122"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 2,
+      "distant": false,
+      "key": "cause",
+      "previous": 5,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       577,
+       583
+      ]
+     },
+     {
+      "bothLines": true,
+      "current": 3,
+      "distant": false,
+      "key": "certainty",
+      "previous": 1,
+      "sameTypeLine": true,
+      "sameTypeSpan": false,
+      "span": [
+       848,
+       854
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 23,
+    "observations": [
+     {
+      "anchor": [
+       41,
+       75
+      ],
+      "key": "scope",
+      "new": [
+       0
+      ],
+      "old": [
+       1
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       811,
+       833
+      ],
+      "key": "certainty",
+      "new": [
+       3
+      ],
+      "old": [
+       1
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0706.2887"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": true,
+      "current": 2,
+      "distant": true,
+      "key": "rank",
+      "previous": 2,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       439,
+       453
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 24,
+    "observations": [
+     {
+      "anchor": [
+       439,
+       453
+      ],
+      "key": "rank",
+      "new": [
+       2
+      ],
+      "old": [
+       2
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       1487,
+       1512
+      ],
+      "key": "cause",
+      "new": [
+       10
+      ],
+      "old": [
+       8
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0901.1150"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 8,
+      "distant": false,
+      "key": "certainty",
+      "previous": 1,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       501,
+       506
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 25,
+    "observations": [],
+    "source": "0801.3681"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 4,
+      "distant": false,
+      "key": "certainty",
+      "previous": 5,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       1029,
+       1037
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 26,
+    "observations": [
+     {
+      "anchor": [
+       1161,
+       1187
+      ],
+      "key": "scope",
+      "new": [
+       5
+      ],
+      "old": [
+       6
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "1810.11221"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 27,
+    "observations": [
+     {
+      "anchor": [
+       214,
+       231
+      ],
+      "key": "certainty",
+      "new": [
+       2
+      ],
+      "old": [
+       2
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0712.1647"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 28,
+    "observations": [],
+    "source": "0804.2292"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 1,
+      "distant": false,
+      "key": "scope",
+      "previous": 2,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       230,
+       254
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 29,
+    "observations": [],
+    "source": "0805.1463"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 2,
+      "distant": true,
+      "key": "scope",
+      "previous": 3,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       330,
+       343
+      ]
+     },
+     {
+      "bothLines": true,
+      "current": 3,
+      "distant": false,
+      "key": "scope",
+      "previous": 1,
+      "sameTypeLine": true,
+      "sameTypeSpan": false,
+      "span": [
+       401,
+       421
+      ]
+     },
+     {
+      "bothLines": false,
+      "current": 4,
+      "distant": false,
+      "key": "scope",
+      "previous": 4,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       663,
+       683
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 30,
+    "observations": [
+     {
+      "anchor": [
+       513,
+       549
+      ],
+      "key": "scope",
+      "new": [
+       3
+      ],
+      "old": [
+       1
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0705.1308"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 2,
+      "distant": false,
+      "key": "certainty",
+      "previous": 2,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       296,
+       310
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 31,
+    "observations": [],
+    "source": "1001.4975"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 1,
+      "distant": true,
+      "key": "certainty",
+      "previous": 3,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       197,
+       203
+      ]
+     }
+    ],
+    "dataset": "B",
+    "n": 32,
+    "observations": [],
+    "source": "1904.02467"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 33,
+    "observations": [],
+    "source": "0706.3814"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 34,
+    "observations": [
+     {
+      "anchor": [
+       389,
+       408
+      ],
+      "key": "cause",
+      "new": [
+       0
+      ],
+      "old": [
+       0
+      ],
+      "truth": "unsure"
+     }
+    ],
+    "source": "0712.4403"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 2,
+      "distant": true,
+      "key": "cause",
+      "previous": 1,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       634,
+       641
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 35,
+    "observations": [],
+    "source": "0806.0455"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 1,
+      "distant": true,
+      "key": "certainty",
+      "previous": 1,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       448,
+       455
+      ]
+     },
+     {
+      "bothLines": false,
+      "current": 2,
+      "distant": true,
+      "key": "cause",
+      "previous": 2,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       619,
+       626
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 36,
+    "observations": [
+     {
+      "anchor": [
+       33,
+       55
+      ],
+      "key": "scope",
+      "new": [
+       0
+      ],
+      "old": [
+       0
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       678,
+       693
+      ],
+      "key": "certainty",
+      "new": [
+       2
+      ],
+      "old": [
+       2
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0812.1387"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 37,
+    "observations": [],
+    "source": "1112.5307"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 5,
+      "distant": true,
+      "key": "scope",
+      "previous": 2,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       689,
+       716
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 38,
+    "observations": [
+     {
+      "anchor": [
+       693,
+       728
+      ],
+      "key": "scope",
+      "new": [
+       5
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0708.1418"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": true,
+      "current": 1,
+      "distant": true,
+      "key": "certainty",
+      "previous": 0,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       239,
+       251
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 39,
+    "observations": [
+     {
+      "anchor": [
+       231,
+       247
+      ],
+      "key": "certainty",
+      "new": [
+       1
+      ],
+      "old": [
+       0
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       416,
+       432
+      ],
+      "key": "certainty",
+      "new": [
+       3
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0802.1074"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 40,
+    "observations": [],
+    "source": "0809.4063"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 0,
+      "distant": false,
+      "key": "scope",
+      "previous": 0,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       160,
+       174
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 41,
+    "observations": [
+     {
+      "anchor": [
+       175,
+       206
+      ],
+      "key": "cause",
+      "new": [
+       0
+      ],
+      "old": [
+       0
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       429,
+       452
+      ],
+      "key": "rank",
+      "new": [
+       2
+      ],
+      "old": [
+       3
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0704.3663"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 2,
+      "distant": false,
+      "key": "proof",
+      "previous": 3,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       281,
+       289
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 42,
+    "observations": [
+     {
+      "anchor": [
+       281,
+       296
+      ],
+      "key": "proof",
+      "new": [
+       2
+      ],
+      "old": [
+       2
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       415,
+       449
+      ],
+      "key": "scope",
+      "new": [
+       3
+      ],
+      "old": [
+       4
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0902.0158"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 3,
+      "distant": false,
+      "key": "certainty",
+      "previous": 3,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       444,
+       450
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 43,
+    "observations": [],
+    "source": "0805.4045"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 0,
+      "distant": true,
+      "key": "certainty",
+      "previous": 2,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       101,
+       108
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 44,
+    "observations": [
+     {
+      "anchor": [
+       585,
+       606
+      ],
+      "key": "scope",
+      "new": [
+       2
+      ],
+      "old": [
+       2
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0801.1671"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 3,
+      "distant": true,
+      "key": "certainty",
+      "previous": 2,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       585,
+       592
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 45,
+    "observations": [],
+    "source": "0708.1393"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": true,
+      "current": 2,
+      "distant": false,
+      "key": "priority",
+      "previous": 2,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       716,
+       734
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 46,
+    "observations": [
+     {
+      "anchor": [
+       716,
+       734
+      ],
+      "key": "priority",
+      "new": [
+       2
+      ],
+      "old": [
+       2
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       904,
+       924
+      ],
+      "key": "scope",
+      "new": [
+       4
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0903.0384"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 5,
+      "distant": true,
+      "key": "rank",
+      "previous": 3,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       1059,
+       1063
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 47,
+    "observations": [
+     {
+      "anchor": [
+       1059,
+       1082
+      ],
+      "key": "rank",
+      "new": [
+       5
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0811.0815"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": true,
+      "current": 1,
+      "distant": false,
+      "key": "certainty",
+      "previous": 2,
+      "sameTypeLine": true,
+      "sameTypeSpan": false,
+      "span": [
+       248,
+       255
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 48,
+    "observations": [
+     {
+      "anchor": [
+       334,
+       355
+      ],
+      "key": "certainty",
+      "new": [
+       1
+      ],
+      "old": [
+       2
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "1811.07762"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 4,
+      "distant": true,
+      "key": "priority",
+      "previous": 3,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       720,
+       750
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 49,
+    "observations": [
+     {
+      "anchor": [
+       720,
+       750
+      ],
+      "key": "priority",
+      "new": [
+       4
+      ],
+      "old": null,
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       169,
+       182
+      ],
+      "key": "certainty",
+      "new": [
+       1
+      ],
+      "old": [
+       1
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0710.1575"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 1,
+      "distant": true,
+      "key": "rank",
+      "previous": 2,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       300,
+       305
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 50,
+    "observations": [
+     {
+      "anchor": [
+       530,
+       555
+      ],
+      "key": "scope",
+      "new": [
+       3
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0705.1115"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 3,
+      "distant": true,
+      "key": "certainty",
+      "previous": 0,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       729,
+       742
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 51,
+    "observations": [
+     {
+      "anchor": [
+       125,
+       155
+      ],
+      "key": "scope",
+      "new": [
+       1
+      ],
+      "old": [
+       1
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       604,
+       631
+      ],
+      "key": "scope",
+      "new": [
+       3
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "1710.01445"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 2,
+      "distant": true,
+      "key": "cause",
+      "previous": 1,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       533,
+       540
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 52,
+    "observations": [
+     {
+      "anchor": [
+       795,
+       818
+      ],
+      "key": "cause",
+      "new": [
+       3
+      ],
+      "old": null,
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       1443,
+       1461
+      ],
+      "key": "certainty",
+      "new": [
+       7
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0808.4064"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 1,
+      "distant": true,
+      "key": "certainty",
+      "previous": 0,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       205,
+       210
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 53,
+    "observations": [
+     {
+      "anchor": [
+       197,
+       210
+      ],
+      "key": "rank",
+      "new": [
+       1
+      ],
+      "old": [
+       1
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0806.3558"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 9,
+      "distant": true,
+      "key": "cause",
+      "previous": 1,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       1579,
+       1587
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 54,
+    "observations": [
+     {
+      "anchor": [
+       914,
+       948
+      ],
+      "key": "scope",
+      "new": [
+       5
+      ],
+      "old": null,
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       344,
+       366
+      ],
+      "key": "scope",
+      "new": [
+       1
+      ],
+      "old": [
+       3
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "0706.0839"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 6,
+      "distant": true,
+      "key": "cause",
+      "previous": 4,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       1186,
+       1191
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 55,
+    "observations": [
+     {
+      "anchor": [
+       623,
+       632
+      ],
+      "key": "certainty",
+      "new": [
+       4
+      ],
+      "old": [
+       4
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       1560,
+       1582
+      ],
+      "key": "cause",
+      "new": [
+       7
+      ],
+      "old": null,
+      "truth": "yes"
+     }
+    ],
+    "source": "0802.0178"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 56,
+    "observations": [],
+    "source": "0704.2314"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": true,
+      "current": 3,
+      "distant": true,
+      "key": "certainty",
+      "previous": 3,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       705,
+       711
+      ]
+     }
+    ],
+    "dataset": "B",
+    "n": 57,
+    "observations": [
+     {
+      "anchor": [
+       186,
+       214
+      ],
+      "key": "scope",
+      "new": [
+       0
+      ],
+      "old": [
+       0
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       705,
+       740
+      ],
+      "key": "certainty",
+      "new": [
+       3
+      ],
+      "old": [
+       3
+      ],
+      "truth": "yes"
+     }
+    ],
+    "source": "2001.01723"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": true,
+      "current": 2,
+      "distant": true,
+      "key": "priority",
+      "previous": 2,
+      "sameTypeLine": true,
+      "sameTypeSpan": true,
+      "span": [
+       499,
+       517
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 58,
+    "observations": [
+     {
+      "anchor": [
+       499,
+       517
+      ],
+      "key": "priority",
+      "new": [
+       2
+      ],
+      "old": [
+       2
+      ],
+      "truth": "yes"
+     },
+     {
+      "anchor": [
+       657,
+       677
+      ],
+      "key": "scope",
+      "new": [
+       3
+      ],
+      "old": [
+       2
+      ],
+      "truth": "unsure"
+     }
+    ],
+    "source": "0712.0205"
+   },
+   {
+    "alerts": [
+     {
+      "bothLines": false,
+      "current": 3,
+      "distant": false,
+      "key": "scope",
+      "previous": 3,
+      "sameTypeLine": false,
+      "sameTypeSpan": false,
+      "span": [
+       770,
+       786
+      ]
+     }
+    ],
+    "dataset": "archive",
+    "n": 59,
+    "observations": [],
+    "source": "1807.02366"
+   },
+   {
+    "alerts": [],
+    "dataset": "archive",
+    "n": 60,
+    "observations": [],
+    "source": "0709.0010"
+   }
+  ]
+ },
+ "physics": {
+  "B": {
+   "breakdown": {
+    "cause": 2,
+    "certainty": 8,
+    "experiment": 2,
+    "proof": 2
+   },
+   "byTerms": 8,
+   "counts": {
+    "ambiguous": 2,
+    "candidates": 82,
+    "changed": 438,
+    "compared": 74,
+    "unmatched": 6
+   },
+   "flagged": 12,
+   "generic": 20,
+   "pairs": 115,
+   "perThousand": 0.8202003632315894,
+   "warnings": 14,
+   "words": 17069
+  },
+  "L": {
+   "breakdown": {
+    "rank": 3
+   },
+   "byTerms": 0,
+   "counts": {
+    "candidates": 60,
+    "changed": 249,
+    "compared": 59,
+    "unmatched": 1
+   },
+   "flagged": 3,
+   "generic": 15,
+   "pairs": 60,
+   "perThousand": 0.3914405010438413,
+   "warnings": 3,
+   "words": 7664
+  },
+  "R": {
+   "breakdown": {
+    "certainty": 3,
+    "continuum": 1,
+    "rank": 2,
+    "scope": 1
+   },
+   "byTerms": 7,
+   "counts": {
+    "ambiguous": 1,
+    "candidates": 57,
+    "changed": 355,
+    "compared": 53,
+    "unmatched": 3
+   },
+   "flagged": 6,
+   "generic": 11,
+   "pairs": 60,
+   "perThousand": 1.1719403984597354,
+   "warnings": 7,
+   "words": 5973
+  },
+  "archive": {
+   "breakdown": {
+    "cause": 25,
+    "certainty": 34,
+    "experiment": 3,
+    "priority": 10,
+    "proof": 6,
+    "rank": 8,
+    "scope": 38
+   },
+   "byTerms": 53,
+   "counts": {
+    "ambiguous": 50,
+    "candidates": 1100,
+    "changed": 5873,
+    "compared": 999,
+    "unmatched": 51
+   },
+   "flagged": 112,
+   "generic": 283,
+   "pairs": 1716,
+   "perThousand": 0.46195054893881765,
+   "warnings": 124,
+   "words": 268427
+  },
+  "cal": {
+   "breakdown": {
+    "cause": 3,
+    "certainty": 8,
+    "priority": 2,
+    "proof": 1,
+    "rank": 4,
+    "scope": 12
+   },
+   "byTerms": 11,
+   "counts": {
+    "ambiguous": 16,
+    "candidates": 356,
+    "changed": 1859,
+    "compared": 324,
+    "unmatched": 16
+   },
+   "flagged": 30,
+   "generic": 99,
+   "pairs": 535,
+   "perThousand": 0.36150240399098654,
+   "warnings": 30,
+   "words": 82987
+  },
+  "fit": {
+   "breakdown": {
+    "cause": 9,
+    "certainty": 9,
+    "experiment": 1,
+    "priority": 2,
+    "proof": 2,
+    "rank": 2,
+    "scope": 9
+   },
+   "byTerms": 12,
+   "counts": {
+    "ambiguous": 17,
+    "candidates": 297,
+    "changed": 1645,
+    "compared": 270,
+    "unmatched": 10
+   },
+   "flagged": 32,
+   "generic": 75,
+   "pairs": 494,
+   "perThousand": 0.42942305749216936,
+   "warnings": 34,
+   "words": 79176
+  },
+  "test": {
+   "breakdown": {
+    "cause": 13,
+    "certainty": 17,
+    "experiment": 2,
+    "priority": 6,
+    "proof": 3,
+    "rank": 2,
+    "scope": 17
+   },
+   "byTerms": 30,
+   "counts": {
+    "ambiguous": 17,
+    "candidates": 447,
+    "changed": 2369,
+    "compared": 405,
+    "unmatched": 25
+   },
+   "flagged": 50,
+   "generic": 109,
+   "pairs": 687,
+   "perThousand": 0.5646314838515396,
+   "warnings": 60,
+   "words": 106264
+  }
+ },
+ "pilot": {
+  "bothLevels": 28,
+  "eligible": 34,
+  "examples": {
+   "givenPair": {
+    "fn": [
+     1,
+     4,
+     6,
+     17,
+     19
+    ],
+    "fp": [
+     60,
+     74,
+     96
+    ],
+    "tp": [
+     3,
+     14,
+     71,
+     73
+    ]
+   },
+   "matchedCause": {
+    "fn": [
+     1,
+     3,
+     4,
+     6,
+     14
+    ],
+    "fp": [
+     96
+    ],
+    "tp": []
+   }
+  },
+  "matched": 9,
+  "methods": {
+   "afterOnly": {
+    "falsePerK": 8.421985815602836,
+    "fn": 12,
+    "fp": 19,
+    "rates": [
+     0.3448275862068966,
+     0.45454545454545453,
+     0.24358974358974358,
+     0.39215686274509803
+    ],
+    "tn": 59,
+    "tp": 10
+   },
+   "givenPair": {
+    "falsePerK": 1.3297872340425532,
+    "fn": 18,
+    "fp": 3,
+    "rates": [
+     0.5714285714285714,
+     0.18181818181818182,
+     0.038461538461538464,
+     0.27586206896551724
+    ],
+    "tn": 75,
+    "tp": 4
+   },
+   "matchedCause": {
+    "falsePerK": 0.4432624113475177,
+    "fn": 22,
+    "fp": 1,
+    "rates": [
+     0.0,
+     0.0,
+     0.01282051282051282,
+     0.0
+    ],
+    "tn": 77,
+    "tp": 0
+   },
+   "priorCheck": {
+    "falsePerK": 15.957446808510639,
+    "fn": 8,
+    "fp": 36,
+    "rates": [
+     0.28,
+     0.6363636363636364,
+     0.46153846153846156,
+     0.3888888888888889
+    ],
+    "tn": 42,
+    "tp": 14
+   }
+  },
+  "n": 100,
+  "order": [
+   "precision",
+   "recall",
+   "fpr",
+   "f1"
+  ],
+  "pairedIntervals": {},
+  "positive": 22,
+  "words": 2805
+ }
+}

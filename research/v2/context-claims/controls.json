@@ -1,0 +1,3185 @@
+{
+ "cases": {
+  "same": {
+   "n": 32,
+   "initial": 28,
+   "exact": 28,
+   "located": 28,
+   "state": 28
+  },
+  "lower": {
+   "n": 32,
+   "initial": 27,
+   "exact": 27,
+   "located": 32,
+   "state": 27
+  },
+  "right sample": {
+   "n": 32,
+   "initial": 32,
+   "exact": 32,
+   "located": 32,
+   "state": 32
+  },
+  "same setting": {
+   "n": 32,
+   "initial": 32,
+   "exact": 32,
+   "located": 32,
+   "state": 32
+  },
+  "different": {
+   "n": 32,
+   "initial": 28,
+   "exact": 28,
+   "located": 28,
+   "state": 28
+  },
+  "above limit": {
+   "n": 32,
+   "initial": 28,
+   "exact": 28,
+   "located": 32,
+   "state": 28
+  },
+  "wrong sample agrees": {
+   "n": 32,
+   "initial": 28,
+   "exact": 28,
+   "located": 32,
+   "state": 28
+  },
+  "setting conflict": {
+   "n": 32,
+   "initial": 28,
+   "exact": 28,
+   "located": 32,
+   "state": 28
+  },
+  "different setting": {
+   "n": 32,
+   "initial": 4,
+   "exact": 32,
+   "located": 32,
+   "state": 32
+  },
+  "model only": {
+   "n": 32,
+   "initial": 0,
+   "exact": 28,
+   "located": 28,
+   "state": 28
+  },
+  "limit only": {
+   "n": 32,
+   "initial": 0,
+   "exact": 28,
+   "located": 28,
+   "state": 28
+  },
+  "unnamed sample": {
+   "n": 32,
+   "initial": 32,
+   "exact": 32,
+   "located": 32,
+   "state": 32
+  }
+ },
+ "status": {
+  "supported": {
+   "n": 128,
+   "initial": 119,
+   "exact": 119,
+   "located": 124,
+   "state": 119
+  },
+  "conflict": {
+   "n": 128,
+   "initial": 112,
+   "exact": 112,
+   "located": 124,
+   "state": 112
+  },
+  "insufficient": {
+   "n": 128,
+   "initial": 36,
+   "exact": 120,
+   "located": 120,
+   "state": 120
+  }
+ },
+ "rows": [
+  {
+   "key": "transition frequency/534/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/534/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/652/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/411/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "transition frequency/277/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/439/same",
+   "expected": "supported",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/439/lower",
+   "expected": "supported",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/439/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/439/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/439/different",
+   "expected": "conflict",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/439/above limit",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/439/wrong sample agrees",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/439/setting conflict",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/439/different setting",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/439/model only",
+   "expected": "insufficient",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/439/limit only",
+   "expected": "insufficient",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/439/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/297/same",
+   "expected": "supported",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/297/lower",
+   "expected": "supported",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/297/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/297/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/297/different",
+   "expected": "conflict",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/297/above limit",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/297/wrong sample agrees",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/297/setting conflict",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/297/different setting",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/297/model only",
+   "expected": "insufficient",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/297/limit only",
+   "expected": "insufficient",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/297/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/385/same",
+   "expected": "supported",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/385/lower",
+   "expected": "supported",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/385/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/385/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/385/different",
+   "expected": "conflict",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/385/above limit",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/385/wrong sample agrees",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/385/setting conflict",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/385/different setting",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/385/model only",
+   "expected": "insufficient",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/385/limit only",
+   "expected": "insufficient",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/385/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/389/same",
+   "expected": "supported",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/389/lower",
+   "expected": "supported",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/389/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/389/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/389/different",
+   "expected": "conflict",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/389/above limit",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/389/wrong sample agrees",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/389/setting conflict",
+   "expected": "conflict",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/389/different setting",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "relaxation time/389/model only",
+   "expected": "insufficient",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/389/limit only",
+   "expected": "insufficient",
+   "before": "none",
+   "actual": "none",
+   "linked": false,
+   "ok": false
+  },
+  {
+   "key": "relaxation time/389/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/161/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/140/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/155/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/lower",
+   "expected": "supported",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": false
+  },
+  {
+   "key": "coherence length/133/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "coherence length/133/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/395/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/376/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/556/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bias field/728/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/229/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/767/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/287/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "gate voltage/589/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/265/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/409/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/201/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "laser power/503/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/330/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/511/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/383/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "binding energy/169/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/390/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/482/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/461/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/same",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/lower",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/right sample",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/same setting",
+   "expected": "supported",
+   "before": "supported",
+   "actual": "supported",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/different",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/above limit",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/wrong sample agrees",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/setting conflict",
+   "expected": "conflict",
+   "before": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/different setting",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/model only",
+   "expected": "insufficient",
+   "before": "supported",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/limit only",
+   "expected": "insufficient",
+   "before": "conflict",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  },
+  {
+   "key": "bath temperature/600/unnamed sample",
+   "expected": "insufficient",
+   "before": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "ok": true
+  }
+ ]
+}

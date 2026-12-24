@@ -26,5 +26,6 @@ for(const name of [...pkgs].sort()){
   notices.push('## '+name+' '+pkg.version+' ('+pkg.license+')',l?fs.readFileSync(path.join(p,l),'utf8'):'See '+pkg.homepage);
   if(!l)console.log('See upstream license for',name);
 }
+notices.push('## Separate scientific studies', 'The optional detectors, research data, study attributions and data-specific terms are documented in [Scientific studies](STUDIES.md).\n');
 fs.writeFileSync('vendor/NOTICES.md',notices.join('\n\n').replace(/[ \t]+$/gm,''));
 console.log('Bundled',pkgs.size,'packages,',result.outputFiles[0].contents.length,'bytes.');

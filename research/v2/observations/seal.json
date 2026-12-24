@@ -1,0 +1,8 @@
+{
+ "model": "gpt-6.3-astra",
+ "n": 164,
+ "method": "890e8eda4a7d1a36459c8e41e836ff5d791d450d9363b98116016225ea0d4798",
+ "sample": "1dd1ba16cb61f6a071dba0be70c1c5989f8065d9e75759a3b4f4e22a7ba72c66",
+ "labels": "2d309a1ce94a54aec7ec8a3f80f7610959cc38a9665777ae34c565dd4f44687c",
+ "scope": "One developer reading the two sentences and marked values before scoring. Not independent adjudication."
+}

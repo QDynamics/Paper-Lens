@@ -1,0 +1,5833 @@
+{
+ "controls": [
+  {
+   "file": "quantity-checks",
+   "id": "mixed-wrong",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "quantity-checks",
+   "id": "same-support-decoy",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "quantity-checks",
+   "id": "same-sample-decoy",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "quantity-checks",
+   "id": "state-decoy",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "quantity-checks",
+   "id": "wrong-direction",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "quantity-checks",
+   "id": "multiple-quantities",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "quantity-checks",
+   "id": "relative-object",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "quantity-checks",
+   "id": "wrong-dimension",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "quantity-checks",
+   "id": "independent-methods",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "claim-context",
+   "id": "two-totals",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "claim-context",
+   "id": "exact-strict",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "claim-context",
+   "id": "voltage-sign",
+   "before": "conflict",
+   "after": "conflict"
+  },
+  {
+   "file": "claim-context",
+   "id": "same-basis",
+   "before": "conflict",
+   "after": "conflict"
+  }
+ ],
+ "development": {
+  "measurement": [
+   {
+    "key": "ccbcb1c4d1a9b4879c36a505d79ce61dd714896831669db8fe62b9820511684a",
+    "i": 1,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "notation"
+    }
+   },
+   {
+    "key": "5602bafb3f94bcfc0b9aa7ddeedb26ceb5b77db390b74805ad91465c2c82ee24",
+    "i": 2,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "variant",
+    "positions": [
+     [
+      22738,
+      22747
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "664b2cf3a995b50ed15ca0eaea3837506ac35f58299ad41c312aecf857572386",
+    "i": 3,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "48ecee9cc023ef2120f84988f5115d0a09a90217192a232fb99d63e99b9282e3",
+    "i": 4,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "474c7e62d3789a628c9209168aea9b40d55202a338b8ff0d9c21aaf469782a79",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "985c86e58c9062ef527fccad1637ecb58696645d65f5e49467e0cc08040d5cca",
+    "i": 5,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "variant",
+    "positions": [
+     [
+      23022,
+      23030
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "db9d4c16492a98b54bc667d3fbdf5d4db5b8d7e80b03bf17265e9a7a407005ec",
+    "i": 6,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "b8a1b00b2afb0fa8aaa96a112ceea5029878c5df510681deefbf379223e56ea8",
+    "i": 7,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "80da6566a065650aa2ed05ca5658c67d3ae861598568a382eb3cbbf12d8b8fe0",
+    "i": 8,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "4ebdd3d1fd9dbd7b391dfc280cd17d4c736f539e82172239a9a683d923bc2637",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "62530299f0f7f590302d8acc6743b3cb4cf715ce9a3856eee11cac7e5122f5c2",
+    "i": 9,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "5d159a218a9475ad3d8e2ef18c71ba7b78aadc9bdc89c4767a1c4a01c926967d",
+    "i": 10,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "94892f4143b65d93b97c0af17cd15feef31070f6a6270330ed0b69fc2ba855a3",
+    "i": 11,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "2f97ca5f21654d5eb4d90a48935ca4d07d9fe0ce68cd47d61c62159bc1ce9db1",
+    "i": 12,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "73df4d0698b1b003cee093a296500196e38229e93544c2bb550068c26cc591da",
+    "i": 13,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "0d8294b4ab94dc2535dcbd922d2090b5b2a6b9b953c75844f7410bd6249a1ea2",
+    "i": 14,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "99ec79c32169a38c120794347dc88d274f0cb3d2f1bbd0146cf62825203810c8",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "c1f3d1c385cda0793c920eebfccf2bd68cd2b352b4bb414ea5202f47c474e7a3",
+    "i": 15,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "bb958a6a4b131dfb16d8fc7578de4983ef163b90ee514df607511b2ece91d537",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "ffc82f0f3a0bb04b74771767bb0231236ac8d0ca9be0bb8c27f9cb02f2992e12",
+    "i": 16,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "299389b1b84691f59244cf69c3569884bc0e80d24bc3534fb0619378e398c564",
+    "i": 17,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "0e015bab28af4a8349d20084883f822b6c753349a2e22b27d5042e6fce36c9ae",
+    "i": 18,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "8c1303f61458c2fc74fbbac2c1b99e87eb89ec5e52a3d56b71c5d6b3b2442c3f",
+    "i": 19,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "8cd08167675425d970000ff8205b9ead5208883e3714c92ba28d6fe6b7b868b4",
+    "i": 20,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "ec04d2ef3cc016a20c53594dc334c8e28c0078dd4d71d62a196797ddedffd530",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "0b2434f66c866851c9271c8b182ecd88ca21e811d2d4082b5ad0abb6bedda5c6",
+    "i": 21,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "f13ac2f626b0ae184f231a900d5d9d4de02f4da891606e6a3f7dbe4721c0cc65",
+    "i": 22,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "4e645a0fdb1a1db67a6ff15ee71fdfab5bc2c4e38ac1a26ba73819118c083210",
+    "i": 23,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "726cc4962f906c8586410702de0b87d283e3b19a3781229045e23f5ea1c07310",
+    "i": 24,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "ea5fd42522e9f90f9ebe4f16d9636761bfae5b2db19a0f8bcb09a6945e6b17db",
+    "i": 25,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "6d40856990fe1c99d9306cfbfcf036263f08ae15a7e397c13842c6ecb1c03cc9",
+    "i": 26,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "67012cc85964e45b9bfa7608a2ef876dd40ffabd15f6f2a758a2afe6f62a67ad",
+    "i": 27,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "54b51a0531001589d5d8b1cfe8c5c5ca8e855b713d8e83127e3aa130f65153f4",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "f3c34ef1098d957fc537f8382df6f3333e94fb03fe12af81786789a52178a4f5",
+    "i": 28,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "ec57488e01bda6372c385a6f0d261ca4608b5c4963d095fa25c30779a75c41c7",
+    "i": 29,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "c69424ddae61e7d9a2f3a52c889ebd02effafdec0df05bcd6ce7a07804e9c7cd",
+    "i": 30,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "daa72060a50b0390d9256f965ac0bf5a91b9faab9ee1a45e644e0d098e5a3bbf",
+    "i": 31,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "64d9949f78268c9f7a4c900b48c662f0eb9b673533f017f27f63ab8b14cb9012",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "24ac0ee6ad67a76e2f60e687646bcbe244dc9a8a7dccd493ad5f208fd2db6fa5",
+    "i": 32,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "scale",
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "518b8a0c62cf1c47b9b5498895aa1f7f73ed83bbc701fe7fa3f3690adb5c8d04",
+    "i": 33,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "667f944a5126dd1dd29ef7dbfbbad382072836c034b2e49004e75f6d96eaa7b5",
+    "i": 34,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "b40776a585ef334a0af71e4e338317184d8ca06019f032fa850076c999087868",
+    "i": 35,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "98561ad5e279b2e2c386c6b3c46f7006286df5a27777c75500e29c790e96e271",
+    "i": 36,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "415b661abde5301d146e1c93f403eb119d6bd52e2cab62e88f8d36a5d019d167",
+    "i": 37,
+    "label": "insufficient",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "7cad1a19c30e388e41783055cb567e6d5ef7211fa2c85b181ca90d6e3e9c6e9b",
+    "i": 38,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "29ac6e8bc30f5634a75be786b60d2bfb394bf765f9aca57f8b6518f64c9688fb",
+    "i": 39,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "variant",
+    "positions": [
+     [
+      15357,
+      15367
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "ba2d2002382662893ec3fcd9b7f161c5573d9042ec2b2e93e891a0ade0118d53",
+    "i": 40,
+    "label": "insufficient",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "76774a6fa5df0a8dae932f95684694e43b36d8de77b882b4d094575b400bb4bf",
+    "i": 41,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "96e7ded87a14f530734da35a0f99b6baf2821a7beef8e73c43b3e6669d24be5d",
+    "i": 42,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "283742b41d176411f3b17a48a9fa7a5c02faa0ec9a1d90fad1bc0c8d5fbc8fdf",
+    "i": 43,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "cff72e7e699ca60176f3945e6bb22931d22dd88961bf7b261f20df4429a76dc8",
+    "i": 44,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "7f89bb33f2431f2400f21ea66194b83f54a330fcbeb8c21634182bdd95a3a2ae",
+    "i": 45,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "cfa9c9f39e0aff82ebb4de74334178530ee130d344ca3b18048f5f86a1dc7d15",
+    "i": 46,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "0de3ac0e843551983775f9a068e4369be6db9f996748e7dc44bfe88c2c041582",
+    "i": 47,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "c8386880e8cb80b7d70f359e6f33b55edac703ac542081d4e86bce953c41f638",
+    "i": 48,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      822,
+      827
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "a9bc47c50d3af1a2a8b4a3fe055a7fa29ec907c946802507f1e88b7106f07341",
+    "i": 49,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "7ea3efcb664d86ff851728c327222ca58f220a10ade000385eedb3dd29f4a182",
+    "i": 50,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "62dec15cf00d6cb717d755b9a6e339040c7bbc17588d84268d4ae792f52c002a",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "a83a07fce8b84c348019c72f7a524ae967236f65aa28b06f1cdf2cc55a795ffc",
+    "i": 51,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "d0c908ee9b2a331128a3b2bea95a6b3c1fbd2c82351f27d3ab7bce44db4b4096",
+    "i": 52,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "form"
+    }
+   },
+   {
+    "key": "ac42283f93e9ffeba445fce3162088b88bde36d787fcf24b84c6e77829c0547e",
+    "i": 53,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "ba75a1ce7e05942eb55121cb22579065099dc91b6bf0efc5c63d43188384f734",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "b8c167e564ecfa18a14c662ff698be20e7e57746c2ab0af8c87eaad5a5b22bab",
+    "i": 54,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "3a54bb5d26a33d08ea02581b8530bccb7e73a7325e50646582c56f58f1484778",
+    "i": 55,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "b1d7df2af4bf8aa48fda3a05fee63652dd657d9ab6ff0103980a8f93e98789f0",
+    "i": 56,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "0adc31efb5c94bf475c71373a286faa0b5a9a46236b56925bf52310cae7d042e",
+    "i": 57,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "alternative",
+    "positions": [
+     [
+      42051,
+      42056
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "1a32581ec3c4181860c85f03626eda0addab34374ce48c1d1d32894fe0531656",
+    "i": 58,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "1db9c4ff38c358cf9d774d6d19f494bed6eb091b38d98ff754370319ea4ce6d2",
+    "i": 59,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "3c549345635091006f18bde60be25ce0c9f929dc4276e5fcdc3c030c71adb686",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "8e9b39e8e4437993e0788bf888d4dd488057abf5a4b5129a8c57c4ce49c3ffb6",
+    "i": 60,
+    "label": "conflict",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "4d9813d4bd5b9facf5bf67c360c3964ebd049f60704d6ddaa4e483115a94a5ee",
+    "i": 61,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "5c21cef9646340863f3f8540ca02c4cd64e394a6305295f8a50135e64071c0f0",
+    "i": 62,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "62e72b5e9f9350631e837de5a1a379ba1b4ca45a92edfc53175b201abbdc904f",
+    "i": 63,
+    "label": "insufficient",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "b22f4ed5a1f92d6c35b53dfe8e6e809de5089d4bdde14f03cdb216772c094f19",
+    "i": 64,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "a4b51abe7f742ede1fbcbb4188eac6dcfb8281ca1358fd3809cc5e328789c49b",
+    "i": 65,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "d7014932cdcc61f38b103671b2dddf4f3e7f64c1f47695035f72d8f18cd43462",
+    "i": 66,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "47630b04e492eb7d09378a0c65ca62c3196fc405a2010d3eb37f2f0bec59105e",
+    "i": 67,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "82ced5f9726ffdac0b97d90aa9c064eec6e5e802ebf792951ace08e2651146ee",
+    "i": 68,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "ad2d4520959a66cba9c3c99c93fb57ec73ded3dd85fed382ed7d008e9ea9de01",
+    "i": 69,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "8738e1ae8b1ed0e00a385cbcf042fdefe215bddb1b723acf1a4cce81821c0d39",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "5286c408969624fafaaefa3f7edf0e647de8078409562e2cb6009650058a7c53",
+    "i": 70,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "8a0fcd99411e366766e21e234bd30c1d1ca3c42a72df4efb559679de32a6337a",
+    "i": 71,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "3c4d3b6e5b17ea175b875a7e9be2e79b0714d37ace9e3d8338349afb71c58bb3",
+    "i": 72,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "53aa5a1d88b2628800030d1373146c1a936a3b72d0d2cf60ec4f89d8fc1b1492",
+    "i": 73,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "e62e2b106b2bc0d259c3fb415b24aae4f1bcd1145df426f91712a707f4ed926b",
+    "i": 74,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "form"
+    }
+   },
+   {
+    "key": "d3c542d6809931fc19fb60de8b84378dea2832768905f9981bcf487dcbc513f3",
+    "i": 75,
+    "label": "insufficient",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "1d5362f9df6a61d9ed7095e5a77276c330930f659c169e1ce687d353dd0d84b8",
+    "i": 76,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "7a38a978d6f593a5caf04ed8d06bd1dd0e448e9cda4373a01ee4838c25649fff",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "aa38e561149fddfae9ab77da093a99b9e8c3d01f86e514bf1540967803f990b7",
+    "i": 77,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "b5d44c5c19534312d1ccb5cfb8eff213776752ad834470b877785cc469579de6",
+    "i": 78,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "595a6fd7298cad5feb874c03aa299319cbe2d4b172b3848303ce5ed6f1e5769e",
+    "i": 79,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      1253,
+      1257
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "ec79b8e59d18bf88f4b32b3de1e6e3e1c30175cbdd7626168104ebcc26953c53",
+    "i": 80,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "c480252a61343cfe51fbf5014cfb29572ac2c0ce3898b00fbac858ea62e95599",
+    "i": 81,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "aed9cecf7ae3dc87d59b1e38b6d0de48614064511c01095c7a68798d3420df8d",
+    "i": 82,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "9d570a1485937b047c7ac64b56161c325fb175304d9b24946ab86d17361725d5",
+    "i": 83,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "a4df35e877b6e52240c47f94a55ef9de9c6108cb34926dbc173dd49c292c44d7",
+    "i": 84,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "8d5cdad8cef96c897aef093d522846a77be2f3148020e4e8a231988b6cf9b3b6",
+    "i": 85,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "7731301cb774d48738af05a4309a5d360882b1edc5ce122c823b5179f9319ac7",
+    "i": 86,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "c78f5e016243d70625115a03c8c52929339147ae68aeff5cfed7ae425539b723",
+    "i": 87,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "025f7d3fc5006a33f903d8012d70fb8298aa3fa394ee10f6afdd61efcb58b7a5",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "ff26a5d994f68f0fed86d884be17fffade35e3be4206858a026a471c2404509a",
+    "i": 88,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "c0af1d6627ef2d7aaeeafd60d8ad578117e955c44400e3ec55e92480ae153b2d",
+    "i": 89,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "notation"
+    }
+   },
+   {
+    "key": "ea214fedb028a857df30f7b36c4db158f41df1109b7b3db9fc63e68a5e11113e",
+    "i": 90,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "b69321d9232870c09337c2df330a002abbf978c8ee7f41d56e9cfa6f6e248805",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "645c6509995f33bbbc5ba350fa7412dba8b2efa4a6ef3dcb9caa92b56aa3adc1",
+    "i": 91,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "6e51be624759900609e8fad3cf344672ce64b6556f816fad454dc87481488f7e",
+    "i": 92,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "4264e21940fae7b8498f6d3885094c9f06adeea3bf098744eeb6cd4a1e044ba5",
+    "i": 93,
+    "label": "insufficient",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "07ff597076b6fe813c762a607b16b5a0cea9519b3f37e241480a897fdc49cb26",
+    "i": 94,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "variant",
+    "positions": [
+     [
+      27173,
+      27181
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "beaf6502f68030be8ea62a90e8a310794b61003bea0f5b795e9283e302259527",
+    "i": 95,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "dfe78862e4c398bd14caed6bc19da986c37450978ee0b2c3679e8cad64eaf3db",
+    "i": 96,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "1c0b63e971902d4f4e5a63ef693527c96679c8859d932fbc04415765c144820a",
+    "i": 97,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "6562cdb996a1c60f14cf431cd900af3cb2dc10e99780107e3be5dde98abe73c9",
+    "i": 98,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "d429e012dc7f60cc93f07dd4af7785a225fa6706f95fc874b89887d5db3ca876",
+    "i": 99,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "280a46e07a901c1ffadee2fca722a5d0a3ee885634d2bc0a10ab93a7e9182f66",
+    "i": 100,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "413c332e97b39339d9f9ef7e306952d1bc11f7645b9c3784f8436b3e108f5d0d",
+    "i": 101,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "3827cc226fac00377be8f2d0f44477dac3fb1a9597f43dff6947c7c90df85902",
+    "i": 102,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "notation"
+    }
+   }
+  ],
+  "conditions": [
+   {
+    "key": "574a733b082076247b710961b4788e3b4056744de32b3eedaa22a03e7fdedcde",
+    "i": 1,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "bca4d336080f1672d72b62dead20e5b27cdf384569d684b56525de8995fef752",
+    "i": 2,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      1378,
+      1383
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "fa3c677e672c6231a0ec3518d735d18860569f04bdf2ca7979043ee0e1a7a639",
+    "i": 3,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "725a7ccdf64ba1843a651fd6c422e85d3650bcf6809bbede5aae6577a18ae90a",
+    "i": 4,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "form"
+    }
+   },
+   {
+    "key": "a704ce2854204298e98ff7b848a0cebd7bd1dc6364f39f7d6b6eb0457c2b2081",
+    "i": 5,
+    "label": "insufficient",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "7508c585575c45783f5d242b7bc4cfc941178c33244684921f7cb92d6176b7f9",
+    "i": 6,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "e576f3be7edc47877c9661ad6da721a0351abe83dd6619ba3ce45ee442d36fab",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "c6c411b76d51ede1a05718623417e8e1be4568c72bfd5435d5d4330369d5eaf1",
+    "i": 7,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "7d23be9d3ee00e38de35c754b435a93f406ed933a3b7a2e5b2b2e3f3442744dc",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "235cd85c603fff1745f189443a446a052cca81f61b3ff95913a1e1314a970657",
+    "i": 8,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "notation"
+    }
+   },
+   {
+    "key": "645d43523867f278cd4fa0df03fb485f30d901e114bf42a55cd4e2bbe7465b07",
+    "i": 9,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "dd61d69cc5dfcbaf574c35233da251de1a18f604341f777573b1b3c96b1c5de5",
+    "i": 10,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "form"
+    }
+   },
+   {
+    "key": "e40ee1f7b60da3c454a1b03a50147024745131f231f027f3efcf29715176e68f",
+    "i": 11,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "bb034ff470976eac2e43c709f18ee343c653eb34accf290c67c0bb7119bdaebe",
+    "i": 12,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      846,
+      849
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "5a923ac1f45e4ff9501e135394b57dfbd7ceebf9900bb86ea79cdf890184be87",
+    "i": 13,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "54b915d3673cbc78ecfd6693f88069ddc8cadb9a9e89d634ff70150ac969a089",
+    "i": 14,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "db77e8c5e82df67275bedcf9dffc709842560314c3ca2855faab0be342cd1069",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "7ad0bd8ef34d9dcc9841704078764858bff5241c6ff5c3ac86bc3fec2f377e72",
+    "i": 15,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "1ca92e47efa36c92c5eb341f31f20c4c3924234add8b1494eb385d08b1029e54",
+    "i": 16,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "6358cf7086142590925e42cd22144b70283c87c13e473d7f36bf0a6113d8e1d5",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "2c22f8228843a7d01eb6b69af4b6304142b047ff39e2e4e323890733402c5df1",
+    "i": 17,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "4d39152ce383d3dcbc58bbd235a89d8f820616ad70cf786b7ae9ca63d76f22be",
+    "i": 18,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "e99e3d06be4e042103621adce8df162f971f42d03feef205f7094cd4d7c59f13",
+    "i": 19,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "a52905a8f4410f4e72ce1a618a6065abf06d0bf292e2190e3a3307e576fadead",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "9f86c5a2a3817fb6ca6b62794535fe957d42c0081f2635ff9444a41ced5f4419",
+    "i": 20,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "f7fa9a1ec2e1a35675c71b39f107aeda215cb51a9007ea868016a9594d4280e7",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "4fa17ba4c676bf393d1148d4c342229ddfb606423bf1c608b869dd983238e7c8",
+    "i": 21,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "758695db4eac2dfe869ecb71621e76752120082f54f09d370309ecbb18536018",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "50bb5fe1e53a688661f695a530fb2c863892d77f5d601572a2e196946c91af9c",
+    "i": 22,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "5208805e95f38ed9fe71dc472ae113b86466cf3b5316cc42bc2838d7bdafc9e6",
+    "i": 23,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "2a54ec4e62a13a2c7ee02480d6b82df1c9f77294073d3b0d69c91fb0d04b3c4b",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "99baca36f1172d29b229ea22ee87d41215fe6612183ddf38df262eaaa44c34ed",
+    "i": 24,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "5a2836798969e823072dbab160e2cdb2b1e92f6947747bc68e5a61e7f4715835",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "cf81fb2a99e3e1e77e83d82e3c5ab056d3b3e8de27d295fd5e5b7e374af227f9",
+    "i": 25,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "a0aba646fee5e67abbefb066a25e892e2f4c2b186a5a9a9c06fc47779ba30c3b",
+    "i": 26,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "a52b802dcd16ecec34bc525f8b81595fa4d5ada99701356d5832398ee09aa84a",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "381c32efb33f36d5fa115d019912b4286a3e3cdfcc0def073236b447b603dd4b",
+    "i": 27,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "93ac1932634576113a8b47e25ddca9eca0c5aa5714801cc1b2598f5b90f19acb",
+    "i": 28,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "4f431aab7aedab5e659544f3b42c1c2d6cfa55635931d0487e8dafc24619102a",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "b63f215395e92f46dcd11b0025fd2bd23a6c8f558157942299f96cab9900a94d",
+    "i": 29,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      487,
+      493
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "03607bf5b1c384c6023880a1184aad7d0d4eb76181be189f15d3af51bfc8173e",
+    "i": 30,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "155155694582cb3c3b78956d83b3bbd0861a03acf4d8055ef1c1f020f0592551",
+    "i": 31,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "a8d308a74194d1937e0384a7df8ac126dac04da2864c25125ce89c0ed82567a1",
+    "i": 32,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "ac966465e3ac225be417b4b15c13e5bf06f1c40953eced2f6b096bacc74e9c8b",
+    "i": 33,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "1488c992032d01eff98f5f586a54178e11837a4ced8cf43f548042571bdac263",
+    "i": 34,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "8b8ad3788957a0ebbb8196b7667dfe7ea4e22e0a2b586a686f68a29dce4bacae",
+    "i": 35,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      174,
+      181
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "e79e8e1c70b9eb2d8c82bd68246894baca738978adcdea1e8875593a739b3ad0",
+    "i": 36,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "alternative",
+    "positions": [
+     [
+      13441,
+      13447
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "5fc5cc0dddf72e863e5d25e9d1fd5122ee9a7f85e9a51d28dee6d11957525f52",
+    "i": 37,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "36b3657b6cbf308abedae3984f5438ea8cb8ec79134c1b4c5b96e916f93a59c1",
+    "i": 38,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "d4f73419d5b2143ed61a81b1efdb19915272f20eb963edde842fdc302532b9a7",
+    "i": 39,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "scale",
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "cd012365485785980cd5a24040465f1a73a90959c6eb849e7876ebb48e3e13d6",
+    "i": 40,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "2686bdbae49084f36ff97a08d2dfcaaef182d88c2e7aafda34d5c8de63f0e474",
+    "i": 41,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "5bed47cc8a44bc3d6065be3e5adfa2243eeee25e226de6a8c2d2bc63f4a9c4a7",
+    "i": 42,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "9a253b1463e9fa459b7d14b8debdf23ad13a5e1b7b5f310dd3197b92c58503cf",
+    "i": 43,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "2c8d3843772b2cc8908cb55769fd5195ccf8d56c0a0a33f5a7ca97acd5ded6d4",
+    "i": 44,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "variant",
+    "positions": [
+     [
+      903,
+      913
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "d0ddbe52a58ef654c804ec75bd8c6199fa7fe1e752f629d771ff484d0936621c",
+    "i": 45,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "588d96dd37716a43e99cfddbde203169825fb71fb509a757e2f182d6958c904a",
+    "i": 46,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "d25ed489402e3a526fb8562dc2c735a41348fa13027fbd3b18d55b058a0a4ec2",
+    "i": 47,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "57f3b6847e64b5917f910cefd549441362bcb7cd0e27105b8a0ca85613cecee8",
+    "i": 48,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "2115d09fb6a8e01a25a0932638990acdb41800e6659b001161128f6aa6c99ae9",
+    "i": 49,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "alternative",
+    "positions": [
+     [
+      341,
+      346
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "a0e4d0110df53d5dc42547aff2ad01958df5eae2b3c8cbba0a7f265cd5d45062",
+    "i": 50,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "alternative",
+    "positions": [
+     [
+      2250,
+      2256
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "7d8df2de13e12824f1b389887969559a077acb0f82953db57650f60f40f09cf8",
+    "i": 51,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "bea92c7a38b53e6536d582a88ba60a433b1917e06a5f363729be0af5d5d6cb3f",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "5108d6d8fea1ba5c457386f0f2af0d161f403b2ced88fb8320e711350b123442",
+    "i": 52,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "4208c2c621819da07dc9c7775b991f5846a4b7f2f3735bb43213abd4cf2d4c5e",
+    "i": 53,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "form"
+    }
+   },
+   {
+    "key": "5454d920f505d17bb4b89d8663bf992ef277e62d9d0f5025cd8790e59d4a8769",
+    "i": 54,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "a7759c910938314a90946f904e7053c4617f3a5adf1e2b56cfea6de9b77469e8",
+    "i": 55,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "0859d2f8ef9d0e226c879bd4be722b5eb771ba3d14c8b7299a7e63749651ffc7",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "7c0ce0ad72803921eed8861ec1484d5d8aa16102fa1428b3129696fa6ad2dce9",
+    "i": 56,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "54f0c68d6c6b9ee9b79dcfe560db46bb005a47e8a31e06d6bd2d19bbc6c7afd9",
+    "i": 57,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "b6fc7098256166eeb0b33ab3eb773b74010c748299877bcf420dc325a9805b04",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "2c9c450ad1498b624869dd5dc096647c4c6e83001d5f2f05a4d6efbdf6755418",
+    "i": 58,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "alternative",
+    "positions": [
+     [
+      11451,
+      11459
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "d129eb0f546fd88d9c7073c265ec67cc4609d3c20f0566a11f624905dc4467cc",
+    "i": 59,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "ba41d0531d8fce6df291a7d34e6056e9802bc38b25137b2438a2ba95c2dede44",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "d21147f7a8a16a4a3815c651fcc41d60607857dc53d3f15184edddd1b87cc7c8",
+    "i": 60,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "form"
+    }
+   },
+   {
+    "key": "60d2640eda7995e4f999557089a2ff6afdaeaf8931d49df83c098134df833453",
+    "i": 61,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "c864c474574b01ee1dd0eef0111bf2a945d564647a112208084b29fe1e2355fc",
+    "i": 62,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "4809950edd99d42a2513d0184bc2f63996ad214f16839f8c53972ec6981ae3fb",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "6e477e959a3baa14ba55ceb75d03be7613232e3152b9e08e4ed7e34b08b69693",
+    "i": 63,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "f6c09a531864713acc7bd768ab0b61ccd671905d31f3cec21f0dd638d9df02fd",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "81577178d45a2df8ce79d988199cd0be2dd66ce9072514ed6d989ffc434a4c83",
+    "i": 64,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "list",
+    "positions": [
+     [
+      12295,
+      12303
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "d275d251d66e84b8c762e843eb2bf7c08dfb579c82a15a6837418bc96f52e1da",
+    "i": 65,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "a360422126c6f50bc12b3083c9ca25cbe8812e9a4d75231d60b64f81fa080ce3",
+    "i": 66,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "e6afec58c73d43a6437ea994be3d07d2d0516c57e9d5fae8206196902da7267b",
+    "i": 67,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      848,
+      854
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "003f8f7accaec5b10263cb118dcb1af1af278094864978f199bb8041f2486968",
+    "i": 68,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "7570c12955b96e0a28be4d205a892a7c8fc751faa15e7dc5792f115dad33de6f",
+    "i": 69,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "f85147051d923e73cfa7eeb68453119f832c991487e13d11cec6aa8e76f7435d",
+    "i": 70,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "33a0f9ded3605332cefea940550a87e2cd3f5379e4a7613ffe160eb54238771a",
+    "i": 71,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "alternative",
+    "positions": [
+     [
+      30334,
+      30341
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "62f2282e9ff4126a61336cb8f5f8a3f8a3a6ed4da41aff682b80f07773bb4e9d",
+    "i": 72,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      462,
+      466
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "5c1e457a4d377607231d6794e4a62293dc0ea8124b94f1d740c68844b0d9dbca",
+    "i": 73,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "list",
+    "positions": [
+     [
+      711,
+      718
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "aebe01c787389593f610ee644a71eb7a3ddbc780fb91f83f1e4bfcd84cb56403",
+    "i": 74,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "a65a7432daf51abd386425619bbfced5012593e8873e3f33930ff3b3249d7cc2",
+    "i": 75,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "1546560dcc81e7a0e07e255ab1cfa845ad7b912430669323ec6ecd4a52655c0e",
+    "i": 76,
+    "label": "insufficient",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "2621e8857415670f817ecfca96b0540347d5c380d98ad9997e08bcb0851cea28",
+    "i": 77,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "2d02553cd7a2862b8e4e6ed01e0655c6ac0bcd8b7dac7f7b032baa34ec7e1735",
+    "i": 78,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "0d6077529e43a641ba12dde5541a7d276332dfc8cdf1cea1ef372e404883a0fb",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "f55e313b5210b0995fa813bd5e29b509ae84c1ea92b4fdc4432d57302ec1a279",
+    "i": 79,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "a23594d684575023e23b96fd2df975f6179c9fc7264b1e0f109bc0ddc5126dc2",
+    "i": 80,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "b0f8b719c831cffef16577e9bae1bbbef3257a0bd73d89b06b734955dc9dff8d",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "26078eab2b791ef5f89dfa90c601fcf8954c224c80e6036e20a48e338319b467",
+    "i": 81,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "efa3d32485823799dd56205a8a377ce3b198bbaf22c9f5c6574594b40d1f56b9",
+    "i": 82,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "94241b7358c1748310e67b7af342240a1171cf8d2896c1723fd9199ce141e295",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "92862ca540369c466997bd97ffe4c9411314fae5ab14b99086f6635b66affc45",
+    "i": 83,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "notation"
+    }
+   },
+   {
+    "key": "81dcf71235845e6743e1f8e69b8c67d1bf5161de1633743817af684167aaee31",
+    "i": 84,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "scale",
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "332287eeedb24826ea560a7d493f45486d5fa2a09ebba3796c4a367096ebb6a0",
+    "i": 85,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "546587d6153541e888a537a8c7f20eedd96fb506e939786b55e88dd1b3a19564",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "58f889633826da937e9e3aab8da468c1ba21179f7d1ba684be796d5c82d8fcb9",
+    "i": 86,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "form"
+    }
+   },
+   {
+    "key": "b1f624282d97daf0e7c06bfac472618c073e10d37097ee1cbe1d78ae8d16621b",
+    "i": 87,
+    "label": "insufficient",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "06468ef7adc6571d6ef427bd37f30f6cfcc04d58868eef99d6c227a70961a0cc",
+    "i": 88,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "466c662f00dc0e0ffedaa200628d605593bcc21bca603d9ab4ebe0e0c71f3b82",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "97c490e977627582e0a28f1900ecd480a57c2b5428f8926bfb683a507065b530",
+    "i": 89,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "04582f193cc30b120798b83a86f1f6c193c7801400a90aa7fcd2349d13c96411",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "cdd0b507d0a5f68171aedae92c6b85b85bee2b0657f50280649a218892a556bf",
+    "i": 90,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "4913bfc0110d79aab4bef20c6f60a437b10b16273f6ee62f62ed63d21c2db302",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "9948f995b4ed01e40c86430f37e984d6701a493c943e93615631c2bab57e3f83",
+    "i": 91,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "8b0e14b2e2ccee25caa4ded06735ab7d152f560838123e86310e0090027b312e",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "abdd30acb6b577157e3d1f31095d0bdb121e4d154dd31f7034c3b5f89d5086e1",
+    "i": 92,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "c46b50bea0c329da219610c61cf8b5d319a3b0d0822423e62f003b292e4092f4",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "7e8f29ff5c2c7e7b577d586c3cb829129d5229b368c58da00147451f72af65eb",
+    "i": 93,
+    "label": "conflict",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "5d4f39958031f7e79b47b9ec72e8fad98042753fed78da9f04e1bae977818303",
+    "i": 94,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "d38785f2b308c7d38cf1c932f3b3a0d60d4b2fe8cc54164b63dff34e7f05c6cf",
+    "i": 95,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "f75c25bd8ef37c1551c176a1e9bbd0f1274c7de86b3160ad079bd3fe2b37328d",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "d35ed9ad9f4fe323ae2205fbf40d6e8b048b0ef360973129dff606ab8bee3d61",
+    "i": 96,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      1337,
+      1343
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "680d3463f7b7e4f0707649c7be97f70005f5402c40253bd9e4d496ae628dfb54",
+    "i": 97,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "3dfba2979cd083489c29e9f30d0d998764289c02778859f4c11e1df9aeea2b5a",
+    "i": 98,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "bfcd952626ac179cb9cb098316ed6ea8a75f48999537ece911a85f2603d0360a",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "a0bc649b43691277dc5cba4df16651c82a343bb9863a8526dda1640ccd9472c3",
+    "i": 99,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      17238,
+      17243
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "da0fc2137a683f254b97f3fab6effcda1382a1b29e29b630a8551caec9c72733",
+    "i": 100,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "limit",
+    "positions": [
+     [
+      1098,
+      1101
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "4a0b99999bd9275eec45b68e0cdb4a6383e00feea57a6674975105dbf9e2ede9",
+    "i": 101,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "339515165d5f5d6c60e889713733fc99e7e6751147571e1f9c5a4dfb99a1d2f7",
+     "before": "insufficient",
+     "after": "insufficient",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "aef8402c74d096d5fd600f6dca541837b2d03cbaf96e33dfdce29b6e8892a7c0",
+    "i": 102,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "299fc440be71415400183e1f53a1ae64818068fcb174cacdf833839cd27b1cb5",
+    "i": 103,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "list",
+    "positions": [
+     [
+      10750,
+      10755
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "f32e9f772d73c57d5e1b6a147f276e6939d05a4476b6ff66d4245c777ab35288",
+    "i": 104,
+    "label": "insufficient",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "list",
+    "positions": [
+     [
+      455,
+      459
+     ]
+    ],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "ff64134cf56624c8ec59f580816069f6395800c0f697ca375c673dffca6661ba",
+    "i": 105,
+    "label": "supported",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "1f9b34320256cf6dc9bc6e99dd4e48fdf8cb6281d2440b5d44384b07d7203c7a",
+    "i": 106,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "5989f4231c992a147eb3ae40d63e4542f8fac36f81975943ad78e22f262cb8ba",
+    "i": 107,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "356874cb4ddf7b3f2868238a2d943c99d6c576dbf3c8535033c6bb7a78bf827c",
+    "i": 108,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "hash": "69e4a063cdf26aaae28a87191db0cd435ed2fcb414f1a6da339ed5794e074eeb",
+     "before": "conflict",
+     "after": "conflict",
+     "same": true,
+     "positions": [],
+     "bad": 0
+    }
+   },
+   {
+    "key": "1a83da15a271eb9a718be295118317093d32e8899c615b129000ec68041f1b0d",
+    "i": 109,
+    "label": "supported",
+    "before": "supported",
+    "after": "supported",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "qualifier"
+    }
+   },
+   {
+    "key": "e57ed232216c0468f4700e05db0355dc39673c919134cc49b6e5ace02c417df0",
+    "i": 110,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "c6d4cacc612c9ee388745097d53edfe1c5ed9f19d8f79b5bd184bdbd6f6ba054",
+    "i": 111,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   },
+   {
+    "key": "5af8292c36cf0a8c08c9f506cc712beebb4cee0ba2e4ce20e8daa6bb72758ef8",
+    "i": 112,
+    "label": "insufficient",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0,
+    "trial": {
+     "skip": "support"
+    }
+   }
+  ]
+ },
+ "new": [
+  {
+   "key": "9afee05507f32e22770c165c00357bee8018e6eedf7bee7a26d50ddaad1b4573",
+   "i": 1,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "e7a2fade5789978f0ffbd2ebf162e2797d55813e56730a94aec43cf45fddd751",
+   "i": 2,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "alternative",
+   "positions": [
+    [
+     473,
+     480
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "508742f3422750845d51a41501d6b0345a271ac088064a4714e8c030ce9946f8",
+   "i": 3,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "03b5228dbbcc6c2ec108aed44ae028e30bff0b3b94bb1415b91749944fb54bdc",
+   "i": 4,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "d7ff0e1eb60d79897adaaabfd38cdae49593f110fe02a92ac317bb975486a6ff",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "3494b77817310b8c592788f205c53182c9e8dddfc8e42ee5b88df15fdc74e391",
+   "i": 5,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "c770476801e7dd25d3ef62266a086f6d57b155b2f95fb1b0eab66a2957d16d19",
+   "i": 6,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "scale",
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "e10b9a5ce293eea88eac7319aa6728d66eef12c40424f26d81ebf2a7ad11fc94",
+   "i": 7,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "notation"
+   }
+  },
+  {
+   "key": "28cf484d3c51114668ffcf9516bd404d5eef3c872916a51c73501b3240673624",
+   "i": 8,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "3ca38672007dcc73e563d33a9b15068681b280169ef2afa0e25b137706fcf542",
+   "i": 9,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "abf739a372bcef479ed1dde5d01d71719f59e48aa9c2e8d5a8223af5ebb17cce",
+   "i": 10,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "ae272bbbd2d21a76b532a7d928b9c56f8b3ed842715dbf7451972c6d692c10ae",
+   "i": 11,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "notation"
+   }
+  },
+  {
+   "key": "749c260ba14337d8516f6724c22a7ae7117ae7ffb1e2c0e4e1e22bf05e326775",
+   "i": 12,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "2affbda0f690ddf3b91baf40cd4ad7b77dd0a4ec368f2cccf9fb41c8ab3402c6",
+   "i": 13,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "e42f372bcea6d0b51cea13933ee4559344a58d4275b1d7f80180ebb91be0f2db",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "53e16e428b96350f2852ebbe6eeb506d90e59c56b1e25d18adfb620236786eda",
+   "i": 14,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "8130050a15c7680ba0a0a50e1f0f266c6d2acd289c004300a25a7c1d952327f5",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "c0e4d61011ff87777f5dbbb74419f5fd1f341b996f5745b40bc1f349227822f7",
+   "i": 15,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "218253e4c4b6955993aebba6d4659e3cf0be63ac9c922d6a388b5b74f882e94a",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "bcc215ad62ea8449b3c82f2ec19f50672873783daa1f04676f5fe39f831dad8e",
+   "i": 16,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "21d496c47837dafc1538239942a07493a4e1cee7fe4f9706cbef9c41f94f10da",
+   "i": 17,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "9370acce7e7100a0a54e202e84234ba826aa17f692144292f420501577f089a3",
+   "i": 18,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "ddeb6a6d227a62f4d24a7e8172a841f86de09c957bf737a72104ea3008844d3f",
+   "i": 19,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "79b81c62802d44d16b4c33d3ab3c0cffd055f13a1446971b92c8301eaf0daacb",
+   "i": 20,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "e4fa4420a66d40436ed053d5879aaeae5e1d83e5bcace35775e6421750cc08a5",
+   "i": 21,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "ed5b197fbb96509431c8acd90fcb25f6fece2e8868c0a46ad3c3ad93ced07489",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "3b5a738e6f14aa30adea0a337eea64436797846bf17a3a536e7320acaa4454b9",
+   "i": 22,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "variant",
+   "positions": [
+    [
+     15067,
+     15075
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "7edc645585a5c7d0f30730a6e703073cdd319b73cc56302a7fb58ad61b9f827e",
+   "i": 23,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "f587fb92d31284d327c4153b1fbfed284ae81c97bb5b321f70fb388f008a1b30",
+   "i": 24,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "a63d6dfcfdb1740a5d16f95460ce5655356f2b4cdfd83da36ca77c24c2c113cb",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "735f9e532ca07591ae5799f3bce71ffb30de966e321fb985a1804e59c2dbfd8f",
+   "i": 25,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "11e1dfc5ed2ca89cdfa5167cd4ec70a9c36e55f19e5fd7dcd39738ee51ae242c",
+   "i": 26,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "c8503531491742f2934d0d3c3bbc81b07fa007a662168235a57e55b8a53ec414",
+   "i": 27,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "notation"
+   }
+  },
+  {
+   "key": "35833616cdf1cef4ca546e7bb8ce91461a125d4e47e80f7fc51e8d74d10e7c5c",
+   "i": 28,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "f18b77b3132fcc51228d6f8f5d54057f55c9c3f3e360eb7b806d9e004cb829fe",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "df78475be1ee0dcc8c6d6ae818c8c6d7f5295543eb1a67ba4c214475a9cb5748",
+   "i": 29,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "d4fcfa679b1602e99c0d21f1ccb7b37ddd09602b3d2afa252f486d6c359399ab",
+   "i": 30,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "limit",
+   "positions": [
+    [
+     468,
+     475
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "10c52aac9a70c872a8d73a13e19e2f3157588aa2cb701e39120ce9328eccee1a",
+   "i": 31,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "54dbb1be6e61b74cd6e56db3817ae39602bd65f3f59994f94543feaadb54ed10",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "4018d78e7dc72c5d731627c13f07d11c1dda7fbf732d2e7059d209211d948f70",
+   "i": 32,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "82905bfce1b9116fc881251a9fa06c00d90b32d7eca691e3212b8ad5657bd419",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "d0acd93a5f16b07857f1abe1ce012335506704add6a19d11a0bda10dc24fd1a0",
+   "i": 33,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "606eaa512107d6d32d6a9c64b85d485ffd468d75d81f65e3e92b997dfce3a79f",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "7b3390fb5f69e4f98029ac04087815e5c8007f6bb9475f6aa3b8a46bec895378",
+   "i": 34,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "5307797356ac6f1fb157bc70ee729f20f0fa611de997162f8451dcae1193e40e",
+   "i": 35,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "b745dad6d0ef85055e759a34abd3ef406eac77981ec7cce9828e011d0745b111",
+   "i": 36,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "3fe5b882ba50b67a90932bb394c1217f5a0889782754647a9063239e93fcde50",
+   "i": 37,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "108d9142cae538c618f3df1924f1074f38d12f2734af4cfbeb8ca2bb90131bdb",
+   "i": 38,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "0539a00ebb335d09116b2ead5805708c0a9e375365ab4c7f4db0e2da523927a7",
+   "i": 39,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "108fdcb6710f71611495bbaed09813ac5ce57f92de2d15987d8f024b9c6521c3",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "9826500634d84c069315ae50280e5cf6d083a18489a745f6febe1dd8680db17c",
+   "i": 40,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "d16bad43d94eddb541af8c4281864babfee112e69cedc0be99d5c622b04315cd",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "2ca50f5aa6d145f55b4d4125300bb8b50b1b3246e0a885726fb8f982ca0ce744",
+   "i": 41,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "alternative",
+   "positions": [
+    [
+     1756,
+     1758
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "6171ec9f4c9919ba6f0f38fd0956a540ddea991f01ce01fa1e3b544806bd0162",
+   "i": 42,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "6524fc1da4a98a42a6a1bdd1f469d09d83acccdbed8e384729e85183461fc95f",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "cc9ad61e45e27b57a3f2b89408caae4ec1ed006e6eff25e75a798396a078dfa4",
+   "i": 43,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "eab703c87e445a149677f3fc8ffcc4c1de727f035d30044d71cd1422fe24bfa9",
+   "i": 44,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "5e644f1d2c1ccd205941659b281d7072e3081b1932516023b42070b5f9646e87",
+   "i": 45,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "26ee04830d4465aa63733fcb777e687a38477d475bd91eb82e5cf2ec0d6a358a",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "81173eca330eeda3d46d8a288868783f847f445a0d5cf42bdea61987ce632686",
+   "i": 46,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "1525e91a3a91d666be1633de798f3077fe9f113d5b701c80533e6a2844dc6fec",
+   "i": 47,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "966496d515a33b8291f45001e2bc1dfadd99f13b200e2559cd82d4ba61750d28",
+   "i": 48,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "cb4c3b381157ac80dab7b588de1ba03f869a8911cd6c4dfe78f153e7a5b22218",
+   "i": 49,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "c620a0d19d5c161dd1558f584cf4a52b887c28d9057c79fac0dd3fc10d61ca9c",
+   "i": 50,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "alternative",
+   "positions": [
+    [
+     645,
+     651
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "b95fe86a4520148f8656c237553d01b8a32ca8b6a7d2bdf5dd763c183e60e429",
+   "i": 51,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "7983766239d573ed7a1aa1cf09708f7c3203b396e3417fd51a69d7eca1c18d38",
+   "i": 52,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "c40ff9492fa3aac889c42a480d1776a535f79528e2d733aa8f9d7a874e5d96f7",
+   "i": 53,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "cc03f63afcf47c2d36a73dc789f42fe0fa289053259461d07bdedde2d8f4fcf2",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "2b93d0427aa2aaacfd600bc1ee8f742f50fa32acc04c4e4d71752a0415006434",
+   "i": 54,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "c4ce0e7e2d427cee0da932c4589ea5f008afb2b1b3f201ead48571a65d5e3a7d",
+   "i": 55,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "f81b2d748ab1e1dea5294c4684108915c225e12a35643077e89f2ec6d5f4c68b",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "b32555e2ea9f650ec30c63d144fecd77c17b40c04bce1a857d559d8cd0e23472",
+   "i": 56,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "d0beb9a3b7bfbcbf7739c72bb6eb58d0fd55ff9574c14dfbdbff16b4a2031f1c",
+   "i": 57,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "d78edd1f88f1e9fc0dbde28bd98a94d6d9885c94ef34a4d3495b27e1ed9ee2f1",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "4798b2a6cfbf4f568a3993186303236881523a7e75615ed300bd0db1c98e7ff1",
+   "i": 58,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "19bc32910d3737903b4f76d162d974e9127e57fcf45428755063b8cb23a32226",
+   "i": 59,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "99a0618304b3a2d4061b0f78e2d04dd91f7e23606be8a147377db9cbbc8930a3",
+   "i": 60,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "39101463e84c1390e464cc1c859b71ff58ca12e53948d8c839f1385d75e27f26",
+   "i": 61,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "77bc09f4d1f3c9f6fb91d28ca7345b7c2d6bc2a63973de22a69ca76cf2d693ef",
+   "i": 62,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "form"
+   }
+  },
+  {
+   "key": "7897c4955ab18dea368e9ca3033d3d08cc066eedf2147f8add0c2ec44b826e26",
+   "i": 63,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "51a681c8a4087b09848f1ac4bc5127083bf43d6fdfd33746de081cf8286afbcf",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "a60ea1fe99b0b2a4af61ff2e945778dafe273a50660d569dfceb471603adc700",
+   "i": 64,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "alternative",
+   "positions": [
+    [
+     820,
+     824
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "d2d79dcd7c4c0f8de7e8e4d78f8a8b46f1345de5fd6958561de0a1a946e19dd9",
+   "i": 65,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "7763dc06bbb8d85adb5cd5016f2f697e33ff9e656ed1184a36def5606f455d96",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "6bd99f44e0f30eb34d49dc493f8ee7ae4cc936e7bbc2607fbd6286c9fcc89ed9",
+   "i": 66,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "9e62e477170789ad2a6ddfffc2dea742310b05b0c4a49bd046daa74df602d3ac",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "e6e3e6f29920cb0be8f656dd2c6a57e35c4e5cd414c31cadee71df5f67079b38",
+   "i": 67,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "e06c306a92e82d4a2329508ae7101cece9dde62173aac15b4ce7bff370bdb5c3",
+   "i": 68,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "7e32f67f9f64ed5915b02cccc468af3eca6d8d2bba0636a1ba9dfc418b53fae8",
+   "i": 69,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "f752153aef356132ce39a68da7756fe85aefdea1f786954463fa997540e3d579",
+   "i": 70,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "a60cd56b0b9a92ceeb852b92bab2a1812359137777e85b2b500ed2532c171884",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "16aa0766a86f6375ff11e778e54a62e333acd569ca91a0fdf4eb6c969217b183",
+   "i": 71,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "companion",
+   "positions": [
+    [
+     1163,
+     1174
+    ],
+    [
+     20864,
+     20875
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "410a0f03ad2ab85345b54edfdfeb453bfc28856472a064bee08d478ab8025450",
+   "i": 72,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "2656493aab7cdafbc730d5e68849c250434e080701ba17193caa8ee42108f31c",
+   "i": 73,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "ddac50143c1d02b7e317199e12d0f232febcdb32f88d8d2d926461057874aae1",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "0047bc8e31175fb4bac57ea9291d0af8951c05aa59514a7a1153ea8a10e3dda9",
+   "i": 74,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "e980d6a3fbfbf75cbc3ce79effeffd660b0216e71ed05997da072df7cde67f56",
+   "i": 75,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "list",
+   "positions": [
+    [
+     26698,
+     26706
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "5f1e908686fe5646c2405df7fcc648d97c465a4dee7e33e43b993d899b8413d9",
+   "i": 76,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "a9a3c59eaf40e8c13c6a8e77ebc690086b8771bba34bdf954cd5f3ba3a7decd0",
+   "i": 77,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "02fae9ecff11d2f68234a1d3bc4b148991f9262cd2796b4b4dc9e652c0ba9b16",
+   "i": 78,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "fdaa9887660289c3a4109dc0cb97f0568db68d3912e283adaa04e31c8a68c718",
+   "i": 79,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "cb061d2bde55fdd026276427d9102354495c9b67e4bb4135108ca34f06bb79f5",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "091e16ff2b70afa072fe18f14c9383476b39509d751dd9daa70bde2dd677c359",
+   "i": 80,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "911558d54542f16929fcd178e8cb4c2f0deb84fc1d37b5bcce62faf1627821fa",
+   "i": 81,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "1901686e7d42452a734abf1e702a12b979deee056a29d8ab9894b9ce7d2cdeac",
+   "i": 82,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "bc8d110fdfb0be532476821e958f9cdd1c9b61b7952d5c93576446200b5ee53f",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "7ad2f111a3f223a602c376b6621ffcae00effc454abd9c69500654f886acd8b5",
+   "i": 83,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "f8d31f79461a8240d5614c61e59d162dc5bc6f6817cdb69cca2d663e967bc1ab",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "3c61b0c8b0fc3737be462f69c59a94ee01aef3549511f435c16cbf3a606923c6",
+   "i": 84,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "af6cd9825c86d428809d324198d7f962270cfeeb9f3c4bbbcfd067c22946bda8",
+   "i": 85,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "5723fedb33691c340efd12659628ddbb0c6f9bc46923e66648f3e4b0632cfe92",
+   "i": 86,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "5e4d6e9e2c59ed252dd35d87163e98c9cabde7749b899fef2fa2bb4a037c4e4b",
+   "i": 87,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "f06fb91052099b69615d2a0f482e42b15bda983f79c17086ef6e6d011e1a0d33",
+   "i": 88,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "61368b64f3bca1b114af2585ee62555f39ee44ae0a80cd479bf386b3857e80a6",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "56b6238eb4374370538234bb2b46d083506b8691bd11df486d4e5d302d04a6ce",
+   "i": 89,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "993e1a29606a710f14c90c996bcd7ee5b209aad8c24c5e40dca1a51c7fe7ae0a",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "9e265f23af265be72b24039174b9155660fdbf5aecad93faadf1926c572e508e",
+   "i": 90,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "variant",
+   "positions": [
+    [
+     252,
+     257
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "5ac44967c626af96080709b7451bc098fa3698938d406e1b13a8453f61119c85",
+   "i": 91,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "alternative",
+   "positions": [
+    [
+     1861,
+     1863
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "3c74555f34851d93849cf056b71a376a087d02aaa3990a3a5fcd76f0dca7affe",
+   "i": 92,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "limit",
+   "positions": [
+    [
+     676,
+     681
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "5583cd4191fa440861bed3bdf6af91ca93514175e6a13768b923ad5cf076e7e6",
+   "i": 93,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "ede0fc4e500784165ace3742c8f480d63d3791004d843c6f97eb1b90a49de217",
+   "i": 94,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "461de409f9651b78275e9e254f34d9ae88f71d3f554accaf84140de721ea804d",
+   "i": 95,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "25afd1ea0fb92c9754822e28af02eee9ef8f7e7e8986e47f8b346c99d6e3575a",
+   "i": 96,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "variant",
+   "positions": [
+    [
+     1035,
+     1045
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "26ca06581fcf72992681ee1b2570f9ffbe4357781980288c2302ab6f9427c06c",
+   "i": 97,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "d546ce3119cde1666e31b50a4b1681454e0b2951b7271a7cb9ff4e8d2a4706bc",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "f9a68787e67178173b29a89e561dc67b4235ae4a124275c71b8b4ae792b7feec",
+   "i": 98,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "3baa4b7679cc5e3f6c0af8ca87c3da013c5fff89ad15d66f045a54190d4bcfa2",
+   "i": 99,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "12428691816136721280969d349635f591ca0fc4ba2ab628ba048622c390a087",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "2fb7455763f717924dbc136325ea1ac05a55e7c0ee9bc97057fc841ae0c6f6fd",
+   "i": 100,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "16b612bcd26206fd7ed17d79d2a70a630ff783e45529017a2878edeae14d5697",
+   "i": 101,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "750e609f073c84a4ebf19c26eb8561cb9d3c2f6d5232527f27bf2c21ecf60ddb",
+   "i": 102,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "d440b653465057f0d69ee2f5671a4dfd5da8507fd8231c469c783fe9ec97fe32",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "48ef725f79cae29e3a05b1417cf1bb212d7383f13fc641aa2be276b24c13089c",
+   "i": 103,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "96e488d2d7491ea4d0be4218175965d0b79785e25f6fe5a41c1328f7a98a65ea",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "list",
+    "positions": [
+     [
+      901,
+      907
+     ]
+    ],
+    "bad": 0
+   }
+  },
+  {
+   "key": "8cf73af3e814ed0981a8781eeb4a28cba96f4d2fa7c47075f762ac743edd305c",
+   "i": 104,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "789fc010db36ff614882d726580a2b09e4c82ff14ef53fb79c91b88cb6713706",
+   "i": 105,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "cda5c0719591a281ca08934a3f275b27864c87a4c783df452a0c5f56f1d4efe7",
+   "i": 106,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "6a40db43ce680f7c06e373fa1a20fe5b80e66a5a2aeb88cb441c0742ec3cee23",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "84091d0723d1f7dfce337046c0fbf52f7927427bf74026ee62494e650e1a0801",
+   "i": 107,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "1a523938ae3af5631eb811bf85ab2459b765d7824fd39534664319d72acc9b35",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "c5fd73ee44ff523834c21d21bf27072a68b03e379dae5b07bca42c5fb34fe791",
+   "i": 108,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "100634746f0ee632361251e36faa82dc79ae095d832258691d6b8e2c2f7ccbf3",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "f1e04bdfaf0d295e508779806b9b4b24e53e614477faf462bb7727616b00248b",
+   "i": 109,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "limit",
+   "positions": [
+    [
+     440,
+     445
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "89fdd6567fffd8def249ff72222f1a2f3ee7d873fd9c41e01d0650a5e837d9e3",
+   "i": 110,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "d1a669ca398097b2238c6d4290451c9a1d9ddc90084f9bbac044fab5de39cfc5",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "f6820b7ede6b778e04f58226a9ff575cf5261297741bf17cbb23971aed2a515c",
+   "i": 111,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "b45ff44f597fd81d66aa336a67b08fb1341fd4b2f1aa6ac2dce999a3f88ac126",
+   "i": 112,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "456add5af1ac062030c82a7cb62039fad657fb98ee3b12c47c5df0bff53f0a9d",
+   "i": 113,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "4c755b7f15e97636ba0a05c8ce53c3c49bd77f3d47194c7f35f65f07a866be9b",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "6f596e854309f016ff7c7fda7c5569dcb03001202418a681c617a03718e696e2",
+   "i": 114,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "list",
+   "positions": [
+    [
+     1173,
+     1179
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "082a3d17f0727b4f5973fb97860ad8987a313da6340095ed3151d414b45ce1d2",
+   "i": 115,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "86d78fee27cbff6cc5e22457478bea85d1aff3d847a19e076737d44971c09423",
+   "i": 116,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "0559ad825e34b11d53969904a45415e5ca71e38a936d3cf4822ba5c1a706288c",
+   "i": 117,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "b237b2517e7601900fbd093f38b34cfc4463e82f1aa0997a7c4705cca00a4f99",
+   "i": 118,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "list",
+   "positions": [
+    [
+     22886,
+     22892
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "7f095f904f5aae5f031854a04f3a2dda551cf3026e27718baa1eb11dd330b6c9",
+   "i": 119,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "17ec64cb5cd0498e63aa74ad738e9b5462506237646517b6efdb92a97510acb4",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "e8d7cf296181701c36fb51b0b52316f3701d14e34ebe68793bcf677bbacc6ff9",
+   "i": 120,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "df40265d42b066ffe6b7c6703016afc0270c6f3ad129a3892141ecbfdb0c99fb",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "75af0df097d5ac06cdc28f407536c07b6e459fc8e433ca424ce618e95a3cece6",
+   "i": 121,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "cd5dde1aff19954a3c928a3c26f2b50c2777f45b494706ab8d699508135a84f1",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "3df69bd4936bcf8931b083f1091903ffe0d7af1aedc690b9a3b112533202c615",
+   "i": 122,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "aac1d1bcb1c2e98ed027022dffa4ec735faed5a628db80a4a52dbf46d17e7dbf",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "companion",
+    "positions": [
+     [
+      1266,
+      1271
+     ],
+     [
+      6679,
+      6684
+     ]
+    ],
+    "bad": 0
+   }
+  },
+  {
+   "key": "38d4477c1d2a894cb3885b2dcb8bd68e5db9e5c765c7da363e69a10c4297670d",
+   "i": 123,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "a32522363fff0c2f909f88f5727b757cdebf30810ce74e6a4e6cbdc3e2de4575",
+   "i": 124,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "11600655bdfe3a59383954e1fabbd8c2259bdf0e40e5e5261d193007ba598a8c",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "3864fe773d3a83802428eee57422c9ea6d4b6d5520dea1fa2dee9958e226a9e0",
+   "i": 125,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "variant",
+   "positions": [
+    [
+     16480,
+     16490
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "b9d344df3dc1ba5dbffd83c636cfa0c94c4e46aa4b6becfdadbf1b0ac0fc1762",
+   "i": 126,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "6adc8c343734fa621580d09ddcd3996b6eaa9977bf88b477fc4e9e1eebcc2842",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "e958dfab568fb4e51ba47e090f3c0b352d1cca850ff70b2c94425896867650b9",
+   "i": 127,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "b41211213e1117ba227f591f74d0a49a578923a87e22d4e0d9433d69f432844c",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "fbd123f03116ff6823f67d9930687570cc272420e875e99af69496fe70c063ff",
+   "i": 128,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "notation"
+   }
+  },
+  {
+   "key": "3347f3785d7995b235d09f15188456a5236fabb06642b896a4e197c467325b3e",
+   "i": 129,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "c3915ddc67b34600eb4e8c8f1286e57ad8d7eae4db4250daa6c92c8442d9f0ea",
+   "i": 130,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "form"
+   }
+  },
+  {
+   "key": "a1d007f5dd562c871476d678db36d79beb6721ae47851785d6b5e97419a18a7c",
+   "i": 131,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "32db0fa50317e6b30666afbbcf7347db81143d2317d81c0158c0bf34aec35222",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "bf3c3a4982b19cd25198683aa658797a4b1675249137a1da603abc7a2ffb9da3",
+   "i": 132,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "c7cc7774abd055bbccba0da4c1dda7b42074080c832faa7caef7d2a75a64d41b",
+   "i": 133,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "71b7990fbd492df43456086ed2f2550ff5020c539ff5c72730141a0b440b4f8d",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "b0854a796f37bcc0073830b23e9dd5c7e464b7d3cffb955bcb3896723c3743f9",
+   "i": 134,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "dff400423e2cdf58fa0ea01c2a7df11d8735867077b4d1afebc11190c3ed14fe",
+   "i": 135,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "variant",
+   "positions": [
+    [
+     137,
+     142
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "1fb6cd2956308cc756e422896e38aaa7374b406494c9c40e4b3f27938ebe3f17",
+   "i": 136,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "c9aa97ffbaf2274ade646e6d88769ef620379bbd73fe971146b69cfd7a19b2e4",
+   "i": 137,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "4d26952bde7f1231d6e2b8880cb5c0101aacafcfbfc5cc1e315daee8d66ac88f",
+   "i": 138,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "a6e68b1ed9a844c1eb6864b7bd7f7a653a3445364b3dd798ea5475cff3e45843",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "variant",
+    "positions": [
+     [
+      21370,
+      21378
+     ]
+    ],
+    "bad": 0
+   }
+  },
+  {
+   "key": "f63925750bf046175e1e426723bb1bd8728b42a7b18a7ab3089f1b6fe4736788",
+   "i": 139,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "b12261741e6fb608e667b823774d1303902b8a832d9dd2fc919787f7f6b4edbc",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "37801828d72814d0d623bda6b70a57318fad2340c7de1634ed7c2587c4294a26",
+   "i": 140,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "ffe786ae880b5c997855c095d07d65ae4e1c37ac496f3698d442e7feaf62eaf7",
+   "i": 141,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "07fb40c563bdc7522ffaea2cc1789c19d4ab2fa6ebec988274df5978ced1041f",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "79082d74ad84e351445986f86fffc5324940a4cc3c473ad25a47f988818f2eda",
+   "i": 142,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "9b5aebff4ca23c79cf720df0eb566b6ed1c94854a4eb4a61b57d026fba756508",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "91bb8257c9afe4a15c6ca3c9fa2bd794c699c5d535098875d44a4cde5033d01d",
+   "i": 143,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "24502bda1e02bb5e35acb2af6916439943fc2a2f258dedcd2084c83fd9e79942",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "b654fe2b5fcb6b701d06b45571e1859699b33238bfc4b5680207759fd6214b7f",
+   "i": 144,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "limit",
+   "positions": [
+    [
+     9635,
+     9639
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "edff64e6e2b292e513eed5d1313bc5a31ea7f6325db0db644bb5cee355f79ace",
+   "i": 145,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "50cdd732b8320536f39a0e0fe21b615fa0111874924824705e6d553c9f31ee10",
+   "i": 146,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "3c4be27bf8c5c2451f41b3b55cb9fd8083edf46ee8492a13b1f27e65e56d83e4",
+    "before": "insufficient",
+    "after": "insufficient",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "e260593f44a06696265e38548107329ec0b4be8e512ad2a9d725027e16ac6b22",
+   "i": 147,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "limit",
+   "positions": [
+    [
+     234,
+     240
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "e91f9e8318a3f5ef7e694995b5dc611bb9895ada6040e95cbfe6586641dbb2fa",
+   "i": 148,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "1001e5708abad6b648fe7362191385445159048d155876a383359ddcf86074c2",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "b481d31eda7051ef625f4346200185983123c3e5de59be5e79ea71ef52b11812",
+   "i": 149,
+   "label": "supported",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "7ed5e4093630e78d0997f6ad5f9b62951c9d53e76aaf0ffabe29d258d1752789",
+   "i": 150,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "3237c5972fcf76355d61e87d3e3819edee4d180c1a72043faa17c64461a8a702",
+   "i": 151,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "2502d7769fe93e6e0a0d9b090f4bc705765b5fa9ef168f1dae83bf1ab20e8566",
+   "i": 152,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "b50493e1562e7781fce5e22101c212399302a6c7a798495ae940352b7f228e22",
+   "i": 153,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "conflict",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "9ad5fc9b8a3cd0acb6772e7a995bf2b9a7e3092ade5b9606696f2472ae4dd95d",
+   "i": 154,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "4df51f85020d5f6cf7113c9be86de0bc937aca121cd0075796bd52b24069b01f",
+    "before": "conflict",
+    "after": "insufficient",
+    "same": true,
+    "reason": "variant",
+    "positions": [
+     [
+      541,
+      547
+     ]
+    ],
+    "bad": 0
+   }
+  },
+  {
+   "key": "41507eb874325729d729cb8bf6b50a575dc882505dd7f3145986174f8dfac052",
+   "i": 155,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "1fd50086451e2103456a6a23adfc115dece2558694945ba99f934820f4793383",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "364f7d6ff275d26325c555bf6bb1e2e34369e0f4409a0a5b1d1575c6c5b7e53b",
+   "i": 156,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "scale",
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "4e7eaa0d705a1613ba95357838dbab9a40fd66d1ea91d821d2a7efd1eadc3f19",
+   "i": 157,
+   "label": "insufficient",
+   "before": "insufficient",
+   "after": "insufficient",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "22700301d90649a6355ea651feda49d4607b087a35c5d83b7929a9fbffccee38",
+   "i": 158,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "qualifier"
+   }
+  },
+  {
+   "key": "1df01abca932b04f1b1554e9366f757d78bb7eb3b41b8ca73b6fa5923cc855d6",
+   "i": 159,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "relation",
+   "positions": [
+    [
+     1511,
+     1521
+    ],
+    [
+     17850,
+     17860
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "049aa47af83fce8132016cba5de1e9fe755548ebf326cb39eada98b31210581e",
+   "i": 160,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "c2232028f49793b4c41250d5e6b9d475d33b9251cfee94e869766bcc2a9e92c8",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "b367bd2d893ee35a5074ea6b05ffdc616a3880f37d87d4ff386e8e55bfecb9aa",
+   "i": 161,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "08da2b10f3c506d2ef477dadc903c3b47565e087eddb4b10bd7733b28180d215",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "67075ba3c576a00f329e261029a212e3cb894844e73270373bd3819e89008ffc",
+   "i": 162,
+   "label": "insufficient",
+   "before": "conflict",
+   "after": "insufficient",
+   "same": true,
+   "reason": "variant",
+   "positions": [
+    [
+     1799,
+     1809
+    ]
+   ],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  },
+  {
+   "key": "c6fdbc8cf28367becb6cbb7d8617691d3d4439bf3afdecaede860e7954108f27",
+   "i": 163,
+   "label": "supported",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "hash": "0173db229b905cacf18f0f4eb625c468c44e4d5a76ad7cf3685b5eb723ef3eb7",
+    "before": "conflict",
+    "after": "conflict",
+    "same": true,
+    "positions": [],
+    "bad": 0
+   }
+  },
+  {
+   "key": "9f2b5dedf0cc510c2b78826abca6036604275f28b67b58f619776bb4ed406660",
+   "i": 164,
+   "label": "insufficient",
+   "before": "supported",
+   "after": "supported",
+   "same": true,
+   "positions": [],
+   "bad": 0,
+   "trial": {
+    "skip": "support"
+   }
+  }
+ ],
+ "seal": "6fd9e9211692b27deefcf5a7e6d1801b968db68689f43e673ce906392fb4a1d9"
+}

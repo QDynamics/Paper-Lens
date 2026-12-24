@@ -1,0 +1,7781 @@
+{
+  "fingerprint": "5620ebc93d4bf1d5314283248c98676bec9fb357afa5632810921a9546d42f25",
+  "n": 50,
+  "windows": 48,
+  "groups": {
+    "研究概述": {
+      "p05": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 1,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 1,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 5,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 5,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 5,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 5,
+          "clipped": 0
+        }
+      }
+    },
+    "实验方法": {
+      "p05": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 3,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 2,
+          "clipped": 0
+        }
+      }
+    },
+    "non-overview": {
+      "p05": {
+        "quick": {
+          "n": 25,
+          "compared": 25,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 25,
+          "compared": 25,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 25,
+          "compared": 25,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 25,
+          "compared": 25,
+          "hit": 14,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 25,
+          "compared": 25,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 25,
+          "compared": 25,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 25,
+          "compared": 25,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 25,
+          "compared": 25,
+          "hit": 5,
+          "clipped": 0
+        }
+      }
+    },
+    "定量结果": {
+      "p05": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 4,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 1,
+          "clipped": 0
+        }
+      }
+    },
+    "局限讨论": {
+      "p05": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 4,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 2,
+          "clipped": 0
+        }
+      }
+    },
+    "LaTeX 推导": {
+      "p05": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 1,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        }
+      }
+    },
+    "实验室记录": {
+      "p05": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 2,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 5,
+          "compared": 5,
+          "hit": 0,
+          "clipped": 0
+        }
+      }
+    },
+    "abstract": {
+      "p05": {
+        "quick": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 4,
+          "hit": 2,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        }
+      }
+    },
+    "introduction": {
+      "p05": {
+        "quick": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        }
+      }
+    },
+    "reordered": {
+      "p05": {
+        "quick": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        }
+      }
+    },
+    "caption": {
+      "p05": {
+        "quick": {
+          "n": 4,
+          "compared": 0,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 0,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 0,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 0,
+          "hit": 0,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 4,
+          "compared": 0,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 0,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 0,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 0,
+          "hit": 0,
+          "clipped": 0
+        }
+      }
+    },
+    "interpretation": {
+      "p05": {
+        "quick": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "phrasing": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "desklib": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        },
+        "luca": {
+          "n": 4,
+          "compared": 4,
+          "hit": 0,
+          "clipped": 0
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "group": "研究概述",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "A1",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 74,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 74,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.4535912034075105,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 74,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 74,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.4535912034075105,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 74,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 74,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 11.514701843261719,
+              "t": 6.680768013000488,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 74,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 74,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.6780881881713867,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 74,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 74,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.4535912034075105,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 74,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 74,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.4535912034075105,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 74,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 74,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 11.514701843261719,
+              "t": 8.686156272888184,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 74,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 74,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.6780881881713867,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验方法",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "A2",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.550049803232628,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.550049803232628,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 1.1658461093902588,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.0562453269958496,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.550049803232628,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.550049803232628,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 1.1658461093902588,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.0562453269958496,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "定量结果",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "A3",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6446320978778117,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6446320978778117,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.7460808157920837,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.8057465553283691,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6446320978778117,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6446320978778117,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.7460808157920837,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.8057465553283691,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "局限讨论",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "A4",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.3681234255278474,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.3681234255278474,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.7653533816337585,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6732602691650413,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.3681234255278474,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.3681234255278474,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.7653533816337585,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6732602691650413,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "LaTeX 推导",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "A5",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.5732883702685372,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.5732883702685372,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 1.0358407497406006,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -8.010936379432678,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.5732883702685372,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.5732883702685372,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 1.0358407497406006,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -8.010936379432678,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验室记录",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "A6",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.41351526919003,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.41351526919003,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.624032497406006,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.9641423797607445,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.41351526919003,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.41351526919003,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.624032497406006,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.9641423797607445,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "研究概述",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "B1",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.6443035147127879,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.6443035147127879,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 10.727904319763184,
+              "t": 6.680768013000488,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.8792810440063477,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.6443035147127879,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.6443035147127879,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 10.727904319763184,
+              "t": 8.686156272888184,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.8792810440063477,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验方法",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "B2",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.87501914722958,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.87501914722958,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.157335638999939,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.3124580383300781,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.87501914722958,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.87501914722958,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.157335638999939,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.3124580383300781,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "定量结果",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "B3",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.39753432757386,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.39753432757386,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.3703651428222656,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.026207923889160156,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.39753432757386,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.39753432757386,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.3703651428222656,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.026207923889160156,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "局限讨论",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "B4",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.1317631387352325,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.1317631387352325,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 1.8122491836547852,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.8601999282836914,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.1317631387352325,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.1317631387352325,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 1.8122491836547852,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.8601999282836914,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "LaTeX 推导",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "B5",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.128119106939901,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.128119106939901,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.0595998764038086,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -10.850748834609988,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.128119106939901,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.128119106939901,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.0595998764038086,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -10.850748834609988,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验室记录",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "B6",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 65,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 65,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.540156341138304,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 65,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 65,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.540156341138304,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 65,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 65,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.8520094156265259,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 65,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 65,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -8.255535421371462,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 65,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 65,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.540156341138304,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 65,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 65,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.540156341138304,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 65,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 65,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.8520094156265259,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 65,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 65,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -8.255535421371462,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "研究概述",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "C1",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 1,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.1121363709419977,
+              "t": 0.071000148389138,
+              "above": true
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 1,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.1121363709419977,
+              "t": 0.071000148389138,
+              "above": true
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 10.766087532043457,
+              "t": 6.680768013000488,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.7011632919311523,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.1121363709419977,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.1121363709419977,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 10.766087532043457,
+              "t": 8.686156272888184,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 69,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 69,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.7011632919311523,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验方法",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "C2",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.1436764254144913,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.1436764254144913,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.369199514389038,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.758338451385498,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.1436764254144913,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.1436764254144913,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.369199514389038,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.758338451385498,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "定量结果",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "C3",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.821818710156974,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.821818710156974,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4704673290252686,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.07268947601318132,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.821818710156974,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.821818710156974,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4704673290252686,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.07268947601318132,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "局限讨论",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "C4",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.5711433413467433,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.5711433413467433,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.8113192319869995,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.3956747055053711,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.5711433413467433,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.5711433413467433,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.8113192319869995,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 64,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 64,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.3956747055053711,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "LaTeX 推导",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "C5",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 59,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 59,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.9651611940263922,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 59,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 59,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.9651611940263922,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 59,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 59,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.5977669954299927,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 59,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 59,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.495107231140139,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 59,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 59,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.9651611940263922,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 59,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 59,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.9651611940263922,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 59,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 59,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.5977669954299927,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 59,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 59,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.495107231140139,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验室记录",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "C6",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.1950560802717467,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.1950560802717467,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.0801262855529785,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6520424461364769,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.1950560802717467,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.1950560802717467,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.0801262855529785,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 70,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 70,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6520424461364769,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "研究概述",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "D1",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.0583335215640695,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.0583335215640695,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 11.029873847961426,
+              "t": 6.680768013000488,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.7380189895629883,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.0583335215640695,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.0583335215640695,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 11.029873847961426,
+              "t": 8.686156272888184,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 71,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 71,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.7380189895629883,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验方法",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "D2",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.329152340325306,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.329152340325306,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.01949012279510498,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.533782958984375,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.329152340325306,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.329152340325306,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.01949012279510498,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 67,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 67,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.533782958984375,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "定量结果",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "D3",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6239803861775282,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6239803861775282,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.7202386260032654,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.10435771942138672,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6239803861775282,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6239803861775282,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.7202386260032654,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.10435771942138672,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "局限讨论",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "D4",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4221913269480084,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4221913269480084,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.1653013527393341,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6622715568542503,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4221913269480084,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4221913269480084,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.1653013527393341,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.6622715568542503,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "LaTeX 推导",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "D5",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.7080122343295265,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.7080122343295265,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4254565238952637,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -11.44879716396332,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.7080122343295265,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.7080122343295265,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4254565238952637,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 61,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 61,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -11.44879716396332,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验室记录",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "D6",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.284801384613269,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.284801384613269,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.41125136613845825,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -8.309814393520355,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.284801384613269,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.284801384613269,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.41125136613845825,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -8.309814393520355,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "研究概述",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "E1",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.011296515828893745,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.011296515828893745,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 11.17052936553955,
+              "t": 6.680768013000488,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.6678524017333984,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.011296515828893745,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.011296515828893745,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 1,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 11.17052936553955,
+              "t": 8.686156272888184,
+              "above": true
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.6678524017333984,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验方法",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "E2",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.072612640046087,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.072612640046087,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4499497413635254,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.0277534103393577,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.072612640046087,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.072612640046087,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4499497413635254,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 68,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 68,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.0277534103393577,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "定量结果",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "E3",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 62,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 62,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.1580610607703976,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 62,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 62,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.1580610607703976,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 62,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 62,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 1.342726707458496,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 62,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 62,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.2720775604248047,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 62,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 62,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.1580610607703976,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 62,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 62,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.1580610607703976,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 62,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 62,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 1.342726707458496,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 62,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 62,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.2720775604248047,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "局限讨论",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "E4",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 58,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 58,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.9962136951139836,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 58,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 58,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.9962136951139836,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 58,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 58,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.05194443464279175,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 58,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 58,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.6021280288696289,
+              "t": -1.6721997833251976,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 58,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 58,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.9962136951139836,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 58,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 58,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.9962136951139836,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 58,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 58,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -0.05194443464279175,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 58,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 58,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.6021280288696289,
+              "t": 0.18860191345214616,
+              "above": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "LaTeX 推导",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "E5",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 60,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 60,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.4737470346222268,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 60,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 60,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.4737470346222268,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 60,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 60,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.38650771975517273,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 60,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 60,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.567666530609131,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 60,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 60,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.4737470346222268,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 60,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 60,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.4737470346222268,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 60,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 60,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": 0.38650771975517273,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 60,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 60,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -3.567666530609131,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "实验室记录",
+      "profile": "auto",
+      "cohort": "legacy",
+      "id": "E6",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.657404945290799,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.657404945290799,
+              "t": 0.071000148389138,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.954363226890564,
+              "t": 6.680768013000488,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4281969642639183,
+              "t": -1.6721997833251976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.657404945290799,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "contrast",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.657404945290799,
+              "t": 0.5955543790418286,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "desklib",
+              "kind": "body",
+              "ref": "short",
+              "raw": -1.954363226890564,
+              "t": 8.686156272888184,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 66,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 66,
+              "engine": "luca",
+              "kind": "body",
+              "ref": "short",
+              "raw": -2.4281969642639183,
+              "t": 0.18860191345214616,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "abstract",
+      "profile": "abstract",
+      "cohort": "notes",
+      "id": "pulse-abstract",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "rank",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 38.2981632429364,
+              "t": 62.55135128618624,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "combined",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 0.7465453568801688,
+              "t": 1.3789322496087455,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "desklib",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -1.7145867347717285,
+              "t": 8.097432136535645,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "luca",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -0.7727632522583008,
+              "t": 0.3463621139526367,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "rank",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 38.2981632429364,
+              "t": 74.19031205226294,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "combined",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 0.7465453568801688,
+              "t": 1.8825702597430694,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "desklib",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -1.7145867347717285,
+              "t": 9.189736366271973,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "luca",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -0.7727632522583008,
+              "t": 0.7870954895019509,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "introduction",
+      "profile": "introduction",
+      "cohort": "notes",
+      "id": "pulse-introduction",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.813473271725303,
+              "t": 0.28475700143139343,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.5716866871776705,
+              "t": 1.4285991381743521,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.2541826665401459,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -2.9750075340270996,
+              "t": 0.40155261993407976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.813473271725303,
+              "t": 0.735895077667288,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.5716866871776705,
+              "t": 1.7623546896500792,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.2541826665401459,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -2.9750075340270996,
+              "t": 0.9058074951171875,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "reordered",
+      "profile": "introduction",
+      "cohort": "notes",
+      "id": "pulse-reordered",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.8198551100734444,
+              "t": 0.28475700143139343,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.5758604054938091,
+              "t": 1.4285991381743521,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.0015327343717217445,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.07595157623291,
+              "t": 0.40155261993407976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.8198551100734444,
+              "t": 0.735895077667288,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.5758604054938091,
+              "t": 1.7623546896500792,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.0015327343717217445,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 138,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 138,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.07595157623291,
+              "t": 0.9058074951171875,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "caption",
+      "profile": "caption",
+      "cohort": "notes",
+      "id": "pulse-caption",
+      "p05": {
+        "quick": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 30,
+              "engine": "rank",
+              "kind": "caption",
+              "ref": null,
+              "raw": 18.935837300738026,
+              "above": null
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 30,
+              "engine": "rank",
+              "kind": "caption",
+              "ref": null,
+              "raw": 18.935837300738026,
+              "above": null
+            }
+          ]
+        },
+        "desklib": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 30,
+              "engine": "desklib",
+              "kind": "caption",
+              "ref": null,
+              "raw": 1.144454002380371,
+              "above": null
+            }
+          ]
+        },
+        "luca": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 30,
+              "engine": "luca",
+              "kind": "caption",
+              "ref": null,
+              "raw": -0.6436948776245117,
+              "above": null
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 30,
+              "engine": "rank",
+              "kind": "caption",
+              "ref": null,
+              "raw": 18.935837300738026,
+              "above": null
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 30,
+              "engine": "rank",
+              "kind": "caption",
+              "ref": null,
+              "raw": 18.935837300738026,
+              "above": null
+            }
+          ]
+        },
+        "desklib": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 30,
+              "engine": "desklib",
+              "kind": "caption",
+              "ref": null,
+              "raw": 1.144454002380371,
+              "above": null
+            }
+          ]
+        },
+        "luca": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 30,
+              "engine": "luca",
+              "kind": "caption",
+              "ref": null,
+              "raw": -0.6436948776245117,
+              "above": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "interpretation",
+      "profile": "results",
+      "cohort": "notes",
+      "id": "pulse-interpretation",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "contrast",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.0136048210620596,
+              "t": -0.17807595299274973,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "edits",
+              "kind": "results",
+              "ref": "body",
+              "raw": -0.46134750703594735,
+              "t": 1.0809159703668154,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "desklib",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.187714099884033,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "luca",
+              "kind": "results",
+              "ref": "body",
+              "raw": -0.4612975692749046,
+              "t": 0.43085384368896484,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "contrast",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.0136048210620596,
+              "t": 0.3590997305514506,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "edits",
+              "kind": "results",
+              "ref": "body",
+              "raw": -0.46134750703594735,
+              "t": 1.4884727346108528,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "desklib",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.187714099884033,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "luca",
+              "kind": "results",
+              "ref": "body",
+              "raw": -0.4612975692749046,
+              "t": 1.0772466659545898,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "abstract",
+      "profile": "abstract",
+      "cohort": "notes",
+      "id": "flux-abstract",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 129,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 129,
+              "engine": "rank",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 13.686195975164656,
+              "t": 62.55135128618624,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 129,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 129,
+              "engine": "combined",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -0.5712788598222237,
+              "t": 1.3789322496087455,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 129,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 129,
+              "engine": "desklib",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -2.3315389156341553,
+              "t": 8.097432136535645,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 129,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 129,
+              "engine": "luca",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -1.0232267379760742,
+              "t": 0.3463621139526367,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 129,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 129,
+              "engine": "rank",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 13.686195975164656,
+              "t": 74.19031205226294,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 129,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 129,
+              "engine": "combined",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -0.5712788598222237,
+              "t": 1.8825702597430694,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 129,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 129,
+              "engine": "desklib",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -2.3315389156341553,
+              "t": 9.189736366271973,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 129,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 129,
+              "engine": "luca",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -1.0232267379760742,
+              "t": 0.7870954895019509,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "introduction",
+      "profile": "introduction",
+      "cohort": "notes",
+      "id": "flux-introduction",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -2.443378186770276,
+              "t": 0.28475700143139343,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.3396750312661394,
+              "t": 1.4285991381743521,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.0564364194869995,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.9741449356079102,
+              "t": 0.40155261993407976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -2.443378186770276,
+              "t": 0.735895077667288,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.3396750312661394,
+              "t": 1.7623546896500792,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.0564364194869995,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.9741449356079102,
+              "t": 0.9058074951171875,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "reordered",
+      "profile": "introduction",
+      "cohort": "notes",
+      "id": "flux-reordered",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -2.450367819246812,
+              "t": 0.28475700143139343,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.34424624656476743,
+              "t": 1.4285991381743521,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.3035401105880737,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.531620979309082,
+              "t": 0.40155261993407976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -2.450367819246812,
+              "t": 0.735895077667288,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.34424624656476743,
+              "t": 1.7623546896500792,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.3035401105880737,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 126,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 126,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.531620979309082,
+              "t": 0.9058074951171875,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "caption",
+      "profile": "caption",
+      "cohort": "notes",
+      "id": "flux-caption",
+      "p05": {
+        "quick": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "phrasing": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "desklib": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "luca": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "phrasing": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "desklib": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "luca": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        }
+      }
+    },
+    {
+      "group": "interpretation",
+      "profile": "results",
+      "cohort": "notes",
+      "id": "flux-interpretation",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "contrast",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.7963356509721407,
+              "t": -0.17807595299274973,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "edits",
+              "kind": "results",
+              "ref": "body",
+              "raw": -1.7860727217803924,
+              "t": 1.0809159703668154,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "desklib",
+              "kind": "results",
+              "ref": "body",
+              "raw": -1.747663974761963,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "luca",
+              "kind": "results",
+              "ref": "body",
+              "raw": -0.8451676940917991,
+              "t": 0.43085384368896484,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "contrast",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.7963356509721407,
+              "t": 0.3590997305514506,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "edits",
+              "kind": "results",
+              "ref": "body",
+              "raw": -1.7860727217803924,
+              "t": 1.4884727346108528,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "desklib",
+              "kind": "results",
+              "ref": "body",
+              "raw": -1.747663974761963,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 118,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 118,
+              "engine": "luca",
+              "kind": "results",
+              "ref": "body",
+              "raw": -0.8451676940917991,
+              "t": 1.0772466659545898,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "abstract",
+      "profile": "abstract",
+      "cohort": "notes",
+      "id": "photons-abstract",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 109,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 109,
+              "engine": "rank",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 9.051272501284343,
+              "t": 62.55135128618624,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 109,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 109,
+              "engine": "combined",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -0.8462070203623026,
+              "t": 1.3789322496087455,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 109,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 109,
+              "engine": "desklib",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -3.04794979095459,
+              "t": 8.097432136535645,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 109,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 109,
+              "engine": "luca",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 0.6188644790649391,
+              "t": 0.3463621139526367,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 109,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 109,
+              "engine": "rank",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 9.051272501284343,
+              "t": 74.19031205226294,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 109,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 109,
+              "engine": "combined",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -0.8462070203623026,
+              "t": 1.8825702597430694,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 109,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 109,
+              "engine": "desklib",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -3.04794979095459,
+              "t": 9.189736366271973,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 109,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 109,
+              "engine": "luca",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 0.6188644790649391,
+              "t": 0.7870954895019509,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "introduction",
+      "profile": "introduction",
+      "cohort": "notes",
+      "id": "photons-introduction",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.6341406183021214,
+              "t": 0.28475700143139343,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": 0.016991392770907957,
+              "t": 1.4285991381743521,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.2128052711486816,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.4759340286254883,
+              "t": 0.40155261993407976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.6341406183021214,
+              "t": 0.735895077667288,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": 0.016991392770907957,
+              "t": 1.7623546896500792,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.2128052711486816,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.4759340286254883,
+              "t": 0.9058074951171875,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "reordered",
+      "profile": "introduction",
+      "cohort": "notes",
+      "id": "photons-reordered",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.6268621580372993,
+              "t": 0.28475700143139343,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": 0.021751501263693976,
+              "t": 1.4285991381743521,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.7976608276367188,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.9384889602661133,
+              "t": 0.40155261993407976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -1.6268621580372993,
+              "t": 0.735895077667288,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": 0.021751501263693976,
+              "t": 1.7623546896500792,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.7976608276367188,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 121,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 121,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.9384889602661133,
+              "t": 0.9058074951171875,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "caption",
+      "profile": "caption",
+      "cohort": "notes",
+      "id": "photons-caption",
+      "p05": {
+        "quick": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 32,
+              "engine": "rank",
+              "kind": "caption",
+              "ref": null,
+              "raw": 38.184979185885275,
+              "above": null
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 32,
+              "engine": "rank",
+              "kind": "caption",
+              "ref": null,
+              "raw": 38.184979185885275,
+              "above": null
+            }
+          ]
+        },
+        "desklib": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 32,
+              "engine": "desklib",
+              "kind": "caption",
+              "ref": null,
+              "raw": 2.338947057723999,
+              "above": null
+            }
+          ]
+        },
+        "luca": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 32,
+              "engine": "luca",
+              "kind": "caption",
+              "ref": null,
+              "raw": -4.09539037704468,
+              "above": null
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 32,
+              "engine": "rank",
+              "kind": "caption",
+              "ref": null,
+              "raw": 38.184979185885275,
+              "above": null
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 32,
+              "engine": "rank",
+              "kind": "caption",
+              "ref": null,
+              "raw": 38.184979185885275,
+              "above": null
+            }
+          ]
+        },
+        "desklib": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 32,
+              "engine": "desklib",
+              "kind": "caption",
+              "ref": null,
+              "raw": 2.338947057723999,
+              "above": null
+            }
+          ]
+        },
+        "luca": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 32,
+              "engine": "luca",
+              "kind": "caption",
+              "ref": null,
+              "raw": -4.09539037704468,
+              "above": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "interpretation",
+      "profile": "results",
+      "cohort": "notes",
+      "id": "photons-interpretation",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 111,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 111,
+              "engine": "contrast",
+              "kind": "results",
+              "ref": "body",
+              "raw": -1.825705698110768,
+              "t": -0.17807595299274973,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 111,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 111,
+              "engine": "edits",
+              "kind": "results",
+              "ref": "body",
+              "raw": -0.7996049599358348,
+              "t": 1.0809159703668154,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 111,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 111,
+              "engine": "desklib",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.1008198261260986,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 111,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 111,
+              "engine": "luca",
+              "kind": "results",
+              "ref": "body",
+              "raw": -4.513862133026123,
+              "t": 0.43085384368896484,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 111,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 111,
+              "engine": "contrast",
+              "kind": "results",
+              "ref": "body",
+              "raw": -1.825705698110768,
+              "t": 0.3590997305514506,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 111,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 111,
+              "engine": "edits",
+              "kind": "results",
+              "ref": "body",
+              "raw": -0.7996049599358348,
+              "t": 1.4884727346108528,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 111,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 111,
+              "engine": "desklib",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.1008198261260986,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 111,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 111,
+              "engine": "luca",
+              "kind": "results",
+              "ref": "body",
+              "raw": -4.513862133026123,
+              "t": 1.0772466659545898,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "abstract",
+      "profile": "abstract",
+      "cohort": "notes",
+      "id": "thermal-abstract",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "rank",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 16.806584111656793,
+              "t": 62.55135128618624,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "combined",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 0.5143291511641237,
+              "t": 1.3789322496087455,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "desklib",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -2.794855833053589,
+              "t": 8.097432136535645,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 1,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "luca",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 0.49240970611572266,
+              "t": 0.3463621139526367,
+              "above": true
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "rank",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 16.806584111656793,
+              "t": 74.19031205226294,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "combined",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 0.5143291511641237,
+              "t": 1.8825702597430694,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "desklib",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": -2.794855833053589,
+              "t": 9.189736366271973,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "luca",
+              "kind": "abstract",
+              "ref": "abstract",
+              "raw": 0.49240970611572266,
+              "t": 0.7870954895019509,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "introduction",
+      "profile": "introduction",
+      "cohort": "notes",
+      "id": "thermal-introduction",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.0334938604789743,
+              "t": 0.28475700143139343,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.9435616554039565,
+              "t": 1.4285991381743521,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": 0.013819782994687557,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.8612475967407249,
+              "t": 0.40155261993407976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.0334938604789743,
+              "t": 0.735895077667288,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.9435616554039565,
+              "t": 1.7623546896500792,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": 0.013819782994687557,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.8612475967407249,
+              "t": 0.9058074951171875,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "reordered",
+      "profile": "introduction",
+      "cohort": "notes",
+      "id": "thermal-reordered",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.0258356544612037,
+              "t": 0.28475700143139343,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.9385531934245896,
+              "t": 1.4285991381743521,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.484637051820755,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.4243659973144531,
+              "t": 0.40155261993407976,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "contrast",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -3.0258356544612037,
+              "t": 0.735895077667288,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "edits",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.9385531934245896,
+              "t": 1.7623546896500792,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "desklib",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.484637051820755,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 115,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 115,
+              "engine": "luca",
+              "kind": "introduction",
+              "ref": "body",
+              "raw": -0.4243659973144531,
+              "t": 0.9058074951171875,
+              "above": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "caption",
+      "profile": "caption",
+      "cohort": "notes",
+      "id": "thermal-caption",
+      "p05": {
+        "quick": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "phrasing": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "desklib": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "luca": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "phrasing": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "desklib": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        },
+        "luca": {
+          "n": 0,
+          "hits": 0,
+          "words": 0,
+          "clipped": 0,
+          "windows": []
+        }
+      }
+    },
+    {
+      "group": "interpretation",
+      "profile": "results",
+      "cohort": "notes",
+      "id": "thermal-interpretation",
+      "p05": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "contrast",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.361342047714333,
+              "t": -0.17807595299274973,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "edits",
+              "kind": "results",
+              "ref": "body",
+              "raw": -1.2403191018404813,
+              "t": 1.0809159703668154,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "desklib",
+              "kind": "results",
+              "ref": "body",
+              "raw": -3.3830466270446777,
+              "t": 6.466039180755615,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "luca",
+              "kind": "results",
+              "ref": "body",
+              "raw": 0.0953207015991211,
+              "t": 0.43085384368896484,
+              "above": false
+            }
+          ]
+        }
+      },
+      "p01": {
+        "quick": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "contrast",
+              "kind": "results",
+              "ref": "body",
+              "raw": -2.361342047714333,
+              "t": 0.3590997305514506,
+              "above": false
+            }
+          ]
+        },
+        "phrasing": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "edits",
+              "kind": "results",
+              "ref": "body",
+              "raw": -1.2403191018404813,
+              "t": 1.4884727346108528,
+              "above": false
+            }
+          ]
+        },
+        "desklib": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "desklib",
+              "kind": "results",
+              "ref": "body",
+              "raw": -3.3830466270446777,
+              "t": 8.739498138427734,
+              "above": false
+            }
+          ]
+        },
+        "luca": {
+          "n": 1,
+          "hits": 0,
+          "words": 110,
+          "clipped": 0,
+          "windows": [
+            {
+              "n": 110,
+              "engine": "luca",
+              "kind": "results",
+              "ref": "body",
+              "raw": 0.0953207015991211,
+              "t": 1.0772466659545898,
+              "above": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

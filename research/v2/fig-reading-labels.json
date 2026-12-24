@@ -1,0 +1,206 @@
+{
+  "basis": "Internal assessment of figure-associated interpretation in 120-word excerpts. No source, classifier result or cue bucket displayed. No check of the underlying image.",
+  "sample": "f18476285c1110a54df98b2c316f1f63e77f32ba491159d27ef17480a41cfb3d",
+  "judgments": [
+    {
+      "id": 1,
+      "category": "depiction",
+      "reason": "Plot preparation and experimental conditions only."
+    },
+    {
+      "id": 2,
+      "category": "reading",
+      "reason": "Interprets grain texture and coating thickness at named panels."
+    },
+    {
+      "id": 3,
+      "category": "reading",
+      "reason": "Links lower precision to the no-target condition."
+    },
+    {
+      "id": 4,
+      "category": "reading",
+      "reason": "Derives an inspection tradeoff from a named range of designs."
+    },
+    {
+      "id": 5,
+      "category": "reading",
+      "reason": "Connects the burden tests with consistent findings and null signals."
+    },
+    {
+      "id": 6,
+      "category": "reading",
+      "reason": "Panel references locate group contrasts and an interaction result."
+    },
+    {
+      "id": 7,
+      "category": "reading",
+      "reason": "A phase boundary supports a specific compositional interpretation."
+    },
+    {
+      "id": 8,
+      "category": "reading",
+      "reason": "Uses identified species to infer preferred chemical association."
+    },
+    {
+      "id": 9,
+      "category": "reading",
+      "reason": "Compares volume uniformity to the plotted fracture geometry."
+    },
+    {
+      "id": 10,
+      "category": "reading",
+      "reason": "After identifying the legend it relates flow and discoloration."
+    },
+    {
+      "id": 11,
+      "category": "depiction",
+      "reason": "Example of a study stimulus in an interview procedure."
+    },
+    {
+      "id": 12,
+      "category": "reading",
+      "reason": "Compares subgroup features to controls and interprets a subclass."
+    },
+    {
+      "id": 13,
+      "category": "reading",
+      "reason": "Quantifies accuracy differences relative to earlier methods."
+    },
+    {
+      "id": 14,
+      "category": "reading",
+      "reason": "Interprets a magnitude comparison and the discrepancy in model values."
+    },
+    {
+      "id": 15,
+      "category": "unclear",
+      "reason": "Degraded language and truncation obscure what the plotted metrics imply."
+    },
+    {
+      "id": 16,
+      "category": "depiction",
+      "reason": "The auxiliary figure is an enrollment overview."
+    },
+    {
+      "id": 17,
+      "category": "depiction",
+      "reason": "The figure is cited in a description of the sampling procedure."
+    },
+    {
+      "id": 18,
+      "category": "depiction",
+      "reason": "The panel illustrates the placement of experimental hardware."
+    },
+    {
+      "id": 19,
+      "category": "reading",
+      "reason": "Gives a null interpretation and study-specific estimates."
+    },
+    {
+      "id": 20,
+      "category": "reading",
+      "reason": "Links the plotted recovery to a temperature rise under convective heating."
+    },
+    {
+      "id": 21,
+      "category": "reading",
+      "reason": "Compares stability regions and describes a relative error range."
+    },
+    {
+      "id": 22,
+      "category": "unclear",
+      "reason": "The figure names design inputs but the following claims are too corrupted to evaluate."
+    },
+    {
+      "id": 23,
+      "category": "reading",
+      "reason": "Links observed clustering to a proposed interpretation."
+    },
+    {
+      "id": 24,
+      "category": "reading",
+      "reason": "Uses trajectory directions and panel comparisons to motivate a mechanism."
+    },
+    {
+      "id": 25,
+      "category": "reading",
+      "reason": "The inset supports a near-null signal in a particular region."
+    },
+    {
+      "id": 26,
+      "category": "reading",
+      "reason": "A decreasing peak is connected to varying composition."
+    },
+    {
+      "id": 27,
+      "category": "reading",
+      "reason": "Discusses similar loads with an explicit comparability qualification."
+    },
+    {
+      "id": 28,
+      "category": "reading",
+      "reason": "Compares proportions over sites and specialties across panels."
+    },
+    {
+      "id": 29,
+      "category": "reading",
+      "reason": "Connects a spectral peak to a dominant timescale."
+    },
+    {
+      "id": 30,
+      "category": "reading",
+      "reason": "Despite degraded surroundings a specific panel is used to infer a correlation."
+    },
+    {
+      "id": 31,
+      "category": "unclear",
+      "reason": "The reference sentence ends before the distribution is discussed."
+    },
+    {
+      "id": 32,
+      "category": "reading",
+      "reason": "Interprets different maturity levels for alternative technologies."
+    },
+    {
+      "id": 33,
+      "category": "reading",
+      "reason": "A named panel is cited for a directional result."
+    },
+    {
+      "id": 34,
+      "category": "depiction",
+      "reason": "The figure locates the processing stages of a theoretical model."
+    },
+    {
+      "id": 35,
+      "category": "reading",
+      "reason": "Compares outcome estimates for two cohorts and panels."
+    },
+    {
+      "id": 36,
+      "category": "depiction",
+      "reason": "The figure defines design parameters and the table their ranges."
+    },
+    {
+      "id": 37,
+      "category": "reading",
+      "reason": "Presents quantitative contrasts across groups tied to one figure."
+    },
+    {
+      "id": 38,
+      "category": "reading",
+      "reason": "Connects a contribution and feature loadings to a source hypothesis."
+    },
+    {
+      "id": 39,
+      "category": "reading",
+      "reason": "Interprets a reported share of experienced respondents."
+    },
+    {
+      "id": 40,
+      "category": "reading",
+      "reason": "Connects a reported trend with two covariates."
+    }
+  ]
+}

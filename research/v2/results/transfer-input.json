@@ -1,0 +1,361 @@
+{
+  "idm": {
+    "groups": 5000,
+    "paraphraseCheck": {
+      "introduction edited different": 3000,
+      "abstract control identical": 3000,
+      "conclusion control different": 828,
+      "abstract edited different": 1000,
+      "conclusion edited different": 3000,
+      "conclusion control identical": 172,
+      "introduction control different": 855,
+      "introduction control identical": 145
+    }
+  },
+  "aig": {
+    "groups": 3607,
+    "uniqueOriginals": 3604,
+    "domains": {
+      "Computer Science and Artificial Intelligence": 548,
+      "Genetics and Genomics": 459,
+      "Astrophysics and Astronomy": 547,
+      "Mathematics and Statistics": 214,
+      "Natural Language Processing": 356,
+      "Medical Research and Healthcare": 288,
+      "Climate Science and Environmental Studies": 308,
+      "Materials science and engineering": 199,
+      "Neuroscience and Psychology": 270,
+      "Social Sciences and Humanities": 370,
+      "Materials Science and Engineering": 48
+    }
+  },
+  "ana": {
+    "figures": 2000,
+    "groups": 648
+  },
+  "overlap": {
+    "idm": 74,
+    "aig": 3
+  },
+  "skipped": {
+    "idm-conclusion-120": 2840,
+    "idm-introduction-120": 579,
+    "idm-abstract-0": 1208,
+    "idm-introduction-60": 133,
+    "aig-introduction-120": 1263,
+    "aig-introduction-60": 23,
+    "ana-figure-60": 10,
+    "ana-figure-120": 367
+  },
+  "groupsExcluded": [
+    [
+      "aig",
+      "aig-3094"
+    ],
+    [
+      "aig",
+      "aig-3213"
+    ],
+    [
+      "aig",
+      "aig-3414"
+    ],
+    [
+      "idm",
+      "arx-01c4e476210c9136f404"
+    ],
+    [
+      "idm",
+      "arx-023dadb06659db7a6d37"
+    ],
+    [
+      "idm",
+      "arx-036f5367ac3eaf016b10"
+    ],
+    [
+      "idm",
+      "arx-0567520d5316c5adf5ca"
+    ],
+    [
+      "idm",
+      "arx-0680fb39327aef4298ed"
+    ],
+    [
+      "idm",
+      "arx-0cd284ca215842433c27"
+    ],
+    [
+      "idm",
+      "arx-0cea29d94035476e889c"
+    ],
+    [
+      "idm",
+      "arx-0d29d45fd54b0adbb6c8"
+    ],
+    [
+      "idm",
+      "arx-12801bfe41b61baf7749"
+    ],
+    [
+      "idm",
+      "arx-16214009b36b040b7426"
+    ],
+    [
+      "idm",
+      "arx-199eba15da37b9c3ed3b"
+    ],
+    [
+      "idm",
+      "arx-1c0ebac3010281fdf32c"
+    ],
+    [
+      "idm",
+      "arx-1d6e19740f133756e0f9"
+    ],
+    [
+      "idm",
+      "arx-1e94fe3c4557f0b8f852"
+    ],
+    [
+      "idm",
+      "arx-1f0b5e6485cc8ff6e53c"
+    ],
+    [
+      "idm",
+      "arx-207d3f2af57192c50a95"
+    ],
+    [
+      "idm",
+      "arx-20f0cd0bb6c1e7f1a561"
+    ],
+    [
+      "idm",
+      "arx-2374cea13d23b617272b"
+    ],
+    [
+      "idm",
+      "arx-2ae285888726b2e38b24"
+    ],
+    [
+      "idm",
+      "arx-2e298ce47ad93838db73"
+    ],
+    [
+      "idm",
+      "arx-2e8f85392c15d569834e"
+    ],
+    [
+      "idm",
+      "arx-309a4151c98b13cb9502"
+    ],
+    [
+      "idm",
+      "arx-3286370e255276fba1c4"
+    ],
+    [
+      "idm",
+      "arx-461c8cd949d689ea18fb"
+    ],
+    [
+      "idm",
+      "arx-464dc55a2bbda585aab6"
+    ],
+    [
+      "idm",
+      "arx-47eed4c69695b77f11d1"
+    ],
+    [
+      "idm",
+      "arx-4868f1c37037f5e6f6b4"
+    ],
+    [
+      "idm",
+      "arx-4895164032f6a1c09fb2"
+    ],
+    [
+      "idm",
+      "arx-4b8a2db3bfb9822ded9b"
+    ],
+    [
+      "idm",
+      "arx-4f725618e9553abc92a2"
+    ],
+    [
+      "idm",
+      "arx-50eced3d70125b55baa2"
+    ],
+    [
+      "idm",
+      "arx-51a4aaf7d505cdfed6cc"
+    ],
+    [
+      "idm",
+      "arx-542be733f3a41eda4d67"
+    ],
+    [
+      "idm",
+      "arx-55c5d2c8c56013eaf8d4"
+    ],
+    [
+      "idm",
+      "arx-56a5e83f8840bc3b9c30"
+    ],
+    [
+      "idm",
+      "arx-5bed5df3f1bfbc9e5af5"
+    ],
+    [
+      "idm",
+      "arx-63e7200d679246fbc20d"
+    ],
+    [
+      "idm",
+      "arx-6700ca1a1096dbf5a092"
+    ],
+    [
+      "idm",
+      "arx-67a54d9f1157bda54ad0"
+    ],
+    [
+      "idm",
+      "arx-694d5bc34c2fc38a78a1"
+    ],
+    [
+      "idm",
+      "arx-6a8393d7e0eb687428c6"
+    ],
+    [
+      "idm",
+      "arx-6ce73bfdef22a79deca1"
+    ],
+    [
+      "idm",
+      "arx-6e9a4d3b1a7a572b9795"
+    ],
+    [
+      "idm",
+      "arx-7472edd9096f07514b0e"
+    ],
+    [
+      "idm",
+      "arx-8107aaa47ffac80e54c8"
+    ],
+    [
+      "idm",
+      "arx-846cd81fe694a03fd840"
+    ],
+    [
+      "idm",
+      "arx-888b052e06b3eed3e99d"
+    ],
+    [
+      "idm",
+      "arx-8d1bc7080c1ade1d7917"
+    ],
+    [
+      "idm",
+      "arx-9025ff940311715973c8"
+    ],
+    [
+      "idm",
+      "arx-9027b18af4b466338a2e"
+    ],
+    [
+      "idm",
+      "arx-9299d28ff647144f9764"
+    ],
+    [
+      "idm",
+      "arx-92d8e3450ed1ced89ed8"
+    ],
+    [
+      "idm",
+      "arx-96801a27ec9b54c263ea"
+    ],
+    [
+      "idm",
+      "arx-9b2e3ed92b6a45f51f9f"
+    ],
+    [
+      "idm",
+      "arx-9dcb88f1556126f0b0e6"
+    ],
+    [
+      "idm",
+      "arx-9ffc81cba51b2745c6db"
+    ],
+    [
+      "idm",
+      "arx-a363d2daca8ac0335d59"
+    ],
+    [
+      "idm",
+      "arx-ae994e31a197de03132d"
+    ],
+    [
+      "idm",
+      "arx-b15737bfe41f47adaf9f"
+    ],
+    [
+      "idm",
+      "arx-becc19867717a35e22fb"
+    ],
+    [
+      "idm",
+      "arx-bfe0782c77fca74e8ea7"
+    ],
+    [
+      "idm",
+      "arx-c5b71ef5e40e069c8922"
+    ],
+    [
+      "idm",
+      "arx-c60261459dd9d0cd01d2"
+    ],
+    [
+      "idm",
+      "arx-cc55cc781f1b609ec5e0"
+    ],
+    [
+      "idm",
+      "arx-d1eb5959ea0c96512b0d"
+    ],
+    [
+      "idm",
+      "arx-d6119552a21f0bc74ec5"
+    ],
+    [
+      "idm",
+      "arx-da104eabd3a7270e0f6f"
+    ],
+    [
+      "idm",
+      "arx-da47573849c43357a9e8"
+    ],
+    [
+      "idm",
+      "arx-daa9530749ee355aa1c2"
+    ],
+    [
+      "idm",
+      "arx-ea8b8f3b64b356ad8159"
+    ],
+    [
+      "idm",
+      "arx-ecadf8ca9570706896a1"
+    ],
+    [
+      "idm",
+      "arx-ecc2207b50a14ae683a4"
+    ],
+    [
+      "idm",
+      "arx-fc04b45d5d2f61b2f0d3"
+    ],
+    [
+      "idm",
+      "arx-fce071e08b2988039f0a"
+    ]
+  ],
+  "totalExcerpts": 58938
+}

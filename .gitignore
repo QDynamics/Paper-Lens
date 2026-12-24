@@ -7,10 +7,13 @@ predictions.json
 raid_grammarly.json
 test_none.csv
 *.tex
+!/examples/spacing.tex
+!/examples/project/*.tex
 *.ltx
 *.docx
 *.pdf
 *.txt
+!/scripts/offline-files.txt
 !/examples/*.txt
 
 # Local builds, dependency caches and editor state
@@ -35,4 +38,12 @@ Thumbs.db
 /dist/*
 !/dist/Paper Lens.html
 !/dist/paper-lens-1.1.0.vsix
+!/dist/paper-lens-2.0.0.vsix
+!/dist/paper-lens-offline-2.0.0.zip
+!/dist/paper-lens-offline-2.0.0.zip.sha256
+!/dist/paper-lens-desktop-2.0.0.zip
+!/dist/paper-lens-desktop-2.0.0.zip.sha256
+*.paper-lens-input.json
+*.paper-lens-scores.json
+paper-lens-review-*.json
 !/dist/SHA256SUMS

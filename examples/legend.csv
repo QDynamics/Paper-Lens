@@ -1,0 +1,9 @@
+figure,panel,series,x,y,xLabel,xUnit,yLabel,yUnit,yAxis,color,marker,lineStyle
+9,b,cavity,1,20,delay,ms,voltage,mV,left,blue,circle,solid
+9,b,cavity,2,27,delay,ms,voltage,mV,left,blue,circle,solid
+9,b,cavity,3,26,delay,ms,voltage,mV,left,blue,circle,solid
+9,b,cavity,4,31,delay,ms,voltage,mV,left,blue,circle,solid
+9,b,pickup,1,8,delay,ms,power,mW,right,red,square,dashed
+9,b,pickup,2,6,delay,ms,power,mW,right,red,square,dashed
+9,b,pickup,3,4,delay,ms,power,mW,right,red,square,dashed
+9,b,pickup,4,2,delay,ms,power,mW,right,red,square,dashed

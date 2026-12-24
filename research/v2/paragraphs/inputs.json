@@ -1,0 +1,61 @@
+{
+  "selection": "a8c372cbe6b2dc56033e9a14681d108eb762f0a06a7a461e19787fcc812419a5",
+  "algorithms": {
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/contrast.js": "5d212cc4422440949c420aa045b5f78b76e83857b9500e1c7ac115aa71b5e030",
+    "lib/body-statistics.json": "9ce9ac7c5ed7c5c11233d7534706d6714ef8c6cda82edab2bde13236eed7bd00",
+    "lib/abstract-language.json": "ea959a68c7f7ed7d68ec395061c58d02720603907bf00d0319dd51d508dad207",
+    "lib/body-language.json": "53405ffeda79c66b1f7c125ad3402dbfbb743b580401dde0da31a99694cdb33d",
+    "lib/cross-reference.json": "4381bf9c9c657595b78a7dc4d49a5c7f82c781a2b87ac4400972e461593e8684",
+    "lib/phrasing.js": "2a934cd97b1a2bfa24af32f586a9ff0eb361030789e79631e97a65c1610dd871",
+    "research/v2/paragraph-units.cjs": "58af0a5e784e1f612711f554596bd3024740af7d0e2512379cad096bb5197621",
+    "research/v2/paragraph_source.py": "c432b831860c1b8d14007ced154c7eca5be56c3be3fa5cd6ca7fb49e17eaf3f0",
+    "research/v2/paragraph-stat.cjs": "f874ab66a312ed99a26f3802fb2188083b3c09308c32220fc8e3559d272dc83d"
+  },
+  "groups": {
+    "test/h": {
+      "eligible": 592,
+      "oneWindow": 350,
+      "withFigure": 129,
+      "figureCue": 33,
+      "length": 20,
+      "abstract": 3
+    },
+    "cal/h": {
+      "eligible": 345,
+      "oneWindow": 217,
+      "withFigure": 71,
+      "figureCue": 23,
+      "length": 13,
+      "abstract": 1
+    },
+    "test/a": {
+      "eligible": 18321,
+      "oneWindow": 9116,
+      "withFigure": 1929,
+      "figureCue": 728,
+      "paragraphs": 718,
+      "length": 543,
+      "abstract": 96,
+      "language": 1
+    },
+    "test/b": {
+      "length": 9427,
+      "eligible": 45526,
+      "oneWindow": 25059,
+      "paragraphs": 3099,
+      "withFigure": 9471,
+      "figureCue": 3334,
+      "language": 8,
+      "role": 59,
+      "abstract": 288,
+      "section": 3
+    }
+  },
+  "candidates": 79063,
+  "rows": 129297,
+  "requests": "ae87db386656951b2328eee424ceefb71cacbb5d10322f60e2e7bce0f4e0e884",
+  "sequence": "9ef225cbdb88fc738976f36c00f1c670c8f5ce22b6afc60631c4a5cf1bfc2230"
+}

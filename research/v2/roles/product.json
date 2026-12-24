@@ -1,0 +1,21 @@
+{
+ "physics": {
+  "clues": 284,
+  "correct": 137,
+  "covered": 216,
+  "papers": 52,
+  "parsed": 295,
+  "sourceSentences": 295,
+  "visible": 216
+ },
+ "test": {
+  "clues": 1333,
+  "correct": 824,
+  "covered": 1033,
+  "papers": 226,
+  "parsed": 1361,
+  "skippedPapers": 1,
+  "sourceSentences": 1349,
+  "visible": 1047
+ }
+}

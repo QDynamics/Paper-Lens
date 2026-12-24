@@ -1,0 +1,322 @@
+[
+  {
+    "paper": "PMC7943573",
+    "name": "PMC7943573.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7943573.1/41467_2021_21781_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "c169cffde84076ebc4de85118d3d4aa18df4f477558e23910117e26c5b794aab",
+    "size": 63349
+  },
+  {
+    "paper": "PMC8115342",
+    "name": "PMC8115342.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8115342.1/41467_2021_22998_Fig2_HTML.jpg",
+    "status": "ok",
+    "sha256": "e1e0faab83f257793575dbe4034b64eff20db90af4be0864276c0aa340cce39b",
+    "size": 74783
+  },
+  {
+    "paper": "PMC5861064",
+    "name": "PMC5861064.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5861064.1/41598_2018_23382_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "227c966a9e93714cb1d66eca4289636f118a70dc941a0271feba65e8f5e9aad9",
+    "size": 205661
+  },
+  {
+    "paper": "PMC6783409",
+    "name": "PMC6783409.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6783409.1/41467_2019_12492_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "de49df48c8251bf1da5ed07eee471619221ad7579968b172e8fdf1167454efec",
+    "size": 37735
+  },
+  {
+    "paper": "PMC5627088",
+    "name": "PMC5627088.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5627088.1/rsos170387-g1.jpg",
+    "status": "ok",
+    "sha256": "de1b7ecf6b787d7601eda51b9b2996fe1ed6612e772c9beb9e6984e35a947f15",
+    "size": 94253
+  },
+  {
+    "paper": "PMC7028980",
+    "name": "PMC7028980.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7028980.1/41467_2020_14768_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "e548fc21cf694a26c6ceef280372ba3463034328e5e2db38d2fd2c75d78f54ee",
+    "size": 138701
+  },
+  {
+    "paper": "PMC8190433",
+    "name": "PMC8190433.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8190433.1/41598_2021_91388_Fig3_HTML.jpg",
+    "status": "ok",
+    "sha256": "9fc62bfd01b3d6380781f80a542648024cb5e072563815ce8e978914f3ef2b7b",
+    "size": 191718
+  },
+  {
+    "paper": "PMC5895594",
+    "name": "PMC5895594.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5895594.1/41598_2018_24214_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "83c80100ba3a5841af6d3050b0db253529d0631588562befb69ddcf426ba0f20",
+    "size": 165630
+  },
+  {
+    "paper": "PMC5989212",
+    "name": "PMC5989212.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5989212.1/41598_2018_26964_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "1dd645078b24a3cf54e1108ce61966edb2c858eb4da7a99ef21f8074ebbac28d",
+    "size": 161383
+  },
+  {
+    "paper": "PMC6684814",
+    "name": "PMC6684814.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6684814.1/41598_2019_47844_Fig3_HTML.jpg",
+    "status": "ok",
+    "sha256": "74d77d26b7cd19a9efbac88596d168c0905e9b793b1eda0e75a685e4a37269a7",
+    "size": 47697
+  },
+  {
+    "paper": "PMC6592926",
+    "name": "PMC6592926.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6592926.1/41598_2019_45187_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "5d9090e3ce05bd612b2ac9c14108cecfa814b0960d3f930c46858a9b23e09b9f",
+    "size": 77475
+  },
+  {
+    "paper": "PMC8516934",
+    "name": "PMC8516934.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8516934.1/41598_2021_99881_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "1c3ae175bcd4114f36e3b240de41c5e58fbf20cb87b22af7f30accdb6b552848",
+    "size": 326936
+  },
+  {
+    "paper": "PMC9814269",
+    "name": "PMC9814269.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9814269.1/42004_2020_282_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "d16d0c79ac25eb41460c9da90dfe56aee01d4ab9513aaf7df7bfda706a92b839",
+    "size": 153241
+  },
+  {
+    "paper": "PMC7293285",
+    "name": "PMC7293285.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7293285.1/41467_2020_16767_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "9351a2036e622382ec7877a115602233cef4229a751e739dee276b85b1125380",
+    "size": 49598
+  },
+  {
+    "paper": "PMC6481700",
+    "name": "PMC6481700.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6481700.1/ABPID9-000002-016102_1-g006.jpg",
+    "status": "ok",
+    "sha256": "196eb889cc45557cb2252e1378355551825d1a6306b50b6ccb14b50d6c2927c1",
+    "size": 111417
+  },
+  {
+    "paper": "PMC5610234",
+    "name": "PMC5610234.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5610234.1/41598_2017_12217_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "bab39ff0f5e3b9ef115ee606f61ab9e3c76001e4f9e73d4336c3f9fb2ed91f00",
+    "size": 231099
+  },
+  {
+    "paper": "PMC5717106",
+    "name": "PMC5717106.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5717106.1/41598_2017_16899_Fig2_HTML.jpg",
+    "status": "ok",
+    "sha256": "46e42d4a2f06d9bbc2e9f70e1758f2203d56c481a6d60f03bd5f8344dcf7e2b5",
+    "size": 233215
+  },
+  {
+    "paper": "PMC6416327",
+    "name": "PMC6416327.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6416327.1/41598_2019_40492_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "48216fc60a215d088b51954aa43f24f6dd71aa59432a2a75698e600a4ab58911",
+    "size": 34888
+  },
+  {
+    "paper": "PMC7148376",
+    "name": "PMC7148376.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7148376.1/41598_2020_62020_Fig3_HTML.jpg",
+    "status": "ok",
+    "sha256": "327c823af22dff2664ce81c21efe4b033cde48b5c728300068fcaea6c09e10c7",
+    "size": 50585
+  },
+  {
+    "paper": "PMC8630047",
+    "name": "PMC8630047.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8630047.1/41467_2021_27045_Fig2_HTML.jpg",
+    "status": "ok",
+    "sha256": "e6f2cccc0fefd9b45bcd50e90ae73a5dee970f2d2ec5097e7c33dc70f21de855",
+    "size": 50660
+  },
+  {
+    "paper": "PMC8358020",
+    "name": "PMC8358020.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8358020.1/41598_2021_95722_Fig3_HTML.jpg",
+    "status": "ok",
+    "sha256": "c86854db3c45db5de5b2dd37638666e20ce652a7f151345f150dec06d4832a52",
+    "size": 124141
+  },
+  {
+    "paper": "PMC6959315",
+    "name": "PMC6959315.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6959315.1/41598_2019_57137_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "349db6c5e5363b62b84e040fad3486fcc386726fb0c0c7b25dcb176fe76e9d1d",
+    "size": 111161
+  },
+  {
+    "paper": "PMC7393373",
+    "name": "PMC7393373.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7393373.1/41598_2020_69950_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "9961e967627989d08c57447167cc42429aa44a344d065d894f1597ce36a8f785",
+    "size": 65174
+  },
+  {
+    "paper": "PMC6286166",
+    "name": "PMC6286166.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6286166.1/aat9199-F1.jpg",
+    "status": "ok",
+    "sha256": "d7d345ded729701d4803ff35d35cc08c9905865a5816c2b67b8d92be17db456e",
+    "size": 49821
+  },
+  {
+    "paper": "PMC6814829",
+    "name": "PMC6814829.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6814829.1/41598_2019_51986_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "e03f6a1f33f2d79e20366d9cd23b5673aab971bc8ab6c636b03e9b215cd1c6bb",
+    "size": 43710
+  },
+  {
+    "paper": "PMC6920441",
+    "name": "PMC6920441.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6920441.1/41598_2019_55673_Fig2_HTML.jpg",
+    "status": "ok",
+    "sha256": "8cdee7bb4c1cc71226260580500c6e99081f1d25a1a888257f12c833db682c7c",
+    "size": 54405
+  },
+  {
+    "paper": "PMC7324619",
+    "name": "PMC7324619.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7324619.1/41467_2020_16996_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "95e5354d510158e31d019ae91a2480c4054198cbd4a8530c6b09dd39d223516d",
+    "size": 68811
+  },
+  {
+    "paper": "PMC5668304",
+    "name": "PMC5668304.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5668304.1/41467_2017_1511_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "a6d8e481c48789bc8e453bb0882a79faf18ab39b5c9c1db6dc209eee2b883b68",
+    "size": 107804
+  },
+  {
+    "paper": "PMC7083904",
+    "name": "PMC7083904.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7083904.1/41467_2020_15240_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "f24c653cdb997215a8f34f38790a91774eb22c79c61b2b691592e0a00d05304d",
+    "size": 25004
+  },
+  {
+    "paper": "PMC5899178",
+    "name": "PMC5899178.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5899178.1/41467_2018_3729_Fig2_HTML.jpg",
+    "status": "ok",
+    "sha256": "9bcde32aa3b7c3640948d0c52e0ee1fc215466a1ce67438c3a64f39106a552dd",
+    "size": 170777
+  },
+  {
+    "paper": "PMC7566640",
+    "name": "PMC7566640.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7566640.1/41598_2020_74377_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "78d993e6b7f4d7b223416ea802630afc0ef5ccf1cb973fd2c8083f70f917b683",
+    "size": 99044
+  },
+  {
+    "paper": "PMC6474611",
+    "name": "PMC6474611.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6474611.1/pone.0215863.g001.jpg",
+    "status": "ok",
+    "sha256": "d0f992e6416622b25cfd6f68dcb3d282b73b6454b2238f7b3de443317eaacf07",
+    "size": 88907
+  },
+  {
+    "paper": "PMC4078006",
+    "name": "PMC4078006.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC4078006.1/1556-276X-9-306-1.jpg",
+    "status": "ok",
+    "sha256": "ef9f751709413b12a1bd846120fd862e12adbfb70439bf801a9ae3a415beeae6",
+    "size": 299347
+  },
+  {
+    "paper": "PMC5673969",
+    "name": "PMC5673969.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5673969.1/41598_2017_15179_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "1c536e353f0b4f2fe4951de68818cf247efc093793fa4a3f6965416bb2c5f3fd",
+    "size": 79475
+  },
+  {
+    "paper": "PMC7686359",
+    "name": "PMC7686359.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7686359.1/41598_2020_77340_Fig5_HTML.jpg",
+    "status": "ok",
+    "sha256": "9d2a0cef0f60cd2cfb0b37079fbe07b5f00f3b6b4a2f1b1a2d28972f40219fab",
+    "size": 56069
+  },
+  {
+    "paper": "PMC6315056",
+    "name": "PMC6315056.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6315056.1/10052_2018_6461_Fig9_HTML.jpg",
+    "status": "ok",
+    "sha256": "aee451e76442cc111f2caeb16ce4f7b62aff3cf0b849a1d4f3c7004d6a99a295",
+    "size": 38188
+  },
+  {
+    "paper": "PMC8042007",
+    "name": "PMC8042007.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8042007.1/41467_2021_22274_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "306bff784c0e11af00c3f6833786410eef5785142322f5a870d8dca0fb326a89",
+    "size": 47018
+  },
+  {
+    "paper": "PMC7360625",
+    "name": "PMC7360625.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7360625.1/41467_2020_17261_Fig1_HTML.jpg",
+    "status": "ok",
+    "sha256": "622e21a6d4295a6c2ef607eb8345c70fb679c4d043c603d9df2de25db07bf06a",
+    "size": 153306
+  },
+  {
+    "paper": "PMC6258709",
+    "name": "PMC6258709.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6258709.1/41467_2018_7489_Fig2_HTML.jpg",
+    "status": "ok",
+    "sha256": "02c19ba43469ead47713a9e90f54d4f8c8856bcbcc2db18a98fdfe6a7b267643",
+    "size": 116037
+  },
+  {
+    "paper": "PMC8065043",
+    "name": "PMC8065043.jpg",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8065043.1/41467_2021_22670_Fig2_HTML.jpg",
+    "status": "ok",
+    "sha256": "cfe0e0d8fc04199c1ecf560fa18f31203efd1d6abdbfc9fc56a005926f7811ff",
+    "size": 49217
+  }
+]

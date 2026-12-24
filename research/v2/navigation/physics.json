@@ -1,0 +1,1418 @@
+{
+  "archive": "58a2ad6cc60f0593af8e420d91575dc4f1009cfcb4346224c9f47c260fa8709f",
+  "papers": 905,
+  "options": 3276,
+  "potential": 796,
+  "picks": [
+    {
+      "order": "002f0ba89ce2e2179f7e96caaaec8397a9d9d3692624c127493a29948fa63c06",
+      "paper": "935ad85c4ef8a8e50721ef20dd3cdb5fda7d77c1f085859e1622b9cdc247d12f",
+      "digest": "9d59d3a89edb507e5d3146a4c3ddb0f0df684b8060d01da578065dbcd72ab055",
+      "pick": {
+        "claim": {
+          "start": 12152,
+          "end": 12313
+        },
+        "next": {
+          "start": 12314,
+          "end": 12479
+        },
+        "number": "2",
+        "panel": "d",
+        "at": {
+          "start": 12269,
+          "end": 12276
+        },
+        "sentence": 65
+      }
+    },
+    {
+      "order": "006c5aa14a114f075e02654fa90dcce6357cadb9b830b572538bf6b601dd039e",
+      "paper": "a238772b3aa1832acdc7f541613d6484e65fe54dcebf6d3fc0fa19e54e4f5647",
+      "digest": "721eac58a25a1e40dff0abd38f14bf6f5b44699b14ae189967e5dedc1ef9c325",
+      "pick": {
+        "claim": {
+          "start": 12903,
+          "end": 13010
+        },
+        "next": {
+          "start": 13011,
+          "end": 13199
+        },
+        "number": "2",
+        "panel": "d",
+        "at": {
+          "start": 13001,
+          "end": 13009
+        },
+        "sentence": 84
+      }
+    },
+    {
+      "order": "009b344c2ff61d9504edde7aa80c90ce710aec6604277623cb710750c54997bf",
+      "paper": "c9c30626763a17bcd31f8475e82baaf69147d08d06b827355b10c7dd3adfd443",
+      "digest": "853a601a7038314a7004b75af9f0a4a7abd4ef0923c14ed3aae89346dfd8a86b",
+      "pick": {
+        "claim": {
+          "start": 24110,
+          "end": 24336
+        },
+        "next": {
+          "start": 24337,
+          "end": 24396
+        },
+        "number": "3",
+        "panel": "a",
+        "at": {
+          "start": 24185,
+          "end": 24193
+        },
+        "sentence": 143
+      }
+    },
+    {
+      "order": "00abb5b98a47af63a46be160cd12b7f0e888f91c5cb6f77aea68d3b60b3b1a53",
+      "paper": "0db92cf8f5b54580625b47cfdfdbae83eca8b47bb45d13a49aed9eafe124d092",
+      "digest": "e798a45ea7cc51a1db746b58794b92dcb44e829754e7285b0329c5b86410d0ae",
+      "pick": {
+        "claim": {
+          "start": 7546,
+          "end": 7642
+        },
+        "next": {
+          "start": 7643,
+          "end": 7792
+        },
+        "number": "3",
+        "panel": "a",
+        "at": {
+          "start": 7630,
+          "end": 7638
+        },
+        "sentence": 45
+      }
+    },
+    {
+      "order": "00e12231c1755b393d3386382da5670f2f1e7c60b471f7cd3601676baf141dc1",
+      "paper": "e2d879532ad30d092ca1e88c1564ac44837df019ff076b0b2619b2c54b2db045",
+      "digest": "4e52816b2c87f141a666485fd0b890b891c1f9fb325c89ac93e0ad3a33dc83f2",
+      "pick": {
+        "claim": {
+          "start": 13723,
+          "end": 13961
+        },
+        "next": {
+          "start": 13962,
+          "end": 14090
+        },
+        "number": "3",
+        "panel": "e",
+        "at": {
+          "start": 13945,
+          "end": 13955
+        },
+        "sentence": 63
+      }
+    },
+    {
+      "order": "00eac6c171304f090868ed625d1c580e42b2a5382038559ea949adcc2d70ac18",
+      "paper": "5d046530ec21348d6332ae43cede38efe736ab656287e2365baadecf9f057176",
+      "digest": "e5bb9fd43340f20adf0e11549df0d7c585e5d4b4acc4424bb9a6bb375a5c9e67",
+      "pick": {
+        "claim": {
+          "start": 11978,
+          "end": 12239
+        },
+        "next": {
+          "start": 12240,
+          "end": 12320
+        },
+        "number": "2",
+        "panel": "a",
+        "at": {
+          "start": 12098,
+          "end": 12107
+        },
+        "sentence": 96
+      }
+    },
+    {
+      "order": "0144e06bc9caae47d8e62eb2d246e1521b58ae373e6e6563701d720fa10dcb4c",
+      "paper": "249ccae47e8a39025c0ea563454422630dabfdf6b19bfff30fdeee27c2f2f2ac",
+      "digest": "04dd35d7b6b6ed91de657ec473cff7ad53c4d8646223cd2032d3d0eaf147a5d5",
+      "pick": {
+        "claim": {
+          "start": 17018,
+          "end": 17122
+        },
+        "next": {
+          "start": 17123,
+          "end": 17298
+        },
+        "number": "3",
+        "panel": "a",
+        "at": {
+          "start": 17097,
+          "end": 17104
+        },
+        "sentence": 98
+      }
+    },
+    {
+      "order": "016c5f7d5247ae8de56a6f711bfc791ab6952b290880c7b278cfe38e20a7c47e",
+      "paper": "cfa48365e9e618f806fe12c94353ddd3db27906d299280f79d58fc11417ba269",
+      "digest": "1b37b1d1fd749b1d46c4c33325cf9b26f118c16fed7aaf37f8acd4caf53fe89a",
+      "pick": {
+        "claim": {
+          "start": 10934,
+          "end": 11078
+        },
+        "next": {
+          "start": 11079,
+          "end": 11169
+        },
+        "number": "2",
+        "panel": "a",
+        "at": {
+          "start": 10947,
+          "end": 10956
+        },
+        "sentence": 77
+      }
+    },
+    {
+      "order": "0185cb814e3d80286c83df237bd0110b30e5650fb9c51671808975a86516ca1a",
+      "paper": "1a1753f9ea668cdc62808360291db56bfae46ed15331b491d9f525f0cc50457e",
+      "digest": "73959fee4ad1bedfe5a42b5218359fc4f54a00267094b62885724d6df892e3c0",
+      "pick": {
+        "claim": {
+          "start": 36789,
+          "end": 36918
+        },
+        "next": {
+          "start": 36919,
+          "end": 37113
+        },
+        "number": "8",
+        "panel": "a",
+        "at": {
+          "start": 36910,
+          "end": 36917
+        },
+        "sentence": 211
+      }
+    },
+    {
+      "order": "019d870e35d1695481fa71b8b2636c7a02850ad3140da08d7605171a544f13cf",
+      "paper": "8583c21c25bf221ee70000a1a67e334a6e95ad079c21717d38a3301fb86897a8",
+      "digest": "b1e6c753132437551545fd21428d82bee0f15599d246c471737da3fd3b4b0c80",
+      "pick": {
+        "claim": {
+          "start": 40590,
+          "end": 40840
+        },
+        "next": {
+          "start": 40841,
+          "end": 41103
+        },
+        "number": "3",
+        "panel": "b",
+        "at": {
+          "start": 40653,
+          "end": 40663
+        },
+        "sentence": 177
+      }
+    },
+    {
+      "order": "01e0be50a44764642d8889caadde1d7839376eebeaadbe9117a357fd658ca29d",
+      "paper": "7f49fc4e5edf1254f62e3d91ceed67c3361696a3cd1c2f4b290a747fcbc26788",
+      "digest": "34b8693971fca68d9d67d5f83652236d98265a29b9b828926f15e302639048aa",
+      "pick": {
+        "claim": {
+          "start": 16818,
+          "end": 16931
+        },
+        "next": {
+          "start": 16932,
+          "end": 17091
+        },
+        "number": "4",
+        "panel": "b",
+        "at": {
+          "start": 16921,
+          "end": 16930
+        },
+        "sentence": 123
+      }
+    },
+    {
+      "order": "01e2feb2139a004a4e550ef8dde764ed09154c169583dc63684d79033066b8a0",
+      "paper": "e6f84c295e82de6ce1e6c4ca3a49bc21bbc4f6422e142cac961606e162e5bb15",
+      "digest": "827f2ecd37f354aaede0b72de79f500ec94e597f95f319765b5b880b70746d97",
+      "pick": {
+        "claim": {
+          "start": 10717,
+          "end": 10802
+        },
+        "next": {
+          "start": 10803,
+          "end": 10895
+        },
+        "number": "1",
+        "panel": "b",
+        "at": {
+          "start": 10793,
+          "end": 10801
+        },
+        "sentence": 72
+      }
+    },
+    {
+      "order": "020f7c8561c5ae96ec61ed5558ec8afd612419ea78550fe313a382743fc08def",
+      "paper": "a09fd9687a2f41d4547df9202f647234c4e9883747c9b2fce06d6f25e44d22cc",
+      "digest": "9379973326566d92591a22a5121d4232dbee545e26a84e90b09db25dfa08cb81",
+      "pick": {
+        "claim": {
+          "start": 45145,
+          "end": 45427
+        },
+        "next": {
+          "start": 45428,
+          "end": 45591
+        },
+        "number": "12",
+        "panel": "a",
+        "at": {
+          "start": 45284,
+          "end": 45294
+        },
+        "sentence": 357
+      }
+    },
+    {
+      "order": "022be7f17809bb81b5d6b543b4dc4de206f95208a68bf678f8439e5058c846a8",
+      "paper": "0649dea869bfc6c55ed9f7d43db33b16bfe52b18a810c0550c630970d7c69e7d",
+      "digest": "5a38501e34688720693d7762afa503460eb9740f535e36043bcc17e428800118",
+      "pick": {
+        "claim": {
+          "start": 9012,
+          "end": 9188
+        },
+        "next": {
+          "start": 9189,
+          "end": 9362
+        },
+        "number": "3",
+        "panel": "a",
+        "at": {
+          "start": 9052,
+          "end": 9061
+        },
+        "sentence": 59
+      }
+    },
+    {
+      "order": "0231986f58ba5f343431e73308df2de3263f7050b8e5033b28d234e838e12fd8",
+      "paper": "2f8d21a854e730364f7784e66d3094cd56237001f263efb93dbf4216a9efe332",
+      "digest": "63158377fc291cefd00d0974c4c941624caa9a38e0a1f4aa046c5626d9881778",
+      "pick": {
+        "claim": {
+          "start": 6655,
+          "end": 6814
+        },
+        "next": {
+          "start": 6815,
+          "end": 6867
+        },
+        "number": "1",
+        "panel": "a",
+        "at": {
+          "start": 6683,
+          "end": 6692
+        },
+        "sentence": 38
+      }
+    },
+    {
+      "order": "023e043848e3bcd732136e36bf59161aee88cbda05dfc3a7efae9842890bbb11",
+      "paper": "5feea84fb23dd5ea5e0a8929ee273ba7514b89eef2ba73f92917af74f40991c2",
+      "digest": "60455f2281dd564f545d2fd32b42e3200b21fcb3967f741f1513f3332c05cbee",
+      "pick": {
+        "claim": {
+          "start": 27741,
+          "end": 27877
+        },
+        "next": {
+          "start": 27878,
+          "end": 28108
+        },
+        "number": "4",
+        "panel": "a",
+        "at": {
+          "start": 27767,
+          "end": 27774
+        },
+        "sentence": 167
+      }
+    },
+    {
+      "order": "02546ff33b7cf1df1b5003eff78b1ca2e5e2533ecefe4d6cfed1d27268855b50",
+      "paper": "5014f52bc838dc989adc46a2552332cf904dae036e2ed970f91d31e761eb697f",
+      "digest": "2d55e8ce146c06d3d73b0f20e4f920736c2716a23f31d3385d5c107f0f176746",
+      "pick": {
+        "claim": {
+          "start": 12118,
+          "end": 12409
+        },
+        "next": {
+          "start": 12410,
+          "end": 12493
+        },
+        "number": "1",
+        "panel": "c",
+        "at": {
+          "start": 12118,
+          "end": 12129
+        },
+        "sentence": 97
+      }
+    },
+    {
+      "order": "0289e29d762a328053334769994ec700818e1361c9e44d65a9cea8305a424f0c",
+      "paper": "679aa94739cd7ddd691757d46bb1052261c453f3d67b9a72328df1f812d5cc62",
+      "digest": "bf1ebf949c21bc04fe540b7ce34acff330307aec7ce6ff1e08274edbf936959b",
+      "pick": {
+        "claim": {
+          "start": 21404,
+          "end": 21531
+        },
+        "next": {
+          "start": 21532,
+          "end": 21688
+        },
+        "number": "3",
+        "panel": "e",
+        "at": {
+          "start": 21523,
+          "end": 21530
+        },
+        "sentence": 142
+      }
+    },
+    {
+      "order": "032e4666822e945d36af2f73aa6b603eb91d0a0d3497088130025403ed5388bd",
+      "paper": "113890847160149fd89927d9d1b8ab3561ec6d5266dc722492cf2758b047fccf",
+      "digest": "416dea725027df5e802108cf95f2606a8ad70f9aea38d493c94fa37a138650c2",
+      "pick": {
+        "claim": {
+          "start": 1809,
+          "end": 2020
+        },
+        "next": {
+          "start": 2021,
+          "end": 2140
+        },
+        "number": "1",
+        "panel": "a",
+        "at": {
+          "start": 1874,
+          "end": 1881
+        },
+        "sentence": 13
+      }
+    },
+    {
+      "order": "0334722aa27d50276aaa81d2d42bd6600e366f63bb8dc38ccc65f68ad2eef497",
+      "paper": "6d130a4c84e3020e5d2627c835c4dedcb5d276caf31c9cfc3dfbdbe48329849f",
+      "digest": "a89f4f861859e2ef07bd0f19340f6be3b0aa4db7d7249c3d91f51c1d22a2b1bc",
+      "pick": {
+        "claim": {
+          "start": 29652,
+          "end": 29899
+        },
+        "next": {
+          "start": 29900,
+          "end": 30090
+        },
+        "number": "1",
+        "panel": "d",
+        "at": {
+          "start": 29787,
+          "end": 29795
+        },
+        "sentence": 142
+      }
+    },
+    {
+      "order": "033545bd3e09cac455bebc2cdc9799e50f163f240fdf1138b1b95bb63ac489e1",
+      "paper": "6ecc51b08e2eb24308edab5fea3af6ad7a17c4be9c48bf9de5b8b381f92defa7",
+      "digest": "8a721fb48ffa7215701a5c3cc515f165fada6bf3b70212a2aaf9a6fd80323706",
+      "pick": {
+        "claim": {
+          "start": 33933,
+          "end": 34066
+        },
+        "next": {
+          "start": 34067,
+          "end": 34146
+        },
+        "number": "4",
+        "panel": "d",
+        "at": {
+          "start": 34058,
+          "end": 34065
+        },
+        "sentence": 242
+      }
+    },
+    {
+      "order": "036c21d44e7d325a159224701c4fa57e84bbc12e81c05138353286e525d18e85",
+      "paper": "47def0d20caca85f6c8fdf6e78a644a9c70a1815c04a359e76425d04e71c4cb5",
+      "digest": "da48556408006e5ba1ec8c8fbe262d328da6ad9924165e024804cfd24cb5ceca",
+      "pick": {
+        "claim": {
+          "start": 14156,
+          "end": 14437
+        },
+        "next": {
+          "start": 14438,
+          "end": 14598
+        },
+        "number": "1",
+        "panel": "a",
+        "at": {
+          "start": 14216,
+          "end": 14226
+        },
+        "sentence": 104
+      }
+    },
+    {
+      "order": "036dfff0364766e6e0cc540c99430ab5063e3c167c13223d7bce61239eb64957",
+      "paper": "5b9af445700719866d66208506f010bf0f1e03549c1ef6fe004f1bb455c05734",
+      "digest": "e5f9f762928c1f914582cefa8df8d3919fcc3a574ee2a253e4638a8b98bc921b",
+      "pick": {
+        "claim": {
+          "start": 29105,
+          "end": 29265
+        },
+        "next": {
+          "start": 29266,
+          "end": 29560
+        },
+        "number": "4",
+        "panel": "a",
+        "at": {
+          "start": 29108,
+          "end": 29117
+        },
+        "sentence": 212
+      }
+    },
+    {
+      "order": "03790838716c8c8ddbe4846c1ea022dc1d499419d89d00b244e7c38b3e2aa28e",
+      "paper": "9dede5fa8b55074f06ef2c4ce44183e7692beff2f0d17b63bc76cd0c023a1bf0",
+      "digest": "356e0909e752ab5f7b881fe7baf7823df94edacf5700c8fe0d8f250fc5eaf868",
+      "pick": {
+        "claim": {
+          "start": 23702,
+          "end": 23746
+        },
+        "next": {
+          "start": 23747,
+          "end": 23792
+        },
+        "number": "7",
+        "panel": "b",
+        "at": {
+          "start": 23736,
+          "end": 23745
+        },
+        "sentence": 149
+      }
+    },
+    {
+      "order": "03cfc56c40fa950e1793befb3c4853d9630a44a68d3aae9e77c35ffea2407b42",
+      "paper": "7975457ff9afe3c0f6d4d4c58d48f9feb26978fb6b682722cfe80ae14bcaa60d",
+      "digest": "8a77bfcc42df319862aa3d05945c995d291d83882f02f209ff8a31ab3c054f5e",
+      "pick": {
+        "claim": {
+          "start": 6038,
+          "end": 6308
+        },
+        "next": {
+          "start": 6309,
+          "end": 6482
+        },
+        "number": "1",
+        "panel": "c",
+        "at": {
+          "start": 6038,
+          "end": 6049
+        },
+        "sentence": 37
+      }
+    },
+    {
+      "order": "03dbd8e116bd7bf5bd68165f191943d5d7f1ed57bccab9a6f15ccbf774c3629b",
+      "paper": "ba98a6692c069681547d49a678c1b435d232e969652a0695a2b36cdac55a1c11",
+      "digest": "5625a4e856c9c59fb72b00a5c3e0e2a3c442c534a06c2157dc0ea09fea8bebfb",
+      "pick": {
+        "claim": {
+          "start": 9848,
+          "end": 10088
+        },
+        "next": {
+          "start": 10089,
+          "end": 10212
+        },
+        "number": "3",
+        "panel": "b",
+        "at": {
+          "start": 10079,
+          "end": 10087
+        },
+        "sentence": 64
+      }
+    },
+    {
+      "order": "03e43f9b9b64c7ecb081b0a096cfd9a9a78d429c40efc3ae652a8b164c00fd90",
+      "paper": "4761551fff55adc6ea96cbfd08188fce24ba9ed95a0e7b01f4ca71fad9a79be8",
+      "digest": "3292c39d98648236e7499dfc5a757df3d2430f8a51ba80b20bb7741097e755f1",
+      "pick": {
+        "claim": {
+          "start": 14662,
+          "end": 14839
+        },
+        "next": {
+          "start": 14840,
+          "end": 15120
+        },
+        "number": "6",
+        "panel": "b",
+        "at": {
+          "start": 14829,
+          "end": 14838
+        },
+        "sentence": 105
+      }
+    },
+    {
+      "order": "0493f717d9721ced9c1145693ea8483e028fe4c334968e404a08cb7b16610c11",
+      "paper": "0bc650989b8589d27eee16c83ea10c40fa9bf49cfae41cefe16e246206889528",
+      "digest": "15e78d1c95b132db4f30762d239c96025c60271e1a1389ea89e3ade544d6c789",
+      "pick": {
+        "claim": {
+          "start": 15588,
+          "end": 15675
+        },
+        "next": {
+          "start": 15676,
+          "end": 15889
+        },
+        "number": "4",
+        "panel": "a",
+        "at": {
+          "start": 15667,
+          "end": 15674
+        },
+        "sentence": 92
+      }
+    },
+    {
+      "order": "049903e49e7ad40dc1e1040656549f0dc95d89dc698baa140e5792707eaffe10",
+      "paper": "38466351f722d37afaea81bfb809b484d4fc21c1b5c70e96dfb64357ec302db2",
+      "digest": "2a7f1fa3588ecd81329f8480cc10b32bb2fa7601d115962b2534c0e9c8e36970",
+      "pick": {
+        "claim": {
+          "start": 9819,
+          "end": 9964
+        },
+        "next": {
+          "start": 9965,
+          "end": 10175
+        },
+        "number": "2",
+        "panel": "a",
+        "at": {
+          "start": 9822,
+          "end": 9831
+        },
+        "sentence": 60
+      }
+    },
+    {
+      "order": "04a2e9209e695025bf3ad87ee5add5a5af51f9cf51d110cd8077c15bd5ee13bc",
+      "paper": "7dca4bc122c2513fa773ca4ede8f94972993900f7ce971393551821c23d5499f",
+      "digest": "1ecb08725a7765e8e20097e9ffdf9f69505779e61cc38f8fa5e1575a5782b96b",
+      "pick": {
+        "claim": {
+          "start": 6456,
+          "end": 6630
+        },
+        "next": {
+          "start": 6631,
+          "end": 6691
+        },
+        "number": "1",
+        "panel": "c",
+        "at": {
+          "start": 6521,
+          "end": 6529
+        },
+        "sentence": 40
+      }
+    },
+    {
+      "order": "04afcb736cb8904f8bc49e25e6291fa635c086415b9440b93e063c24b13808df",
+      "paper": "b23cab5534856b0d5d61fb19cf9f3f2f5a20802b87b5f2ee4b55cb32adb42def",
+      "digest": "c27f2c8a185d25ad6f244a3858f4627d189c626e9ec2f5f7504fd935c755cf77",
+      "pick": {
+        "claim": {
+          "start": 2848,
+          "end": 2989
+        },
+        "next": {
+          "start": 2990,
+          "end": 3128
+        },
+        "number": "1",
+        "panel": "a",
+        "at": {
+          "start": 2949,
+          "end": 2956
+        },
+        "sentence": 18
+      }
+    },
+    {
+      "order": "04b3b900c157f1dad342f7cdacc9f556140e6e47f361ba9d7078663176daba5a",
+      "paper": "7cf043cad60478e93660bad95e934315627bc027f062ea66edc435d099b0dd43",
+      "digest": "5dabc8a5a0960449bc40b742ca4f457f8613053c3cd3487ca60a540a64cf77c4",
+      "pick": {
+        "claim": {
+          "start": 7760,
+          "end": 7919
+        },
+        "next": {
+          "start": 7920,
+          "end": 7972
+        },
+        "number": "1",
+        "panel": "c",
+        "at": {
+          "start": 7843,
+          "end": 7850
+        },
+        "sentence": 54
+      }
+    },
+    {
+      "order": "0031d1e3127852f1ce296101096cc2d0b1ffbebdc8ffa0c45d837dd9cb5c2b03",
+      "paper": "428f0b571035be2509685ad3ec0e4b0a9b57b1b51ef2884011f1c86a4e98b600",
+      "digest": "4aaac553f08d81a616251d956ee76b503cca99fbfa0e3bcf8d5ef8ab86afffaa",
+      "pick": {
+        "claim": {
+          "start": 12516,
+          "end": 12605
+        },
+        "next": {
+          "start": 12606,
+          "end": 12972
+        },
+        "number": "1",
+        "panel": "",
+        "at": {
+          "start": 12596,
+          "end": 12604
+        },
+        "sentence": 60
+      }
+    },
+    {
+      "order": "0049188486416f835014cda58868cbc3752f16d4e497a40f07744060fcbd9a6a",
+      "paper": "01f1c14e54df085c34a96cc0d1ceed25b4ac4f5b60716bbe19d67133022ee276",
+      "digest": "03f329d2c48b0deccf688ee52b9290568ad8ba827d67701e3a38044f6d1ec923",
+      "pick": {
+        "claim": {
+          "start": 14217,
+          "end": 14332
+        },
+        "next": {
+          "start": 14333,
+          "end": 14468
+        },
+        "number": "3",
+        "panel": "",
+        "at": {
+          "start": 14284,
+          "end": 14290
+        },
+        "sentence": 96
+      }
+    },
+    {
+      "order": "0062584b383217adbfdbbb6e854209d8364f7fde096273c147b2744f02efa741",
+      "paper": "4cecf87c28d9a284db2a57da8ec5c1959b01ccff3e8639026a80c36089ad20c3",
+      "digest": "1f60b47cdc0a64b7ea06a937e93e982d1603053624fb0783d396bdd3af9047c7",
+      "pick": {
+        "claim": {
+          "start": 7054,
+          "end": 7149
+        },
+        "next": {
+          "start": 7150,
+          "end": 7250
+        },
+        "number": "1",
+        "panel": "",
+        "at": {
+          "start": 7101,
+          "end": 7107
+        },
+        "sentence": 37
+      }
+    },
+    {
+      "order": "0086e51ab833873903ee5964ba80039ae518dd28a608a58204b7e02ee769239a",
+      "paper": "bf5c013a08d569085c29e10b9d6ef7d6180f87f5c5c0a9e9f9cf9e6882ec1d4d",
+      "digest": "4b0ca51f876e1c64f8d22461665f97ed1559cf735e7cbf0f77e2b96362f7d2df",
+      "pick": {
+        "claim": {
+          "start": 25578,
+          "end": 25703
+        },
+        "next": {
+          "start": 25704,
+          "end": 25910
+        },
+        "number": "1",
+        "panel": "",
+        "at": {
+          "start": 25689,
+          "end": 25697
+        },
+        "sentence": 183
+      }
+    },
+    {
+      "order": "008a87c4bfbae3a8b9bb68bba875ac86cbcc28695f9dbb9607a8307b740c9433",
+      "paper": "f137f23cfc41f0294d418126676c5831ad902ec374cd8c1470c072dc03054df7",
+      "digest": "83e6861eedc2c02a660920def28a3f9c8d6e9e431ef0fb163b92bf53907a4891",
+      "pick": {
+        "claim": {
+          "start": 20650,
+          "end": 20772
+        },
+        "next": {
+          "start": 20773,
+          "end": 20857
+        },
+        "number": "4",
+        "panel": "",
+        "at": {
+          "start": 20668,
+          "end": 20674
+        },
+        "sentence": 129
+      }
+    },
+    {
+      "order": "00ac99eeab48a8a100bf1aa841c378bd19356bbd5e5bbb7aec2a1a80a591ac09",
+      "paper": "2f0735318c238437bb8541719b29e62609713b62c8b5fdfc48488a8edba1f8c0",
+      "digest": "e45b25eef5fcfeaead274e6c6396ac90cb993d22b4cc38d6cd1734277e226d61",
+      "pick": {
+        "claim": {
+          "start": 12686,
+          "end": 12819
+        },
+        "next": {
+          "start": 12820,
+          "end": 12953
+        },
+        "number": "2",
+        "panel": "",
+        "at": {
+          "start": 12810,
+          "end": 12818
+        },
+        "sentence": 99
+      }
+    },
+    {
+      "order": "00bb8e0f8c9b351be77a9b09c457e06974397bc2e322ff457a4f66d8e057c8f5",
+      "paper": "f1bfec4e8f8b76c4cb1bd9b8e45a5e82e28fdb720a5f32edd57a92a873ed16f2",
+      "digest": "5ea1f4fddaf208f6e4a2678682f3ea5360bcaae98320098f01e3899901a7ec4f",
+      "pick": {
+        "claim": {
+          "start": 13916,
+          "end": 14059
+        },
+        "next": {
+          "start": 14060,
+          "end": 14292
+        },
+        "number": "5",
+        "panel": "",
+        "at": {
+          "start": 13916,
+          "end": 13924
+        },
+        "sentence": 107
+      }
+    },
+    {
+      "order": "00eb0fe5bfa95d685aa174905f035bb138810836cce8fd66d5b863e20c1eac37",
+      "paper": "2914b3efbbec7698cbcbd9b751f05e62ea2ffb03dd6b9efb8660151080bd0577",
+      "digest": "8db792aac013d35746e3b2febe6c75423091b5f4f9ed8966feacaad222d8763e",
+      "pick": {
+        "claim": {
+          "start": 10405,
+          "end": 10594
+        },
+        "next": {
+          "start": 10595,
+          "end": 10799
+        },
+        "number": "4",
+        "panel": "",
+        "at": {
+          "start": 10585,
+          "end": 10593
+        },
+        "sentence": 66
+      }
+    },
+    {
+      "order": "012bb81b973b1ab95b9c59bff81e79d26b3ff983b66e0e54be31f698a405ab10",
+      "paper": "cd1fd6ef4f97e40122e79af776172a312ea346e24f34fc5cb00f41a24c801402",
+      "digest": "7bdd46a1d89e85e778f7a6d69cf1222048d423a487f31bc79b3956096475c9cc",
+      "pick": {
+        "claim": {
+          "start": 16030,
+          "end": 16082
+        },
+        "next": {
+          "start": 16083,
+          "end": 16157
+        },
+        "number": "5",
+        "panel": "",
+        "at": {
+          "start": 16075,
+          "end": 16081
+        },
+        "sentence": 120
+      }
+    },
+    {
+      "order": "016eebad4065c8c8a0099fea77cbfe51a6e2ac3eb1774303c635bf6bfa5ebcca",
+      "paper": "b91a74f9d61724cedfad3d62c9608496f68ce5374ec5a94d08baf2d407876035",
+      "digest": "cdb8ec77df0f2ef9abc06f52808fa47a1ac11758b860b41cc2b55d4ccf916097",
+      "pick": {
+        "claim": {
+          "start": 4260,
+          "end": 4460
+        },
+        "next": {
+          "start": 4461,
+          "end": 4533
+        },
+        "number": "1",
+        "panel": "",
+        "at": {
+          "start": 4452,
+          "end": 4458
+        },
+        "sentence": 29
+      }
+    },
+    {
+      "order": "01b9e0a1a889cf813d98b34217c9bd5dab6b558a973df356bf9970decbd86688",
+      "paper": "1dfda5c3bfd352decf40c188154463dd713b79373aad12b1382a673048259cea",
+      "digest": "4bbfc760d5f1011d64ac74abd799340ff9b41c7a0cfe81caba5337a206c77cb7",
+      "pick": {
+        "claim": {
+          "start": 13316,
+          "end": 13450
+        },
+        "next": {
+          "start": 13451,
+          "end": 13565
+        },
+        "number": "5",
+        "panel": "",
+        "at": {
+          "start": 13443,
+          "end": 13449
+        },
+        "sentence": 97
+      }
+    },
+    {
+      "order": "01e28e385a2ded65adf0fe72bd1976dbd0403baeec4d58a1a42b1efc69c16260",
+      "paper": "4293ffac4a866f87704a2474f394852b1339d82bfbc041ef4d850208d6ed106b",
+      "digest": "f7d17986ecdaba0492939075065e5eaf74ac17e24972557f8271ec94bc9ede72",
+      "pick": {
+        "claim": {
+          "start": 22143,
+          "end": 22227
+        },
+        "next": {
+          "start": 22228,
+          "end": 22361
+        },
+        "number": "7",
+        "panel": "",
+        "at": {
+          "start": 22143,
+          "end": 22151
+        },
+        "sentence": 153
+      }
+    },
+    {
+      "order": "01f4e23244c341f3c27bf478622de79624164309d5edf130068fdb674ba1d720",
+      "paper": "406205459dac62396272a1dd73580eeefd303c3675240738ba415ea674490d6e",
+      "digest": "440a80961acfcd844438ff94078e185690a97d3d6ad665c750b4d7c5a1a7e6a2",
+      "pick": {
+        "claim": {
+          "start": 37867,
+          "end": 37901
+        },
+        "next": {
+          "start": 37902,
+          "end": 37989
+        },
+        "number": "5",
+        "panel": "",
+        "at": {
+          "start": 37894,
+          "end": 37900
+        },
+        "sentence": 263
+      }
+    },
+    {
+      "order": "0201cddeb6b3ccc6174d9ed82c63288d5fdc5156c6a851780bca2f3b8cc9e8ac",
+      "paper": "4f2db2eb0473484f6219b9502af51b29a9b3623c2de12f370b444a2a715a761a",
+      "digest": "69f1aab7fea6d001982ddfd984b9b0529e432a2e3102f06dbf7b8a7292539d61",
+      "pick": {
+        "claim": {
+          "start": 15380,
+          "end": 15516
+        },
+        "next": {
+          "start": 15517,
+          "end": 15641
+        },
+        "number": "5",
+        "panel": "",
+        "at": {
+          "start": 15400,
+          "end": 15406
+        },
+        "sentence": 100
+      }
+    },
+    {
+      "order": "02434db3d3362254abf7de14be8255d06659f436398451890fe8f55db404ac05",
+      "paper": "f8a170bf495d2939e48ee45fc4b7ea71414370f176dd6f52e91972003d8f0f07",
+      "digest": "ac42441b04b7ac242621094420040ba7fff7cf4b004d8c6bbba82ee3fa9fa8ad",
+      "pick": {
+        "claim": {
+          "start": 18061,
+          "end": 18245
+        },
+        "next": {
+          "start": 18246,
+          "end": 18396
+        },
+        "number": "3",
+        "panel": "",
+        "at": {
+          "start": 18157,
+          "end": 18163
+        },
+        "sentence": 131
+      }
+    },
+    {
+      "order": "0249ff600da942f30b00f3c8a9b4aa715fc3379ef717767d73a9502cbee8d154",
+      "paper": "c8adac98d5c39f5ade202149efbd7d037d424def066e6cbd14a757eb2e67180f",
+      "digest": "244360c446e9ce4fc87d52320354ac070a0475c6910420b386b0cafedc305933",
+      "pick": {
+        "claim": {
+          "start": 13379,
+          "end": 13552
+        },
+        "next": {
+          "start": 13553,
+          "end": 13840
+        },
+        "number": "1",
+        "panel": "",
+        "at": {
+          "start": 13502,
+          "end": 13508
+        },
+        "sentence": 85
+      }
+    },
+    {
+      "order": "027a40a62b98f9addc34281d7688088a347bb4bc10a5d1f7cbc836edc29df5da",
+      "paper": "d56131d565ec8739563aee32df2d7a34f772441b5bf7a2263216d8f4a2d1a934",
+      "digest": "318e805e3ee7682bf641012c4a499007c0efb1a92a12e4060b261af492bb7cc6",
+      "pick": {
+        "claim": {
+          "start": 22341,
+          "end": 22516
+        },
+        "next": {
+          "start": 22517,
+          "end": 22611
+        },
+        "number": "6",
+        "panel": "",
+        "at": {
+          "start": 22391,
+          "end": 22397
+        },
+        "sentence": 146
+      }
+    },
+    {
+      "order": "028163bb6e2456c27f073709d60b7d690ca40aff47ab51335b769c3ad45474bf",
+      "paper": "7b96d3fffd38c8f671fd09404289c5c89d4c93dc7d0cb4d723e1ff17eebe4cac",
+      "digest": "f21579e90d3fe8a9f631e7bac95edf811cd5e3a64e2adef0697b040007541392",
+      "pick": {
+        "claim": {
+          "start": 16053,
+          "end": 16245
+        },
+        "next": {
+          "start": 16246,
+          "end": 16327
+        },
+        "number": "8",
+        "panel": "",
+        "at": {
+          "start": 16082,
+          "end": 16088
+        },
+        "sentence": 113
+      }
+    },
+    {
+      "order": "02b2977c9ee8b0a76c1956b74665bccc019fa838730692c2ed0a1078de31d6e7",
+      "paper": "9f59919fa36f30eb59aed927517cc6b989d04477e921b7052aea04e96bea580f",
+      "digest": "764b631fb50f24e7701febf7db6657e450b57ea1daa2acb4439cb8309a7a16b2",
+      "pick": {
+        "claim": {
+          "start": 8630,
+          "end": 8718
+        },
+        "next": {
+          "start": 8719,
+          "end": 8855
+        },
+        "number": "2",
+        "panel": "",
+        "at": {
+          "start": 8633,
+          "end": 8639
+        },
+        "sentence": 72
+      }
+    },
+    {
+      "order": "02b6e6151dab5dfe324d40713cae96cc97df8d37a69b3105c4df135917ddc36a",
+      "paper": "d0a7a302078a592a9798d39eac4ca77a1bb074d257c09de32422bffddde1fc36",
+      "digest": "42f2b4a3b9bc0b65cfbfb9f40d6b1bbe108898730485f901de6887c2a8a5d43a",
+      "pick": {
+        "claim": {
+          "start": 18026,
+          "end": 18127
+        },
+        "next": {
+          "start": 18128,
+          "end": 18187
+        },
+        "number": "4",
+        "panel": "",
+        "at": {
+          "start": 18026,
+          "end": 18034
+        },
+        "sentence": 124
+      }
+    },
+    {
+      "order": "02d03487fb3a3adea1a64db507d79609674df0766151bf98502f7ceafc479f94",
+      "paper": "c838e4e806d6d8be3a8ea37eca338ccc6796c870b1c55573c085c66665d2f667",
+      "digest": "f1bf2670288566ef5ed3be5f40798ef2970686c97a4f65892cd49209d3d5db44",
+      "pick": {
+        "claim": {
+          "start": 11366,
+          "end": 11458
+        },
+        "next": {
+          "start": 11459,
+          "end": 11705
+        },
+        "number": "4",
+        "panel": "",
+        "at": {
+          "start": 11369,
+          "end": 11377
+        },
+        "sentence": 65
+      }
+    },
+    {
+      "order": "033768a48ed32749b22c79c9406bc619026f3dd16c4b6c4b28f0c916ade35f39",
+      "paper": "0fdb7fc432edbab7e79c6137dcae42957898bd686127bc93a5eb79eca7023756",
+      "digest": "b5ae73dea41c0e4e8fe1a196112571c319f36b587006588d99ccab2f472685de",
+      "pick": {
+        "claim": {
+          "start": 9225,
+          "end": 9357
+        },
+        "next": {
+          "start": 9358,
+          "end": 9474
+        },
+        "number": "5",
+        "panel": "",
+        "at": {
+          "start": 9243,
+          "end": 9249
+        },
+        "sentence": 52
+      }
+    },
+    {
+      "order": "035befa43aa5d6d74b2f0b9cca5c6cb7b91718a1a6efab94eeaa762674cfa479",
+      "paper": "f77b71e0d6377baac24d06fe0b9ce0bd99419bd4c45f4389557b3e342a18960d",
+      "digest": "69c7611134d6f99c95b53fd3eadb3a0e471d22f500d704c63445fce154c16767",
+      "pick": {
+        "claim": {
+          "start": 19105,
+          "end": 19182
+        },
+        "next": {
+          "start": 19183,
+          "end": 19313
+        },
+        "number": "5",
+        "panel": "",
+        "at": {
+          "start": 19105,
+          "end": 19113
+        },
+        "sentence": 132
+      }
+    },
+    {
+      "order": "0369185a6cb3889e4c5af8ba51c59bee0d576c3efd56f62232bc2882759f9d52",
+      "paper": "db8689e60d69d21f8d686a87e49e002f3619fac1735ef44cc5ff81d8a979d1ff",
+      "digest": "40ee33fbcf922076cb176b4b8c082939b7d36ea1efa9df45ae625c8f886a25c2",
+      "pick": {
+        "claim": {
+          "start": 17168,
+          "end": 17310
+        },
+        "next": {
+          "start": 17311,
+          "end": 17556
+        },
+        "number": "1",
+        "panel": "",
+        "at": {
+          "start": 17303,
+          "end": 17309
+        },
+        "sentence": 109
+      }
+    },
+    {
+      "order": "03a7b9d5faf04c11bf4b0673525fbe8d737a13338ab66f0e329ac15717de9a2e",
+      "paper": "485b25e1298f923360908afe8a9d545dfba7a4f5d9e9e2c141e377ce9cc5fd54",
+      "digest": "214ce46c8bad027efd9ca5ec540599ce2417c1dae793dc3fa4a3767d64e73ada",
+      "pick": {
+        "claim": {
+          "start": 33016,
+          "end": 33079
+        },
+        "next": {
+          "start": 33080,
+          "end": 33210
+        },
+        "number": "5",
+        "panel": "",
+        "at": {
+          "start": 33070,
+          "end": 33078
+        },
+        "sentence": 240
+      }
+    },
+    {
+      "order": "042fc370116064e7c1fd8c066c4e01a3c2b839afb77828b5ffd56f0f66b8cb15",
+      "paper": "52953b82ff9b735e9bce525da71d050ae800197a3492e926a27021d068580e2a",
+      "digest": "f2e5e7150dd8f2dc01dcea10c9103ac3ea1dd356048c0afae0cd35deef8632a0",
+      "pick": {
+        "claim": {
+          "start": 11068,
+          "end": 11206
+        },
+        "next": {
+          "start": 11207,
+          "end": 11280
+        },
+        "number": "3",
+        "panel": "",
+        "at": {
+          "start": 11199,
+          "end": 11205
+        },
+        "sentence": 71
+      }
+    },
+    {
+      "order": "043b623664dce537fcbb32e8a3e00fcb6fd998f17ca393afa90ccb332f7cd843",
+      "paper": "752c38a3f7b0b415456adf290eb228fce626fe4a91f6485b69672f5ea4f50798",
+      "digest": "e6622a9bfcfc53973d3b76c954a8e0ecd356f8689a41bbf45c86018df9ae6502",
+      "pick": {
+        "claim": {
+          "start": 22712,
+          "end": 22822
+        },
+        "next": {
+          "start": 22823,
+          "end": 22884
+        },
+        "number": "2",
+        "panel": "",
+        "at": {
+          "start": 22816,
+          "end": 22821
+        },
+        "sentence": 190
+      }
+    },
+    {
+      "order": "044909e347a39937eef9a7755392f30f8f5ba890c39b044dcbd79252ad079852",
+      "paper": "06b648819d17f13ee3353564c4ff703c906a12b9eae8cdf57e467976c07200d0",
+      "digest": "0476f36325669edb9d749b8001050d2b65664f054d82a963a03cd6152548676a",
+      "pick": {
+        "claim": {
+          "start": 12324,
+          "end": 12371
+        },
+        "next": {
+          "start": 12372,
+          "end": 12454
+        },
+        "number": "1",
+        "panel": "",
+        "at": {
+          "start": 12327,
+          "end": 12335
+        },
+        "sentence": 92
+      }
+    },
+    {
+      "order": "0450b5e03f1706a0cbe8473c6f2e04a56eefadb1d2c8d94c30dd61c9c76e6710",
+      "paper": "59b9ca2ddcd9b759ab26366173efebd1acd881732026b31b1620f3a9722b9793",
+      "digest": "4a32154899d54594acd07ab465c865258b7555d6c1e6cd58651dd8f0a26a99bb",
+      "pick": {
+        "claim": {
+          "start": 16503,
+          "end": 16613
+        },
+        "next": {
+          "start": 16614,
+          "end": 16729
+        },
+        "number": "4",
+        "panel": "",
+        "at": {
+          "start": 16606,
+          "end": 16612
+        },
+        "sentence": 124
+      }
+    },
+    {
+      "order": "045e1cf5731f1f8103d857e3bf7e1ff50d1a2d292e16b9ae320fc3fbea1f07cc",
+      "paper": "f22f0b12d71bb2275eed1159ebe552a9d877236c95652c04154bba319f8f6b1c",
+      "digest": "f2d952781d0e0acfe3ef514b60488f3e3756e0cc65394f90612306a1ce719126",
+      "pick": {
+        "claim": {
+          "start": 17617,
+          "end": 17755
+        },
+        "next": {
+          "start": 17756,
+          "end": 17888
+        },
+        "number": "2",
+        "panel": "",
+        "at": {
+          "start": 17654,
+          "end": 17662
+        },
+        "sentence": 86
+      }
+    },
+    {
+      "order": "0464aeeba5de848769a0b3b71850188afecb8653361fb6cb7fec503457c0ca2c",
+      "paper": "60c5e54de087589f664a5a51962f84759dc75b524837fe48c8d02fe585dc7415",
+      "digest": "6c9c7f7dbdd4e38636ffed6d0edc89a66baba3d1cebfdfa20fc8e5bc23bb8b8b",
+      "pick": {
+        "claim": {
+          "start": 9174,
+          "end": 9275
+        },
+        "next": {
+          "start": 9276,
+          "end": 9453
+        },
+        "number": "1",
+        "panel": "",
+        "at": {
+          "start": 9174,
+          "end": 9182
+        },
+        "sentence": 44
+      }
+    },
+    {
+      "order": "0470d052d791788ffd7c55b87330f3aafdce6b2787922cc950c540003b310d0b",
+      "paper": "e5f0192fa054641205bcd9d2af888688bcdfc19b2f2a797229aeb90bc6579019",
+      "digest": "f562c74a60b87eb438a3be51a7fd690f960ec2c22d52ddce7cbd131d212fedc5",
+      "pick": {
+        "claim": {
+          "start": 2049,
+          "end": 2309
+        },
+        "next": {
+          "start": 2310,
+          "end": 2544
+        },
+        "number": "1",
+        "panel": "",
+        "at": {
+          "start": 2089,
+          "end": 2095
+        },
+        "sentence": 13
+      }
+    }
+  ],
+  "parser": "f1aef822ca2121a5b78c2ef6da580efe7029bc5d9ee2c5c116f5debb1c3e01ab",
+  "reference": "598b1b6f0935a026f80cb39cf88907ae25cf028b2bc09613d3f7007cb84d5775"
+}

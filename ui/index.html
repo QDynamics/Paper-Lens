@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-__HASH__'; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-__HASH__'; worker-src blob:; img-src data:; base-uri 'none'; form-action 'none'">
   <title>Paper Lens · AI Detector</title>
   <style>/*STYLE*/</style>
 </head>
@@ -30,7 +30,7 @@
       <svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#17584f"/><path d="M10 9h17M10 14h12M10 19h7M10 24h5" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/><circle cx="23.3" cy="22" r="5.6" fill="none" stroke="#bdf1cd" stroke-width="2.2"/><path d="m27.5 26.1 3.8 3.8" stroke="#bdf1cd" stroke-width="2.6" stroke-linecap="round"/></svg>
       <span>Paper Lens</span>
     </div>
-    <span class="strap">Scientific writing</span>
+    <span class="edition">2.0</span><span class="strap">Scientific writing</span>
     <div class="spacer"></div>
     <span class="local" id="privacy" title="Local analysis runs without an upload"><svg class="icon"><use href="#i-shield"/></svg><span id="mode">On device</span></span>
     <button class="subtle" id="help" aria-label="How it works"><svg class="icon"><use href="#i-info"/></svg><span>How it works</span></button>
@@ -48,11 +48,14 @@
         <div class="dropdown" id="fileMenu" hidden>
           <button id="new"><svg class="icon"><use href="#i-plus"/></svg>New draft</button>
           <button id="load"><svg class="icon"><use href="#i-folder"/></svg>Open file…</button>
+          <button id="loadProject"><svg class="icon"><use href="#i-folder"/></svg>Open LaTeX files…</button>
           <button id="save"><svg class="icon"><use href="#i-save"/></svg>Download a copy</button>
           <button id="example"><svg class="icon"><use href="#i-book"/></svg>Load example</button>
+          <button id="study"><svg class="icon"><use href="#i-book"/></svg>Try a paper with a figure</button>
         </div>
       </div>
       <input hidden type="file" id="file" accept=".tex,.md,.txt,.markdown,.ltx,text/plain">
+      <input hidden type="file" id="projectFiles" multiple accept=".tex,.ltx">
       <span hidden id="source"></span>
       <span class="spacer"></span>
       <button class="icon-btn" id="undo" title="Undo" aria-label="Undo" disabled><svg class="icon"><use href="#i-undo"/></svg></button>
@@ -66,19 +69,74 @@
       <textarea class="sheet" id="draft" aria-label="Draft" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Write or paste your manuscript here…"></textarea>
     </div>
     <div class="foot">
-      <span id="counts"></span><span class="spacer"></span>
+      <span id="counts"></span><span class="spacer"></span><span id="filePosition" hidden></span><button id="goSource" hidden class="link">Show in editor</button>
       <label class="switch"><input type="checkbox" id="highlights" checked><span></span>Highlights</label>
     </div>
   </section>
   <aside>
     <nav aria-label="Review tools">
       <button id="tab-detector" data-view="detector" aria-pressed="true">AI Detector</button>
+      <button id="tab-science" data-view="science" aria-pressed="false">Science<span id="issueCount" hidden></span></button>
       <button id="tab-review" data-view="review" aria-pressed="false">Review <span id="badge">0</span></button>
       <button id="tab-style" data-view="style" aria-pressed="false">Style</button>
       <button id="tab-model" data-view="model" aria-pressed="false">Model</button>
     </nav>
+    <div id="computing" hidden role="status">Reading the updated manuscript…</div>
     <div class="scroller" id="scroller">
       <section id="detector-view" aria-label="AI detector">
+        <div id="researchPanel">
+          <div class="row researchTitle">
+            <h2>Research scan</h2><span class="spacer"></span>
+            <select id="profile" aria-label="Type of unlabelled text" title="Interpret unlabelled prose as">
+              <option value="auto">Auto · body</option><option value="abstract">Abstract</option><option value="introduction">Introduction</option><option value="results">Results</option><option value="discussion">Discussion</option><option value="figure">Figure reading</option><option value="figure-summary">Standalone figure summary</option><option value="caption">Caption</option>
+            </select>
+          </div>
+          <p id="sectionOnly" class="fine" hidden>Section only. Open the full paper to check evidence elsewhere.</p>
+          <p id="profileNote" class="fine" hidden>No heading found. Using body text. For a full section, choose <button class="link" id="asAbstract">Abstract</button> or <button class="link" id="asIntro">Introduction</button>.</p>
+          <div id="scanOverview"></div>
+          <div class="row scanTools"><button id="openWindows" class="softButton">Inspect windows</button><button id="openLocal" class="link">Local detector</button><span class="spacer"></span>
+            <select id="domain" aria-label="Reference population" title="Use the stricter of the general and physics cutoffs for a matching role."><option value="physics">Physics</option><option value="general">General</option></select>
+            <select id="budget" aria-label="Reference false-positive budget" title="Calibration target on reference originals"><option value="p05">5% budget</option><option value="p01">1% budget</option></select></div>
+          <p id="localStatus" class="fine" role="status" hidden></p>
+          <section id="paragraphView" aria-label="Paragraph comparison" hidden></section>
+          <label class="contextControl" id="metricControl" hidden>Offline abstract score
+            <select id="abstractMetric" aria-label="Offline abstract score">
+              <option value="rank">Archive rank</option><option value="combined">Rank + phrasing</option><option value="shift">Phrasing</option>
+            </select>
+          </label>
+          <label class="contextControl" id="subjectControl" hidden>Abstract field comparison
+            <select id="subject" aria-label="Abstract field comparison">
+              <option value="off">Off</option><option value="quantum">Quantum physics</option><option value="physics">Other physics</option>
+            </select>
+          </label>
+          <div id="subjectView" hidden></div>
+          <label class="contextControl" id="contextControl" hidden><input type="checkbox" id="withContext"> Inspect local patterns in abstracts <span class="fine">Experimental</span></label>
+          <label class="contextControl" id="bodyControl" hidden>Offline body score
+            <select id="bodyMetric" aria-label="Offline body score">
+              <option value="contrast">Body contrast</option><option value="edits">Contrast + phrasing</option><option value="cross">Revision wording · 120 words</option>
+            </select>
+          </label>
+          <p id="bodyLimit" class="fine" hidden></p>
+          <label class="contextControl"><input type="checkbox" id="rawOnly"> PDF extract or proof <span class="fine">Raw scores only</span></label>
+          <label class="contextControl" id="noteControl" hidden><input type="checkbox" id="withNotes"> Compare with drafts from notes <span class="fine">One session · experimental</span></label>
+          <div id="noteView" hidden></div>
+          <label class="contextControl" id="targetControl" hidden><input type="checkbox" id="withTargets"> Show 30-word targets <span class="fine">Offline · experimental</span></label>
+          <div id="targetView" hidden></div>
+          <details id="threeTool" hidden>
+            <summary>Compare three paragraphs · CS papers</summary>
+            <p class="fine" id="threeHint">Choose three consecutive body paragraphs in one section, 45–360 words each. The first paragraph in the file is 1. This separate offline score uses a computer science reference.</p>
+            <div class="row threeInputs">
+              <label>Start at <input type="number" min="1" step="1" id="threeIndex" value="1" aria-describedby="threeHint"></label>
+              <button id="threeCaret" class="link">Use cursor</button>
+              <button id="threeRun" class="softButton">Compare</button>
+              <button id="threeClear" class="link" hidden>Clear</button>
+            </div>
+            <div id="threeView" aria-live="polite"></div>
+          </details>
+          <div id="windowView" hidden></div>
+        </div>
+        <button id="archiveView" class="link" aria-pressed="false">Open archive highlighter · legacy</button>
+        <div id="detectorSummary"></div>
         <div id="connection">
           <div class="webActions">
             <button class="primary" id="webDetector" title="Open the detector in your browser without sending any text">Open Grammarly <span aria-hidden="true">↗</span></button>
@@ -88,7 +146,6 @@
           <button id="cancelCheck" hidden>Cancel</button>
           <div id="onlineStatus" role="status" hidden></div>
         </div>
-        <div id="detectorSummary"></div>
         <button class="link" id="checkOnline" hidden>Check with Grammarly</button>
         <div id="navigator"></div>
         <div id="passageList"></div>
@@ -98,6 +155,24 @@
           <p id="sourceNote"></p>
           <button id="disconnect" hidden>Disconnect Grammarly</button>
         </details>
+      </section>
+      <section id="science-view" hidden aria-label="Scientific review">
+        <div id="scienceNav" class="segment" aria-label="Scientific review mode">
+          <button data-science="evidence" aria-pressed="true">Evidence</button>
+          <button data-science="argument" aria-pressed="false">Logic</button>
+          <button data-science="outline" aria-pressed="false">Outline</button>
+          <button data-science="versions" aria-pressed="false">Versions</button>
+        </div>
+        <div class="row scienceHead"><h2 id="scienceTitle">Claim checks</h2><span class="spacer"></span><button id="exportScience" class="link" title="Preview a private checklist or save a text or JSON report">Report</button><button id="attach" class="softButton">Figure data</button></div>
+        <div id="attached" hidden></div>
+        <div id="prior" hidden>
+          <p class="fine">Compare with an earlier draft. Edits show what changed. The writer’s identity is unknown.</p>
+          <textarea id="oldText" rows="4" aria-label="Earlier draft" spellcheck="false" maxlength="2000000" placeholder="Paste the previous version…"></textarea>
+          <div class="row fileOptions"><button id="comparePrior" class="primary">Compare drafts</button><button id="choosePrior" class="softButton">Open file</button><span class="spacer"></span><button id="clearPrior" class="link">Clear</button></div>
+          <input hidden type="file" id="previousFile" accept=".md,.txt,.tex,.ltx,.markdown">
+          <label id="versionControl" class="contextControl"><input id="withVersions" type="checkbox"> Compare historical wording <span class="fine">Physics · archive only</span></label>
+        </div>
+        <div id="scienceResults"></div>
       </section>
       <div id="review-view" hidden>
         <div class="overview" id="summary"></div>
@@ -117,6 +192,59 @@
   </aside>
 </main>
 <div id="toast" role="status" hidden></div>
+<dialog id="localDialog" aria-labelledby="localTitle">
+  <div class="row"><h2 id="localTitle">Local detector</h2><span class="spacer"></span><button class="icon-btn" data-close="localDialog" aria-label="Close local detector">×</button></div>
+  <p>Score English prose windows with one installed detector. A score measures resemblance. Brief polishing and mixed writing often go undetected.</p>
+  <label for="localEngine">Classifier</label>
+  <select id="localEngine"><option value="luca">lucadagati · DeBERTa</option><option value="desklib">Desklib Academic</option></select>
+  <div id="paragraphControl" hidden>
+    <label class="contextControl"><input type="checkbox" id="withParagraphs"> Compare whole paragraphs <span class="fine">Experimental</span></label>
+    <p class="fine" id="paragraphHint"></p>
+  </div>
+  <label class="contextControl"><input type="checkbox" id="withSentenceScores" aria-describedby="sentenceHint"> Compare sentence changes</label>
+  <p class="fine" id="sentenceHint">Score the same window again with one full sentence left out. Adds local work. No sentence verdicts.</p>
+  <div id="hostLocal" hidden>
+    <p class="fine">The first run checks the installed weights. No model is downloaded here. Setup instructions are in the local detector guide.</p>
+    <div class="row fileOptions"><button class="primary" id="runDeep">Run on device</button><button class="softButton" id="stopDeep" hidden>Cancel</button></div>
+  </div>
+  <div id="fileLocal">
+    <p class="fine">This standalone page can read local results. The exported input contains your prose. Keep it in a private folder and use the included Python utility there.</p>
+    <code id="fileCommand">python scripts/score_file.py luca draft.paper-lens-input.json</code>
+    <div class="row fileOptions"><button class="softButton" id="exportWindows">Export windows</button><button id="loadScores" class="primary">Load scores</button></div>
+    <input hidden type="file" id="scoreFile" accept=".json">
+  </div>
+  <p id="deepStatus" role="status"></p>
+  <button id="clearScores" class="link" hidden>Return to quick scan</button>
+</dialog>
+<dialog id="reviewExport" aria-labelledby="exportTitle">
+  <div class="row"><h2 id="exportTitle">Save a review report</h2><span class="spacer"></span><button class="icon-btn" data-close="reviewExport" aria-label="Close export">×</button></div>
+  <p id="exportSummary"></p>
+  <p>Review writing signals, the reading map, evidence checks and changes between drafts. A local fingerprint identifies this revision.</p>
+  <p class="fine">The report omits full drafts, images and raw tables. It may contain headings, short quotations, terminology, evidence labels and scientific values. Keep it private. Imported Grammarly reports are separate.</p>
+  <details id="textPreview"><summary>Preview text checklist</summary>
+    <pre id="reviewPreview" tabindex="0" aria-label="Private text review"></pre>
+  </details>
+  <p class="fine">Text lists the main checks with source positions. JSON contains all reviewed windows and evidence locations.</p>
+  <div class="row fileOptions"><button class="link" data-close="reviewExport">Cancel</button><span class="spacer"></span><button id="saveTextReview">Save text</button><button id="saveReview" class="primary">Save JSON</button></div>
+</dialog>
+<dialog id="dataDialog" aria-labelledby="dataTitle">
+  <div class="row"><h2 id="dataTitle">Figure evidence</h2><span class="spacer"></span><button class="icon-btn" data-close="dataDialog" aria-label="Close figure data">×</button></div>
+  <details id="seriesControls" open><summary>Import or edit numerical data</summary>
+  <p>Use the same figure number or LaTeX label as in the draft. Match each panel and legend entry. Use one row per point, with error as an optional absolute bound.</p>
+  <p class="fine">For plots with two scales add yAxis (left or right). Optional color, marker and lineStyle columns describe the source figure. Leave unknown fields blank.</p>
+  <textarea id="seriesInput" rows="5" spellcheck="false" aria-label="Figure data" placeholder="figure,panel,series,x,y,error,xLabel,xUnit,yLabel,yUnit&#10;2,a,cold,1,20,0.3,delay,ms,power,mW&#10;2,a,cold,3,30,0.3,delay,ms,power,mW" maxlength="4000000"></textarea>
+  <div class="row fileOptions"><button class="softButton" id="selectSeries">CSV / TSV / JSON</button><button class="link" id="demoData">Example</button><span class="spacer"></span><button class="primary" id="useSeries">Check data</button></div>
+  <input hidden type="file" id="seriesFile" accept=".json,.csv,.tsv">
+  <div id="dataStatus" role="status"></div>
+  </details>
+  <div id="dataPreview"></div>
+  <h3>Visual reference</h3>
+  <p class="fine">View a PNG or JPEG locally. Only you inspect the image. No automatic image interpretation is performed.</p>
+  <div class="row fileOptions"><input type="text" id="imageLabel" placeholder="Label or number" aria-label="Figure label" maxlength="128"><button id="attachImage" class="softButton">Open image</button></div>
+  <input hidden type="file" id="imageFile" accept="image/png,image/jpeg">
+  <div id="imagePreview"></div>
+  <div class="row fileOptions"><button id="forgetData" class="link">Remove evidence</button><span class="spacer"></span><button class="primary" data-close="dataDialog">Done</button></div>
+</dialog>
 <dialog id="reportDialog" aria-labelledby="reportTitle">
   <div class="row"><h2 id="reportTitle">Import Grammarly report</h2><span class="spacer"></span><button id="closeReport" class="icon-btn" aria-label="Close report"><svg class="icon"><use href="#i-x"/></svg></button></div>
   <p id="reportGuide">Paste the English detector summary and previews from the same draft, or open a text file. Everything stays on this device.</p>
@@ -132,6 +260,14 @@
 <dialog id="guide">
   <div class="row"><h2>How Paper Lens works</h2><span class="spacer"></span><button class="icon-btn" id="close" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button></div>
   <h3>Start with AI Detector</h3>
+  <p>Choose the role of a pasted excerpt. The research scan separates body and abstract comparisons. The 5% or 1% budget is a calibration target on public originals. False alarms on a new discipline can be higher. Review the reference, raw score and nearby context for each window.</p>
+  <p>Flag coverage counts words in flagged windows among words with a reference. Analyzed also includes scored words without a reference. A dash means the measure is unavailable. In the strip, orange marks windows above the cutoff, green marks the rest of the compared windows and stripes mark missing comparisons. A whole abstract may fill a single window. A 100% reading there can mean just one alert.</p>
+  <p>The legacy highlighter shows a separate archive comparison weighted by word count. Its rank can stay fixed when you change the main detector. Neither reading estimates the probability of AI authorship.</p>
+  <p>Physics adds a stricter reference where available for abstracts, introductions and text discussing figures. It can miss more generated text. Choose General for the original thresholds. A budget applies to individual windows. Multiple checks increase the chance of at least one alert in a paper.</p>
+  <p>For complete abstracts, Rank + phrasing averages two standardized signals. The phrasing score counts wording that changed consistently across two archives of revisions. It can detect more rewrites and also raise more false alarms. The words serve as a way to inspect the score. They cannot identify an author. Local classifiers replace the offline score when selected.</p>
+  <p>For an 80–360 word abstract you can enable an extra inspection before running a classifier. It uses overlapping 60-word excerpts and a separate threshold for the largest score per abstract. The highlighted target is a navigation aid. A high score does not identify which individual words were edited. Choose Versions with a prior draft for a direct comparison.</p>
+  <p>Under Physics, compare an entire 120–260 word abstract or the first 120 words of an introduction with papers drafted from notes in one session. This separate test uses patterns of function words. A high score can occur in a published original. Check an earlier draft for direct evidence of changes.</p>
+  <p>Science links claims, conditions, captions and data. Logic and Outline help locate missing premises and reading questions. Versions compares two drafts locally. These checks never raise the AI-writing score. No tool here establishes authorship.</p>
   <p>The experimental local scan groups English prose into passages. The percentage counts words in flagged passages. Click a passage or a strength level to inspect it. The darker sentence, when present, has the largest measured effect on that local rank when omitted.</p>
   <p>Open Grammarly takes you to the web detector without sending your draft. Use Import report for a result you already have. In VS Code on Windows you can paste a screenshot of the detector sidebar. Check the readings before using them. The imported highlights locate visible excerpts only.</p>
   <p>Check with Grammarly requires a Grammarly account with MCP access. In VS Code, it sends the reviewed text, including any LaTeX, only after confirmation. Longer drafts use multiple requests. The connector returns scores and binary flags. The website may segment or score a document differently.</p>

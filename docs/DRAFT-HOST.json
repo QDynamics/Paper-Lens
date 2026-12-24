@@ -1,0 +1,57 @@
+{
+  "version": "1.151.1",
+  "extension": "2.0.0",
+  "ranges": [
+    [
+      206,
+      209
+    ],
+    [
+      210,
+      220
+    ]
+  ],
+  "twoDraftJump": [
+    41,
+    43
+  ],
+  "eol": "CRLF",
+  "selectionStart": 36,
+  "exact": true,
+  "readonly": true,
+  "externalEditUndone": true,
+  "fileUnchanged": true,
+  "methods": {
+    "extension.js": "2c1512332161f1909a60004433215ff06a056bbc7f941e03ce36db1d77e6eb49",
+    "package.json": "0b87c1f995429a2d3a989247769bdb97c7ce83b09a72b2667dd4d645c45fb5d2",
+    "lib/editor.js": "374765d054c9f9ef9676c8f356bbf964d72ff09b16c2730a6b0fdf51dcc447a6",
+    "scripts/draft-panel.cjs": "dcb9fd4ff0e0ed57570c9c4205f5905c4e18d14d1a9ecdc181d56badfb3a6b68",
+    "scripts/change-csv.cjs": "3b95f8c282fdc67ce4c1f7f88a2bfd4f38cb05c85a85ac737185e6b692d617b7",
+    "docs/Drafts.html": "369c1fa20f0fbd95f023cf3ca80f3019b1948b165195976fd69d211253f5eacc",
+    "test/draft-host.cjs": "c5c21d805681f6124fb8aa3613620691a6addb72b68b48d5243cb647621fd85a",
+    "test/draft-ui.cjs": "98c0e0fd6821343a98c3c19a2d35019434aaf705dd17391906064a88e7c8c2c7",
+    "test/draft-qa.ps1": "422695536df971844be4319008eca83a56d56024d6870310ed940fa41b8dda8c",
+    "examples/draft-a.txt": "40d7424f1ad916f74ecf3a884ebc6100e478c618e3eb5ca2b2f9a1ed54fa5d00",
+    "examples/draft-b.txt": "d2c2634b5038e2aabefcc16fa57cdf9d49d122a9e715e52632b4964d9584787a",
+    "examples/draft-c.txt": "ffdeefbbabe4ffbbbc1693e5ea4e86f9fb96d239efadb30e29551a91b7a9bf8d",
+    "examples/compare-demo.json": "44a537e08b9c248ebf98a9338282ee972f19f909091d5bf57c086032f8c35b71"
+  },
+  "dialog": "VS Code simple file dialog",
+  "clipboard": "untouched",
+  "actions": [
+    "selected excerpt, CRLF, BOM and astral code points",
+    "local B file",
+    "two exact source jumps",
+    "changed C disables jump",
+    "restored C can jump",
+    "stale editor disables jump",
+    "clear",
+    "open report for replacement C",
+    "69 of 256 words flagged",
+    "confirm example and forget source",
+    "two-version jump to We",
+    "switch retains hidden B",
+    "two reports for identical drafts with 69 shared alert words",
+    "picker blocks early runs and cancellation keeps both reports"
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "methods": {
+    "lib/typesetting.js": "988e3a78fa501426b4fd7e579a5abff8a3af488e1809a512bfc39c2efaf04373",
+    "lib/stability.js": "f1a33a4f15e7f1fcb885749fc14d780f3b557d4f421cf84bca1cd3cd45bb9c35",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/section-scope.js": "31b8ccddcc0401ac7f4c8324dcb3fe11a340233230213bd53cf3a0e35af0358e",
+    "lib/body-language.json": "53405ffeda79c66b1f7c125ad3402dbfbb743b580401dde0da31a99694cdb33d",
+    "lib/cross-reference.json": "4381bf9c9c657595b78a7dc4d49a5c7f82c781a2b87ac4400972e461593e8684",
+    "lib/physics-guard.json": "3a9a56940d34d94b9a43fcffe6038f4ddc277b174c6abf6320e52aad133cfc20",
+    "lib/budgets.json": "5be230fe7d9a538b99920f3eca7522732aecd135fa2c9bd4d36c69bf2354cae9",
+    "research/v2/stability-test.cjs": "05654f0a9095b2edb012501493a5879e5957eb2b03218c9001311a14e3bbaccf",
+    "research/v2/stability_run.py": "21d87d0d3d2ab67337762ac59d313016b2700eafb76eb2051796039e4665474a"
+  },
+  "inputs": "f293cbc28ed474b45f3223a98e6b9919fa1d4651444d2ee6e7dfe026669f68c3",
+  "groups": {
+    "history": {
+      "contrast": {
+        "p05": {
+          "papers": 150,
+          "pairs": 208,
+          "runs": 208,
+          "words": {
+            "sentences": 28293,
+            "words": 598964,
+            "compared": 525599,
+            "comparable": 24903,
+            "changed": 82,
+            "entered": 596,
+            "left": 491
+          },
+          "retainedPairs": 208,
+          "changedPairs": 9,
+          "comparedPairs": 207,
+          "affected": [
+            9,
+            149,
+            0.06040268456375839,
+            0.03210022450015314,
+            0.11080248651307557
+          ],
+          "allPapers": [
+            9,
+            150,
+            0.06,
+            0.03188404420920587,
+            0.11008977083470034
+          ],
+          "omitted": {}
+        },
+        "p01": {
+          "papers": 150,
+          "pairs": 208,
+          "runs": 208,
+          "words": {
+            "sentences": 28293,
+            "words": 598964,
+            "compared": 525599,
+            "comparable": 24903,
+            "changed": 1,
+            "entered": 4,
+            "left": 0
+          },
+          "retainedPairs": 208,
+          "changedPairs": 1,
+          "comparedPairs": 207,
+          "affected": [
+            1,
+            149,
+            0.006711409395973154,
+            0.0011857126133513682,
+            0.03703336005034799
+          ],
+          "allPapers": [
+            1,
+            150,
+            0.006666666666666667,
+            0.0011778013350174782,
+            0.036792839774816774
+          ],
+          "omitted": {}
+        }
+      },
+      "edits": {
+        "p05": {
+          "papers": 150,
+          "pairs": 208,
+          "runs": 208,
+          "words": {
+            "sentences": 28293,
+            "words": 598964,
+            "compared": 525599,
+            "comparable": 24903,
+            "changed": 36,
+            "entered": 219,
+            "left": 357
+          },
+          "retainedPairs": 208,
+          "changedPairs": 10,
+          "comparedPairs": 207,
+          "affected": [
+            10,
+            149,
+            0.06711409395973154,
+            0.03686034060709529,
+            0.11912782519982457
+          ],
+          "allPapers": [
+            10,
+            150,
+            0.06666666666666667,
+            0.03661185666960802,
+            0.11836235511605718
+          ],
+          "omitted": {}
+        },
+        "p01": {
+          "papers": 150,
+          "pairs": 208,
+          "runs": 208,
+          "words": {
+            "sentences": 28293,
+            "words": 598964,
+            "compared": 525599,
+            "comparable": 24903,
+            "changed": 0,
+            "entered": 0,
+            "left": 0
+          },
+          "retainedPairs": 208,
+          "changedPairs": 0,
+          "comparedPairs": 207,
+          "affected": [
+            0,
+            149,
+            0.0,
+            0,
+            0.025133617870008194
+          ],
+          "allPapers": [
+            0,
+            150,
+            0.0,
+            0,
+            0.024970244368075257
+          ],
+          "omitted": {}
+        }
+      },
+      "cross": {
+        "p05": {
+          "papers": 150,
+          "pairs": 208,
+          "runs": 208,
+          "words": {
+            "sentences": 28293,
+            "words": 598964,
+            "compared": 525599,
+            "comparable": 24903,
+            "changed": 53,
+            "entered": 462,
+            "left": 412
+          },
+          "retainedPairs": 208,
+          "changedPairs": 11,
+          "comparedPairs": 207,
+          "affected": [
+            11,
+            149,
+            0.0738255033557047,
+            0.041720333116332185,
+            0.12735328748427882
+          ],
+          "allPapers": [
+            11,
+            150,
+            0.07333333333333333,
+            0.04143881516038563,
+            0.12653579336703857
+          ],
+          "omitted": {}
+        },
+        "p01": {
+          "papers": 150,
+          "pairs": 208,
+          "runs": 208,
+          "words": {
+            "sentences": 28293,
+            "words": 598964,
+            "compared": 525599,
+            "comparable": 24903,
+            "changed": 17,
+            "entered": 75,
+            "left": 178
+          },
+          "retainedPairs": 208,
+          "changedPairs": 5,
+          "comparedPairs": 207,
+          "affected": [
+            5,
+            149,
+            0.03355704697986577,
+            0.014417106348108406,
+            0.07614378549035562
+          ],
+          "allPapers": [
+            5,
+            150,
+            0.03333333333333333,
+            0.014320431898092859,
+            0.07565179617877738
+          ],
+          "omitted": {}
+        }
+      }
+    },
+    "synthetic": {
+      "contrast": {
+        "p05": {
+          "papers": 905,
+          "pairs": 905,
+          "runs": 905,
+          "words": {
+            "sentences": 160230,
+            "words": 3892781,
+            "compared": 3743836,
+            "comparable": 153374,
+            "changed": 126,
+            "entered": 953,
+            "left": 450
+          },
+          "retainedPairs": 905,
+          "changedPairs": 44,
+          "comparedPairs": 905,
+          "affected": [
+            44,
+            905,
+            0.04861878453038674,
+            0.036414650499844194,
+            0.06463868276233634
+          ],
+          "allPapers": [
+            44,
+            905,
+            0.04861878453038674,
+            0.036414650499844194,
+            0.06463868276233634
+          ],
+          "omitted": {}
+        },
+        "p01": {
+          "papers": 905,
+          "pairs": 905,
+          "runs": 905,
+          "words": {
+            "sentences": 160230,
+            "words": 3892781,
+            "compared": 3743836,
+            "comparable": 153374,
+            "changed": 13,
+            "entered": 4,
+            "left": 9
+          },
+          "retainedPairs": 905,
+          "changedPairs": 8,
+          "comparedPairs": 905,
+          "affected": [
+            8,
+            905,
+            0.008839779005524863,
+            0.004485927394009303,
+            0.017345667795805257
+          ],
+          "allPapers": [
+            8,
+            905,
+            0.008839779005524863,
+            0.004485927394009303,
+            0.017345667795805257
+          ],
+          "omitted": {}
+        }
+      },
+      "edits": {
+        "p05": {
+          "papers": 905,
+          "pairs": 905,
+          "runs": 905,
+          "words": {
+            "sentences": 160230,
+            "words": 3892781,
+            "compared": 3743836,
+            "comparable": 153374,
+            "changed": 125,
+            "entered": 389,
+            "left": 726
+          },
+          "retainedPairs": 905,
+          "changedPairs": 48,
+          "comparedPairs": 905,
+          "affected": [
+            48,
+            905,
+            0.05303867403314917,
+            0.040235674080616304,
+            0.06962007452293822
+          ],
+          "allPapers": [
+            48,
+            905,
+            0.05303867403314917,
+            0.040235674080616304,
+            0.06962007452293822
+          ],
+          "omitted": {}
+        },
+        "p01": {
+          "papers": 905,
+          "pairs": 905,
+          "runs": 905,
+          "words": {
+            "sentences": 160230,
+            "words": 3892781,
+            "compared": 3743836,
+            "comparable": 153374,
+            "changed": 38,
+            "entered": 7,
+            "left": 343
+          },
+          "retainedPairs": 905,
+          "changedPairs": 16,
+          "comparedPairs": 905,
+          "affected": [
+            16,
+            905,
+            0.017679558011049725,
+            0.01091126703715262,
+            0.02852515883540994
+          ],
+          "allPapers": [
+            16,
+            905,
+            0.017679558011049725,
+            0.01091126703715262,
+            0.02852515883540994
+          ],
+          "omitted": {}
+        }
+      },
+      "cross": {
+        "p05": {
+          "papers": 905,
+          "pairs": 905,
+          "runs": 905,
+          "words": {
+            "sentences": 160230,
+            "words": 3892781,
+            "compared": 3743836,
+            "comparable": 153374,
+            "changed": 186,
+            "entered": 1367,
+            "left": 773
+          },
+          "retainedPairs": 905,
+          "changedPairs": 59,
+          "comparedPairs": 905,
+          "affected": [
+            59,
+            905,
+            0.06519337016574586,
+            0.050876625340586415,
+            0.08318576545174662
+          ],
+          "allPapers": [
+            59,
+            905,
+            0.06519337016574586,
+            0.050876625340586415,
+            0.08318576545174662
+          ],
+          "omitted": {}
+        },
+        "p01": {
+          "papers": 905,
+          "pairs": 905,
+          "runs": 905,
+          "words": {
+            "sentences": 160230,
+            "words": 3892781,
+            "compared": 3743836,
+            "comparable": 153374,
+            "changed": 38,
+            "entered": 558,
+            "left": 9
+          },
+          "retainedPairs": 905,
+          "changedPairs": 14,
+          "comparedPairs": 905,
+          "affected": [
+            14,
+            905,
+            0.015469613259668509,
+            0.009236957150776612,
+            0.025798261051098947
+          ],
+          "allPapers": [
+            14,
+            905,
+            0.015469613259668509,
+            0.009236957150776612,
+            0.025798261051098947
+          ],
+          "omitted": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "n": 10540,
+  "windows": 111427,
+  "words": {
+    "physics1": 859009,
+    "physics2": 1325908,
+    "strict": 4295024,
+    "idm": 6281283
+  },
+  "groups": {
+    "physics1": {
+      "views": 216,
+      "papers": 216,
+      "priorMatches": 0,
+      "total": 866348,
+      "compared": 859009
+    },
+    "physics2": {
+      "views": 335,
+      "papers": 335,
+      "priorMatches": 32,
+      "total": 1335767,
+      "compared": 1325908
+    },
+    "strict": {
+      "views": 989,
+      "papers": 989,
+      "priorMatches": 84,
+      "total": 4320221,
+      "compared": 4295024
+    },
+    "idm": {
+      "views": 9000,
+      "papers": 5000,
+      "priorMatches": 76,
+      "total": 6367918,
+      "compared": 6281283
+    }
+  }
+}

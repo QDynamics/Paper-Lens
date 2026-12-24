@@ -1,0 +1,671 @@
+{
+  "schema": "paper-lens-repeat-test/1",
+  "methods": {
+    "examples/long-form.md": "0cf91c85755b792294d32550898565844782c494b6f848a8999cec81ee78a189",
+    "scripts/repeatability.cjs": "b2cc41738dc5d578fec90b3116aa1adbd045a37080c0ca475f316428bc093e6f",
+    "scripts/analyze.cjs": "f5c4ccc6be824dc822a0ff0f1bd72f0b75890f97d48d38935f1402124946d1d5",
+    "scripts/classify.py": "cf2a7393620d739ed5bd485ade434b122c9584f9356739c54d32bf4d1decab44",
+    "lib/deep.js": "5a1fc51cf65294f17c22f9998920ded60cfcb82ba311dfae332171fb21188763",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/adapters.js": "53ca83a9b1b86013e3bb9e2aad62ef7d82b30de4faaab289b2eece3e23455852",
+    "lib/audit.js": "c7270b0afc80135b6d8788e902cfa656ef58bcedcadd7ef61cd62a7858a618cf",
+    "lib/local-sentences.js": "523fc80ac97f36092465ce819aec2b6a611e3a23c09f8d113cefb743aa6e76a5",
+    "lib/abstract-scan.js": "2b3afe9a9409a2736739d4f920ca9a64eb296f1b5f6773c09cb7c14bdcd4aaf7",
+    "test/repeat-run.cjs": "abac6b96740803f991a29d05704955c438c85f79963aa54d5b4779759b0f283e"
+  },
+  "settings": {
+    "domain": "physics",
+    "budget": "p05",
+    "neighborhood": true,
+    "sentenceEffects": true
+  },
+  "fingerprint": "ae34a06206464c77f4853f96461fe23823314e1f9dc7ca0a5a235f1b39d7265a",
+  "primary": 15,
+  "additional": 69,
+  "items": [
+    {
+      "method": "same-input-single-window/1",
+      "engine": "desklib",
+      "device": "cpu",
+      "precision": "fp32",
+      "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+      "scope": "Primary windows only. A fresh process scored each distinct input separately. Auxiliary and shortened texts are excluded. Original decisions stay unchanged.",
+      "interpretation": "A change across the cutoff calls for a manual review. Equal readings in this pair do not guarantee stability on other inputs or devices.",
+      "windows": 10,
+      "uniqueInputs": 10,
+      "unsupported": 0,
+      "clipped": 0,
+      "withoutReference": 0,
+      "rawChanged": 10,
+      "compared": 10,
+      "centileChanged": 0,
+      "added": 0,
+      "lost": 0,
+      "same": 10,
+      "rows": [
+        {
+          "id": 0,
+          "start": 70,
+          "end": 817,
+          "line": 5,
+          "column": 1,
+          "threshold": 8.097432136535645,
+          "grouped": {
+            "raw": -0.6896973848342896,
+            "channels": [
+              -0.6896973848342896
+            ],
+            "clipped": false,
+            "centile": 24,
+            "above": false
+          },
+          "single": {
+            "raw": -0.6896966099739075,
+            "channels": [
+              -0.6896966099739075
+            ],
+            "clipped": false,
+            "centile": 24,
+            "above": false
+          },
+          "change": 7.748603820800781e-7,
+          "state": "same"
+        },
+        {
+          "id": 1,
+          "start": 836,
+          "end": 1533,
+          "line": 9,
+          "column": 1,
+          "threshold": 6.466039180755615,
+          "grouped": {
+            "raw": 0.4840150475502014,
+            "channels": [
+              0.4840150475502014
+            ],
+            "clipped": false,
+            "centile": 54,
+            "above": false
+          },
+          "single": {
+            "raw": 0.4840143918991089,
+            "channels": [
+              0.4840143918991089
+            ],
+            "clipped": false,
+            "centile": 54,
+            "above": false
+          },
+          "change": -6.556510925292969e-7,
+          "state": "same"
+        },
+        {
+          "id": 2,
+          "start": 1534,
+          "end": 2393,
+          "line": 11,
+          "column": 203,
+          "threshold": 6.466039180755615,
+          "grouped": {
+            "raw": 1.015999436378479,
+            "channels": [
+              1.015999436378479
+            ],
+            "clipped": false,
+            "centile": 56,
+            "above": false
+          },
+          "single": {
+            "raw": 1.016000747680664,
+            "channels": [
+              1.016000747680664
+            ],
+            "clipped": false,
+            "centile": 56,
+            "above": false
+          },
+          "change": 0.0000013113021850585938,
+          "state": "same"
+        },
+        {
+          "id": 3,
+          "start": 2407,
+          "end": 3152,
+          "line": 17,
+          "column": 1,
+          "threshold": 6.466039180755615,
+          "grouped": {
+            "raw": 0.7831155061721802,
+            "channels": [
+              0.7831155061721802
+            ],
+            "clipped": false,
+            "centile": 53,
+            "above": false
+          },
+          "single": {
+            "raw": 0.7831157445907593,
+            "channels": [
+              0.7831157445907593
+            ],
+            "clipped": false,
+            "centile": 53,
+            "above": false
+          },
+          "change": 2.384185791015625e-7,
+          "state": "same"
+        },
+        {
+          "id": 4,
+          "start": 3153,
+          "end": 3893,
+          "line": 19,
+          "column": 215,
+          "threshold": 6.466039180755615,
+          "grouped": {
+            "raw": -0.06861288845539093,
+            "channels": [
+              -0.06861288845539093
+            ],
+            "clipped": false,
+            "centile": 43,
+            "above": false
+          },
+          "single": {
+            "raw": -0.06861253082752228,
+            "channels": [
+              -0.06861253082752228
+            ],
+            "clipped": false,
+            "centile": 43,
+            "above": false
+          },
+          "change": 3.5762786865234375e-7,
+          "state": "same"
+        },
+        {
+          "id": 5,
+          "start": 3894,
+          "end": 4603,
+          "line": 21,
+          "column": 382,
+          "threshold": 6.466039180755615,
+          "grouped": {
+            "raw": -2.6930768489837646,
+            "channels": [
+              -2.6930768489837646
+            ],
+            "clipped": false,
+            "centile": 13,
+            "above": false
+          },
+          "single": {
+            "raw": -2.693077325820923,
+            "channels": [
+              -2.693077325820923
+            ],
+            "clipped": false,
+            "centile": 13,
+            "above": false
+          },
+          "change": -4.76837158203125e-7,
+          "state": "same"
+        },
+        {
+          "id": 6,
+          "start": 4604,
+          "end": 5139,
+          "line": 23,
+          "column": 550,
+          "threshold": 6.466039180755615,
+          "grouped": {
+            "raw": 0.5470377206802368,
+            "channels": [
+              0.5470377206802368
+            ],
+            "clipped": false,
+            "centile": 68,
+            "above": false
+          },
+          "single": {
+            "raw": 0.5470383167266846,
+            "channels": [
+              0.5470383167266846
+            ],
+            "clipped": false,
+            "centile": 68,
+            "above": false
+          },
+          "change": 5.960464477539062e-7,
+          "state": "same"
+        },
+        {
+          "id": 7,
+          "start": 5156,
+          "end": 5905,
+          "line": 29,
+          "column": 1,
+          "threshold": 6.466039180755615,
+          "grouped": {
+            "raw": -3.5334153175354004,
+            "channels": [
+              -3.5334153175354004
+            ],
+            "clipped": false,
+            "centile": 5,
+            "above": false
+          },
+          "single": {
+            "raw": -3.533413887023926,
+            "channels": [
+              -3.533413887023926
+            ],
+            "clipped": false,
+            "centile": 5,
+            "above": false
+          },
+          "change": 0.000001430511474609375,
+          "state": "same"
+        },
+        {
+          "id": 8,
+          "start": 5906,
+          "end": 6380,
+          "line": 31,
+          "column": 212,
+          "threshold": 6.680768013000488,
+          "grouped": {
+            "raw": 0.17247171700000763,
+            "channels": [
+              0.17247171700000763
+            ],
+            "clipped": false,
+            "centile": 24,
+            "above": false
+          },
+          "single": {
+            "raw": 0.17247262597084045,
+            "channels": [
+              0.17247262597084045
+            ],
+            "clipped": false,
+            "centile": 24,
+            "above": false
+          },
+          "change": 9.08970832824707e-7,
+          "state": "same"
+        },
+        {
+          "id": 9,
+          "start": 6381,
+          "end": 6889,
+          "line": 33,
+          "column": 119,
+          "threshold": 6.680768013000488,
+          "grouped": {
+            "raw": -3.047579765319824,
+            "channels": [
+              -3.047579765319824
+            ],
+            "clipped": false,
+            "centile": 1,
+            "above": false
+          },
+          "single": {
+            "raw": -3.047578811645508,
+            "channels": [
+              -3.047578811645508
+            ],
+            "clipped": false,
+            "centile": 1,
+            "above": false
+          },
+          "change": 9.5367431640625e-7,
+          "state": "same"
+        }
+      ]
+    },
+    {
+      "method": "same-input-single-window/1",
+      "engine": "luca",
+      "device": "cpu",
+      "precision": "fp32",
+      "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+      "scope": "Primary windows only. A fresh process scored each distinct input separately. Auxiliary and shortened texts are excluded. Original decisions stay unchanged.",
+      "interpretation": "A change across the cutoff calls for a manual review. Equal readings in this pair do not guarantee stability on other inputs or devices.",
+      "windows": 10,
+      "uniqueInputs": 10,
+      "unsupported": 0,
+      "clipped": 0,
+      "withoutReference": 0,
+      "rawChanged": 5,
+      "compared": 10,
+      "centileChanged": 0,
+      "added": 0,
+      "lost": 0,
+      "same": 10,
+      "rows": [
+        {
+          "id": 0,
+          "start": 70,
+          "end": 817,
+          "line": 5,
+          "column": 1,
+          "threshold": 0.3463621139526367,
+          "grouped": {
+            "raw": -0.6421871185302734,
+            "channels": [
+              9.045312881469727,
+              8.23699951171875,
+              8.61954402923584
+            ],
+            "clipped": false,
+            "centile": 77,
+            "above": false
+          },
+          "single": {
+            "raw": -0.6421871185302734,
+            "channels": [
+              9.045312881469727,
+              8.237000465393066,
+              8.61954402923584
+            ],
+            "clipped": false,
+            "centile": 77,
+            "above": false
+          },
+          "change": 0,
+          "state": "same"
+        },
+        {
+          "id": 1,
+          "start": 836,
+          "end": 1533,
+          "line": 9,
+          "column": 1,
+          "threshold": 0.40155261993407976,
+          "grouped": {
+            "raw": 0.9259738922119141,
+            "channels": [
+              10.613473892211914,
+              9.211349487304688,
+              9.630295753479004
+            ],
+            "clipped": false,
+            "centile": 100,
+            "above": true
+          },
+          "single": {
+            "raw": 0.9259738922119141,
+            "channels": [
+              10.613473892211914,
+              9.211349487304688,
+              9.63029670715332
+            ],
+            "clipped": false,
+            "centile": 100,
+            "above": true
+          },
+          "change": 0,
+          "state": "same"
+        },
+        {
+          "id": 2,
+          "start": 1534,
+          "end": 2393,
+          "line": 11,
+          "column": 203,
+          "threshold": 0.40155261993407976,
+          "grouped": {
+            "raw": 0.4710468673706032,
+            "channels": [
+              -0.7437271475791931,
+              7.243786334991455,
+              10.015421867370605
+            ],
+            "clipped": false,
+            "centile": 96,
+            "above": true
+          },
+          "single": {
+            "raw": 0.4710468673706032,
+            "channels": [
+              -0.743728756904602,
+              7.243785858154297,
+              10.015421867370605
+            ],
+            "clipped": false,
+            "centile": 96,
+            "above": true
+          },
+          "change": 0,
+          "state": "same"
+        },
+        {
+          "id": 3,
+          "start": 2407,
+          "end": 3152,
+          "line": 17,
+          "column": 1,
+          "threshold": -1.434835433959961,
+          "grouped": {
+            "raw": -0.3613992309570335,
+            "channels": [
+              -3.307465076446533,
+              6.6312713623046875,
+              9.182975769042969
+            ],
+            "clipped": false,
+            "centile": 99,
+            "above": true
+          },
+          "single": {
+            "raw": -0.36140018463134993,
+            "channels": [
+              -3.307468891143799,
+              6.631270408630371,
+              9.182974815368652
+            ],
+            "clipped": false,
+            "centile": 99,
+            "above": true
+          },
+          "change": -9.5367431640625e-7,
+          "state": "same"
+        },
+        {
+          "id": 4,
+          "start": 3153,
+          "end": 3893,
+          "line": 19,
+          "column": 215,
+          "threshold": -1.434835433959961,
+          "grouped": {
+            "raw": 0.5882229232788063,
+            "channels": [
+              5.0549845695495605,
+              4.134352207183838,
+              10.132597923278809
+            ],
+            "clipped": false,
+            "centile": 100,
+            "above": true
+          },
+          "single": {
+            "raw": 0.5882238769531227,
+            "channels": [
+              5.054980278015137,
+              4.1343536376953125,
+              10.132598876953125
+            ],
+            "clipped": false,
+            "centile": 100,
+            "above": true
+          },
+          "change": 9.5367431640625e-7,
+          "state": "same"
+        },
+        {
+          "id": 5,
+          "start": 3894,
+          "end": 4603,
+          "line": 21,
+          "column": 382,
+          "threshold": 0.43085384368896484,
+          "grouped": {
+            "raw": 0.2326597595214821,
+            "channels": [
+              9.345368385314941,
+              7.777280330657959,
+              9.777034759521484
+            ],
+            "clipped": false,
+            "centile": 94,
+            "above": false
+          },
+          "single": {
+            "raw": 0.2326597595214821,
+            "channels": [
+              9.345369338989258,
+              7.777281761169434,
+              9.777034759521484
+            ],
+            "clipped": false,
+            "centile": 94,
+            "above": false
+          },
+          "change": 0,
+          "state": "same"
+        },
+        {
+          "id": 6,
+          "start": 4604,
+          "end": 5139,
+          "line": 23,
+          "column": 550,
+          "threshold": 0.43085384368896484,
+          "grouped": {
+            "raw": 0.14258426666259538,
+            "channels": [
+              9.388541221618652,
+              8.8785982131958,
+              9.686959266662598
+            ],
+            "clipped": false,
+            "centile": 91,
+            "above": false
+          },
+          "single": {
+            "raw": 0.14258235931396257,
+            "channels": [
+              9.388542175292969,
+              8.8785982131958,
+              9.686957359313965
+            ],
+            "clipped": false,
+            "centile": 91,
+            "above": false
+          },
+          "change": -0.0000019073486328125,
+          "state": "same"
+        },
+        {
+          "id": 7,
+          "start": 5156,
+          "end": 5905,
+          "line": 29,
+          "column": 1,
+          "threshold": -1.434835433959961,
+          "grouped": {
+            "raw": -3.77505928039551,
+            "channels": [
+              -6.248535633087158,
+              -4.854135513305664,
+              5.769315719604492
+            ],
+            "clipped": false,
+            "centile": 88,
+            "above": false
+          },
+          "single": {
+            "raw": -3.7750549888610863,
+            "channels": [
+              -6.248537540435791,
+              -4.85413932800293,
+              5.769320011138916
+            ],
+            "clipped": false,
+            "centile": 88,
+            "above": false
+          },
+          "change": 0.000004291534423828125,
+          "state": "same"
+        },
+        {
+          "id": 8,
+          "start": 5906,
+          "end": 6380,
+          "line": 31,
+          "column": 212,
+          "threshold": -1.6721997833251976,
+          "grouped": {
+            "raw": -3.9928541755676292,
+            "channels": [
+              -1.5960330963134766,
+              -1.2128196954727173,
+              5.551520824432373
+            ],
+            "clipped": false,
+            "centile": 84,
+            "above": false
+          },
+          "single": {
+            "raw": -3.9928474998474144,
+            "channels": [
+              -1.596030831336975,
+              -1.212820053100586,
+              5.551527500152588
+            ],
+            "clipped": false,
+            "centile": 84,
+            "above": false
+          },
+          "change": 0.00000667572021484375,
+          "state": "same"
+        },
+        {
+          "id": 9,
+          "start": 6381,
+          "end": 6889,
+          "line": 33,
+          "column": 119,
+          "threshold": -1.6721997833251976,
+          "grouped": {
+            "raw": 0.966349067687986,
+            "channels": [
+              10.049647331237793,
+              9.434675216674805,
+              10.510724067687988
+            ],
+            "clipped": false,
+            "centile": 100,
+            "above": true
+          },
+          "single": {
+            "raw": 0.966349067687986,
+            "channels": [
+              10.049646377563477,
+              9.434676170349121,
+              10.510724067687988
+            ],
+            "clipped": false,
+            "centile": 100,
+            "above": true
+          },
+          "change": 0,
+          "state": "same"
+        }
+      ]
+    }
+  ]
+}

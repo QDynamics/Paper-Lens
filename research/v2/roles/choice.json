@@ -1,0 +1,71 @@
+{
+ "base": "position",
+ "dev": "11e26abeae304ea8d10f26adca2786fa4bb689f9975cb627f576fcf7f091487d",
+ "fit": "da05eda3840dd07b8c8d4e2857d1be9a3795798ec6d8d78684e6bde5bb18c837",
+ "local": "v181",
+ "margin": 5985,
+ "methods": {
+  "lib/discourse.js": "d8f088fce5133e6c7ebe284cd7d3b7d9ff5f8ab3ee643b127a1fb8373b505904",
+  "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+  "lib/quantities.js": "54c9f107f09ac3fb57ca4f69e5ac0d5c68e117440cc8fdd4a10cdf810fb5b415",
+  "lib/science.js": "27fa5762d679948b139ece6135895dd41430e32e84e6a9ebb205db799a7d58d6",
+  "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+  "research/v2/argument_sources.py": "01f0db4e0bf225193ecceebdcafcd75b8893e7f2b0a167686ecb6bd3f9868e30",
+  "research/v2/role-scan.cjs": "77d99104748b51924720ed5fef9469c0106809f25e80d70f4e4be5cc95649c64",
+  "research/v2/role_inputs.py": "3fd6fbd3cf91ab8815d079890d2ae0f8ce4ae2803baec607f7ffafaa6cfb759b",
+  "research/v2/role_trial.py": "8a56f9ef7c5c09328f5111e3ffdad64010ae08e2f09a78b9b039f1b9924e57a9"
+ },
+ "physics": "653fc2861df808383e7c838204d725bcbf25f0f8cedf0beba2f0fdf2fe032364",
+ "runs": {
+  "local": {
+   "context": 0.0,
+   "position": 1.0,
+   "prior": 0.8,
+   "tags": 0.0,
+   "words": 0.75
+  },
+  "tokens": {
+   "context": 0.0,
+   "position": 0.0,
+   "prior": 0.8,
+   "tags": 0.0,
+   "words": 0.75
+  },
+  "winner": {
+   "context": 0.8,
+   "position": 0.65,
+   "prior": 0.8,
+   "tags": 0.4,
+   "words": 0.75
+  },
+  "woContext": {
+   "context": 0.0,
+   "position": 0.65,
+   "prior": 0.8,
+   "tags": 0.4,
+   "words": 0.75
+  },
+  "woPos": {
+   "context": 0.8,
+   "position": 0.0,
+   "prior": 0.8,
+   "tags": 0.4,
+   "words": 0.75
+  },
+  "woTags": {
+   "context": 0.8,
+   "position": 0.65,
+   "prior": 0.8,
+   "tags": 0.0,
+   "words": 0.75
+  },
+  "woWords": {
+   "context": 0.8,
+   "position": 0.65,
+   "prior": 0.8,
+   "tags": 0.4,
+   "words": 0.0
+  }
+ },
+ "winner": "v163"
+}

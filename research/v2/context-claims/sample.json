@@ -1,0 +1,2014 @@
+{
+ "papers": 1379,
+ "articleHashes": "366d2216e7c1b31728ede90324a634a18545fdbf51287832d317abbcaa47436f",
+ "links": 873,
+ "pairDigest": "e245238fc4a82581b05855179f9434a6bdf7233a6fa4c090e0363ba8133d5e09",
+ "eligible": {
+  "insufficient": 811,
+  "supported": 54,
+  "conflict": 8
+ },
+ "selected": [
+  {
+   "paper": "PMC9300455",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    712,
+    908
+   ],
+   "target": [
+    827,
+    829
+   ],
+   "key": "5b004a22f267195805dbb964cd5c1e45a8d14092b335a69b979a10d067d71ccc",
+   "match": [
+    9935,
+    9937
+   ],
+   "passage": [
+    9876,
+    10073
+   ],
+   "pairHash": "c69858983bfbe571378d17e4ea4b308bab337f814add440e60f26dac00f38966"
+  },
+  {
+   "paper": "PMC8664948",
+   "rule": "abstract-value",
+   "actual": "conflict",
+   "abstract": [
+    1192,
+    1459
+   ],
+   "target": [
+    1425,
+    1431
+   ],
+   "key": "4b8ec6a33da8f94b7e9b8f31dfbe684ad08109989b0cbe13b3278431ebc1f293",
+   "match": [
+    20651,
+    20657
+   ],
+   "passage": [
+    20585,
+    20741
+   ],
+   "pairHash": "7232773c7e4d93866586fca2657be07049c3e38417c6782495ed5fa5408f6cb2"
+  },
+  {
+   "paper": "PMC4463581",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    930,
+    1156
+   ],
+   "target": [
+    944,
+    945
+   ],
+   "key": "c3958669e704400dac2920fc92e1e20d994e628aa862c171cf2ac367258d682f",
+   "match": [
+    18670,
+    18671
+   ],
+   "passage": [
+    18654,
+    18740
+   ],
+   "pairHash": "4a17b9e0f69738756137d39ba64b12dbd381fbdb325821d6394f9d2ab9b27968"
+  },
+  {
+   "paper": "PMC4789789",
+   "rule": "abstract-value",
+   "actual": "conflict",
+   "abstract": [
+    508,
+    688
+   ],
+   "target": [
+    681,
+    687
+   ],
+   "key": "39f20f31b27e8c5f21c16306875bea1523642cd074a89faa2cbbd168f474656b",
+   "match": [
+    10190,
+    10196
+   ],
+   "passage": [
+    10041,
+    10197
+   ],
+   "pairHash": "2cdc71889b7c84819079399a3ab95db6619c3ff47e43f047e47ef2a050cf1913"
+  },
+  {
+   "paper": "PMC1779266",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1925,
+    1986
+   ],
+   "target": [
+    1948,
+    1959
+   ],
+   "key": "114da0588cbad8f983e5dbbb4bd0342684d27e3a00511c5b6cf6117d1577dc70",
+   "match": [
+    20489,
+    20500
+   ],
+   "passage": [
+    20444,
+    20527
+   ],
+   "pairHash": "764f7488803fc00d05d90faa6fa53d2cb3a2b832f42b4cb84706c7a5c7190611"
+  },
+  {
+   "paper": "PMC11501899",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    647,
+    836
+   ],
+   "target": [
+    682,
+    685
+   ],
+   "key": "69ff95b0605aaf9ec8c458e62425ed74862409c0af127d79564f3f17785c5839",
+   "match": [
+    18026,
+    18029
+   ],
+   "passage": [
+    17980,
+    18132
+   ],
+   "pairHash": "e772e93a29f0637731ef5d8943e65b2387ce90e02fa7cc795a52d5f773063e05"
+  },
+  {
+   "paper": "PMC6957487",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    417,
+    585
+   ],
+   "target": [
+    453,
+    457
+   ],
+   "key": "987a0d9a4f5f981a8935dcba5abecd6d686541d46e6ce7a0ed1bcb50b0bb14c0",
+   "match": [
+    18595,
+    18599
+   ],
+   "passage": [
+    18447,
+    18668
+   ],
+   "pairHash": "1f57fc2bb9965bf3a68b0ec63b5682e8af8fec208b4c90cc44e1f387a5069e2a"
+  },
+  {
+   "paper": "PMC8766515",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    430,
+    524
+   ],
+   "target": [
+    443,
+    446
+   ],
+   "key": "f35b024767ee5c495acd803cee191bad5097b139ac1d2383784af86bbc0d3877",
+   "match": [
+    13885,
+    13888
+   ],
+   "passage": [
+    13841,
+    13918
+   ],
+   "pairHash": "ae794c32734c85cfc388103a26a715c2768a76cd9b6657cd9172d4bef789f105"
+  },
+  {
+   "paper": "PMC9451095",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1060,
+    1222
+   ],
+   "target": [
+    1198,
+    1201
+   ],
+   "key": "92f00bdd17a53b66f4d3eb1e9dd59b44dd9959003fa51f2b1f19125376ec732c",
+   "match": [
+    9379,
+    9382
+   ],
+   "passage": [
+    9208,
+    9480
+   ],
+   "pairHash": "a568d6c226ae739ee335784369a5451fd632a58c7ce4341c9da19049df7eac37"
+  },
+  {
+   "paper": "PMC7923234",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    902,
+    1015
+   ],
+   "target": [
+    1009,
+    1014
+   ],
+   "key": "db494dca463c29194ad0c9ae146468596af12861fcbd4b3ce7df3fc8216bf1cc",
+   "match": [
+    17087,
+    17092
+   ],
+   "passage": [
+    17014,
+    17123
+   ],
+   "pairHash": "0080c4a428993e7c82ebe22d0f4c88b7788f5698023cb415f4ad037fe562487c"
+  },
+  {
+   "paper": "PMC4339913",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    382,
+    525
+   ],
+   "target": [
+    479,
+    481
+   ],
+   "key": "822b5e2153c4e87ec2464d8d51a5cc314f0c5d4be143b752d169dc1bb0f06b08",
+   "match": [
+    5159,
+    5163
+   ],
+   "passage": [
+    4990,
+    5164
+   ],
+   "pairHash": "dfcde2fb78855c8524c433e33c30dbd13fd867f8a693dcdfc6f0cd4deab5b32c"
+  },
+  {
+   "paper": "PMC8752786",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    588,
+    763
+   ],
+   "target": [
+    707,
+    713
+   ],
+   "key": "d15deb25dff0e59014dac371c327a351740677417234db4ea510560acbb5da4f",
+   "match": [
+    11970,
+    11976
+   ],
+   "passage": [
+    11892,
+    12156
+   ],
+   "pairHash": "5975af913d73c7dbd2a5d844dc1edc7afa6238e7306b998908c3922e29d45278"
+  },
+  {
+   "paper": "PMC7536389",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    244,
+    389
+   ],
+   "target": [
+    359,
+    364
+   ],
+   "key": "8d3c4d6b9ed6cd6248bc95f230cbb6792f33bc91469727d7e033c47f0ac15e8b",
+   "match": [
+    11442,
+    11447
+   ],
+   "passage": [
+    11297,
+    11448
+   ],
+   "pairHash": "5aa20651dfd21bb6f032d17517ae591c76456092ec3535ab036ef8b9e2f579a8"
+  },
+  {
+   "paper": "PMC9576737",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    368,
+    446
+   ],
+   "target": [
+    376,
+    381
+   ],
+   "key": "5afae283b07df74efb0170286a047d340e5dccb7e03187bd11af5b0aec28da59",
+   "match": [
+    11601,
+    11606
+   ],
+   "passage": [
+    11401,
+    11654
+   ],
+   "pairHash": "27ff25c5a7e4d8c7ffd0b09eed7cb3b1dc125448da615a9db9eec468e1e7d529"
+  },
+  {
+   "paper": "PMC9588029",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    689,
+    937
+   ],
+   "target": [
+    821,
+    825
+   ],
+   "key": "9af985762241622a206cb8daaddb5e036950b0794583d3e25efc1a6b5e36c356",
+   "match": [
+    17900,
+    17904
+   ],
+   "passage": [
+    17780,
+    17973
+   ],
+   "pairHash": "05daa0f3c0e232143f2084340c5041505b0c4b57df50b12cf2b84c3de187ab64"
+  },
+  {
+   "paper": "PMC7762202",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    672,
+    948
+   ],
+   "target": [
+    744,
+    747
+   ],
+   "key": "562a4f4114544e45d67095e03a2e65620fba1a01ce4a07253495c6a28d134ce8",
+   "match": [
+    10168,
+    10171
+   ],
+   "passage": [
+    10089,
+    10333
+   ],
+   "pairHash": "4163359b651b354db92b0376128a9f08ce646388380fadecd3de948840a7d103"
+  },
+  {
+   "paper": "PMC8948563",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    622,
+    824
+   ],
+   "target": [
+    799,
+    805
+   ],
+   "key": "5103abd0e60f98ee11a8f9d890978618240dc3278d46d7663ee473f0993d9a56",
+   "match": [
+    20324,
+    20330
+   ],
+   "passage": [
+    20151,
+    20350
+   ],
+   "pairHash": "b96b649717fb837aba301c42223af0707bbca5dc28604d83363cdd62d03eeccf"
+  },
+  {
+   "paper": "PMC4530340",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    669,
+    859
+   ],
+   "target": [
+    697,
+    701
+   ],
+   "key": "c916e31977900797da4be9a1fc34bf95aa92ea1dc08ca596a2b4ed5566b16b6c",
+   "match": [
+    4372,
+    4376
+   ],
+   "passage": [
+    4276,
+    4389
+   ],
+   "pairHash": "517d991e685910328487f19e818741244eea0e8e226c82956ba8712dc1bb404f"
+  },
+  {
+   "paper": "PMC4538399",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    367,
+    601
+   ],
+   "target": [
+    482,
+    487
+   ],
+   "key": "97e84f446def9e8d3ae235703f50b70becf3b23f158075e2bece15a12c637a75",
+   "match": [
+    19962,
+    19967
+   ],
+   "passage": [
+    19830,
+    19968
+   ],
+   "pairHash": "86ce91e15383aca4bf13a2a7f76c9d1cc5313a9192ed5088a90b5e714b5c6cf5"
+  },
+  {
+   "paper": "PMC7953378",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    785,
+    902
+   ],
+   "target": [
+    820,
+    822
+   ],
+   "key": "7e84a8a1bbe7c20fde41d099aa6cefe7195e33618b23cd140f6ed11bd0bedecb",
+   "match": [
+    16659,
+    16661
+   ],
+   "passage": [
+    16645,
+    16823
+   ],
+   "pairHash": "c7519c5a0ca75a557e994892d43d21572380b149bf63bc2b0eafce553d4366bb"
+  },
+  {
+   "paper": "PMC8936488",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1340,
+    1499
+   ],
+   "target": [
+    1378,
+    1383
+   ],
+   "key": "90fb11f1460442cbea034654dec0088572fe128ba36e4f3cffe90b7842ebe50f",
+   "match": [
+    16558,
+    16563
+   ],
+   "passage": [
+    16505,
+    16766
+   ],
+   "pairHash": "378bf9df4de43c9f1dfc90c54b259ef7cd5d6e86362b3c6bdcf430c59a5443d1"
+  },
+  {
+   "paper": "PMC5589903",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    746,
+    1013
+   ],
+   "target": [
+    933,
+    940
+   ],
+   "key": "e50498e7ebc490c361314c570de68097f74323d720b23d1338f9c45019eb981c",
+   "match": [
+    9025,
+    9032
+   ],
+   "passage": [
+    8885,
+    9093
+   ],
+   "pairHash": "491d16f829bcc88b9f096ef41153147f43fcf8fdc56a3f590c910e36288a2e23"
+  },
+  {
+   "paper": "PMC4962486",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    782,
+    924
+   ],
+   "target": [
+    884,
+    895
+   ],
+   "key": "475b71bed66e3b0edb0dc708431fac0ca6cb452a1482bd9ef7ab8869df4704aa",
+   "match": [
+    2560,
+    2571
+   ],
+   "passage": [
+    2438,
+    2629
+   ],
+   "pairHash": "5436a16f146dc99cbf7dbe20df1af6408a6611b1a8a00874e35d7ff5d24c3cf0"
+  },
+  {
+   "paper": "PMC5645325",
+   "rule": "abstract-value",
+   "actual": "conflict",
+   "abstract": [
+    358,
+    501
+   ],
+   "target": [
+    467,
+    471
+   ],
+   "key": "ff06cd5e93ca0b17fb3fbe04334128faf3c82ee7a41a74345b3daf54dfa5b499",
+   "match": [
+    3522,
+    3526
+   ],
+   "passage": [
+    3361,
+    3613
+   ],
+   "pairHash": "b0b9d91f91c7a3d230eaff2e0597e8a9e66ca351cea2483d915f8bc137697d23"
+  },
+  {
+   "paper": "PMC5428296",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    768,
+    962
+   ],
+   "target": [
+    865,
+    870
+   ],
+   "key": "35fe041d304c68251570b91668afc0e659902460dd4ac12accf74c11be76a8da",
+   "match": [
+    18283,
+    18288
+   ],
+   "passage": [
+    18118,
+    18404
+   ],
+   "pairHash": "774b86ed3248fc6cdeae40b773690be120f0dd4a733e4d8cde309c314c6d5d8a"
+  },
+  {
+   "paper": "PMC8911087",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    1110,
+    1362
+   ],
+   "target": [
+    1355,
+    1361
+   ],
+   "key": "6c36aecdbfa646c45dd595c88629d86c6d320dbe5ba698adef4246a67dac753c",
+   "match": [
+    40955,
+    40961
+   ],
+   "passage": [
+    40823,
+    40977
+   ],
+   "pairHash": "23626ce5fcab5d2df5f6ac06d34716d182001b7418fa83356c3c13bc431dd57f"
+  },
+  {
+   "paper": "PMC8695378",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    966,
+    1141
+   ],
+   "target": [
+    1088,
+    1091
+   ],
+   "key": "7ac304aac6fa53ef191abc07a9270c1b301c8c3987fbe1ba80de488108f353f7",
+   "match": [
+    31263,
+    31266
+   ],
+   "passage": [
+    31128,
+    31376
+   ],
+   "pairHash": "e221a40a907dfb2e30e01d5c7d0a99779d11794875b985a13dec3c63e0f5924e"
+  },
+  {
+   "paper": "PMC5976718",
+   "rule": "abstract-value",
+   "actual": "conflict",
+   "abstract": [
+    722,
+    851
+   ],
+   "target": [
+    760,
+    763
+   ],
+   "key": "a13f3c1086222e13775381d55cb1f0814fa6738f965e4c2cf7fed508e6a387e5",
+   "match": [
+    9228,
+    9238
+   ],
+   "passage": [
+    9169,
+    9348
+   ],
+   "pairHash": "75839afb846dad36fc25bc4d024bcbe9ac0af7b867480a8059e1c45d4b9b623e"
+  },
+  {
+   "paper": "PMC9061733",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    683,
+    813
+   ],
+   "target": [
+    711,
+    718
+   ],
+   "key": "1f125f8817d1785b8f4e0906ecf0a52d1e0ba831ab3d57f1c0464965df83ccf2",
+   "match": [
+    13848,
+    13855
+   ],
+   "passage": [
+    13734,
+    13918
+   ],
+   "pairHash": "3f08c4ca9727758b192fd830605ee60fd863dcb49f3b1ff4958c537390e2ad5e"
+  },
+  {
+   "paper": "PMC6389955",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    328,
+    491
+   ],
+   "target": [
+    396,
+    397
+   ],
+   "key": "2da070a093c22b4adbc0bd12c1dbdd82fbc35b926f459dabfbf63831c5a27d3e",
+   "match": [
+    3933,
+    3934
+   ],
+   "passage": [
+    3788,
+    4098
+   ],
+   "pairHash": "db32b492cd64d37d168fbbd20df205b6d3a4ff1ed0840bb27d4cb2a1d8873a79"
+  },
+  {
+   "paper": "PMC4677292",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    612,
+    785
+   ],
+   "target": [
+    649,
+    656
+   ],
+   "key": "181b0af8191f4c471608c50989236abe072b9b6eb6e9640344c15927cf54d98f",
+   "match": [
+    19176,
+    19183
+   ],
+   "passage": [
+    19169,
+    19289
+   ],
+   "pairHash": "50226b81ca8067537261a01c31e8f7d242b6fd3502b74fcb5dda95acc8e48ab1"
+  },
+  {
+   "paper": "PMC9600936",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    702,
+    985
+   ],
+   "target": [
+    913,
+    916
+   ],
+   "key": "3d3485e5b30510a5ebec8287a89cacf5ca6f98b85dedb778e486b95adfbcfb2a",
+   "match": [
+    17363,
+    17366
+   ],
+   "passage": [
+    17332,
+    17433
+   ],
+   "pairHash": "fdb4f263ab816164a25d7aa74947b346d1416f9bc3ece200aed0d0be914ff37e"
+  },
+  {
+   "paper": "PMC10926894",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    580,
+    759
+   ],
+   "target": [
+    720,
+    723
+   ],
+   "key": "13a935a25eed0a6adf8a86d824604b0eb42f5c442f6e4e326dbeeac8e12148f2",
+   "match": [
+    43937,
+    43939
+   ],
+   "passage": [
+    43843,
+    43940
+   ],
+   "pairHash": "88f40d9603351c3b400e444f80c0dd75cb95cf4c0ea64f68b8847c8a75d3f23e"
+  },
+  {
+   "paper": "PMC8424625",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    547,
+    757
+   ],
+   "target": [
+    569,
+    571
+   ],
+   "key": "b50953eac6b5e267e484342edabd630b91a7dc2c46b66eb1974c41f21df67b81",
+   "match": [
+    15915,
+    15922
+   ],
+   "passage": [
+    15766,
+    16115
+   ],
+   "pairHash": "9e7f4dc6dbc7e4f578fde7c902ba0b952365010500f4df79c32af589cb2bcc62"
+  },
+  {
+   "paper": "PMC7582155",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    2261,
+    2470
+   ],
+   "target": [
+    2459,
+    2464
+   ],
+   "key": "5c6a11292a3c9e8d4fc5d96b502a65dfb2cf43d7cf85ec1e75505aec4e5472e4",
+   "match": [
+    24526,
+    24531
+   ],
+   "passage": [
+    24495,
+    24731
+   ],
+   "pairHash": "307822d9ca65389cc370763ccf75930d44df7c487f62c1a4741dd53940723578"
+  },
+  {
+   "paper": "PMC9110356",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1227,
+    1311
+   ],
+   "target": [
+    1307,
+    1310
+   ],
+   "key": "4632c3fb9ea527bb239f055e16fe56a3b930c0b6324dae3049e2c25bd54d9f0a",
+   "match": [
+    31763,
+    31766
+   ],
+   "passage": [
+    31683,
+    31767
+   ],
+   "pairHash": "f8161c27d06dfcb7d0d33d37cc1c1f508bbea1b67a202c9aebffd99bf65e846c"
+  },
+  {
+   "paper": "PMC8163201",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1319,
+    1444
+   ],
+   "target": [
+    1367,
+    1372
+   ],
+   "key": "a19e698055983131a2d05d57b31fb429e7bd20ffffe1f225b754f92d5bb89931",
+   "match": [
+    27329,
+    27334
+   ],
+   "passage": [
+    27278,
+    27396
+   ],
+   "pairHash": "091fc2571afabc488fc0bd7e2b800b33cda1c502c5e38fcfe301e8229073a497"
+  },
+  {
+   "paper": "PMC9423976",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    837,
+    904
+   ],
+   "target": [
+    892,
+    895
+   ],
+   "key": "c4aacec34af6bae4f09218173e301e2624152461a8d0491ed56d1c81e894e679",
+   "match": [
+    3135,
+    3138
+   ],
+   "passage": [
+    3080,
+    3147
+   ],
+   "pairHash": "6f160d3763313879e1d72a6a5821a55f2e3bc39e8ab05382345eed8cd80bcc69"
+  },
+  {
+   "paper": "PMC8521520",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    389,
+    638
+   ],
+   "target": [
+    504,
+    505
+   ],
+   "key": "347a86bf1e369f91771feaf12ce92fdaf31376532dc9d16f3579eeaa73df3f8c",
+   "match": [
+    33086,
+    33087
+   ],
+   "passage": [
+    33022,
+    33238
+   ],
+   "pairHash": "488464eaf084afcf205511afac3b293cbc80465f7c6cc231f1884cbebe02a2c7"
+  },
+  {
+   "paper": "PMC5133695",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    723,
+    851
+   ],
+   "target": [
+    788,
+    793
+   ],
+   "key": "be4a30c6afb31af781a1bcbf16fe39fc3060e4021531fae608d9f5b0ffead0a8",
+   "match": [
+    6353,
+    6359
+   ],
+   "passage": [
+    6152,
+    6380
+   ],
+   "pairHash": "3c430390ecf1b94e862756551787bd24cd15d5eb4d56d2c8bf7e23898529ea90"
+  },
+  {
+   "paper": "PMC8810768",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    258,
+    385
+   ],
+   "target": [
+    377,
+    384
+   ],
+   "key": "20c3303a484b4e8188bed57c805d7a2ad512e8c73a180b89ad5fdb27ce5778fb",
+   "match": [
+    16738,
+    16744
+   ],
+   "passage": [
+    16629,
+    16745
+   ],
+   "pairHash": "fd6fad33f70b1ee95c68b9a5cd0d1c5de7a16cfdfa024f4874993e0aec9f8783"
+  },
+  {
+   "paper": "PMC9013363",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    562,
+    707
+   ],
+   "target": [
+    637,
+    640
+   ],
+   "key": "790c0f95be17aa647aa91bd398d89ccea5ef2cd120a6dbb48d9ada823b332971",
+   "match": [
+    25695,
+    25698
+   ],
+   "passage": [
+    25592,
+    25765
+   ],
+   "pairHash": "e9f134cbcafa6ad059fe297c165796cf73c0159227bf83f13f394dc31b707d9b"
+  },
+  {
+   "paper": "PMC9657931",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    810,
+    1031
+   ],
+   "target": [
+    870,
+    871
+   ],
+   "key": "ed1d47f364334c2128fb6f56692d0cde39e7216473f518d83778479f35ff69ca",
+   "match": [
+    16541,
+    16542
+   ],
+   "passage": [
+    16490,
+    16701
+   ],
+   "pairHash": "aec72b09f6ff132ea7bbb54a777a001240f366bd6ce587b0ae57e3c86eeb46cd"
+  },
+  {
+   "paper": "PMC5302721",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    13,
+    246
+   ],
+   "target": [
+    125,
+    137
+   ],
+   "key": "883760f8eeb660e0b09171ef26d13ba1c0b9f92214c62331b2a65a3872998fd9",
+   "match": [
+    16793,
+    16805
+   ],
+   "passage": [
+    16687,
+    16913
+   ],
+   "pairHash": "e8f83bda0a7e164015e0532060b928f170b284699d85033cdc670e5a889a448d"
+  },
+  {
+   "paper": "PMC4830944",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    432,
+    634
+   ],
+   "target": [
+    630,
+    633
+   ],
+   "key": "c54d91be778f6696dbef162df74f0cfc2d3261305fb894280dac7c3c620a4d5f",
+   "match": [
+    3199,
+    3202
+   ],
+   "passage": [
+    3099,
+    3265
+   ],
+   "pairHash": "109f6d239c6ad735aa7d748acacfe10847ee5f084572e6096c5d21cb8d8fc24b"
+  },
+  {
+   "paper": "PMC7917698",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    1309,
+    1492
+   ],
+   "target": [
+    1427,
+    1431
+   ],
+   "key": "81603bf1520a01e2180cd447f94e4cc2cf7c68107b5a47a33d430e2ba2cd964d",
+   "match": [
+    8756,
+    8760
+   ],
+   "passage": [
+    8671,
+    8863
+   ],
+   "pairHash": "0f4d57b25a9cbc07ca372090ab271d6ad06e93f3971c7296e0922841748ce237"
+  },
+  {
+   "paper": "PMC5746905",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    13,
+    236
+   ],
+   "target": [
+    179,
+    183
+   ],
+   "key": "67248a08a9227ad69f64c56e09958afbc9a8e562c6f4a9a9fa200ae476787bbe",
+   "match": [
+    36216,
+    36220
+   ],
+   "passage": [
+    36107,
+    36287
+   ],
+   "pairHash": "7a983c236e3c82110d5d442f7d495d957ff4eb622739cc918c2dd9065addeba1"
+  },
+  {
+   "paper": "PMC5095563",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    557,
+    697
+   ],
+   "target": [
+    665,
+    668
+   ],
+   "key": "ef37a82ecf69fee965b3952d1f05c57509112e5fec9b3df40af4cdd9ed0e7601",
+   "match": [
+    3472,
+    3473
+   ],
+   "passage": [
+    3366,
+    3515
+   ],
+   "pairHash": "6bf682ef7e7b404c0c38156007c28d5b9256399f3cb1f5f64dff97f03fdecb18"
+  },
+  {
+   "paper": "PMC9418874",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    713,
+    1029
+   ],
+   "target": [
+    837,
+    840
+   ],
+   "key": "42d6b23d79cf983a8504f03d76c3afdb824f0b758d49d92294ce3a11b9d0c37b",
+   "match": [
+    23991,
+    23994
+   ],
+   "passage": [
+    23898,
+    24118
+   ],
+   "pairHash": "25a98aea1e2121bfd24d1ce7f127518c8a6fb24dc52ab1b3fd3d0c1cd28f1bb1"
+  },
+  {
+   "paper": "PMC8874591",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    13,
+    199
+   ],
+   "target": [
+    191,
+    197
+   ],
+   "key": "8cc7bcb6d8c15ecdbc1b36dcdfb0bf6b09e83ccd6c5b70e2fc8b8bd59bc8a6fb",
+   "match": [
+    7451,
+    7457
+   ],
+   "passage": [
+    7400,
+    7531
+   ],
+   "pairHash": "0d22a089afc4b75674a36691bd2dfbcf639b9c235690e900697175c5ebd97d73"
+  },
+  {
+   "paper": "PMC7329780",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    455,
+    801
+   ],
+   "target": [
+    760,
+    763
+   ],
+   "key": "e64208ecb7e1c207bd01b217ec8888e76304370bbf1a3eb6492e509433a5d921",
+   "match": [
+    20733,
+    20738
+   ],
+   "passage": [
+    20638,
+    20790
+   ],
+   "pairHash": "86e7f0bda946d5006983ba30787f57b8cdd6db06e33230f011a211f5f6ecf303"
+  },
+  {
+   "paper": "PMC9233672",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    626,
+    732
+   ],
+   "target": [
+    726,
+    731
+   ],
+   "key": "0606f66e1d81634d66ac20a71f6e6e457d35d2c41f48043f0277218d133f5175",
+   "match": [
+    11766,
+    11771
+   ],
+   "passage": [
+    11728,
+    11888
+   ],
+   "pairHash": "fa3c7bc6d810cbc914373706d31d9f18c673aeac7a1c435768622664743c4011"
+  },
+  {
+   "paper": "PMC8986534",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    674,
+    943
+   ],
+   "target": [
+    696,
+    710
+   ],
+   "key": "f34ce533e3b3d081b938bdb85fa4514f69e8326895c6ef3196da34b68a5ca050",
+   "match": [
+    4582,
+    4587
+   ],
+   "passage": [
+    4496,
+    4588
+   ],
+   "pairHash": "682380e0970ea9f0bd6dcba0c731a0925d20f0e2271b9669a6c46da1e86f5dc9"
+  },
+  {
+   "paper": "PMC4458874",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    651,
+    799
+   ],
+   "target": [
+    731,
+    734
+   ],
+   "key": "b503fd1241949c7f914a06d7af713fc7af0703528aed1f0cb246b08e45c32c77",
+   "match": [
+    14732,
+    14735
+   ],
+   "passage": [
+    14614,
+    14866
+   ],
+   "pairHash": "697b611af4147cd0bba857839eea2ecf9e0d2b85990d698cf94d79e47b253e61"
+  },
+  {
+   "paper": "PMC9387524",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    297,
+    581
+   ],
+   "target": [
+    317,
+    319
+   ],
+   "key": "bb43a8b165ce3402804c01d01af40a5d2473d69ce04eb53bb71b4b514105da72",
+   "match": [
+    30522,
+    30524
+   ],
+   "passage": [
+    30480,
+    30751
+   ],
+   "pairHash": "a11ab7f9c89f2f02fa13b6acfdc9d70fdd03ae1921148d79024c52096626c16f"
+  },
+  {
+   "paper": "PMC4735806",
+   "rule": "abstract-value",
+   "actual": "conflict",
+   "abstract": [
+    721,
+    954
+   ],
+   "target": [
+    818,
+    821
+   ],
+   "key": "033c94e9c26283f07da57357a0b9334f8fc5120de6f0030e561fa8a41bff84cb",
+   "match": [
+    15884,
+    15889
+   ],
+   "passage": [
+    15664,
+    15942
+   ],
+   "pairHash": "8fd94e61bb0dcac92db096d51f7e4efb17ccbde52678408c3462a179c7eaabd1"
+  },
+  {
+   "paper": "PMC9343406",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    657,
+    855
+   ],
+   "target": [
+    801,
+    810
+   ],
+   "key": "848b647052a4d843fb908fd41b823e9acf2f37ee61ae4b6b0e137c6ff2b47b5b",
+   "match": [
+    14787,
+    14796
+   ],
+   "passage": [
+    14623,
+    14861
+   ],
+   "pairHash": "cc1fde69521faa1f1891b83f59ed82937481952feea49f817b8bd7a1fcd214b6"
+  },
+  {
+   "paper": "PMC9106287",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    694,
+    804
+   ],
+   "target": [
+    798,
+    803
+   ],
+   "key": "bad014221b490d39968eaf06b4dd11e8794163fd874d2334f037ceaf5d2ab73b",
+   "match": [
+    19454,
+    19459
+   ],
+   "passage": [
+    19355,
+    19486
+   ],
+   "pairHash": "d74342b6c8427bdf3776b6c210a9121fd4df6c59790ef8def504d5e13496fd28"
+  },
+  {
+   "paper": "PMC6961519",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    194,
+    316
+   ],
+   "target": [
+    253,
+    256
+   ],
+   "key": "0030f9a6b6b18edd7912253bed26b3bb8d99eeebbd3ffdd1812418d459359893",
+   "match": [
+    30827,
+    30830
+   ],
+   "passage": [
+    30760,
+    30891
+   ],
+   "pairHash": "9c662f6ec9c701433131d3060d2c1a4dbd2641603698850be38db390a4322b32"
+  },
+  {
+   "paper": "PMC8770146",
+   "rule": "abstract-value",
+   "actual": "conflict",
+   "abstract": [
+    813,
+    940
+   ],
+   "target": [
+    867,
+    870
+   ],
+   "key": "63f97964402a708c647ab9195811788adb3fd58d36c2f88e44bb684d9da09c02",
+   "match": [
+    15268,
+    15271
+   ],
+   "passage": [
+    15156,
+    15363
+   ],
+   "pairHash": "d02d4279b312543b75f966c82e6af5c16631a3b34a58e89e4a9169d496fa1ab2"
+  },
+  {
+   "paper": "PMC9329124",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1226,
+    1420
+   ],
+   "target": [
+    1281,
+    1285
+   ],
+   "key": "4d0f9c2a4cc24eee5ba62ac277a24542b9d391d632fdd5669c6b41a942673c92",
+   "match": [
+    13930,
+    13934
+   ],
+   "passage": [
+    13783,
+    14092
+   ],
+   "pairHash": "ebcfdb1cfdb4b01bacb89e5f55086dc669c9df2c3aa97cde0a1c5003dc2ddcab"
+  },
+  {
+   "paper": "PMC7839554",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    715,
+    910
+   ],
+   "target": [
+    862,
+    866
+   ],
+   "key": "3fc189cb8a405793b054f63d267e5fd181873e50a1b8b4112c70c28550090650",
+   "match": [
+    19192,
+    19198
+   ],
+   "passage": [
+    19084,
+    19260
+   ],
+   "pairHash": "0bbbef77fded4da746cf707bc0d0f0169aca7059233288e2d2f3611de2117929"
+  },
+  {
+   "paper": "PMC6222817",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    961,
+    1102
+   ],
+   "target": [
+    1064,
+    1067
+   ],
+   "key": "099adc6f8485d6189cff495b566899ad6a9fd378af2deb09057f08b23e2b9991",
+   "match": [
+    24804,
+    24810
+   ],
+   "passage": [
+    24777,
+    24883
+   ],
+   "pairHash": "88f61a99b76026512c8655b32d8938cad91736931b7de80a345a9c85b01b31ba"
+  },
+  {
+   "paper": "PMC8809532",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    513,
+    723
+   ],
+   "target": [
+    635,
+    644
+   ],
+   "key": "843ca79f7776466f9ee37a85a2f2810323e63cdfc35cbe42b3389f952cd17d37",
+   "match": [
+    26215,
+    26226
+   ],
+   "passage": [
+    26111,
+    26351
+   ],
+   "pairHash": "4e1cfb92efeed34dc3435c7f462f523dbe09ec47c6e25545a5ab54481c865dea"
+  },
+  {
+   "paper": "PMC6432001",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1400,
+    1486
+   ],
+   "target": [
+    1427,
+    1432
+   ],
+   "key": "ea1f4644b3ad772cd665753992361dd855b1b6b2ef1f7fde7eabd9fa1e552cd2",
+   "match": [
+    16134,
+    16139
+   ],
+   "passage": [
+    16093,
+    16192
+   ],
+   "pairHash": "efb9e7402d12790535c2508cfe075dca5d301421aad2bcbbbd322659f367a506"
+  },
+  {
+   "paper": "PMC4490364",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    634,
+    816
+   ],
+   "target": [
+    735,
+    740
+   ],
+   "key": "f649227a0b135abddc000dd37cb7805b12981a4c8f1b0e8062d7563946b37d12",
+   "match": [
+    27477,
+    27482
+   ],
+   "passage": [
+    27400,
+    27520
+   ],
+   "pairHash": "5726363ff38f93c57b9b966c5d8ad5e2918bf5759f7326475a559875c73212d7"
+  },
+  {
+   "paper": "PMC6152079",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    698,
+    868
+   ],
+   "target": [
+    728,
+    729
+   ],
+   "key": "d8c346299661c4a56284fa9576c441c68e2c761af74969d4bb3540ae1d029496",
+   "match": [
+    7045,
+    7051
+   ],
+   "passage": [
+    6903,
+    7096
+   ],
+   "pairHash": "5583225ee65b653133fe6b6f12e190e03fabd54e1793853887d11090bdd3d73f"
+  },
+  {
+   "paper": "PMC9095730",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    584,
+    832
+   ],
+   "target": [
+    794,
+    797
+   ],
+   "key": "f92f0a1e6d1f4f40cb6bbc869ca39bf367c95f1124ea641c830a6c7190863072",
+   "match": [
+    37431,
+    37434
+   ],
+   "passage": [
+    37283,
+    37516
+   ],
+   "pairHash": "c36f75abec3d1d3b6dfef980d5fe4fefcbb745e4ced633e1e9e6cef8a33bb342"
+  },
+  {
+   "paper": "PMC9184587",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    374,
+    548
+   ],
+   "target": [
+    489,
+    496
+   ],
+   "key": "df3b6d5d7b3886d22b7b2c47895358a81c79b7b390a785e7479e6fcb205bac8e",
+   "match": [
+    18904,
+    18911
+   ],
+   "passage": [
+    18813,
+    18989
+   ],
+   "pairHash": "2c0684c3f0610003accd0a134fd77a170bc19f5c06572c96a95516fbd258fa2f"
+  },
+  {
+   "paper": "PMC7947210",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    2005,
+    2080
+   ],
+   "target": [
+    2076,
+    2079
+   ],
+   "key": "5da9389a537adaca387e6bb8d9ce882cf25bae521ec63f40b93e224cc6d524dd",
+   "match": [
+    34824,
+    34830
+   ],
+   "passage": [
+    34724,
+    34855
+   ],
+   "pairHash": "01e8f8e10e97b152922db331ada4a4656d7041f19846adeb61cc190443073460"
+  },
+  {
+   "paper": "PMC8347775",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    767,
+    964
+   ],
+   "target": [
+    928,
+    935
+   ],
+   "key": "10881d05477705aa887261b297f936d54cb574df347ca9722d094135c42cef77",
+   "match": [
+    28027,
+    28034
+   ],
+   "passage": [
+    27962,
+    28082
+   ],
+   "pairHash": "b233ee348952ffb08375536ebffb333b586d8ca53f94ee1388ca409aeff4facc"
+  },
+  {
+   "paper": "PMC8876175",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1228,
+    1478
+   ],
+   "target": [
+    1437,
+    1442
+   ],
+   "key": "a62517ee23d8f32018898533268cfa53d430a3f7f242d991d535a4ffebe4c83e",
+   "match": [
+    29370,
+    29375
+   ],
+   "passage": [
+    29128,
+    29438
+   ],
+   "pairHash": "5728a2d4313783431d878978cd4f9a89635b65bf6fb7d6337c22ad4982416f31"
+  },
+  {
+   "paper": "PMC7695005",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    847,
+    1084
+   ],
+   "target": [
+    917,
+    924
+   ],
+   "key": "c3226b67287626d108024484e346796f17f3e21749b8629ed5ca450dde7483f3",
+   "match": [
+    24807,
+    24810
+   ],
+   "passage": [
+    24602,
+    24980
+   ],
+   "pairHash": "8b50e064bee57bc139c29526c05fd25fdf15d10a23033970e84ea301b7a82712"
+  },
+  {
+   "paper": "PMC9402438",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    751,
+    1029
+   ],
+   "target": [
+    997,
+    1003
+   ],
+   "key": "5b98004a1a3f40b95efbc4382a21f2a1042bb2f29b7c31801ec800727e70ef6d",
+   "match": [
+    13260,
+    13266
+   ],
+   "passage": [
+    13172,
+    13267
+   ],
+   "pairHash": "e0233b7d6d27446781ea8227e5df3b14c8b5f7396ba97818182891134ea1671f"
+  },
+  {
+   "paper": "PMC9436963",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1209,
+    1434
+   ],
+   "target": [
+    1371,
+    1377
+   ],
+   "key": "8cd1a75146a9bcda37f9bf639ce3606d2ce273d52496e924ba0f87fd93b16eaa",
+   "match": [
+    23858,
+    23864
+   ],
+   "passage": [
+    23785,
+    23921
+   ],
+   "pairHash": "0ddff29fc3cdc6c5cbf12f3553880988cbd4a36d6a7d6292ac8e193fe6981f27"
+  },
+  {
+   "paper": "PMC8329923",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    841,
+    992
+   ],
+   "target": [
+    943,
+    949
+   ],
+   "key": "96511b49ebe088a9e098accd16a5916c169df9825df21e690f9d102a560f1b59",
+   "match": [
+    16067,
+    16073
+   ],
+   "passage": [
+    15966,
+    16111
+   ],
+   "pairHash": "d281c5381c4e122276d5d91d415b9e7d6d11b05c2041f21b55f3b9ccbe47e193"
+  },
+  {
+   "paper": "PMC9046396",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    626,
+    810
+   ],
+   "target": [
+    800,
+    802
+   ],
+   "key": "67459fdedcb186cfb492ad1cf96725c854b20c417baa042743421df1ab27fca6",
+   "match": [
+    21729,
+    21734
+   ],
+   "passage": [
+    21648,
+    21964
+   ],
+   "pairHash": "6d57ef6e655768e42a376968348117555bd9c782d185dd8646db4b80eb2b494e"
+  },
+  {
+   "paper": "PMC9248349",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    746,
+    966
+   ],
+   "target": [
+    834,
+    838
+   ],
+   "key": "7d0d01bc82972f2db91092421f7ea68d65ec16163619edd3c5cc32cb055fa992",
+   "match": [
+    14965,
+    14969
+   ],
+   "passage": [
+    14554,
+    15028
+   ],
+   "pairHash": "92ad15676c81700d5e1ef0a7c564b86f66465bdf05899601242a399581a293af"
+  },
+  {
+   "paper": "PMC9104017",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    170,
+    419
+   ],
+   "target": [
+    336,
+    339
+   ],
+   "key": "2ffa3f9f8f0544758eb4482f1b89624610e355e7c734806405904941e2efb099",
+   "match": [
+    25507,
+    25510
+   ],
+   "passage": [
+    25383,
+    25610
+   ],
+   "pairHash": "708c3f359890f895c154ce965276fc7dc5ec21ff6d73991a8225a5a4867e673e"
+  },
+  {
+   "paper": "PMC6498136",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    818,
+    963
+   ],
+   "target": [
+    846,
+    848
+   ],
+   "key": "42dd19a3b16cceb7f11bf951b699417c26c71f23da0147846322f897e9614afa",
+   "match": [
+    37409,
+    37411
+   ],
+   "passage": [
+    37193,
+    37664
+   ],
+   "pairHash": "f1dd750da2b3f4879312644465a15aa0f9ae8b91844ec570ffe3548d5366baec"
+  },
+  {
+   "paper": "PMC9271051",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    767,
+    953
+   ],
+   "target": [
+    882,
+    887
+   ],
+   "key": "1942f285f162dc21193cd3b949dcc4294f5b23b6dcf4d49f87c376babd47a5e4",
+   "match": [
+    15325,
+    15331
+   ],
+   "passage": [
+    15158,
+    15482
+   ],
+   "pairHash": "6da8508f1478cbc5b221e0163522d71657094d68f0f4f3ef59cbba09cff888a1"
+  },
+  {
+   "paper": "PMC6515548",
+   "rule": "abstract-value",
+   "actual": "conflict",
+   "abstract": [
+    13,
+    243
+   ],
+   "target": [
+    102,
+    107
+   ],
+   "key": "5e21743f80b885a5cc97b0ac42a4fc165c8deba92e1485d0b0c8ac5cfc216717",
+   "match": [
+    4865,
+    4870
+   ],
+   "passage": [
+    4779,
+    4878
+   ],
+   "pairHash": "7daeaf51c5fc87678fdbc00228dd8416abb7a68d63a5a9f1abe96c9c938067fa"
+  },
+  {
+   "paper": "PMC9413261",
+   "rule": "abstract-value",
+   "actual": "supported",
+   "abstract": [
+    1345,
+    1499
+   ],
+   "target": [
+    1486,
+    1498
+   ],
+   "key": "bb995c125cf62d55a6f7f3a3a389655bbef72db6687c6ac6854175103542a775",
+   "match": [
+    33566,
+    33578
+   ],
+   "passage": [
+    33441,
+    33579
+   ],
+   "pairHash": "59121ad60110cb0b021a31f41af77a84c4f35f963dbaec8fd655af85cd69b2f5"
+  },
+  {
+   "paper": "PMC7033220",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    1904,
+    2174
+   ],
+   "target": [
+    2031,
+    2036
+   ],
+   "key": "315d3cf3272e1423da2e104dbb9b568547e1207f02bd1c59eb7ed50fa10a6f7a",
+   "match": [
+    10144,
+    10150
+   ],
+   "passage": [
+    10041,
+    10215
+   ],
+   "pairHash": "e235d7d3e4de2fca3e4ecd499688cf74c10b9cc50fd10230108d6c4c63d1e1b8"
+  },
+  {
+   "paper": "PMC9019098",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    788,
+    913
+   ],
+   "target": [
+    905,
+    912
+   ],
+   "key": "d418bca6fcf1eee182cf5fb62303cd209f7c2ef9c8d658f30eb5d726d9b89cff",
+   "match": [
+    21512,
+    21519
+   ],
+   "passage": [
+    21394,
+    21585
+   ],
+   "pairHash": "f5699bdd54f0d602e7286f164574bb382e3ca655ec45394c60ac5f73d68617ac"
+  },
+  {
+   "paper": "PMC11501422",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    180,
+    393
+   ],
+   "target": [
+    254,
+    260
+   ],
+   "key": "c989d23aa3b52df7f227bad661de83be8e28a3c6f8366c619b5d8f404cc02ba9",
+   "match": [
+    16105,
+    16111
+   ],
+   "passage": [
+    15979,
+    16191
+   ],
+   "pairHash": "acde25080697d6897486fcbb7ff1f8e5e2c553d3bd63caadbd1e17b5ea15b0fc"
+  },
+  {
+   "paper": "PMC4505945",
+   "rule": "abstract-value",
+   "actual": "insufficient",
+   "abstract": [
+    1221,
+    1597
+   ],
+   "target": [
+    1341,
+    1349
+   ],
+   "key": "003aa0e68edff78662d2e5918476602f6998b4ebcd79edd41b341f5caed325be",
+   "match": [
+    11470,
+    11478
+   ],
+   "passage": [
+    11414,
+    11646
+   ],
+   "pairHash": "b4794d2da83015b5a51b1979f08024aa78f0ee3dc11d6f941784f5183e90a1d7"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "files": {
+    "changes.json": "2011c00f65286abb8107700e390bd635161736404a505409835c3c3b634c8188",
+    "margins.jsonl.gz": "acb425f9bc6d6a986f5f06c365deaa273bffbfc4bdc42bb159edf9761bde2978",
+    "time.json": "c4412086da73fcec1dfa86139786263a50119cbbbae5d535d48e5a2fddf66128",
+    "development.json": "3dd4719fe52a2db94cff4555adbf4a28a100547d0f78fa1218f132d0b9dcaa28",
+    "inputs.json": "a7a10e90049584b30741b4d36f6343d9f27150bf9eb36683a2637c87bb12624e"
+  },
+  "code": {
+    "timeline_eval.py": "7478a33f3baf91a89efd2e2908520a92563635e9f67e3ecadab58483b9f9535a",
+    "timeline_test.py": "80dd15fd474f594d640a4ba3e4927c5cf887360ae9dd383dafac1d924a0a1ee6",
+    "paper_intervals.py": "518af8066945ae751bb0b2f913c6eaf8d00ee892f2c598528c2e443a5bac93b2",
+    "field_eval.py": "b6186dcd8a4ffab9faccd6a482cb9fa348b0172435d9a56582fc56867d5dfb8f"
+  },
+  "plan": {
+    "minN": 250,
+    "quantum": 75,
+    "fp": 0.075,
+    "deltaFP": 0.02,
+    "gain": 0.05,
+    "seed": 20261223,
+    "draws": 10000,
+    "aucDraws": 2000
+  }
+}

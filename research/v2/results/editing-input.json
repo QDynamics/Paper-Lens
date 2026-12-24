@@ -1,0 +1,35 @@
+{
+  "gen": {
+    "references": 1000,
+    "generated": 7833,
+    "editRows": 54684,
+    "selected": 14112,
+    "seedCount": 196
+  },
+  "apt": {
+    "references": 51,
+    "edits": 2805,
+    "unchanged": 20
+  },
+  "mixset": {
+    "references": 130,
+    "versions": 600
+  },
+  "exclusions": [
+    "gen-210e3b160c3558185094",
+    "gen-73d3f1ba062585bce51f",
+    "mixset-64080f3ea10822a2e9ac",
+    "mixset-9fcca4ce0fd1bc0d7233",
+    "mixset-f67ebc37fe228b10cc5e",
+    "mixset-fa3bfa11b004ee44517d"
+  ],
+  "lengthSkipped": {
+    "gen-0-generated": 1921,
+    "gen-0-edited": 1835,
+    "apt-0-edited": 63,
+    "mixset-120-speech": 169,
+    "mixset-120-TruthfulQA_LLMs": 184,
+    "mixset-60-TruthfulQA_LLMs": 1
+  },
+  "windows": 23088
+}

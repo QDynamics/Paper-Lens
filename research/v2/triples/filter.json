@@ -1,0 +1,17 @@
+{
+  "history": "040724102d66c67705c42a22c636a608121211870ab51dfdea6c4febef8460cb",
+  "raw": "dbf49c4d5f85946e72de5e670bf5b4d0786fbfecf015877844daa9f72f22f218",
+  "dropped": [
+    "w/al",
+    "w/et",
+    "w/et al",
+    "w/ii",
+    "w/pre",
+    "w/re"
+  ],
+  "keep": 1311,
+  "definition": "1ea2a56b312bdd7c9588011ad944f907224b0a91cb1b025491dbd5d4ea206f6d",
+  "changed": 43885,
+  "script": "0eabc9e3ee12629432e3564bdda9ed6aace98c6146dba10a3edd1a39539621d1",
+  "final": "2181a63121f74da984c4209337fde0a37c8e53510cb81da66a9573331e79f8ea"
+}

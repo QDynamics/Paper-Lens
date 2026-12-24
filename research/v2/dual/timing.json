@@ -1,0 +1,36 @@
+{
+  "ledger": "6b478f1e50d671a247bd5fd2d2747865d05150615803d4e26ea290f9fb16fb5d",
+  "input": "430f3448ed57c09dbebf03e7939c2cdbebb98d3ce590ca9707ec0239be49168f",
+  "readings": {
+    "desklib": {
+      "component": "desklib",
+      "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "n": 86905,
+      "clipped": 0,
+      "cold": [
+        15.0
+      ],
+      "seconds": 552.3559999997378,
+      "perInputMs": 6.355859846956307,
+      "batch": 192
+    },
+    "luca": {
+      "component": "luca",
+      "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "n": 86905,
+      "clipped": 0,
+      "cold": [
+        11.40600000001723
+      ],
+      "seconds": 689.8590000002878,
+      "perInputMs": 7.938081813477795,
+      "batch": 192
+    }
+  }
+}

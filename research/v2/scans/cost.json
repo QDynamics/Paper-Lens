@@ -1,0 +1,37 @@
+{
+  "ordered": "0f958dd1e4d1fdbeaed08ff1fd2a4433152bc625f32982ae01dc180ce5722840",
+  "source": "f77374a79ea3a9ae340822d1e275fcf2ffe4d1576b48eb866ef7c68751b43441",
+  "words": "5abb94bc3b0c5b9033822024ba008f7957b6f463b1b1f16ce841a8e07780526c",
+  "timings": {
+    "desklib": {
+      "component": "desklib",
+      "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "inputs": 24312,
+      "seconds": 139.48600000003353,
+      "averageMs": 5.73733135900105,
+      "setup": [
+        15.327999999979511
+      ],
+      "clipped": 0,
+      "chunk": 192
+    },
+    "luca": {
+      "component": "luca",
+      "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "inputs": 24312,
+      "seconds": 172.93699999997625,
+      "averageMs": 7.113236261927289,
+      "setup": [
+        12.15700000000652
+      ],
+      "clipped": 0,
+      "chunk": 192
+    }
+  }
+}

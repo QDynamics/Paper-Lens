@@ -1,0 +1,531 @@
+{
+  "groups": {
+    "examples-notes-abstract": {
+      "n": 4,
+      "eligible": 4,
+      "textEqual": 4,
+      "rankEqual": 4,
+      "rawEqual": 4,
+      "cutoffUnchanged": 4,
+      "aboveBefore": 0,
+      "aboveAfter": 0,
+      "phraseEqual": 4,
+      "signalDeltaMax": 0,
+      "changedReasons": {}
+    },
+    "strict-physics-abstract": {
+      "n": 963,
+      "eligible": 963,
+      "textEqual": 963,
+      "rankEqual": 963,
+      "rawEqual": 963,
+      "cutoffUnchanged": 963,
+      "aboveBefore": 65,
+      "aboveAfter": 65,
+      "phraseEqual": 963,
+      "signalDeltaMax": 0,
+      "changedReasons": {}
+    },
+    "strict-physics-introduction60": {
+      "n": 669,
+      "eligible": 669,
+      "textEqual": 669,
+      "rankEqual": 669,
+      "rawEqual": 669,
+      "cutoffUnchanged": 669,
+      "aboveBefore": 36,
+      "aboveAfter": 36,
+      "phraseEqual": 0,
+      "signalDeltaMax": 0,
+      "changedReasons": {}
+    },
+    "strict-physics-introduction120": {
+      "n": 669,
+      "eligible": 669,
+      "textEqual": 669,
+      "rankEqual": 669,
+      "rawEqual": 669,
+      "cutoffUnchanged": 669,
+      "aboveBefore": 44,
+      "aboveAfter": 44,
+      "phraseEqual": 0,
+      "signalDeltaMax": 0,
+      "changedReasons": {}
+    },
+    "strict-physics-figure60": {
+      "n": 917,
+      "eligible": 917,
+      "textEqual": 917,
+      "rankEqual": 917,
+      "rawEqual": 917,
+      "cutoffUnchanged": 917,
+      "aboveBefore": 3,
+      "aboveAfter": 3,
+      "phraseEqual": 0,
+      "signalDeltaMax": 0,
+      "changedReasons": {}
+    },
+    "strict-physics-figure120": {
+      "n": 631,
+      "eligible": 631,
+      "textEqual": 631,
+      "rankEqual": 631,
+      "rawEqual": 631,
+      "cutoffUnchanged": 631,
+      "aboveBefore": 2,
+      "aboveAfter": 2,
+      "phraseEqual": 0,
+      "signalDeltaMax": 0,
+      "changedReasons": {}
+    },
+    "editing-gen-abstract": {
+      "n": 19189,
+      "eligible": 19183,
+      "textEqual": 18807,
+      "rankEqual": 18825,
+      "rawEqual": 18825,
+      "cutoffUnchanged": 19179,
+      "aboveBefore": 10260,
+      "aboveAfter": 10250,
+      "phraseEqual": 18825,
+      "signalDeltaMax": 0.8903671455081259,
+      "changedReasons": {
+        "punctuation": 18,
+        "tokenCount": 358,
+        "noMatchingWindow": 2,
+        "differentWindow": 4
+      }
+    },
+    "editing-apt-abstract": {
+      "n": 2793,
+      "eligible": 2790,
+      "textEqual": 2773,
+      "rankEqual": 2790,
+      "rawEqual": 2790,
+      "cutoffUnchanged": 2790,
+      "aboveBefore": 883,
+      "aboveAfter": 881,
+      "phraseEqual": 2790,
+      "signalDeltaMax": 0,
+      "changedReasons": {
+        "punctuation": 17,
+        "noMatchingWindow": 3
+      }
+    },
+    "idm-idm-introduction120": {
+      "n": 8421,
+      "eligible": 8418,
+      "textEqual": 8417,
+      "rankEqual": 8417,
+      "rawEqual": 8417,
+      "cutoffUnchanged": 8418,
+      "aboveBefore": 657,
+      "aboveAfter": 657,
+      "phraseEqual": 0,
+      "signalDeltaMax": 0.14758489357679383,
+      "changedReasons": {
+        "noMatchingWindow": 3,
+        "tokenCount": 1
+      }
+    },
+    "idm-idm-abstract": {
+      "n": 7792,
+      "eligible": 7790,
+      "textEqual": 7780,
+      "rankEqual": 7786,
+      "rawEqual": 7786,
+      "cutoffUnchanged": 7790,
+      "aboveBefore": 1236,
+      "aboveAfter": 1236,
+      "phraseEqual": 7786,
+      "signalDeltaMax": 0.18557152711352864,
+      "changedReasons": {
+        "punctuation": 6,
+        "tokenCount": 4,
+        "noMatchingWindow": 2
+      }
+    }
+  },
+  "miss": [
+    {
+      "group": "editing-gen-abstract",
+      "reason": "punctuation",
+      "idHash": "21b2631a5ca0174891c828cc811011cae3a885b89222182bf66695fa5e599b86",
+      "n": 191,
+      "inputHash": "b90f8f97965dfae4bf2d8323d025010553ad9e8f09c2efd03eda2e51a086eaba",
+      "actualN": 191,
+      "processedHash": "f99bc4725a3a1c6277fb85f948acd557d394a8f334c009b4981adb2084eeee3a",
+      "expected": -1.282244552931276,
+      "actual": -1.282244552931276,
+      "delta": 0
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "punctuation",
+      "idHash": "eb180e3ed8b3e5c06a1075b7f069cd84a000162669134eec57eda1a4d5b1baad",
+      "n": 301,
+      "inputHash": "7019f55bf8c2ef4c03875393ac44275840585e3c515b0dafc7607ca7e966134e",
+      "actualN": 301,
+      "processedHash": "5e1883d4985eb84cc68c38b1d23efbab394cf8ddb7c5ecba0e9b6a43ad1a31fd",
+      "expected": -0.7655600087951546,
+      "actual": -0.7655600087951546,
+      "delta": 0
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "punctuation",
+      "idHash": "2591181f774e6cb79463e311cc5a38d0ce1acd85b730d822cfbb9e17dfe94355",
+      "n": 298,
+      "inputHash": "8ab494d13fb9d8848378d50ba6cf4aaf2c2681daba37a7274ef8f0b737afcbaf",
+      "actualN": 298,
+      "processedHash": "5f4a11ef0b8a13960993782ac07bbe3ce0b36ba7920363918a4c25a289651691",
+      "expected": 0.09462513026319899,
+      "actual": 0.09462513026319899,
+      "delta": 0
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "tokenCount",
+      "idHash": "c21d9dd71fac4282d63178cceff235bf8a0f18549aef1abcadf4ee1990aca9ff",
+      "n": 196,
+      "inputHash": "dfb128f0689ea87f09f2fcafa8f332e15f829b65231a7c46812d8b8f28961933",
+      "actualN": 141,
+      "processedHash": "ac0ac5a7b037262d8f7dc982253f530cd3425f248444d00dd8c601b31b0f12a4",
+      "expected": -0.25212437728594184,
+      "actual": -0.7118880350384936,
+      "delta": -0.4597636577525518
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "tokenCount",
+      "idHash": "e074c4c7568777ceebb961b75d70bad19db1054e7dd7528da44f0f958ff78ddc",
+      "n": 273,
+      "inputHash": "a3f8a0c61f4ee001f7acd262860b1728e72a99f6f00340f090fad4528bfdd289",
+      "actualN": 272,
+      "processedHash": "c1cddb89fb6e9c1a577d349d0b42c2b209da088cb19362fbded124daad847e0c",
+      "expected": 3.302886834808018,
+      "actual": 3.238118833616948,
+      "delta": -0.06476800119106985
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "tokenCount",
+      "idHash": "ef89d93f7aff38f13d1d4743e5db10311516a5a42ca8a4663103da8201a7d72f",
+      "n": 207,
+      "inputHash": "90ff830a681967ec805f19fbbdd2f92bdb9b29554afd6724ff937008aa786be0",
+      "actualN": 206,
+      "processedHash": "0124cb534fe5da6b07f0e872db9e89602ae55aee2f6523ed5f90b85931c1bda4",
+      "expected": 2.3055012077435366,
+      "actual": 2.152455863995274,
+      "delta": -0.1530453437482624
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "tokenCount",
+      "idHash": "80e28a2a73474b5e8d377060b7b008904a85b204f62ae602bb90ee96030623c2",
+      "n": 219,
+      "inputHash": "28c998a59bfc8aeb3de331fa3445828d56e0d7ebd4927e1cf5abde72ce092956",
+      "actualN": 218,
+      "processedHash": "7863cda0a2904a201d8fad92247fc38645e521e18e9fcdd8a76461db9c0173e7",
+      "expected": 4.060162471262335,
+      "actual": 4.001648841216994,
+      "delta": -0.058513630045340825
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "noMatchingWindow",
+      "idHash": "cf34d9df2c678b40256f567dd481ad9e79163d2f8559120d001ead70f6f7f685",
+      "n": 188,
+      "inputHash": "53c479a663037773487a8ad6c95db806d46aed1b9669431b647ad73eb3d96d00",
+      "expected": 3.1228914474424716
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "punctuation",
+      "idHash": "dcd1b8e267292d065216cb71583bbb28964653be4e980249eea9e400d086502a",
+      "n": 342,
+      "inputHash": "0ea5cbbd9adcf73a52c2b126ed60b66c827543c5e5aa33279b6439c39860853f",
+      "actualN": 342,
+      "processedHash": "b8ffbf2863d4c792ceff70325b7899bb7e78a7911b10a1f45c68e8b24306c291",
+      "expected": 3.5917846663860855,
+      "actual": 3.5917846663860855,
+      "delta": 0
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "noMatchingWindow",
+      "idHash": "be6db9245635b9d9cf5334fb96e42d1ba7a1aee3930250efb8d4ff37392a7ca0",
+      "n": 292,
+      "inputHash": "684f67691fc3fbe7ccf3e7f8318eaf7d78b9abc0d27a76bd957dfc7730c98ccc",
+      "expected": 2.0414581839235937
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "differentWindow",
+      "idHash": "63910dca066759d6c5c36fb73af2acc6352710f5a126fff82e34a9e3d3442bd4",
+      "n": 203,
+      "inputHash": "c97b694507eadb45e38c6f0317da44cd056eab7c81cb01c656f1e7c70850c463",
+      "actualN": 120,
+      "processedHash": "1a4a80e0b7c50ae94f138f126ae4f4ebf8f65901b7a79f9c8ad8c692619441af",
+      "expected": 3.248167727532445,
+      "actual": -0.8871677965087172,
+      "delta": -4.135335524041162
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "differentWindow",
+      "idHash": "e2970ed4ee1fde2d87878fb5c031403be0459fac4690058aaa86b5ebd44c8feb",
+      "n": 209,
+      "inputHash": "75ea1f22fd436b77fa67112eff48c87d92b6fbd148f4b7f7592081887d08a89a",
+      "actualN": 120,
+      "processedHash": "10804f26092b61e9b3a789fcc4940ee748f833689d19c0636035cf849050b028",
+      "expected": 1.8502873025196598,
+      "actual": -0.9708745992942026,
+      "delta": -2.8211619018138623
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "differentWindow",
+      "idHash": "3c97906772fdd044733b0334ca03301c6ec8b3c4a11a456a8b7d1b1f43d6ae17",
+      "n": 206,
+      "inputHash": "a76ca69abe7d7601ce9190ec44b37d7bd791d3110d8ceea1b267bf80f295a0ae",
+      "actualN": 120,
+      "processedHash": "aa1cea14e2ee751381a185b21463048f859ea65f1642b209a4abd14dd915686f",
+      "expected": 2.88382004765832,
+      "actual": -1.3199290142754825,
+      "delta": -4.203749061933802
+    },
+    {
+      "group": "editing-gen-abstract",
+      "reason": "differentWindow",
+      "idHash": "baf79c25f08901ca431d0ee486bf6fbd24590b8f7c563360c26599db2abdc471",
+      "n": 327,
+      "inputHash": "26f7ccef7f4ac77aeb7f813514294fd342038833509a69b274140721c94fc151",
+      "actualN": 120,
+      "processedHash": "52335569805c894ffc8b62f325fa1cbf01b2356f829f6100fe06cfb1e8ed0ae1",
+      "expected": 2.581948116713868,
+      "actual": -1.202113824009365,
+      "delta": -3.784061940723233
+    },
+    {
+      "group": "editing-apt-abstract",
+      "reason": "punctuation",
+      "idHash": "e8d54450b24ece5a1cf589a2b1728d4ec1a549d2bf036a8221465a97f673eb04",
+      "n": 123,
+      "inputHash": "89b1455818089b9ffe865472da92f40f74a2ed1303df508a186fef817c90f93d",
+      "actualN": 123,
+      "processedHash": "95e923d14bb62534b3096f5a3ed06f5de971f4b9277005cec94299e9d541daaa",
+      "expected": -0.3012038526951195,
+      "actual": -0.3012038526951195,
+      "delta": 0
+    },
+    {
+      "group": "editing-apt-abstract",
+      "reason": "punctuation",
+      "idHash": "ee49676522139b1fcd7749d04b0ab762d8dca20cabbc85b9144114ffa0f80074",
+      "n": 123,
+      "inputHash": "4edb8044d7d8f4fb508f3e0b41b2cf4687532b49ede728b1f6a226ba4bed2cfa",
+      "actualN": 123,
+      "processedHash": "2ba86c594b6c1aaa4a51db8c3be8787e00fe6762ebe03b01fc394cf90ddebe13",
+      "expected": -0.283540322038505,
+      "actual": -0.283540322038505,
+      "delta": 0
+    },
+    {
+      "group": "editing-apt-abstract",
+      "reason": "punctuation",
+      "idHash": "a68ee984cf50ab20d951c5da9d0333c54bab8e854276035e1abd75d80768ee8b",
+      "n": 112,
+      "inputHash": "f7da394dcd565c346c687c0387a8409999dca71bbc65317838d2563034537c95",
+      "actualN": 112,
+      "processedHash": "875214f652a17fe49b6cec4ff81c928cf807602f7377bd93865d7932d760486c",
+      "expected": 0.1416184645016848,
+      "actual": 0.1416184645016848,
+      "delta": 0
+    },
+    {
+      "group": "editing-apt-abstract",
+      "reason": "punctuation",
+      "idHash": "7552431107b3af3d3e80b62167cdacb60274b1233228faa6f5324cc205d76a0a",
+      "n": 123,
+      "inputHash": "ee095e7e07d832e427b9d43eb095d2281cd335ba91caf51139d2f29663e258bd",
+      "actualN": 123,
+      "processedHash": "46bf0a264f52a33455370451076eb092f02f5be34d19ba698d1883157a26f2f0",
+      "expected": -0.3012038526951195,
+      "actual": -0.3012038526951195,
+      "delta": 0
+    },
+    {
+      "group": "editing-apt-abstract",
+      "reason": "noMatchingWindow",
+      "idHash": "e48d3015c781765b75ef24504d03273cc89dc5007db281de174b8342cf3a39ae",
+      "n": 99,
+      "inputHash": "a580f4b12b1d61a3f23afb23b7b8ffb62d63b6f84f1c0efb7e88a6a39423c4d9",
+      "expected": 1.5902850923373273
+    },
+    {
+      "group": "editing-apt-abstract",
+      "reason": "noMatchingWindow",
+      "idHash": "bb56404ef20d16f266a0bde5a77758b58f875089c0f4184824a823253f56610f",
+      "n": 154,
+      "inputHash": "6d5afc0c6a9acfd2231a1b4a1035beb752be8c16ab6f49a7ec83f49d25f461e2",
+      "expected": 2.5745815417437754
+    },
+    {
+      "group": "editing-apt-abstract",
+      "reason": "noMatchingWindow",
+      "idHash": "b3b97e6ef6da391868ccf263a15370c1c427ffcf45268534db2bee0d7d14a221",
+      "n": 90,
+      "inputHash": "b4ebccfbee8d3af4c32704a167ebc4c1d7b5aaf49e3e3eb5767419f9b82cc747",
+      "expected": 0.8106726148478035
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "punctuation",
+      "idHash": "9031d15e0688b7af325974def482799098b391fbac4c4b1949c885995f8adbe4",
+      "n": 238,
+      "inputHash": "e6e229981217d731badfc619da8cee9383a9756240fde4afa12e74eb433f5023",
+      "actualN": 238,
+      "processedHash": "55bca16fa2b11ad44c914102ca1e550b4326afbfe63d5dc53cfa399b28bc92f8",
+      "expected": -0.5808780939696816,
+      "actual": -0.5808780939696816,
+      "delta": 0
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "tokenCount",
+      "idHash": "47aa79de51cc4f5b346cc6e0355d30291954722025403f1da7bf6b81fdc0a8d3",
+      "n": 166,
+      "inputHash": "89a990c8133ee69e5ca9af0da0976416ebfed331d804cd96aeb466f882955ca4",
+      "actualN": 163,
+      "processedHash": "5ddaf6856f287885d020bd6fa915a737c63a7071085c86d166ddc23c585fdec5",
+      "expected": -1.2575618714661436,
+      "actual": -1.2657313406002466,
+      "delta": -0.008169469134102991
+    },
+    {
+      "group": "idm-idm-introduction120",
+      "reason": "noMatchingWindow",
+      "idHash": "a918e343159d976f0c7e790d05580f79b5cb17b86ba07427791187a327a536f7",
+      "n": 120,
+      "inputHash": "65fa9f67aaf6b2493b52ca1633b8eb19fb99be4de3fb5fb882da70dec4409ae1",
+      "expected": -0.9989500013486977
+    },
+    {
+      "group": "idm-idm-introduction120",
+      "reason": "noMatchingWindow",
+      "idHash": "36be9e028bfea8e6b34d22b52a8a4d644ecf91a7ff6b6a7d4cb962f55742275a",
+      "n": 120,
+      "inputHash": "05512641afed8b31bca5d23a7c237e33c6c15c93128df3b00f0db4d4c230501e",
+      "expected": -1.6048462485272847
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "tokenCount",
+      "idHash": "87c288a97b26a101532a4befb22404f2e61e78b9d515c33df40e059f98343c50",
+      "n": 244,
+      "inputHash": "19dc4376b4b984436d533091ae88a27eb5d8dd0543143fcf2d37619a75dd244a",
+      "actualN": 243,
+      "processedHash": "d3dca99944f5772412762309943fd427eecf3b4ec79aac0aaf49f3086e7efc9c",
+      "expected": -0.023473162557510974,
+      "actual": -0.20904468967103962,
+      "delta": -0.18557152711352864
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "punctuation",
+      "idHash": "664d136476fc2b3bf46260fc1d753982168575dfb2f018d8ac4ce0b16d07574b",
+      "n": 267,
+      "inputHash": "e537c9a7377773a8aa14dc2583bb43ecb2c719b6f897e997c6d4deca211a4199",
+      "actualN": 267,
+      "processedHash": "c610f1ebcc0b3cb35e29ba4effcba3df8ca6ff01feeb8739a68be66f5c38ca29",
+      "expected": 1.1329081209525667,
+      "actual": 1.1329081209525667,
+      "delta": 0
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "noMatchingWindow",
+      "idHash": "871ab5a8461db41b73fb3284440b433538e2991a34cbf4e2a4063072b62a6aa8",
+      "n": 99,
+      "inputHash": "abccb34b45f3ca698819924aad7e4e67cf4508dbf32c45d155ae18e7aabcf123",
+      "expected": -0.8952733517363443
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "punctuation",
+      "idHash": "bd59728b050e9dbc4871cadc163e743eb9e92e06955c24cd194c25d404a6de0e",
+      "n": 174,
+      "inputHash": "15e28cc44508a633ba46d5a026b92beae5ae5f781029cad08dc91b9de1dbb9b5",
+      "actualN": 174,
+      "processedHash": "fd62cb7dfca01b8e6556f31d82cb8c0c9d16533b4a2a1f0dd9e3c40e07ff1f1f",
+      "expected": -0.4957432563686074,
+      "actual": -0.4957432563686074,
+      "delta": 0
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "punctuation",
+      "idHash": "03cd5e4cca22a5e635842484075acbf5be3c877e65afbedaaeddc9d5a961fbb7",
+      "n": 238,
+      "inputHash": "e6e229981217d731badfc619da8cee9383a9756240fde4afa12e74eb433f5023",
+      "actualN": 238,
+      "processedHash": "55bca16fa2b11ad44c914102ca1e550b4326afbfe63d5dc53cfa399b28bc92f8",
+      "expected": -0.5808780939696816,
+      "actual": -0.5808780939696816,
+      "delta": 0
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "tokenCount",
+      "idHash": "72957aa275c99111c26017e3d83647501da3fa64624ce34754618d6b7aa7ddfb",
+      "n": 166,
+      "inputHash": "89a990c8133ee69e5ca9af0da0976416ebfed331d804cd96aeb466f882955ca4",
+      "actualN": 163,
+      "processedHash": "5ddaf6856f287885d020bd6fa915a737c63a7071085c86d166ddc23c585fdec5",
+      "expected": -1.2575618714661436,
+      "actual": -1.2657313406002466,
+      "delta": -0.008169469134102991
+    },
+    {
+      "group": "idm-idm-introduction120",
+      "reason": "noMatchingWindow",
+      "idHash": "6ae853d4dd7c471c2116a8bb5f4031a7f71904df8f39db57a078967e4e53458a",
+      "n": 120,
+      "inputHash": "d58a0a8b15e7befb2fb1b7bb2486355a3944ef62f58f6b252893c17edc1ab069",
+      "expected": -0.8865467141075708
+    },
+    {
+      "group": "idm-idm-introduction120",
+      "reason": "tokenCount",
+      "idHash": "633d1670d64b21f6fdd11af2eb70752e1cacca89e8b7a26abfbbe5802064d055",
+      "n": 120,
+      "inputHash": "29228b9a36a52d06f1bb2eeff63821d00806df5c80d362822b455499d78dcf2b",
+      "actualN": 119,
+      "processedHash": "0aa010098aae861a012ca86cbfb888c7e3763f993e552f80a28ee72716dbe9da",
+      "expected": -1.0169563023312083,
+      "actual": -1.164541195908002,
+      "delta": -0.14758489357679383
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "tokenCount",
+      "idHash": "e4ca93723410cfd11f4dd7c78337203b86d68913023708e7f5239e313e241332",
+      "n": 244,
+      "inputHash": "19dc4376b4b984436d533091ae88a27eb5d8dd0543143fcf2d37619a75dd244a",
+      "actualN": 243,
+      "processedHash": "d3dca99944f5772412762309943fd427eecf3b4ec79aac0aaf49f3086e7efc9c",
+      "expected": -0.023473162557510974,
+      "actual": -0.20904468967103962,
+      "delta": -0.18557152711352864
+    },
+    {
+      "group": "idm-idm-abstract",
+      "reason": "noMatchingWindow",
+      "idHash": "aaae713ee06f271ee6753ffb2349d795a02a6d203bf8b1cd700ffbdc13a32187",
+      "n": 99,
+      "inputHash": "abccb34b45f3ca698819924aad7e4e67cf4508dbf32c45d155ae18e7aabcf123",
+      "expected": -0.8952733517363443
+    }
+  ]
+}

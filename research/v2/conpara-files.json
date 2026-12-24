@@ -1,0 +1,41 @@
+[
+  {
+    "name": "conpara",
+    "repo": "SES-Lab-OTH/deberta-conpara",
+    "sha": "a5f896f20f14259cf8a966fa4ae2012bd8d80164",
+    "files": [
+      {
+        "name": "README.md",
+        "length": 4983,
+        "digest": "8ed61c20bfd6367f27c0d4f5d9202102f0fa969c"
+      },
+      {
+        "name": "rawguard.pt",
+        "length": 1738327272,
+        "digest": "a0a4eaf8914471b76102703e9de25ab5e7d49a49e3d5b529036ef4f61e72ab7c"
+      }
+    ]
+  },
+  {
+    "name": "conpara",
+    "repo": "microsoft/deberta-v3-large",
+    "sha": "64a8c8eab3e352a784c658aef62be1662607476f",
+    "files": [
+      {
+        "name": "config.json",
+        "length": 580,
+        "digest": "9d95ab0632a030f501c2e15336123041c556b8a7"
+      },
+      {
+        "name": "spm.model",
+        "length": 2464616,
+        "digest": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "length": 52,
+        "digest": "acfd94e399c5659e4bed75f91b4ee24b111fc7a6"
+      }
+    ]
+  }
+]

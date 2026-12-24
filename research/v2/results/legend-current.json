@@ -1,0 +1,648 @@
+{
+  "fixture": "fe0b78c1438c79f217bf4a515bc3084854f8198ea9781acf4d0eae091d1dc37d",
+  "passed": [
+    36,
+    36
+  ],
+  "status": [
+    36,
+    36
+  ],
+  "located": [
+    25,
+    25
+  ],
+  "linked": [
+    25,
+    25
+  ],
+  "rows": [
+    {
+      "key": "explicit-side",
+      "actual": [
+        [
+          "supported",
+          "rises",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "side-point",
+      "actual": [
+        [
+          "supported",
+          "4 mW",
+          [
+            1,
+            2
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "marker-value",
+      "actual": [
+        [
+          "conflict",
+          "5 mW",
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "style-alone",
+      "actual": [
+        [
+          "supported",
+          "rises",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "color-alone",
+      "actual": [
+        [
+          "supported",
+          "falls",
+          [
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "color-and-shape",
+      "actual": [
+        [
+          "supported",
+          "rise",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "all-keys",
+      "actual": [
+        [
+          "supported",
+          "falls",
+          [
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "wrong-side",
+      "actual": [
+        [
+          "conflict",
+          "right y-axis",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "wrong-symbol",
+      "actual": [
+        [
+          "conflict",
+          "triangles",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "wrong-color",
+      "actual": [
+        [
+          "conflict",
+          "red",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "wrong-line",
+      "actual": [
+        [
+          "conflict",
+          "dashed",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "side-absent",
+      "actual": [
+        [
+          "insufficient",
+          "left y-axis",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "side-unknown-above",
+      "actual": [
+        [
+          "insufficient",
+          "left y-axis"
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "bad-combination",
+      "actual": [
+        [
+          "insufficient",
+          "blue"
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "color-not-unique",
+      "actual": [
+        [
+          "insufficient",
+          "blue"
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "symbol-breaks-tie",
+      "actual": [
+        [
+          "supported",
+          "fall",
+          [
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "underspecified-symbol",
+      "actual": [
+        [
+          "insufficient",
+          "squares",
+          [
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "different-axis-observable",
+      "actual": [
+        [
+          "insufficient",
+          "falls",
+          [
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "dont-mistake-side",
+      "actual": [
+        [
+          "supported",
+          "rises",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "dont-mistake-color",
+      "actual": [
+        [
+          "supported",
+          "rises",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "non-monotone",
+      "actual": [
+        [
+          "conflict",
+          "rises",
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "net-and-reversal",
+      "actual": [
+        [
+          "supported",
+          "dips",
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "wrong-reversal",
+      "actual": [
+        [
+          "conflict",
+          "dips",
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "reverse-net",
+      "actual": [
+        [
+          "conflict",
+          "drops",
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "missing-reversal",
+      "actual": [
+        [
+          "insufficient",
+          "falls",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "uncertain-reversal",
+      "actual": [
+        [
+          "insufficient",
+          "dips",
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "reversal-unspecified",
+      "actual": [
+        [
+          "insufficient",
+          "rises",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "two-clauses",
+      "actual": [
+        [
+          "supported",
+          "rises",
+          [
+            0
+          ]
+        ],
+        [
+          "supported",
+          "falls",
+          [
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "one-wrong",
+      "actual": [
+        [
+          "supported",
+          "rise",
+          [
+            0
+          ]
+        ],
+        [
+          "conflict",
+          "rise",
+          [
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "one-lacks-data",
+      "actual": [
+        [
+          "supported",
+          "rises",
+          [
+            0
+          ]
+        ],
+        [
+          "insufficient",
+          "higher"
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "two-y-axes",
+      "actual": [
+        [
+          "supported",
+          "rises",
+          [
+            0
+          ]
+        ],
+        [
+          "supported",
+          "falls",
+          [
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "no-paired-axis-guess",
+      "actual": [
+        [
+          "insufficient",
+          "above",
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "no-metadata-by-default",
+      "actual": [
+        [
+          "insufficient",
+          "blue"
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "no-guess-unique",
+      "actual": [
+        [
+          "insufficient",
+          "red"
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "no-metadata-required",
+      "actual": [
+        [
+          "supported",
+          "rises",
+          [
+            0
+          ]
+        ]
+      ],
+      "status": true,
+      "located": true,
+      "linked": true,
+      "extra": [],
+      "passed": true
+    },
+    {
+      "key": "figure-panel-wrong",
+      "actual": [
+        [
+          "insufficient",
+          "Fig. 9(c)"
+        ]
+      ],
+      "status": true,
+      "extra": [],
+      "passed": true
+    }
+  ]
+}

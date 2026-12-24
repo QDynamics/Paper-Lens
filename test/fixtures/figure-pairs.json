@@ -1,0 +1,37 @@
+{
+  "source":"Fictional controlled comparisons, written before adding the multi-series reviewer. Row numbers are zero-based indices after sorting by x.",
+  "data":[
+    {"figure":"8","panel":"c","series":"blue","xLabel":"delay","xUnit":"ms","yLabel":"power","yUnit":"mW","points":[[1,7],[4,14],[9,10]]},
+    {"figure":"8","panel":"c","series":"red","xLabel":"delay","xUnit":"µs","yLabel":"power","yUnit":"W","points":[[1000,0.005],[4000,0.008],[9000,0.009]]}
+  ],
+  "tests":[
+    {"key":"point-linked","claim":"In Fig. 8(c), the blue trace is higher than the red trace at 4 ms.","status":"supported","anchor":"higher","links":[[0,1],[1,1]]},
+    {"key":"reverse-subject","claim":"At 9000 μs the red curve is above the blue one in Figure 8(c).","status":"conflict","anchor":"above","links":[[1,2],[0,2]]},
+    {"key":"converted","claim":"For a delay of 0.004 s, the red series lies below the blue series in Fig. 8(c).","status":"supported","anchor":"below","links":[[1,1],[0,1]]},
+    {"key":"unit-delta","claim":"The blue power exceeds the red power by 6 mW at 4 ms in Figure 8(c).","status":"supported","anchor":"exceeds","links":[[0,1],[1,1]]},
+    {"key":"delta-error","claim":"At 4 ms the blue power exceeds the red power by 5 mW in Figure 8(c).","status":"conflict","anchor":"5 mW","links":[[0,1],[1,1]]},
+    {"key":"relative","claim":"At 4 ms in Fig. 8(c), the red power is 43 percent lower than the blue power.","status":"supported","anchor":"lower","links":[[1,1],[0,1]]},
+    {"key":"relative-wrong-reference","claim":"At 4 ms in Fig. 8(c), the blue power is 43 percent higher than the red power.","status":"conflict","anchor":"43 percent","links":[[0,1],[1,1]]},
+    {"key":"all-different-scales","claim":"The power in the blue trace is greater than that in the red trace at every measured delay in Fig. 8(c).","status":"supported","anchor":"greater","links":[[0,0],[1,0]]},
+    {"key":"crosses","claim":"In Fig. 8(c) the blue line stays above the red line at all measured delays.","right":{"points":[[1000,0.005],[4000,0.016],[9000,0.009]]},"status":"conflict","anchor":"above","links":[[0,1],[1,1]]},
+    {"key":"crossing-unspecified","claim":"In Fig. 8(c) the blue line is higher than the red line.","right":{"points":[[1000,0.005],[4000,0.016],[9000,0.009]]},"status":"insufficient"},
+    {"key":"negated","claim":"In Fig. 8(c), the blue trace is not higher than the red trace at 4 ms.","status":"insufficient"},
+    {"key":"means","claim":"In Fig. 8(c), the blue trace is higher than the red trace on average.","status":"insufficient"},
+    {"key":"absent-point","claim":"In Fig. 8(c), the blue trace lies above the red trace at 3 ms.","status":"insufficient"},
+    {"key":"uncertain","claim":"In Fig. 8(c) the blue line is above the red line at 9 ms.","left":{"points":[[1,7],[4,14],[9,10,1.2]]},"status":"insufficient","links":[[0,2],[1,2]]},
+    {"key":"overlap-centres","claim":"In Fig. 8(c) the blue line is above the red line at 9 ms.","left":{"points":[[1,7],[4,14],[9,9,0.2]]},"status":"insufficient"},
+    {"key":"wrong-panel","claim":"In Fig. 8(b), the blue trace is higher than the red trace at 4 ms.","status":"insufficient"},
+    {"key":"wrong-legend","claim":"In Fig. 8(c) the green trace is higher than the red trace at 4 ms.","status":"insufficient"},
+    {"key":"wrong-x","claim":"In Fig. 8(c) the blue trace is above the red trace at 4 ms.","right":{"xLabel":"lifetime"},"status":"insufficient"},
+    {"key":"wrong-y","claim":"In Fig. 8(c) the blue trace is above the red trace at 4 ms.","right":{"yLabel":"voltage","yUnit":"V"},"status":"insufficient"},
+    {"key":"shifted-grid","claim":"The blue trace stays above the red trace at every sampled delay in Fig. 8(c).","right":{"points":[[1000,0.005],[4500,0.008],[9000,0.009]]},"status":"insufficient"},
+    {"key":"matched-on-different-grids","claim":"The blue trace is above the red trace at 9 ms in Fig. 8(c).","right":{"points":[[1000,0.005],[4500,0.008],[9000,0.009],[11000,0.012]]},"status":"supported","anchor":"above","links":[[0,2],[1,2]]},
+    {"key":"single-point","claim":"The blue power is 14 mW at 4 ms in Fig. 8(c).","status":"supported","anchor":"14 mW","links":[[0,1]]},
+    {"key":"single-point-error","claim":"In Fig. 8(c) the red power is 8 mW at 9 ms.","status":"conflict","anchor":"8 mW","links":[[1,2]]},
+    {"key":"indirect-point","claim":"In Fig. 8(c) the blue power is 14 mW at 3 ms.","status":"insufficient"},
+    {"key":"other-measurand","claim":"The voltage of the blue trace rises in Fig. 8(c).","status":"insufficient"},
+    {"key":"unmatched-condition","claim":"With the pump on, the blue power rises overall in Fig. 8(c).","status":"insufficient"},
+    {"key":"stated-condition","claim":"With the pump on, the blue power rises overall in Fig. 8(c).","left":{"condition":"pump off"},"status":"conflict"},
+    {"key":"multiple-clauses","claim":"In Fig. 8(c), the blue line rises and the red line falls.","status":"insufficient"}
+  ]
+}

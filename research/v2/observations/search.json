@@ -1,0 +1,57 @@
+{
+  "optics": {
+    "query": "(TITLE:photonic* OR TITLE:resonator* OR TITLE:\"optical cavity\" OR TITLE:\"optical fiber\" OR TITLE:\"optical fibre\" OR TITLE:\"nonlinear optical\" OR TITLE:nanophotonic* OR TITLE:waveguide*) AND (ABSTRACT:efficiency OR ABSTRACT:voltage OR ABSTRACT:frequency OR ABSTRACT:power OR ABSTRACT:loss OR ABSTRACT:temperature OR ABSTRACT:linewidth OR ABSTRACT:sensitivity OR ABSTRACT:resolution OR ABSTRACT:lifetime OR ABSTRACT:coupling) AND FIRST_PDATE:[2012-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 2415,
+    "rows": 2415,
+    "pageCounts": [
+      2415,
+      2415,
+      2415
+    ],
+    "eligible": 781,
+    "chosen": 781,
+    "selectedIds": "b0e5352e9872f6ff943c3f2e7a0caeedf8d817030bc1f195232bbeadee5b945f"
+  },
+  "devices": {
+    "query": "(TITLE:qubit* OR TITLE:\"quantum dot\" OR TITLE:\"quantum dots\" OR TITLE:\"single photon\" OR TITLE:\"spin transport\" OR TITLE:magnetomet* OR TITLE:interferomet* OR TITLE:\"quantum efficiency\" OR TITLE:\"quantum well\" OR TITLE:superconduct*) AND (ABSTRACT:efficiency OR ABSTRACT:voltage OR ABSTRACT:frequency OR ABSTRACT:power OR ABSTRACT:loss OR ABSTRACT:temperature OR ABSTRACT:linewidth OR ABSTRACT:sensitivity OR ABSTRACT:resolution OR ABSTRACT:lifetime OR ABSTRACT:coupling) AND FIRST_PDATE:[2012-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 2738,
+    "rows": 2738,
+    "pageCounts": [
+      2738,
+      2738,
+      2738
+    ],
+    "eligible": 706,
+    "chosen": 706,
+    "selectedIds": "11a019f833ed2714475aa11ee5a6b4bb7771f879180d44781bd27148d0f45837"
+  },
+  "emission": {
+    "query": "(TITLE:\"light emitting\" OR TITLE:laser* OR TITLE:microcavity OR TITLE:\"optical gain\") AND (ABSTRACT:efficiency OR ABSTRACT:voltage OR ABSTRACT:frequency OR ABSTRACT:power OR ABSTRACT:loss OR ABSTRACT:temperature OR ABSTRACT:linewidth OR ABSTRACT:sensitivity OR ABSTRACT:resolution OR ABSTRACT:lifetime OR ABSTRACT:coupling) AND FIRST_PDATE:[2012-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 4600,
+    "rows": 4600,
+    "pageCounts": [
+      4600,
+      4600,
+      4600,
+      4600,
+      4600
+    ],
+    "eligible": 4234,
+    "chosen": 850,
+    "selectedIds": "466c21e30d418e9fe1e0f1a6fbb5da868cc7cffca32157c1a3bc1189661e1ba4"
+  },
+  "electronic": {
+    "query": "(TITLE:\"field effect\" OR TITLE:transistor* OR TITLE:\"solar cells\" OR TITLE:photovoltaic*) AND (ABSTRACT:efficiency OR ABSTRACT:voltage OR ABSTRACT:frequency OR ABSTRACT:power OR ABSTRACT:loss OR ABSTRACT:temperature OR ABSTRACT:linewidth OR ABSTRACT:sensitivity OR ABSTRACT:resolution OR ABSTRACT:lifetime OR ABSTRACT:coupling) AND FIRST_PDATE:[2012-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 3082,
+    "rows": 3082,
+    "pageCounts": [
+      3082,
+      3082,
+      3082,
+      3082
+    ],
+    "eligible": 2889,
+    "chosen": 850,
+    "selectedIds": "30cbbae7e55fab9ee045927c14563a18df0b5fedab995bb389763e7b1ee8a9f2"
+  }
+}

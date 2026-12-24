@@ -1,0 +1,1088 @@
+{
+  "candidates": 188,
+  "references": 780814,
+  "selection": [
+    {
+      "paper": "PMC5036144",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7943573",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "f290b59b2878ecf13d9dd08a9a76de19056c9d931d4b34c06b142474e6bd52c6",
+      "targetSha256": "215d5e8a4c3efe8886aeffed9f214fe3e5f6e2a97f12a6c859d4b3d696bc5b06",
+      "media": "PMC7943573.1/41467_2021_21781_Fig1_HTML.jpg",
+      "doi": "10.1038/s41467-021-21781-5",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC8115342",
+      "status": "ok",
+      "idx": 2,
+      "promptSha256": "1d24e13e35a279c4e2e44d1da7ce9eee19d4c7ffce3e5b5dae8eb8c8f2b7357b",
+      "targetSha256": "b0ce404110ca89c044d7eab9ee0444c6923c4c9261270ac8c44d019a2e5594bf",
+      "media": "PMC8115342.1/41467_2021_22998_Fig2_HTML.jpg",
+      "doi": "10.1038/s41467-021-22998-0",
+      "figure": "Fig. 2"
+    },
+    {
+      "paper": "PMC5861064",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "62e5aa45ff969ba85ea3579f79d14e77a10d484b5e7ff8489e62ca8edcfcf2ab",
+      "targetSha256": "ad35fd1663027ba6f8c058260c50c3a942d852c50d7bf79c84da1b090bd0ddd0",
+      "media": "PMC5861064.1/41598_2018_23382_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-018-23382-7",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC4766575",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4677301",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6783409",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "b9a93ff24c506bae7289e2b7d037025ad5cea3784ec9d844690edac437b0f265",
+      "targetSha256": "fadeb9f0b9f1b6dae2b59d6592008d0cf442ebff8ec70997fb77a593a1531885",
+      "media": "PMC6783409.1/41467_2019_12492_Fig1_HTML.jpg",
+      "doi": "10.1038/s41467-019-12492-z",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC5627088",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "7273a7b75740d08ecccf72372a8713f85114399d75157688d9de6aad913a727d",
+      "targetSha256": "4b58bf0ee76821a718292a5c7fd525d29dac329812a4e0ae77d85a038a0b5ebc",
+      "media": "PMC5627088.1/rsos170387-g1.jpg",
+      "doi": "10.1098/rsos.170387",
+      "figure": "Figure 1."
+    },
+    {
+      "paper": "PMC4764863",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7765531",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC7028980",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "96f7517fe27f099024d5c9f4687180f76d5020bc908021b327da2a85aad1471b",
+      "targetSha256": "71d827104019ed76e2fcd41fcdc418b556ec7d837b3856ef3e5ba897139862c6",
+      "media": "PMC7028980.1/41467_2020_14768_Fig1_HTML.jpg",
+      "doi": "10.1038/s41467-020-14768-1",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC5154601",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7125196",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7960739",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5155278",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4361852",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4870694",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC8190433",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "6efd744d790164153bb76356a49668acb1d972067f8fab873593ccb219fe8824",
+      "targetSha256": "aab6eebcc3b56e67df69596c775ec9863181788b2d1efe8291a0dbed74fc4e1b",
+      "media": "PMC8190433.1/41598_2021_91388_Fig3_HTML.jpg",
+      "doi": "10.1038/s41598-021-91388-9",
+      "figure": "Figure 3"
+    },
+    {
+      "paper": "PMC8622831",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC5895594",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "4a2fefd38d36cd7222b62e5b952c5e4439fbcdaf5dc913d4d15ba324a9f6e0d1",
+      "targetSha256": "9b1d9e5a9ca655370e1bd5ae2f7856d45c5d3ab39cf093d9b2a5c03c4c498c41",
+      "media": "PMC5895594.1/41598_2018_24214_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-018-24214-4",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC5989212",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "f681366ad9fe8cb8be7fa176d12463e24e313b0dfbdf194774a2bf736dc00144",
+      "targetSha256": "827fc20bc85f5f15d62b6a74255cce49e4e521f8185186673268034d91434e2c",
+      "media": "PMC5989212.1/41598_2018_26964_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-018-26964-7",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC5119473",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6684814",
+      "status": "ok",
+      "idx": 1,
+      "promptSha256": "96fbb43d5272afaa4c4cf5c6eb6753ac0ab150785e3c02929a0f96c132b8ae52",
+      "targetSha256": "c6a37aa9edf0513aed6ac1ef6d7eab2192c8a7e5ab93599d6b58a58b395399c0",
+      "media": "PMC6684814.1/41598_2019_47844_Fig3_HTML.jpg",
+      "doi": "10.1038/s41598-019-47844-8",
+      "figure": "Figure 3"
+    },
+    {
+      "paper": "PMC4518271",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6592926",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "4744cdd50f026e690ed074b67fc0da0d64bc970ddcf2979b49d36b3102cb3cdd",
+      "targetSha256": "624e28fb8dffae3de5adc0793b42264e76e93cdbc8a5fa8b63c9bb99a3a6af7c",
+      "media": "PMC6592926.1/41598_2019_45187_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-019-45187-y",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC8037989",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC4569802",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC8516934",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "e5999e0c7964275b8c9b89ddee96c5efad83fdc1c9a1e3cc06ce3ec1ae64e47e",
+      "targetSha256": "a1b66cf277fdc6759727355e33c88b179fc1b879f8a4e530d7f29266df20270b",
+      "media": "PMC8516934.1/41598_2021_99881_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-021-99881-x",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC8566565",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC9814269",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "72bd4ae255bdbd39a83d9bb19bdcc1ef47427c95638dffd6649d9d38e15bfdb7",
+      "targetSha256": "27004c386da9ab9019dfdb8b475ef2ff298ba6cef5c8895cf0a0f6fcf194bcd8",
+      "media": "PMC9814269.1/42004_2020_282_Fig1_HTML.jpg",
+      "doi": "10.1038/s42004-020-0282-5",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC7293285",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "e77710f45f228de93eb87aade06caf12fdbcce1ecace7e619db01f1a9db67d1f",
+      "targetSha256": "20ba6b096ed78051f97caa6399d3f3320f4f3239ff4b8abb023f756d16b56aa2",
+      "media": "PMC7293285.1/41467_2020_16767_Fig1_HTML.jpg",
+      "doi": "10.1038/s41467-020-16767-8",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC8623633",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC5052790",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7288017",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC4870524",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC3794737",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC6481700",
+      "status": "ok",
+      "idx": 2,
+      "promptSha256": "8de1fc3add913bb64ffc531e9f776d69d101ff7b6e0fd41e1d52c29f7bab0933",
+      "targetSha256": "bee7bcddf85af088cf1a7d080b10747a9786dfe4e6f7e56d3d881dbed17e8c41",
+      "media": "PMC6481700.1/ABPID9-000002-016102_1-g006.jpg",
+      "doi": "10.1063/1.4999713",
+      "figure": "FIG. 6."
+    },
+    {
+      "paper": "PMC5610234",
+      "status": "ok",
+      "idx": 1,
+      "promptSha256": "3dd8c0a43fcf77d6927e0a838c5a785b49834ded7d1a90be7588570469651630",
+      "targetSha256": "1554ac7d554fadcf3103a890352b012c2d96c78c84966851d76f835f195890b3",
+      "media": "PMC5610234.1/41598_2017_12217_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-017-12217-6",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC5359913",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5436216",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5717106",
+      "status": "ok",
+      "idx": 1,
+      "promptSha256": "d854a2d597cf65011e0491ab98481d17949dcf5258aac7ad9fe1efa1dcab07e0",
+      "targetSha256": "b68f30a5b1df9cc81aa60a976d20a20e10f085bd3752832231197b6bc7625a25",
+      "media": "PMC5717106.1/41598_2017_16899_Fig2_HTML.jpg",
+      "doi": "10.1038/s41598-017-16899-w",
+      "figure": "Figure 2"
+    },
+    {
+      "paper": "PMC4552004",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6416327",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "c5b020f959c80d62cfe72b81eb6f0c9645a5881009dd31ed7287b6b79475edce",
+      "targetSha256": "0337ca8ed8d099678eb1d95cd44265ce18c683f26de8b4ad67e6678af8d36fe5",
+      "media": "PMC6416327.1/41598_2019_40492_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-019-40492-y",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC7148376",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "afa44680975871d5d55d119a81157f9863fe6ceb05c010467ed6f858b0576e0f",
+      "targetSha256": "37b7f1ae625175a87bc54e16d3c33c68eebcae20e61f693da1c58476973bfbe1",
+      "media": "PMC7148376.1/41598_2020_62020_Fig3_HTML.jpg",
+      "doi": "10.1038/s41598-020-62020-z",
+      "figure": "Figure 3"
+    },
+    {
+      "paper": "PMC4623523",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC8630047",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "58baded169bbfd4413f46ffa9230ebb6733c298ffa16bb9613b17d9c310eb4fc",
+      "targetSha256": "4d6638e412ef2174748e6302df56aa12e42c23246437cc4934a40fe05c91b8af",
+      "media": "PMC8630047.1/41467_2021_27045_Fig2_HTML.jpg",
+      "doi": "10.1038/s41467-021-27045-6",
+      "figure": "Fig. 2"
+    },
+    {
+      "paper": "PMC8358020",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "0af1d7e5626efe53a0b3a01c7cd5161b70958113ab3591e805092b2d026684e7",
+      "targetSha256": "ef14265031ce32a7e790b0057d1b151ae4b3aa878a0cff79c28ac8203a44b81b",
+      "media": "PMC8358020.1/41598_2021_95722_Fig3_HTML.jpg",
+      "doi": "10.1038/s41598-021-95722-z",
+      "figure": "Figure 3"
+    },
+    {
+      "paper": "PMC4437318",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4754951",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6959315",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "03bcca0154104734f9be9cc9191e8f97f39f196362d807b14a0b5c2f4029a556",
+      "targetSha256": "e2e373dbd6aaca9b2b2457fc361f52531695ff45955c7fa302a963eafd39ec8d",
+      "media": "PMC6959315.1/41598_2019_57137_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-019-57137-9",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC8433323",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5052722",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7393373",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "aea6c18e9581d86802b12c1056287332a9e84d9e93d363982440ddf1da136098",
+      "targetSha256": "d65e56865bf31e9ad8da9d2d1ab475c57e5d624027a785f92b84dfa00fc90b2b",
+      "media": "PMC7393373.1/41598_2020_69950_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-020-69950-8",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC6286166",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "c08f67aaaba2c31b6294f2db4d8d84a342c718096ed7848e2b0387087c4139a4",
+      "targetSha256": "28e289a6edb1b757ae3e9fb85d910088563b42f364b4d674080094c8e25131ff",
+      "media": "PMC6286166.1/aat9199-F1.jpg",
+      "doi": "10.1126/sciadv.aat9199",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC6814829",
+      "status": "ok",
+      "idx": 1,
+      "promptSha256": "87351cc2cc6b484ae2e9d282f2596fd91fe0238fe3addba38a0268f8be91d91c",
+      "targetSha256": "558e51d7357e8ccaf8dd5455bd771cb3a11fdbb601882c9ffd781a4d57199920",
+      "media": "PMC6814829.1/41598_2019_51986_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-019-51986-0",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC8387233",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7516439",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC6920441",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "fed42bdba17beff4d27df4963d000bb17a80d014538f83642c88b18bf5876df3",
+      "targetSha256": "a1dbc8dc2bd9e89cba414030e1177868c0205479b0b74d4e3539ab3a2931cf0b",
+      "media": "PMC6920441.1/41598_2019_55673_Fig2_HTML.jpg",
+      "doi": "10.1038/s41598-019-55673-y",
+      "figure": "Figure 2"
+    },
+    {
+      "paper": "PMC3925945",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7324619",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "36e33f0b5cc4314c652e19e54f4cb08adde4763b999be7334bc324228bd4dd60",
+      "targetSha256": "2236f8fc88ea162b29678a1cdd790dcc37f34178d229b5c5493bdc160560c86d",
+      "media": "PMC7324619.1/41467_2020_16996_Fig1_HTML.jpg",
+      "doi": "10.1038/s41467-020-16996-x",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC5668304",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "e1fefaa5323bc11f34e3d5ac1acd0070a08ca28402719c2d5199698ed99814da",
+      "targetSha256": "d7fae5eb6f4f5fb9b6f40ae18d23b2196a74ef3252b0b17670687df744c939bd",
+      "media": "PMC5668304.1/41467_2017_1511_Fig1_HTML.jpg",
+      "doi": "10.1038/s41467-017-01511-6",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC6316233",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC7083904",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "d382cdb9cbc3024fc858338d72092f21a25c03418bb1187127c3c0c1f66737a8",
+      "targetSha256": "abe846835fa0c2aafc70c2f6a3ab2aafac847721a6d678195c2b5e1009b34e0f",
+      "media": "PMC7083904.1/41467_2020_15240_Fig1_HTML.jpg",
+      "doi": "10.1038/s41467-020-15240-w",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC5899178",
+      "status": "ok",
+      "idx": 1,
+      "promptSha256": "40f27f405be2ae8c9fb9f286c8be4c98d506d4674b6b5b2a881383c687d5022b",
+      "targetSha256": "68e46157197264b458a847086bf5593744c1675b4f81ea6539ae4905f5d612a0",
+      "media": "PMC5899178.1/41467_2018_3729_Fig2_HTML.jpg",
+      "doi": "10.1038/s41467-018-03729-4",
+      "figure": "Fig. 2"
+    },
+    {
+      "paper": "PMC4848482",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7566640",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "dec16dc84cdee401e12026a8a27a3fbe538d331f318f4ca59cd9de8fafea9a22",
+      "targetSha256": "ce063123aa6e9e44ae4bfdfe2770a475e8ffd925108ca4c9b6480d26df4e2452",
+      "media": "PMC7566640.1/41598_2020_74377_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-020-74377-2",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC6474611",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "7ba2d05fba2dc76f0763b321cf39d4ccd2dd1ae9f26e50fea4eb60c7275b5b38",
+      "targetSha256": "49f9abe32dab1cf8636de7784825d33e8a6608adcd8fa921d24a1501ccc9df74",
+      "media": "PMC6474611.1/pone.0215863.g001.jpg",
+      "doi": "10.1371/journal.pone.0215863",
+      "figure": "Fig 1"
+    },
+    {
+      "paper": "PMC6461116",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC7516447",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC9082453",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC4078006",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "ee51cba57847ec0f0b4e582033fc43e837e6a41fe1c8b6a8d3c9ac46d4b54588",
+      "targetSha256": "c5f03fb33456ed9080534b5e5cae80a38ed65cc99d7877e4d29451ac85156002",
+      "media": "PMC4078006.1/1556-276X-9-306-1.jpg",
+      "doi": "10.1186/1556-276x-9-306",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC5537370",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5673969",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "724e7e52237e87d844d7e14942528a27169d5512eccf8d8deb51eba173759fa8",
+      "targetSha256": "9ae3a7974e4f1730308890f49ca5e39f8c2de1479ee40f956b4aa44c3950dfcd",
+      "media": "PMC5673969.1/41598_2017_15179_Fig1_HTML.jpg",
+      "doi": "10.1038/s41598-017-15179-x",
+      "figure": "Figure 1"
+    },
+    {
+      "paper": "PMC7367878",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7801700",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6395858",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6393681",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC3858793",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6496982",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC7686359",
+      "status": "ok",
+      "idx": 4,
+      "promptSha256": "b5fc9e86a24cf471bc96eb8aa79ec44b40e298cc3e9bfa329c5f42881a73ca68",
+      "targetSha256": "360cc0c7d59edda76910b324b7342cbbfa4ea9b81656a5b5824370cd41e32ed2",
+      "media": "PMC7686359.1/41598_2020_77340_Fig5_HTML.jpg",
+      "doi": "10.1038/s41598-020-77340-3",
+      "figure": "Figure 5"
+    },
+    {
+      "paper": "PMC6315056",
+      "status": "ok",
+      "idx": 1,
+      "promptSha256": "012db4faf6919746f5dda8e4cb6681c72526b1dfd22ca608368cc3f2e6d84e87",
+      "targetSha256": "57eed60958f224c03259e520fcad596138b05561a525a87658cb16aa9574e74f",
+      "media": "PMC6315056.1/10052_2018_6461_Fig9_HTML.jpg",
+      "doi": "10.1140/epjc/s10052-018-6461-1",
+      "figure": "Fig. 9"
+    },
+    {
+      "paper": "PMC8042007",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "15b4a1f74bda3351c92b5ee9d1ef13e25c38840ce1ae9076d5ef0e3adc331020",
+      "targetSha256": "f6118203066f6e7ee774c1be305d06faf1c4dbc4bd9a35a6f86aae17188fe533",
+      "media": "PMC8042007.1/41467_2021_22274_Fig1_HTML.jpg",
+      "doi": "10.1038/s41467-021-22274-1",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC6843270",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC1524958",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4748264",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7360625",
+      "status": "ok",
+      "idx": 0,
+      "promptSha256": "7f63245236b14215886c004b5669bf1891bb580910695129725baa24a26c5ee6",
+      "targetSha256": "7a08a145cea940261db598cc88e255fcbe651e15c795f1fdd7dda62e9bf31562",
+      "media": "PMC7360625.1/41467_2020_17261_Fig1_HTML.jpg",
+      "doi": "10.1038/s41467-020-17261-x",
+      "figure": "Fig. 1"
+    },
+    {
+      "paper": "PMC6258709",
+      "status": "ok",
+      "idx": 1,
+      "promptSha256": "6aaccdd111c1d6f23ec3b44d3e4993a051b20c7128c3af28680fbbed4ad5de22",
+      "targetSha256": "b3be723ff0edaf36fdbafc1a61599e5aa04a577fa54eb53e469ad1fa475fc577",
+      "media": "PMC6258709.1/41467_2018_7489_Fig2_HTML.jpg",
+      "doi": "10.1038/s41467-018-07489-z",
+      "figure": "Fig. 2"
+    },
+    {
+      "paper": "PMC8065043",
+      "status": "ok",
+      "idx": 2,
+      "promptSha256": "09072cac266fdbbcc5c95951141ac735012b940e1313db568afba7c9a3d75a40",
+      "targetSha256": "e27e631304b29577e672d90cf4bfc6a3e34e8f65302da780ccca8427bd982f87",
+      "media": "PMC8065043.1/41467_2021_22670_Fig2_HTML.jpg",
+      "doi": "10.1038/s41467-021-22670-7",
+      "figure": "Fig. 2"
+    },
+    {
+      "paper": "PMC5344606",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC8288692",
+      "status": "ok",
+      "idx": 4
+    },
+    {
+      "paper": "PMC5037748",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC6591356",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC4749997",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4597186",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7427803",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC4776109",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6475642",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC3466293",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC7514166",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC7990968",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC7921435",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC7184570",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC8599680",
+      "status": "ok",
+      "idx": 2
+    },
+    {
+      "paper": "PMC5382317",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC3843315",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5552704",
+      "status": "ok",
+      "idx": 2
+    },
+    {
+      "paper": "PMC5428370",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC5707428",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC5526157",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6224458",
+      "status": "ok",
+      "idx": 1
+    },
+    {
+      "paper": "PMC6856350",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC8113235",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6686019",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6399226",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC4444835",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5500561",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6804567",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6267454",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC8289326",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6778084",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC4031467",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6035227",
+      "status": "ok",
+      "idx": 1
+    },
+    {
+      "paper": "PMC7247233",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7412452",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC8389039",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC5676185",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC5977934",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC8391713",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC7917904",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC5467165",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7064022",
+      "status": "ok",
+      "idx": 2
+    },
+    {
+      "paper": "PMC6637141",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6362183",
+      "status": "ok",
+      "idx": 1
+    },
+    {
+      "paper": "PMC8705823",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC8659806",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC8062444",
+      "status": "ok",
+      "idx": 1
+    },
+    {
+      "paper": "PMC7825558",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC5593870",
+      "status": "ok",
+      "idx": 1
+    },
+    {
+      "paper": "PMC8429564",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC5940866",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC4823655",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5341562",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6775046",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC4457138",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7005697",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5691163",
+      "status": "ok",
+      "idx": 2
+    },
+    {
+      "paper": "PMC6061096",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC6468003",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6693414",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6240064",
+      "status": "ok",
+      "idx": 1
+    },
+    {
+      "paper": "PMC7735306",
+      "status": "ok",
+      "idx": 2
+    },
+    {
+      "paper": "PMC5540997",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC8009886",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6920774",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC5596026",
+      "status": "ok",
+      "idx": 2
+    },
+    {
+      "paper": "PMC5155154",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4194436",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5638858",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6397319",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7514889",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC5773690",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC6766811",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC8563747",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC8590063",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC7926332",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC7575543",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC7815711",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC3763500",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6534045",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC7486372",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC7794233",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC8514568",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC5114565",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4773839",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4738314",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6695665",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC8012212",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC4821547",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5666041",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC5309768",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC5786116",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC5522494",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC7890493",
+      "status": "ok",
+      "idx": 0
+    },
+    {
+      "paper": "PMC4827081",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC6928166",
+      "status": "ok",
+      "idx": 1
+    },
+    {
+      "paper": "PMC8392368",
+      "status": "role length"
+    },
+    {
+      "paper": "PMC7512400",
+      "status": "no complete linked figure paragraph"
+    },
+    {
+      "paper": "PMC7516547",
+      "status": "no complete linked figure paragraph"
+    }
+  ],
+  "reserved": [
+    "PMC7943573",
+    "PMC8115342",
+    "PMC5861064",
+    "PMC6783409",
+    "PMC5627088",
+    "PMC7028980",
+    "PMC8190433",
+    "PMC5895594",
+    "PMC5989212",
+    "PMC6684814",
+    "PMC6592926",
+    "PMC8516934",
+    "PMC9814269",
+    "PMC7293285",
+    "PMC6481700",
+    "PMC5610234",
+    "PMC5717106",
+    "PMC6416327",
+    "PMC7148376",
+    "PMC8630047",
+    "PMC8358020",
+    "PMC6959315",
+    "PMC7393373",
+    "PMC6286166",
+    "PMC6814829",
+    "PMC6920441",
+    "PMC7324619",
+    "PMC5668304",
+    "PMC7083904",
+    "PMC5899178",
+    "PMC7566640",
+    "PMC6474611",
+    "PMC4078006",
+    "PMC5673969",
+    "PMC7686359",
+    "PMC6315056",
+    "PMC8042007",
+    "PMC7360625",
+    "PMC6258709",
+    "PMC8065043"
+  ]
+}

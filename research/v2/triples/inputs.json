@@ -1,0 +1,21 @@
+{
+  "source": "06933431a73e442a072f2bac2f7842a68a26a6b24a2edf5847d17ef6a58d0170",
+  "rows": 43885,
+  "ordered": "c367473f5f8846283983326307d4b0389d98c5deeccf6f67281270c757a9fea9",
+  "requested": "d9664847abee75504726b39d69968940981524e2c21ad696dfaa78b81973a412",
+  "scripts": {
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "research/v2/fresh_input.py": "a9404ae16be19f17840b8d8d4762ed887b9247faf2624f7aef2290373e59ea0e",
+    "research/v2/fresh_windows.py": "f393444a55ff3fce40e2fb2d64238a076dc1f862b0e3f6d4585499a6bdb19e64",
+    "research/v2/fresh-units.cjs": "86d7d5c3080e1d156033315f15680e62cf0d6d817c4269cc336ea350f66d58b0",
+    "research/v2/field-overlap.cjs": "5717bc4be0ee690c9ba11bc7885f2d4218e2121159b2dca31fe02db078ab024a"
+  },
+  "validity": {
+    "kept": 35845,
+    "length": 3127,
+    "section": 28
+  },
+  "pairs": 9750
+}

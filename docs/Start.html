@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-fPtsuSANXb+9Sidr+jqvQEnpGHTaGvCA3Rc/T/VqS1E='; connect-src 'none'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Lens · 开始使用</title>
+<style>:root{--ink:#132e29;--green:#125748;--sub:#495f58;--paper:#f4f6f0;--line:#d6e0d8;color-scheme:light}
+*{box-sizing:border-box}
+body{font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper);max-width:1170px;padding:0 38px 26px;margin:auto}
+a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:#8a4519}
+a:focus-visible,summary:focus-visible{outline:3px solid #37739c;outline-offset:5px}
+header,.brand,.actions,.apart,nav span{display:flex;align-items:center;gap:12px}
+header,.apart,nav span{justify-content:space-between}
+header{padding:23px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:22px;font-weight:650;letter-spacing:-.7px}
+.brand span{font-size:14px;color:var(--sub);font-weight:500;letter-spacing:.1px}
+.badge,.apart span{font-size:13px;font-weight:550;color:var(--green);background:#e0ecde;border-radius:50px;padding:4px 12px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(30px,5.8vw,80px);align-items:center;margin:34px 0}
+h1,h2,h3,p,blockquote{margin:0}
+h1{font-size:clamp(32px,4vw,52px);line-height:1.25;letter-spacing:-1.3px;margin-bottom:17px}
+h2{font-size:21px;line-height:1.4}
+h3{font-size:17px}
+p{font-size:15px;color:var(--sub)}
+.welcome>p:first-of-type{font-size:18px;line-height:1.75;max-width:460px}
+.actions{gap:12px;margin:25px 0 16px;flex-wrap:wrap}
+.actions a{border:1px solid #bfd0c7;background:#fff;border-radius:10px;padding:11px 22px;text-decoration:none;font-weight:650;font-size:16px}
+.actions a:hover{background:#eff6e9;border-color:var(--green)}
+.actions .primary{background:var(--green);border-color:var(--green);color:white}
+.primary span{margin-left:10px}
+.actions .primary:hover{background:#093c31}
+.sub,.welcome summary{font-size:14px}
+summary{width:fit-content;font-weight:600;cursor:pointer;color:var(--green)}
+details p{margin:9px 0}
+.welcome details{margin-top:14px}
+aside{min-width:0;background:white;border:1px solid #d8e2d7;border-radius:21px;padding:22px 27px 20px;box-shadow:0 10px 34px #18351b07}
+.apart h2{font-size:17px}
+.apart span{background:#f6efdb;color:#77531b}
+blockquote{font:20px/1.4 Georgia,"Times New Roman",serif;margin:14px 0 5px}
+mark{color:#83350f;background:#ffead6;border-bottom:2px solid #bc5822}
+.chart{display:block;width:100%;max-width:430px;margin:4px auto}
+aside>p{font-size:14px;border-top:1px solid #e4e9df;margin-top:11px;padding-top:11px}
+.start{border-top:1px solid var(--line);padding-top:23px}
+ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:31px;margin:16px 0 24px;list-style:none;padding:0;counter-reset:step}
+li{counter-increment:step;position:relative;padding-left:35px}
+li:before{content:counter(step);position:absolute;display:grid;place-items:center;top:3px;left:0;width:24px;height:24px;font:600 14px/1 "Segoe UI",sans-serif;color:#fff;background:#1b6554;border-radius:50%}
+li p,nav p{font-size:14px;line-height:1.65;margin-top:5px}
+nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+nav a{display:block;background:#e7efe5;border:1px solid #d5e5d6;text-decoration:none;border-radius:14px;padding:17px 22px}
+nav span{font-weight:650;font-size:17px}
+nav a:hover{background:#e1ebdb;border-color:#adbeac}
+.more{margin-top:22px}
+.more details{border-top:1px solid var(--line);padding:12px 0}
+.more summary{font-size:15px}
+code,pre{font-family:Consolas,"Courier New",monospace;font-size:14px;overflow-wrap:anywhere}
+pre{background:#173e36;color:#fff;padding:11px 16px;border-radius:9px;white-space:pre-wrap}
+footer{border-top:1px solid var(--line);font-size:13px;color:var(--sub);padding:17px 0 4px}
+@media(max-width:850px){body{padding:0 24px 20px}.hero{gap:24px}.actions a{font-size:14px;padding:11px 14px}aside{padding:16px 20px}ol{gap:18px}li{padding-left:30px}blockquote{font-size:18px}.welcome>p:first-of-type{font-size:16px}}
+@media(max-width:715px){body{padding:0 17px 12px}header{padding:14px 0}.brand{font-size:19px;gap:8px}.brand svg{height:33px;width:33px}
+.hero,nav,ol{grid-template-columns:minmax(0,1fr)}.hero{margin:20px 0;gap:19px}.actions{margin-top:16px}
+h1{margin-bottom:10px}.start{padding-top:18px}nav{gap:10px}li,ol{gap:11px}aside,nav a{padding:15px 16px}.more{margin-top:17px}}
+@media(max-width:362px){.actions a{padding:11px 9px}.primary span{display:none}.actions{gap:8px}.brand span{display:none}}</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#14483e"/><g fill="none" stroke-width="2.2"><circle cx="15" cy="18" r="8.5" stroke="#e1f4d9"/><circle cx="23" cy="18" r="8.5" stroke="#f9c375"/><path d="M29 24l4 4" stroke="#f9c375"/></g></svg>Paper Lens<span>2.0</span></div>
+ <span class="badge">离线使用</span>
+</header>
+<main>
+ <div class="hero">
+  <section class="welcome">
+   <h1>检查英文科研稿</h1>
+   <p>从摘要、引言和图解读开始。查看哪些段落出现 AI 写作信号，再回到原句和数据，核对论证与结论。</p>
+   <div class="actions">
+    <a id="editor" class="primary" href="../dist/Paper%20Lens.html">打开 AI 检测器 <span aria-hidden="true">→</span></a>
+    <a id="vsix" href="../dist/paper-lens-2.0.0.vsix" download>下载 VSIX</a>
+   </div>
+   <p class="sub">直接打开即可编辑。快速检查无需账号、Python 或外接分类器。关闭前请另存需要的稿件。</p>
+   <details><summary>在 VS Code 中使用</summary>
+    <p>打开 <b>Extensions → … → Install from VSIX…</b>，选择 <code>dist/paper-lens-2.0.0.vsix</code>。用命令面板运行 <b>Paper Lens: AI Detector</b>。无选区时检查整篇，有选区时只检查所选文字。有旧稿时，可用 <b>Paper Lens: Compare Two or Three Drafts</b> 核对提示变化或合稿用词。</p>
+   </details>
+  </section>
+  <aside aria-labelledby="example">
+   <div class="apart"><h2 id="example">图 2(a) 与原句</h2><span>虚构示例</span></div>
+   <blockquote lang="en">In Fig. 2(a), the echo visibility <mark>rises</mark> as the pulse delay increases.</blockquote>
+   <svg class="chart" viewBox="0 0 400 164" role="img" aria-label="回波可见度在延迟 1、2、4 毫秒时分别为 0.81、0.62、0.43，误差列均为 0.02">
+    <g fill="none" stroke="#dbe6df">
+     <path d="M52 33H365 M52 73H365 M52 113H365"/>
+     <path stroke="#889f95" d="M52 13V123H365"/>
+    </g>
+    <g text-anchor="end" font-size="12" fill="#5a6a63"><text x="43" y="37">0.8</text><text x="43" y="77">0.6</text><text x="43" y="117">0.4</text></g>
+    <g text-anchor="middle" font-size="12" fill="#53635d"><text transform="translate(13 68) rotate(-90)">Visibility</text><text x="72" y="139">1</text><text x="162" y="139">2</text><text x="342" y="139">4</text><text x="206" y="158">Pulse delay (ms)</text></g>
+    <polyline fill="none" points="72,31 162,69 342,107" stroke="#186b59" stroke-width="2.6"/>
+    <path stroke="#164637" stroke-width="1.8" d="M72 27v8m-5 0h10m-10 -8h10"/>
+    <circle cx="72" cy="31" r="3" fill="#18473a"/>
+    <text x="72" y="20" fill="#164638" text-anchor="middle" font-weight="650" font-size="14">0.81</text>
+    <path stroke="#164637" stroke-width="1.8" d="M162 65v8m-5 0h10m-10 -8h10"/>
+    <circle cx="162" cy="69" r="3" fill="#18473a"/>
+    <text x="162" y="58" fill="#164638" text-anchor="middle" font-weight="650" font-size="14">0.62</text>
+    <path stroke="#164637" stroke-width="1.8" d="M342 103v8m-5 0h10m-10 -8h10"/>
+    <circle cx="342" cy="107" r="3" fill="#18473a"/>
+    <text x="342" y="96" fill="#164638" text-anchor="middle" font-weight="650" font-size="14">0.43</text>
+   </svg>
+   <p>三个测点依次下降。正文的 <b lang="en">rises</b> 和数据冲突。仅凭这个趋势还无法确认变化的原因。</p>
+  </aside>
+ </div>
+ <section class="start">
+  <h2>第一次检查</h2>
+  <ol>
+   <li><h3>选对正文类型</h3><p>用左上角文件菜单打开稿件。粘贴无标题摘要时选择 <b>Abstract</b>。可用 <b>Try a paper with a figure</b> 载入上面的虚构示例。</p></li>
+   <li><h3>回到被标出的句子</h3><p>在 <b>Inspect windows</b> 里看阈值和上下文。高亮比例是可比文字的覆盖率。低分也可能漏掉 AI 重写。</p></li>
+   <li><h3>核对科学证据</h3><p>在 <b>Science → Evidence</b> 检查数值、范围和图注。示例中第四台器件误差为 3.6%，也与摘要的“全部低于 3%”矛盾。</p></li>
+  </ol>
+ </section>
+ <nav aria-label="补充工具">
+  <a id="drafts" href="Drafts.html"><span>两稿与三稿对照 <b aria-hidden="true">↗</b></span><p>用两版检查原话为何进了提示窗。合稿时回看两份旧稿，核对不等号、引文和公式。</p></a>
+  <a id="compare" href="Compare.html"><span>同一篇稿件的两份报告 <b aria-hidden="true">↗</b></span><p>用不同设置检查同一篇原文，各保存一份 JSON。并排查看每个位置的阈值和判定。</p></a>
+  <a id="studies" href="Benchmarks.html"><span>检测效果与漏检案例 <b aria-hidden="true">↗</b></span><p>按任务查看检出率、原稿误报和可用样本数。包括量子摘要、引言与科研图解读。</p></a>
+ </nav>
+ <section class="more">
+  <details><summary>用两篇示例稿复核图解读</summary>
+   <p>依次试用<a href="../examples/manuscript.md" download>初稿</a>、<a href="../examples/manuscript-revised.md" download>修订稿</a>和<a href="../examples/figure.csv" download>图表数据</a>。在应用中通过 <b>Figure data → Example → Check data</b> 载入同一组三个测点。两稿都可能没有 AI 高亮，只有初稿存在上述两处冲突。面板 2(b) 仍缺少独立数据。</p>
+  </details>
+  <details><summary>看引言开头和检查整节，结果会差多少</summary>
+   <p>打开<a id="scope" href="Sections.html">摘要和引言的实测对照</a>，选择量子物理或全部学科，比较两种范围下的原稿提示和改写检出。每组固定相同论文。还可以看两款本地检测器在哪些稿件上有分歧，以及根据科研材料起草时漏掉了多少。</p>
+  </details>
+  <details><summary>两代检测器有什么差别</summary>
+   <p>打开<a id="versions" href="DetectorVersions.html">1.1 与 2.0 的同文对照</a>。用同一批量子物理引言，先看两代各自提示的篇数，再看实测误报率相同时的检出率。可选择摘要、混写和其他材料。</p>
+  </details>
+  <details><summary>可选的本地分类和命令行</summary>
+   <p>在包含 <code>package.json</code> 的目录中，用 Node.js 22.11 或更高版本检查虚构稿。输出文件名必须未被占用。</p>
+   <pre>node scripts/analyze.cjs examples/manuscript.md --data examples/figure.csv --output review.json</pre>
+   <p>可选的 Desklib 和 Lukkinen 需要另行安装，权重不包含在包内。以下是 Windows 上选择 Desklib 的示例。第一条在已有环境中做本地校验，不下载文件。第二条用已安装的分类器核对每个主窗口。</p>
+   <pre>py -3.12 scripts/setup_local.py desklib
+node scripts/analyze.cjs examples/coincidence.md --engine desklib --check-batches --output local-review.json</pre>
+   <p>首次安装需要 Python 3.11 或 3.12 和网络。先阅读<a href="../vendor/STUDIES.md">来源和许可</a>。如需安装，再给第一条命令加 <code>--install</code>。选择 Lukkinen 时把 <code>desklib</code> 换成 <code>luca</code>。两种权重各约 1.75 和 2.24 GB，环境另占空间。已有合适的环境时无须重复安装。</p>
+   <p>在 VS Code 可用 <b>Run on device</b>。独立网页的 <b>Export windows</b> 会保存含正文的输入文件。明确要使用本地组件时，执行下面的命令，然后用 <b>Load scores</b> 载入该文件对应的新结果。完整研究记录和开发文档见独立源码包。</p>
+   <pre>py -3.12 scripts/score_file.py desklib "draft.paper-lens-input.json"</pre>
+  </details>
+  <details><summary>隐私、文件与结论范围</summary>
+   <p>本地快速分析不发送正文。报告和导出的窗口可能包含稿件内容。私人文件请放在合适的本地目录，留意系统同步与备份。使用可选的在线连接器会向第三方发送经你确认的文字。</p>
+   <p>本程序独立于 Grammarly。没有高亮不能证明纯人工写作，有高亮也不能证明作者用了 AI。证据提示不会提高 AI 分数。原图需由人阅读，结构化数据可在本机核查。</p>
+   <p><a href="../vendor/NOTICES.md">第三方组件声明</a> · <a href="../vendor/STUDIES.md">数据和研究材料</a></p>
+  </details>
+ </section>
+</main>
+<footer>Paper Lens 2.0.0　·　Windows 桌面版实测　·　请先完整解压再打开</footer>
+</body>
+</html>

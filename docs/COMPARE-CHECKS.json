@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "Demo reproduced in Edge at six viewport widths",
+    "Keyboard filter, numeric CSV, swap, figure and empty state",
+    "Two real HTML reports, optional local source rejection, CRLF and original text",
+    "Stale, tampered, shifted and no-reference reports",
+    "Wrong file, inert text and removal",
+    "Actual optional local CPU scores, paired and single windows",
+    "Fresh demo and no web storage on reload"
+  ],
+  "html": "e88e7b424205ffddd4baa19a4f994c30353f5c904b03e7cc0a94ca7e918113ba",
+  "script": "977304deea74400c0e76737b95608daa89c39e770fe686f4d1ec596bd4b23975",
+  "engine": "150.0.4078.83",
+  "app": "385ac662b7afea8a4639fb731d3e435989aa5411fa8f08b96eaca7c22b1fde57",
+  "errors": [],
+  "external": []
+}

@@ -1,0 +1,58 @@
+{
+  "instrument-study/desklib": {
+    "component": "desklib",
+    "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+    "device": "cuda",
+    "precision": "fp16",
+    "torch": "2.8.0+cu126",
+    "count": 705,
+    "setupSeconds": 14.313000000023749,
+    "batch": 192,
+    "scoreSeconds": 4.75,
+    "perInputMs": 6.73758865248227,
+    "clipped": 0,
+    "ids": "7aff611d4e3455bcad4c196ebd2165378f262299b6f38f38ec007d953efc2c0d"
+  },
+  "instrument-study/luca": {
+    "component": "luca",
+    "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+    "device": "cuda",
+    "precision": "fp16",
+    "torch": "2.8.0+cu126",
+    "count": 705,
+    "setupSeconds": 11.827999999979511,
+    "batch": 192,
+    "scoreSeconds": 5.1560000000172295,
+    "perInputMs": 7.313475177329403,
+    "clipped": 0,
+    "ids": "7aff611d4e3455bcad4c196ebd2165378f262299b6f38f38ec007d953efc2c0d"
+  },
+  "measurement/desklib": {
+    "component": "desklib",
+    "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+    "device": "cuda",
+    "precision": "fp16",
+    "torch": "2.8.0+cu126",
+    "count": 6470,
+    "setupSeconds": 16.31199999997625,
+    "batch": 192,
+    "scoreSeconds": 39.580000000074506,
+    "perInputMs": 6.117465224122799,
+    "clipped": 6,
+    "ids": "f30955fb30a43fe3fa076121a844dab0d8f948399ec8eeac2ab0bc7629d7b61a"
+  },
+  "measurement/luca": {
+    "component": "luca",
+    "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+    "device": "cuda",
+    "precision": "fp16",
+    "torch": "2.8.0+cu126",
+    "count": 6470,
+    "setupSeconds": 11.672000000020489,
+    "batch": 192,
+    "scoreSeconds": 50.39100000000326,
+    "perInputMs": 7.7884080370947855,
+    "clipped": 6,
+    "ids": "f30955fb30a43fe3fa076121a844dab0d8f948399ec8eeac2ab0bc7629d7b61a"
+  }
+}

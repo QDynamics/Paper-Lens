@@ -1,0 +1,39 @@
+{
+  "optics": {
+    "query": "(TITLE:photonic* OR TITLE:resonator* OR TITLE:\"optical cavity\" OR TITLE:\"optical fiber\" OR TITLE:\"optical fibre\" OR TITLE:\"nonlinear optical\" OR TITLE:nanophotonic* OR TITLE:waveguide*) AND (ABSTRACT:efficiency OR ABSTRACT:voltage OR ABSTRACT:frequency OR ABSTRACT:power OR ABSTRACT:loss OR ABSTRACT:temperature OR ABSTRACT:linewidth OR ABSTRACT:sensitivity OR ABSTRACT:resolution OR ABSTRACT:lifetime OR ABSTRACT:coupling) AND FIRST_PDATE:[2012-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 2415,
+    "rows": 2415,
+    "pageCounts": [
+      2415,
+      2415,
+      2415
+    ],
+    "eligible": 1581,
+    "chosen": 800,
+    "selectedIds": "de7002ba150cd8551b36af94f2787ad90edd614b81e265c5fac713f75f6daf55"
+  },
+  "devices": {
+    "query": "(TITLE:qubit* OR TITLE:\"quantum dot\" OR TITLE:\"quantum dots\" OR TITLE:\"single photon\" OR TITLE:\"spin transport\" OR TITLE:magnetomet* OR TITLE:interferomet* OR TITLE:\"quantum efficiency\" OR TITLE:\"quantum well\" OR TITLE:superconduct*) AND (ABSTRACT:efficiency OR ABSTRACT:voltage OR ABSTRACT:frequency OR ABSTRACT:power OR ABSTRACT:loss OR ABSTRACT:temperature OR ABSTRACT:linewidth OR ABSTRACT:sensitivity OR ABSTRACT:resolution OR ABSTRACT:lifetime OR ABSTRACT:coupling) AND FIRST_PDATE:[2012-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 2738,
+    "rows": 2738,
+    "pageCounts": [
+      2738,
+      2738,
+      2738
+    ],
+    "eligible": 1506,
+    "chosen": 800,
+    "selectedIds": "81787670e6a5bee4791801e967e97a27baf82d22acb6176739026d64fdea603f"
+  },
+  "sensing": {
+    "query": "(TITLE:photodetector* OR TITLE:magnetoresist* OR TITLE:\"piezoelectric sensor\" OR TITLE:\"resonant sensor\" OR TITLE:\"resonance sensor\" OR TITLE:\"displacement sensor\" OR TITLE:\"magnetic field sensor\") AND (ABSTRACT:efficiency OR ABSTRACT:voltage OR ABSTRACT:frequency OR ABSTRACT:power OR ABSTRACT:loss OR ABSTRACT:temperature OR ABSTRACT:linewidth OR ABSTRACT:sensitivity OR ABSTRACT:resolution OR ABSTRACT:lifetime OR ABSTRACT:coupling) AND FIRST_PDATE:[2012-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 539,
+    "rows": 539,
+    "pageCounts": [
+      539
+    ],
+    "eligible": 467,
+    "chosen": 467,
+    "selectedIds": "ae27bc2b82bfc4cabd4029a6a79d81905e007a542411319c0b29c0feb6a8c6f7"
+  }
+}

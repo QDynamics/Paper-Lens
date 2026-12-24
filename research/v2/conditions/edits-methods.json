@@ -1,0 +1,59 @@
+{
+  "algorithms": {
+    "lib/revision-scope.js": "0e4bb9f00c39de10600724c8af7aae759396b0a64821e636d32ef5512ce70899",
+    "lib/revision.js": "835dba531ff5b83932ada0b941159e8426a8eb5ffb2a37c4f96649955d59a546",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/phrasing.js": "2a934cd97b1a2bfa24af32f586a9ff0eb361030789e79631e97a65c1610dd871",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "research/v2/edit-windows.cjs": "c3713118a320610e36cc7962b50fc88a27e36bf12097e6b73e9d54c328c6348d",
+    "research/v2/revision-language.cjs": "93e534a54e46e927102d836528e6b8f8e36d4ea831745576a04919cdcba20558",
+    "research/v2/revision-targets.cjs": "0c407a7081896e34b826fd57a13ece2d1dbf015b716f4887699812d7b3bc59e8",
+    "research/v2/instrument-stats.cjs": "0feefe458e97b47d66bddbcc40e901e77fa41bb006a21c78bf03614384acb5b3",
+    "research/v2/revision_select.py": "74fd173c995ba03722f1317c94524f154f6e35ea6360f6f7b382b0cf5d9e2d21",
+    "research/v2/measurement/calibration.json": "1762a61ae59901520bc5eda147897a94c530633a317556b0a53b360127e89151",
+    "research/v2/measurement/direction.json": "1a0b15312d2dbed806457889475bb5a1fd3b5897a5b5e812df02ee631991aa90"
+  },
+  "historical": "a8d45c38756d6052786faa361f945271e1ce59c5fe800e105e5d7362c6c891ff",
+  "cuts": {
+    "newOnly": {
+      "p05": 1.3536275839671874,
+      "p01": 1.9899077803476355
+    },
+    "paired": {
+      "p05": 0.9345869229953834,
+      "p01": 1.3437815973608571
+    },
+    "amount": {
+      "p05": 0.6153846153846154,
+      "p01": 0.71875
+    }
+  },
+  "tasks": [
+    "polish",
+    "reorder",
+    "hybrid"
+  ],
+  "roles": [
+    "abstract",
+    "introduction",
+    "figure"
+  ],
+  "seed": 20261223,
+  "draws": 10000,
+  "areaRule": {
+    "delta": 0.05,
+    "lower": 0,
+    "roleLoss": 0.02,
+    "spill": 0.05
+  },
+  "languageRule": {
+    "minHistorical": 100,
+    "minTask": 45,
+    "fpr": 0.07,
+    "minGain": 0.1,
+    "minLower": 0,
+    "maxLoss": 0.03,
+    "required": 2,
+    "publicGain": 0.1
+  }
+}

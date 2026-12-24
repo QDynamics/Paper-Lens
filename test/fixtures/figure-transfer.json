@@ -1,0 +1,29 @@
+{
+  "source":"Fictional figure examples written by the same session after the first 28 checks. Test the frozen reviewer once before any follow-up changes.",
+  "data":[
+    {"figure":"11","panel":"d","series":"echo","xLabel":"temperature","xUnit":"mK","yLabel":"visibility","yUnit":"%","points":[[15,87],[27,75],[48,44]]},
+    {"figure":"11","panel":"d","series":"bare","xLabel":"temperature","xUnit":"K","yLabel":"visibility","yUnit":"%","points":[[0.015,87],[0.027,60],[0.048,53]]}
+  ],
+  "tests":[
+    {"key":"equal-at-start","claim":"The echo visibility exceeds the bare visibility at 15 mK (Fig. 11d).","status":"conflict","anchor":"exceeds","links":[[0,0],[1,0]]},
+    {"key":"explicit-percentage","claim":"At 27 mK the visibility for echo exceeds that for bare by 15 percentage points in Fig. 11(d).","status":"supported","anchor":"exceeds","links":[[0,1],[1,1]]},
+    {"key":"explicit-percent","claim":"At 27 mK the visibility for echo exceeds that for bare by 15 percent in Fig. 11(d).","status":"conflict","anchor":"15 percent","links":[[0,1],[1,1]]},
+    {"key":"equivalent-relative","claim":"The visibility for bare is 20% lower than that for echo at 0.027 K in Fig. 11(d).","status":"supported","anchor":"lower","links":[[1,1],[0,1]]},
+    {"key":"axis-name","claim":"The echo curve lies below the bare curve at a temperature of 48 mK in Figure 11(d).","status":"supported","anchor":"below","links":[[0,2],[1,2]]},
+    {"key":"controls","claim":"In Fig. 11(d), echo is higher than bare at 27 mK.","left":{"condition":"resonant"},"right":{"condition":"detuned"},"status":"insufficient"},
+    {"key":"contrary-condition","claim":"In Fig. 11(d) with the field off, echo is higher than bare at 27 mK.","left":{"condition":"field on"},"right":{"condition":"field on"},"status":"conflict","anchor":"field off","links":[[0,1],[1,1]]},
+    {"key":"controls-missing","claim":"With the field on, the echo trace is higher than the bare trace at 27 mK in Fig. 11(d).","status":"insufficient"},
+    {"key":"unexpected-comparison","claim":"In Fig. 11(d), the echo voltage exceeds the bare voltage at 27 mK.","status":"insufficient"},
+    {"key":"lone-axis","claim":"In Fig. 11(d), the temperature of echo is higher than that of bare at 27 mK.","status":"insufficient"},
+    {"key":"partial-crossing","claim":"For every temperature, the echo curve is below the bare curve in Fig. 11(d).","status":"conflict","anchor":"below","links":[[0,0],[1,0]]},
+    {"key":"matched-point-width","claim":"The echo visibility is 44% at 48 mK according to Fig. 11(d).","status":"supported","anchor":"44%","links":[[0,2]]},
+    {"key":"correct-overall-trend","claim":"As Fig. 11(d) shows, the bare visibility declines by 34 percentage points.","status":"supported","anchor":"declines"},
+    {"key":"range-unsupported","claim":"In Fig. 11(d), echo stays above bare from 15 to 27 mK.","status":"insufficient"},
+    {"key":"overlap-bounds","claim":"The visibility in echo exceeds that in bare at 27 mK in Fig. 11(d).","left":{"points":[[15,87],[27,75,8],[48,44]]},"right":{"points":[[0.015,87],[0.027,60,8],[0.048,53]]},"status":"insufficient","links":[[0,1],[1,1]]},
+    {"key":"different-observables","claim":"The values on the echo curve are above those on the bare curve at 27 mK in Fig. 11(d).","right":{"yLabel":"purity"},"status":"insufficient"},
+    {"key":"bare-drop-by-percentage","claim":"As Fig. 11(d) shows, the bare visibility falls by 34 percent.","status":"conflict","anchor":"34 percent"},
+    {"key":"explicit-legend-letters","claim":"In Fig. 11(d), curve B lies below curve A at 27 mK.","left":{"series":"A"},"right":{"series":"B"},"status":"supported","anchor":"below","links":[[1,1],[0,1]]},
+    {"key":"teaching-qualification","claim":"In Fig. 11(d) echo might be higher than bare at 27 mK.","status":"insufficient"},
+    {"key":"not-an-assertion","claim":"Is the echo visibility higher than the bare visibility at 27 mK in Figure 11(d)?","status":"insufficient"}
+  ]
+}

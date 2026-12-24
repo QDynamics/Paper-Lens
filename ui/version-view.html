@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@PROGRAMHASH@'; style-src 'sha256-@STYLEHASH@'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一篇论文，两代检测器 · Paper Lens</title>
+<style>@STYLE@</style>
+</head>
+<body>
+<main>
+<header><div class="name"><span class="symbol" aria-hidden="true"></span>Paper Lens</div><div class="tag">版本实测　1.1 → 2.0</div></header>
+<section class="heading">
+  <h1>同一篇论文，两代检测器</h1>
+  <p>用相同的英文原文复算。先看有多少原稿被提示、多少改写稿被漏掉，再比较实测误报率相同时的检出率。</p>
+</section>
+<section class="filters" aria-label="选择材料和问题">
+  <label class="group">研究材料<select id="group"></select></label>
+  <fieldset class="switch"><legend>想比较什么</legend><div>
+    <button id="actual" aria-pressed="true">按现有设置</button>
+    <button id="ordered" aria-pressed="false">按误报率比排序</button>
+  </div></fieldset>
+  <label id="budgetField">2.0 物理参考<select id="budget"><option value="p05">5% 档</option><option value="p01">1% 档</option></select></label>
+  <label id="metricField" hidden>比较指标<select id="metric">
+    <option value="roc05">误报 5% 时的检出</option><option value="roc01">误报 1% 时的检出</option>
+    <option value="mean05">0–5% 平均检出</option><option value="mean01">0–1% 平均检出</option>
+    <option value="auc">完整曲线 AUC</option>
+  </select></label>
+  <div id="orders" hidden>
+    <label>1.1 排序依据<select id="baseline"><option value="rank">连续排名</option><option value="legacy">覆盖率</option></select></label>
+    <label>2.0 排序依据<select id="method"><option value="mean">平均百分位</option><option value="p05">5% 档覆盖率</option><option value="p01">1% 档覆盖率</option><option value="raw">摘要单窗原分</option></select></label>
+  </div>
+</section>
+<p id="cohort"></p>
+<div id="lead" role="status" aria-live="polite" aria-atomic="true"><h2 id="headline"></h2><p id="interpret"></p></div>
+<section id="chart" aria-label="两代检查的结果"></section>
+<p class="note" id="stat"></p>
+<section class="trace">
+  <div class="pair"><h2 id="traceTitle">同一批稿件，哪些提示变了</h2><label>与 1.1 对照<select id="focus">
+    <option value="quick">2.0 快速</option><option value="desklib">Desklib</option><option value="luca">Lukkinen</option>
+  </select></label></div>
+  <div id="matrix"></div>
+  <p id="guide"></p>
+</section>
+<details><summary>样本、计算方法和限制</summary>
+  <p id="origin"></p><div id="denominator"></div>
+  <p>共有 22,200 份选取的输入，按规范化文字的散列核对。329 份旧版没有读数，包括没有定位到章节的空输入。展示的分组先满足该实验的共同纳入条件，再要求旧版可以评估。同一篇可有多种版本、部位和子组，不能跨栏相加。</p>
+  <p>1.1 的操作点沿用旧研究的高亮覆盖至少一半。2.0 对摘要用单窗提示，对引言用整节覆盖参考。选择 1% 或 5% 档只改变 2.0。可选的 Desklib 和 Lukkinen 各自判断，和快速检查不合分。实际报警率可能高于参考档位。</p>
+  <p>排序比较把实测原稿提示率作为横轴。并列按中秩处理，曲线用线性插值。某一误报率处或一段低误报区内的平均检出率只描述排序。AUC 是一份随机变体排在一份随机原稿上方的机会，并列计一半。差值直接对每次重抽计算，不由两条区间的端点相减。</p>
+  <p>材料来自公开研究，存在题材、长度和既往编辑的影响。原稿提示用作误报代理。结果只适用于所列范围。无从推断一位作者用了多少 AI。图解读、轻度润色与从笔记起草需要各自的评测。</p>
+</details>
+<footer>
+  <div><b>离线研究记录</b><p>原始统计表可另存。页面不读取文稿，不会运行检测器。</p></div>
+  <button id="ratesFile">操作点 CSV</button><button id="orderFile">排序 CSV</button>
+</footer>
+<noscript>请在支持 JavaScript 的浏览器里本地打开本文件。</noscript>
+</main>
+<script>@PROGRAM@</script>
+</body>
+</html>

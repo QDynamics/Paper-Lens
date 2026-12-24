@@ -1,0 +1,53 @@
+{
+  "libraries": {
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "sentencepiece": "0.2.1"
+  },
+  "checks": {
+    "cal/default": {
+      "n": 2131,
+      "diff": 2,
+      "lengthDiff": 1,
+      "fastUnknown": 1,
+      "slowUnknown": 0,
+      "fastClip": 0,
+      "slowClip": 0,
+      "clipChange": 0,
+      "differentIds": "4a343d5359ddb053fcc8f0c405600002fd904fd1a62cdf2427915145c3147d38"
+    },
+    "cal/preserved": {
+      "n": 2131,
+      "diff": 2,
+      "lengthDiff": 1,
+      "fastUnknown": 1,
+      "slowUnknown": 0,
+      "fastClip": 0,
+      "slowClip": 0,
+      "clipChange": 0,
+      "differentIds": "4a343d5359ddb053fcc8f0c405600002fd904fd1a62cdf2427915145c3147d38"
+    },
+    "test/default": {
+      "n": 9382,
+      "diff": 16,
+      "lengthDiff": 15,
+      "fastUnknown": 15,
+      "slowUnknown": 0,
+      "fastClip": 0,
+      "slowClip": 0,
+      "clipChange": 0,
+      "differentIds": "f7fc9c0789f0911e7a9f44d151b9667cf5b5e56f0d991f5d735d93dc7481ce1c"
+    },
+    "test/preserved": {
+      "n": 9382,
+      "diff": 32,
+      "lengthDiff": 31,
+      "fastUnknown": 30,
+      "slowUnknown": 0,
+      "fastClip": 0,
+      "slowClip": 0,
+      "clipChange": 0,
+      "differentIds": "28ff3e8ae968a354c24f3da68392d67912a94b8c51d3452df24a6dc1ff7b628c"
+    }
+  }
+}

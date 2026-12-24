@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "study": "SciDet-Bench · figure reading",
+  "papers": 36,
+  "positives": 44,
+  "negatives": 18,
+  "hits": 35,
+  "false": 4,
+  "located": 23,
+  "omitted": 1,
+  "reference": "0d488435640b5bb789c98fa5904620686986a712ca80756c8f6c449d1ec21a35"
+}

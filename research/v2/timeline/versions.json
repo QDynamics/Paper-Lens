@@ -1,0 +1,22 @@
+{
+  "plan": "aa7dd111cf15e249eef8049d0b13d7b7c71f6fb650110ae5cc7814761e482824",
+  "index": "918c57236e4bfd7ec88c116c92d9a2767ae923fde80db18db9e08e2a8fbb5073",
+  "n": 13957,
+  "status": {
+    "one version": 8699,
+    "unchanged": 2379,
+    "ok": 1865,
+    "final abstract differs": 969,
+    "no common author": 35,
+    "date": 10
+  },
+  "use": {
+    "other/fit": 302,
+    "quantum/cal": 241,
+    "other/cal": 337,
+    "cross/test": 185,
+    "quantum/fit": 219,
+    "other/test": 408,
+    "quantum/test": 173
+  }
+}

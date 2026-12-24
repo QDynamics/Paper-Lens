@@ -1,0 +1,409 @@
+{
+  "methods": {
+    "research\\v2\\trace-product.cjs": "1826a227c67573b4ce432322c2e691be74daa09297cccb55d4bde1d7a658bd80",
+    "research\\v2\\trace_runtime.py": "a5937f3803b777d654070b7b6515e5915329b7811f1f9b2cc94d1b54e1127fbf",
+    "lib\\omissions.js": "f5118f6b81cc072d19d767691501c96d0aeddd164c8690a65a30b787b7cab35f",
+    "research\\v2\\trace\\values.jsonl.gz": "9bb3de71908edcd3728ed468da2bb74231b2c3ddde6c7d6487e9be48156937f0",
+    "research\\v2\\brief\\values.jsonl.gz": "bb60372058319e3ad7a38cf598fe122880a120737491ae4aa6e13a8173321409",
+    "research\\v2\\trace\\topics.json": "66a0f3b060964fdac7f95b8d860cb7dd60daf0d9e4aa90557b45e1b8365ac564",
+    "research\\v2\\brief\\requests.json": "db565d3dce902ae3a4b1dfbcb1df99780623159573f7fb0d2bcb9d079458cb06"
+  },
+  "long": {
+    "summary": {
+      "sentences": 19575,
+      "all": 2419,
+      "exact": 2392,
+      "different/input": 27
+    },
+    "exceptions": [
+      {
+        "key": "train:29192",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:30159",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:34292",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:35608",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:35879",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:36520",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:40211",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:42301",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:42904",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:43207",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:43872",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:44022",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:45343",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:45890",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:45974",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:47511",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:49218",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:49566",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:49698",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:50900",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:51921",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:52560",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:53155",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "train:53708",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "test:8264",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "test:11365",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "key": "test:12304",
+        "problems": [
+          "input"
+        ]
+      }
+    ]
+  },
+  "short": {
+    "summary": {
+      "all": 3509,
+      "exact": 3478,
+      "different/input": 31
+    },
+    "exceptions": [
+      {
+        "paper": "b0ca5c56275a607fb7f264163dc28efbac34c988a20ff78453818cd66db49d37",
+        "kind": "complete",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "d77abeb19d831130df8479291b2a0f86fb155b8aea8818891efb5e92abf742a9",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "bca78024f0118713e87695deb88fe2a626326889edd6d6ba2556d74a59fc0ded",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "bca78024f0118713e87695deb88fe2a626326889edd6d6ba2556d74a59fc0ded",
+        "kind": "polish",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "5970a109a550c36965441e2c7fc0a6db76bdabf64ef9a59280e02349da9f6f5d",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "19e087535f5efe03ab7270f3802414c6cdbd9e3f49ca14e1aff5a96e6c2a8c48",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "4934046579a6f5ebb989dcd7cf4865aa34c3709004d01c6e1c76d8224e8cdac0",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "c4456a69c2477ec6635e669b9834fc1094e9328e84c36f2ae99e27a5ae31ae20",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "1e01ea19d21f85e65d5dfa8c57ac0ee4215e7dd6690d8732e5154fdf95f7d565",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "65c101a1ace3095f42ca6a225b6a0106d28536735a39a4f6b36c8e4a4bb77e7a",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "03e4b80f0b792b6cf483729440a5818325c30d08c5353647fa8423cdd6b22485",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "d35804346e0ae147abfc7928c2115c33c058044f86545454813eec0ff5689422",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "019aa2087159c0d085678ddef467b9c0fb5f586a9711db210c4e412254351d8e",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "cd45e6500172704e06c2924e86c76a9895e78fb0c490ffaaea13f7241f7c56ff",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "cd45e6500172704e06c2924e86c76a9895e78fb0c490ffaaea13f7241f7c56ff",
+        "kind": "polish",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "12e88def1dbfa82014a4ada76ba05aca8e71b738efabac101499395a0ce4d680",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "8b99ac0ce8c26ead5311823bd1cd57c173d2607442778887bc7c8ab322659326",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "0efb9b2921db1592ddc9fd969c2c8e94b6fdd893a19242cc9dffe399405ff574",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "835fbbb7c4de56f144c1f2e527425b6ba7da40018537f450a536adcb149a354f",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "35c2feed26d41bffcd16142ca5667e73bbf40fd51557e48fc3c13e35508ba924",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "5c2a9a682b69f6de92f5cfc1b28157e5786d60a7f2ad0c722e3ea82aced5ddae",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "935ebe6a0b595d961c173a2e59c5aa2908df5fb4061c1a4c9f20d51a674d07ce",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "24ace59ced7c7df1d8a1f457733885f816527d56ab7d8915830c853421f65b8f",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "b7eccae9f48140119e452647b2baca507d9e72699f9d701ee16f26cec61a8b5b",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "2dea65b89b15689c79973df6ce60170e588404e9e36f710deac7972684622924",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": "4f94bf35c3819e02bbd7e7aacb9769344f842dfc264f43e2e3038307224fe03b",
+        "kind": "original",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": 623,
+        "kind": "human",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": 623,
+        "kind": "mixed",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": 1113,
+        "kind": "ai",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": 1425,
+        "kind": "human",
+        "problems": [
+          "input"
+        ]
+      },
+      {
+        "paper": 1639,
+        "kind": "mixed",
+        "problems": [
+          "input"
+        ]
+      }
+    ]
+  }
+}

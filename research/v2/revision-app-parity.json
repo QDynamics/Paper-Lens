@@ -1,0 +1,102 @@
+{
+  "archive": "72834bb0e5ccf8eaf588b13d4e4c475a47fccbcace00fc38e2a99e54742e3317",
+  "methods": {
+    "lib/version-comparison.js": "3a039671b45be0056efbce5d79d3334d2265173e5f4fb2375350b6816d642298",
+    "lib/version-reference.js": "2c766968fa8b23106b1585f64a9326d0bd196959cbbd387fa82c83eb0b932ac7",
+    "lib/version-words.js": "ec171d733e85a80907adbd22686b1600a137ce74f065fe62759b212733e1e567",
+    "research/v2/new-revision-application.cjs": "787939e508cefa6f8c99d46c43ecbad49abf56ae6395ea76edc41b33885707b6",
+    "lib/revision.js": "835dba531ff5b83932ada0b941159e8426a8eb5ffb2a37c4f96649955d59a546",
+    "research/v2/revision-archive.cjs": "8beae48110a607595b1812b97dac3839f0ae2b9b9496b731a8a78540510d810c",
+    "lib/manuscript.js": "4ecea808c19d55f7f3a94473df43cf8d761b4f66fb65983bfb018ae73de30ee4",
+    "lib/typesetting.js": "988e3a78fa501426b4fd7e579a5abff8a3af488e1809a512bfc39c2efaf04373",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/section-scope.js": "31b8ccddcc0401ac7f4c8324dcb3fe11a340233230213bd53cf3a0e35af0358e",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "research/v2/new_revision_score.py": "4765aa5649b275aa4af687b9416a3c3a92064915709e9f07cce0784fb6ea2367"
+  },
+  "papers": 115,
+  "counts": {
+    "offered": 235,
+    "scored": 233,
+    "skipped": 2
+  },
+  "identicalRawAndDecisions": 233,
+  "release": "a225a1bb83a06a246a2d598ae9ab95460bc96f78ec83826dd879423cec9cff0c",
+  "changes": [
+    {
+      "number": 26,
+      "arm": "original",
+      "difference": {
+        "hints": {
+          "historical": [
+            "Quantity or unit",
+            "Scope or interpretation"
+          ],
+          "release": [
+            "Scope or interpretation"
+          ]
+        },
+        "alignment": {
+          "historical": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 2
+          },
+          "release": {
+            "added": 1,
+            "removed": 1,
+            "moved": 0,
+            "revised": 1
+          }
+        }
+      }
+    },
+    {
+      "number": 62,
+      "arm": "original",
+      "difference": {
+        "alignment": {
+          "historical": {
+            "added": 5,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          },
+          "release": {
+            "added": 6,
+            "removed": 6,
+            "moved": 0,
+            "revised": 0
+          }
+        }
+      }
+    },
+    {
+      "number": 102,
+      "arm": "original",
+      "difference": {
+        "hints": {
+          "historical": [
+            "Mathematical expression"
+          ],
+          "release": []
+        },
+        "alignment": {
+          "historical": {
+            "added": 1,
+            "removed": 0,
+            "moved": 0,
+            "revised": 2
+          },
+          "release": {
+            "added": 0,
+            "removed": 0,
+            "moved": 0,
+            "revised": 1
+          }
+        }
+      }
+    }
+  ]
+}

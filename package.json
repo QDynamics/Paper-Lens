@@ -3,9 +3,9 @@
   "displayName": "Paper Lens",
   "repository": { "type": "git", "url": "https://github.com/QDynamics/Paper-Lens.git" },
   "homepage": "https://github.com/QDynamics/Paper-Lens#readme",
-  "description": "Scan scientific manuscripts for AI patterns with a local detector or an optional Grammarly check. Review highlighted passages and compare writing styles.",
+  "description": "Review English research manuscripts with local AI-writing signals, argument maps, figure checks and revision comparisons.",
   "publisher": "local-science-tools",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "engines": { "vscode": "^1.100.0" },
   "main": "./extension.js",
   "extensionKind": ["ui"],
@@ -14,13 +14,21 @@
   "contributes": {
     "commands": [
       { "command": "paperLens.detect", "title": "AI Detector", "category": "Paper Lens" },
+      { "command": "paperLens.section", "title": "Check Current Section", "category": "Paper Lens" },
+      { "command": "paperLens.drafts", "title": "Compare Two or Three Drafts", "category": "Paper Lens" },
+      { "command": "paperLens.project", "title": "Review Open LaTeX Project", "category": "Paper Lens" },
+      { "command": "paperLens.science", "title": "Check Scientific Evidence", "category": "Paper Lens" },
       { "command": "paperLens.review", "title": "Review Writing", "category": "Paper Lens" },
       { "command": "paperLens.disconnect", "title": "Disconnect Grammarly", "category": "Paper Lens" },
       { "command": "paperLens.inline", "title": "Toggle Inline Suggestions", "category": "Paper Lens" }
     ],
     "menus": {
       "editor/context": [
+        {"command": "paperLens.project", "when": "editorLangId =~ /^(latex|tex)$/ || resourceExtname == .tex", "group": "1_modification@48"},
+        {"command": "paperLens.science", "when": "editorLangId =~ /^(latex|tex|markdown|plaintext|rmarkdown|quarto)$/ || resourceExtname == .tex", "group": "1_modification@49"},
         {"command": "paperLens.detect", "when": "editorLangId =~ /^(latex|tex|markdown|plaintext|rmarkdown|quarto)$/ || resourceExtname == .tex", "group": "1_modification@49"},
+        {"command": "paperLens.section", "when": "editorLangId =~ /^(latex|tex|markdown|plaintext|rmarkdown|quarto)$/ || resourceExtname == .tex", "group": "1_modification@49"},
+        {"command": "paperLens.drafts", "when": "editorLangId =~ /^(latex|tex|markdown|plaintext|rmarkdown|quarto)$/ || resourceExtname == .tex", "group": "1_modification@50"},
         {"command": "paperLens.review", "when": "editorLangId =~ /^(latex|tex|markdown|plaintext|rmarkdown|quarto)$/ || resourceExtname == .tex", "group": "1_modification@50"},
         {"command": "paperLens.inline", "when": "editorLangId =~ /^(latex|tex|markdown|plaintext|rmarkdown|quarto)$/ || resourceExtname == .tex", "group": "1_modification@51"}
       ]
@@ -28,7 +36,7 @@
   },
   "scripts": {
     "build": "python scripts/build.py",
-    "test": "node --test test/core.test.js"
+    "test": "node --test test/*.test.js"
   },
   "private": true
 }

@@ -1,0 +1,43 @@
+{
+  "timings": {
+    "desklib": {
+      "component": "desklib",
+      "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "init": [
+        17.21799999999348
+      ],
+      "inputs": 8324,
+      "ms": 7.538202787117156,
+      "seconds": 62.74799999996321,
+      "clipped": 0
+    },
+    "luca": {
+      "component": "luca",
+      "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "init": [
+        12.84399999998277
+      ],
+      "inputs": 8324,
+      "ms": 9.207232099952337,
+      "seconds": 76.64100000000326,
+      "clipped": 0
+    }
+  },
+  "source": "126ef3b43b1ed3db08ec9d5d395983be3775128b2ee0ddcbd045b3edec92e805",
+  "scores": "d5b52e54d3081c81a64c7ded715bcf618968e9f4551bb54b32f905177627fcee",
+  "scripts": {
+    "lib/detect.js": "549b8c70aeebebb0b7179bdaddd7caeddb87829b39529db24b796bd64e4f3b78",
+    "lib/contrast.js": "5d212cc4422440949c420aa045b5f78b76e83857b9500e1c7ac115aa71b5e030",
+    "lib/body-statistics.json": "9ce9ac7c5ed7c5c11233d7534706d6714ef8c6cda82edab2bde13236eed7bd00",
+    "lib/budgets.json": "5be230fe7d9a538b99920f3eca7522732aecd135fa2c9bd4d36c69bf2354cae9",
+    "lib/physics-guard.json": "3a9a56940d34d94b9a43fcffe6038f4ddc277b174c6abf6320e52aad133cfc20",
+    "research/v2/layout-stat.cjs": "459cd038f6ba5fc9b1ebee1c8cd29947faec5add8c714e86e970470e4ec2d8fb",
+    "research/v2/layout_scores.py": "b61a18a0f1442abe05b976decf233463d28e89ef6160618ef86c5462b0f6dc37"
+  }
+}

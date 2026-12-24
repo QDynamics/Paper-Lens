@@ -1,0 +1,440 @@
+{
+  "passed": [
+    35,
+    35
+  ],
+  "statusAndPanel": [
+    35,
+    35
+  ],
+  "anchor": [
+    15,
+    15
+  ],
+  "pointLinks": [
+    15,
+    15
+  ],
+  "abstention": [
+    19,
+    19
+  ],
+  "rows": [
+    {
+      "key": "max-both",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        1
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "min-both",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        2
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "min-locus",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        2
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "max-height",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        1
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "max-wrong-locus",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        3,
+        1
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "min-wrong-amplitude",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        2
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "point-true-peak-false",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        4,
+        1
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "bounded",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        3
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "bounded-descending",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        2
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "bounded-other-peak",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        3
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "named-x",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        1
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "tex",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        1
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "utf16",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        1
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "error-tie",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        1,
+        2
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "plateau",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        1,
+        2
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "uncertain-height",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        1
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "uncertain-other",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        2
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "interpolation",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "uncertain-x",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "no-range-end",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "range-short",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "local",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "multipeak",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-axis",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-observable",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-unit",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "indices": [
+        2
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "bare",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "negation",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "fit",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "bound",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "weak-range",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "multiple",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "other-panel",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "impossible-control",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "significance",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "indices": [
+        null
+      ],
+      "additional": true,
+      "extras": [],
+      "pass": true
+    }
+  ]
+}

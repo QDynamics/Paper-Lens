@@ -1,0 +1,14 @@
+{
+  "hashes": {
+    "research/v2/conditions/index.csv": "cdfa4ce45df349d069ade3722282fb54c01c701074d76a073489acfcc5121d9e",
+    "research/v2/measurement/index.csv": "3bada8d1ae7b9c92b674f3de69236cd8a814ccfb62a7fa7b060f4343c6f65af5",
+    "research/v2/measurement/drafts.json": "6efb7beb983029a6f90a19764bb297bc19c2ad1fb99585052b54cf2713ad988b",
+    "research/v2/conditions/edits-sample.json": "efc975774f00c45d76d8035a4944ab84bd56f6a89a5a069b28b80ef5b5dae20e",
+    "research/v2/fresh_physics.py": "5609c55d6a264364d91f8b659e9f08c7b68a150b50fe5f4e484d66408df2a083",
+    "research/v2/fresh-units.cjs": "86d7d5c3080e1d156033315f15680e62cf0d6d817c4269cc336ea350f66d58b0"
+  },
+  "rows": 11603,
+  "entries": 4164,
+  "ordered": "78590099c8c06c0f7d7371c237ad1dc2aa625c8c84aa52697029401efb662557",
+  "requested": "4ee8efdb1ec191dc1c7640d69ec3e0cc60611c9bdaa7a3a6da6a62b8722fb74b"
+}

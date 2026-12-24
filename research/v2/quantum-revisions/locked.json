@@ -1,0 +1,14 @@
+{
+  "sample": "545ce2ada07bfaaf0930b96c1e8cbf19700850216a598cf9f136bf9af0088478",
+  "records": 60,
+  "creator": "gpt-6.3-astra",
+  "task": "Two separate transformations of the first version. Same developer. Prior exposure to the method. No score feedback.",
+  "L": {
+    "raw": "5b978553d30485bd4cda0269f3332a8b70cc0716dcf4c0e485b3b6b552020b51",
+    "derived": "9dfb44e0dcc1aefac45da0a2fef64a0b431e375f61f551f566a4f375a8a00d0e"
+  },
+  "R": {
+    "raw": "ef94a3b3de3ac953a24b3fc56afc4770c32d6fff500268217c956e1c9b98e9bb",
+    "derived": "62b7ed021b584a0f4939abfb7c63086c728bf08c1df9d200298a002fcd299401"
+  }
+}

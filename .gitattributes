@@ -3,3 +3,21 @@
 lib/*model.json -text !eol whitespace=cr-at-eol
 *.png binary
 *.vsix binary
+*.gz binary
+*.zip binary
+research/v2/baseline/lib/* -text !eol
+# These two source files and research receipts are locked by raw byte digests.
+# Preserve their mixed historical LF and CRLF encodings on fresh checkouts.
+lib/reading-links.js -text !eol whitespace=cr-at-eol
+lib/science.js -text !eol whitespace=cr-at-eol
+lib/references/*.json -text !eol whitespace=cr-at-eol
+research/v2/**/*.json -text !eol whitespace=cr-at-eol
+research/v2/**/*.csv -text !eol whitespace=cr-at-eol
+# Frozen study scripts and draft annotations may also be hashed as bytes.
+research/v2/**/*.jsonl -text !eol whitespace=cr-at-eol
+research/v2/**/*.py -text !eol whitespace=cr-at-eol
+# The archived length protocol and the two tested workbench assets have
+# byte-level receipts. Git must not recode their historical line endings.
+research/v2/length-plan.md -text !eol whitespace=cr-at-eol
+ui/workbench.css -text !eol whitespace=cr-at-eol
+ui/workbench.js -text !eol whitespace=cr-at-eol

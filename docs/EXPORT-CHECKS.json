@@ -1,0 +1,30 @@
+{
+  "version": "1.151.1",
+  "extension": "2.0.0",
+  "fileUnchanged": true,
+  "editorUnchanged": true,
+  "browser": "150.0.4078.83",
+  "methods": {
+    "extension.js": "2c1512332161f1909a60004433215ff06a056bbc7f941e03ce36db1d77e6eb49",
+    "dist/Paper Lens.html": "385ac662b7afea8a4639fb731d3e435989aa5411fa8f08b96eaca7c22b1fde57",
+    "lib/editor.js": "374765d054c9f9ef9676c8f356bbf964d72ff09b16c2730a6b0fdf51dcc447a6",
+    "docs/Compare.html": "e88e7b424205ffddd4baa19a4f994c30353f5c904b03e7cc0a94ca7e918113ba",
+    "test/export-host.cjs": "068455649352058a700d962c4038ac3f252950ab5f390e34dd0488ee92512f6c",
+    "test/export-ui.cjs": "6834f6df3f61f503d578c757f3ec40f4c63744c2456bebf4ac2622bbff4bdefe",
+    "test/export-qa.ps1": "a12d30b333ad4a27828c49f07616cc408860c2dbd4d4d9eae7eac6958e0b899b",
+    "ui/pair-core.js": "62a16cbfb506078a4c9b5bde92e05dfce52e0489eb56b9d2519af38fde0a672d"
+  },
+  "dialog": "VS Code simple file dialog",
+  "utf16": [
+    56,
+    577
+  ],
+  "line": 5,
+  "words": 256,
+  "windows": 4,
+  "generalOnly": 69,
+  "physicsOnly": 0,
+  "draft": "f55c92f4622b723a837d3a5b7e22aa7bd97a6294d82c9fdbaa9c27e4880ab805",
+  "requests": [],
+  "errors": []
+}

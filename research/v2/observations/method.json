@@ -1,0 +1,35 @@
+{
+ "source": "a566b5349ab69cebf7336f8ab72d75e099d2ca37ddeeb12aa694669c9d211de2",
+ "n": {
+  "conflict": 65,
+  "supported": 90,
+  "insufficient": 35
+ },
+ "hashes": {
+  "lib/observation.js": "12780968f4e2834dee8cb66bd015d35f3c39ac4b2f2606c5a789e3e3b564d841",
+  "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+  "lib/science.js": "2c4f19225b69aae1d9a37a7ac7c09e58e54bd7bc4fb823024e2f5230fda8cd19",
+  "lib/claims.js": "6f5eb7212062b5a49fad19d6e64ffa4b5be850103ad9403b79bb67618b355880",
+  "lib/quantities.js": "54c9f107f09ac3fb57ca4f69e5ac0d5c68e117440cc8fdd4a10cdf810fb5b415",
+  "lib/claim-context.js": "657ec28110ac84c0da171b53ee469415b3aae5ca227be89860f621a083984463",
+  "lib/pair-reading.js": "3752fa77b5065b72839b548faf2d55186eed62542ad61017a6d80c04ad5e1616",
+  "research/v2/observation-pairs.cjs": "c78e2a0da832c05018929aad4140d8f27e533688fb5c7ceea1bdf78ea73b2448",
+  "research/v2/observation_input.py": "0be4977c744db09ac73540ee10ecc2b48905e044ecbc6bdd4e45d8fe97eae293",
+  "research/v2/observation_eval.py": "3655a77b345a5048566994bb67d32574d15c462c0d202a128d1855f5d09eef14",
+  "research/v2/evidence.cjs": "1b8cbed37943fca789e801aa50ff174b86047ed6772731205e3b1e91e486457c",
+  "research/v2/papers.py": "dd026a690f82fb700d2cdbfc332b1dbac33cd5a080dd0dbc232a7ac0874d8d6d",
+  "research/v2/observation_sources.py": "4102414cc063dbba81411edfbffc2284562fb275d0c70c93325a623c327c32d8"
+ },
+ "random": "area-select: \u00b7 area-blind:",
+ "seed": 20261223,
+ "replicates": 10000,
+ "gate": {
+  "minOriginal": 25,
+  "minFalse": 20,
+  "minBenefit": 0.05,
+  "minBaseline": 25,
+  "minRetained": 0.65,
+  "minRelativeRemoval": 0.5
+ },
+ "comparison": "Check original observation links. One article per example. No changes to the score of writing origin."
+}

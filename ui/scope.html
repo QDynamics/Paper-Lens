@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-@STYLEHASH@'; script-src 'sha256-@SCRIPTHASH@'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Paper Lens · 检查范围对结果的影响</title>
+<style>@STYLE@</style>
+</head>
+<body>
+<header><div class="brand">
+<svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#14483e"/><g fill="none" stroke-width="2.2"><circle cx="15" cy="18" r="8.5" stroke="#e1f4d9"/><circle cx="23" cy="18" r="8.5" stroke="#f9c375"/></g></svg>
+Paper Lens <span>2.0</span></div><span class="tag">离线实测对照</span></header>
+<main>
+<section aria-labelledby="headline" class="intro">
+ <h1 id="headline">检查范围如何影响结果</h1>
+ <p>同一批论文，分别统计原稿被提示的比例和改写稿被检出的比例。切换检查范围，比较新增的提示与漏检。</p>
+</section>
+<form id="controls" aria-label="选择比较条件">
+ <label>论文部位<select id="panel">
+  <option value="introduction-quant">量子物理 · 引言</option>
+  <option value="introduction-all">全部学科 · 引言</option>
+  <option value="abstract-quant">量子物理 · 摘要</option>
+  <option value="abstract-all">全部学科 · 摘要</option>
+ </select></label>
+ <label>检查范围<select id="route">
+  <option value="firstToAny">首窗与任一窗口</option>
+  <option value="anyToSection">任一窗口与整节阈值</option>
+  <option value="fixedToFirst">旧实验与应用首窗</option>
+ </select></label>
+ <label>检测方法<select id="method">
+  <option value="quick">快速检查</option>
+  <option value="desklib">Desklib</option>
+  <option value="luca">Lukkinen</option>
+ </select></label>
+ <fieldset><legend>单窗预算</legend><div class="switch">
+   <label><input type="radio" name="budget" value="p05" checked><span>5%</span></label>
+   <label><input type="radio" name="budget" value="p01"><span>1%</span></label>
+ </div></fieldset>
+</form>
+<noscript>请在本地浏览器中启用 JavaScript 或参阅完整源码包的研究报告第 50 节。</noscript>
+<section id="results" aria-labelledby="cohort">
+ <div class="row"><h2 id="cohort"></h2><span id="scope" class="muted"></span></div>
+ <p id="meaning" class="muted"></p>
+ <div class="charts">
+  <article class="ref" aria-labelledby="refTitle"><div class="row"><h3 id="refTitle">原稿提示</h3><span>越低越好</span></div><div id="refPlot"></div></article>
+  <article class="edit" aria-labelledby="editTitle"><div class="row"><h3 id="editTitle">改写检出</h3><span>越高越好</span></div><div id="editPlot"></div></article>
+ </div>
+ <div class="notice"><p id="key" aria-live="polite" aria-atomic="true"></p><p id="flow"></p></div>
+ <details id="ranges"><summary>查看比例区间、样本筛选和统计方法</summary><div id="uncertainty"></div>
+ <p>细线表示每组比例的 Wilson 95% 区间。差值按同篇两稿一起重抽 3,000 次。没有变化的组可能给出零宽的差值区间，不能据此推断新稿永远不受影响。这里复查的是既有数据，多个选择之间存在重合。</p></details>
+</section>
+<section class="opinions" aria-labelledby="second">
+ <div class="row"><h2 id="second">再看另一款分类器</h2><span class="tag" id="secondScope"></span></div>
+ <p class="muted" id="jointHint"></p>
+ <div id="pairs"></div>
+ <p id="trade"></p>
+</section>
+<section class="outside" aria-labelledby="notes">
+ <h2 id="notes">换成根据材料起草的新稿</h2>
+ <p class="muted">另取 40 篇公开论文。开发主会话依据题目和研究材料起草三类片段。下表只随单窗预算变化，列出两款本地分类器各自判定后的共同遗漏。不能和上面的改写样本合并。</p>
+ <div id="transfer"></div>
+ <p class="muted">摘要检查完整文字，引言与图解读取前 120 个有效词。两款都漏掉一段话，不代表这段话的科学依据没有问题。</p>
+</section>
+</main>
+<footer><b>Paper Lens 2.0</b><span>IDMGSP 同稿改写 · 40 篇同题起草 · Physics 参考</span><span>完整方法见研究报告第 49、50 节</span></footer>
+<script>@SCRIPT@</script>
+</body>
+</html>

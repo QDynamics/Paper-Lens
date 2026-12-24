@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@JS-HASH@'; style-src 'sha256-@CSS-HASH@'; worker-src blob:; connect-src 'none'; base-uri 'none'; form-action 'none'; img-src 'none'">
+<meta name="color-scheme" content="light">
+<title>三稿对照 · Paper Lens</title>
+<style>@CSS@</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="brand"><svg aria-hidden="true" viewBox="0 0 36 36" width="34" height="34"><rect width="36" height="36" rx="10" fill="#155344"/><circle cx="14" cy="16" r="8" stroke="#fcfbeb" stroke-width="2" fill="none"/><circle cx="21" cy="16" r="8" stroke="#f6c373" stroke-width="2" fill="none"/><path d="M27 22 31 27" stroke="#f6c373" stroke-width="2"/></svg><b>Paper Lens</b> <span>2.0</span></div>
+    <span class="local">仅本机处理</span>
+    <button type="button" id="demo">虚构示例</button>
+    <button type="button" id="clear">清空</button>
+  </div>
+</header>
+<main>
+  <div class="modes" role="group" aria-label="核对方式"><button id="triple" aria-pressed="true">核对合稿</button><button id="pair" aria-pressed="false">两稿变化</button></div>
+  <div class="head"><div><h1 id="heading">三稿对照</h1>
+    <p class="threeOnly">从当前稿回看两稿中出现过的措辞，核对关键符号。红色下划线单独标出当前稿的 AI 提示窗。</p>
+    <p class="pairOnly">改稿之后，哪些原话进了提示窗？逐词看两版的上下文、分数和参考线。</p></div>
+    <button id="download" disabled>导出位置 CSV</button>
+  </div>
+  <details id="sources" open>
+    <summary><span id="inputTitle">粘贴或打开三份稿件</span><span id="brief"></span></summary>
+    <div class="inside">
+      <div class="inputs">
+        <div><div class="entry"><label for="a" id="priorLabel">参考稿 A</label><button data-pick="a">打开文件</button></div>
+        <textarea lang="en" id="a" spellcheck="false" autocomplete="off" placeholder="例如作者原稿"></textarea></div>
+        <div class="threeOnly"><div class="entry"><label for="b">参考稿 B</label><button data-pick="b">打开文件</button></div>
+        <textarea lang="en" id="b" spellcheck="false" autocomplete="off" placeholder="例如另存的改写版本"></textarea></div>
+        <div><div class="entry"><label for="c">当前稿 C</label><button data-pick="c">打开文件</button></div>
+        <textarea lang="en" id="c" spellcheck="false" autocomplete="off" placeholder="准备核对的合稿或选区"></textarea></div>
+      </div>
+      <input id="file" hidden type="file" accept=".txt,.md,.tex,.ltx,.qmd,.markdown">
+      <input id="reportFile" hidden type="file" accept=".json">
+      <div class="inputOptions">
+        <label>原稿格式<select id="format"><option value="auto">自动识别</option><option value="latex">LaTeX</option><option value="plain">纯文本</option></select></label>
+        <label>正文入口<select id="profile"><option value="auto">整稿 / 自动</option><option value="abstract">摘要</option><option value="introduction">引言</option><option value="results">结果</option><option class="pairOnly" value="figure" disabled>图解读</option><option class="pairOnly" value="discussion" disabled>讨论</option></select></label>
+        <label>快速检查<select id="ref"><option value="physics-p05">物理 · 5%</option><option value="physics-p01">物理 · 1%</option><option value="general-p05">通用 · 5%</option><option value="general-p01">通用 · 1%</option></select></label>
+        <button id="loadPrior" class="pairOnly">载入 A 的 JSON 报告</button><button id="removePrior" class="pairOnly" hidden>移除 A 报告</button>
+        <button id="loadReport">载入 C 的 JSON 报告</button><button id="remove" hidden>移除报告</button>
+        <button id="run" class="primary"><span id="submitTitle">核对三稿</span> <span aria-hidden="true">→</span></button>
+      </div>
+      <p id="fileNote">可分别打开 UTF-8 的 TXT、Markdown 或 LaTeX，每稿最多 2 MB 和 10 万正文词。<span class="threeOnly">可选载入同一当前稿的 Paper Lens 2.0 报告，沿用其中的设置和读数。</span><span class="pairOnly">默认分别快速检查。也可同时载入 A 和 C 的报告，沿用两份报告的读数。两版需选相同的检测器、格式和参考设置。B 不参与。</span></p>
+      <p id="loaded" hidden></p>
+      <p id="editorNote" hidden>当前稿来自 VS Code 的只读快照。定位前会核对原文件是否改变。此页不会写回文稿。</p>
+    </div>
+  </details>
+  <div id="notice" role="status" aria-live="polite">正在准备示例…</div>
+  <div id="blank" hidden><div class="threeOnly"><h2>准备同一篇稿件的三个版本</h2><p>分别放入两份参考稿和一份当前稿，然后选择“核对三稿”。如果只有一稿，请打开主应用的 AI Detector。</p></div>
+    <div class="pairOnly"><h2>核对同一节或同一篇的两版</h2><p>在 A 放旧稿，C 放当前稿。需要演示时点“虚构示例”，看增加一个词如何改变整段的提示。</p></div></div>
+  <div class="toolbar">
+      <div class="ribbon"><label for="length">同段连续</label><select id="length"><option value="6">6 词</option><option value="10" selected>10 词</option><option value="18">18 词</option></select></div>
+      <div id="setting"></div>
+  </div>
+  <section id="result" aria-label="匹配结果" hidden>
+    <div id="tiles" aria-label="按位置筛选"></div>
+    <div id="cautionTools" hidden></div>
+    <div class="panels">
+      <article>
+        <div class="bar">
+          <h2>当前稿 <span>C</span></h2>
+          <span id="size"></span>
+          <button id="before" title="上一处" aria-label="上一处">←</button><span id="index" aria-live="polite"></span>
+          <button id="after" title="下一处" aria-label="下一处">→</button>
+        </div>
+        <div class="reader" id="text" lang="en" tabindex="0" aria-label="当前稿片段。点击正文词，或用键盘左右键逐词核对。"></div>
+        <div class="bottom"><span id="slice"></span><button id="back" aria-label="前一页">上一页</button><button id="more" aria-label="后一页">下一页</button></div>
+        <div class="key"><span class="threeOnly">底色表示连续词匹配，</span><span class="pairOnly">底色表示相对于旧稿的窗口状态，</span>深色为选中词。红色<span class="flag">下划线</span>表示当前稿的 AI 提示窗。点击任意正文词，或用左右键检查相邻词。</div>
+      </article>
+      <aside>
+        <div class="bar"><h2>对应原文与读数</h2><span id="coordinates"></span>
+          <button id="jump" hidden>在编辑器定位</button>
+        </div>
+        <div id="info" aria-live="polite"></div>
+      </aside>
+    </div>
+    <div id="summary"></div>
+    <details id="method">
+      <summary>哪些位置能核对，哪些仍需自己看</summary>
+      <div class="inside pairOnly">
+        <p>选定长度的连续词必须在各自段内，在每版只出现一次，并且从首词开头到末词结束之间的原字符完全相同。不同词串给出的对应位置相互冲突时，保留未对齐。词串外的标点、公式、限定条件与科学含义仍需作者核对。对齐并不表示两句话等义。</p>
+        <p>已对齐词上方的点线提醒你再看一次。两侧扩展到空白边界后可能不是同一个词，也可能还有另一个位置包含完全相同的六词片段。六词仅用于找另一处原文，不会缩短主匹配要求。这里显示的提示不改变原定位、检测分数或位置 CSV。没有点线时仍须核对公式和结论。</p>
+        <p>每个词只计一次。提示按原始分严格大于参考线判定，颜色表示这个词所在的窗口在两稿中的状态。角色不同、检测方法改变、任何一侧没有参考线或被截断时，单列为缺少可比读数。窗口长度或上下文变化会影响结果，不能据此把词归于人或 AI。</p>
+        <p>恰有一版单窗 89 词、另一版单窗 90 词且方法适用时，可观察换用另一套参照的结果。快速检查会一并改变统计规则，外接分类器只换对照线。这项演示不影响正式提示。导入报告无签名，本页不会重跑外接检测器。</p>
+        <p>本机处理，不保存草稿。CSV 只列位置、状态和读数。按同一对应关系、同一段、同一窗口组合并。以上位置去除开头 BOM，换行统一为 LF。UTF-16 区间左闭右开，编号从零起。界面行列从 1 起。</p>
+      </div>
+      <div class="inside threeOnly">
+        <p>同段内一串连续的正文词，大小写与顺序都相同才匹配。某个词只要被一串覆盖，就记录相应的参考稿。相邻的匹配词可能来自不同句段。两边都匹配可以由两个不同的词串覆盖同一词。参考稿中的重复位置可逐个查看。</p>
+        <p>未匹配包括短段、零散修改和两稿中没有的新词串。颜色不表明作者、抄袭或科学含义相同。即使是相同的词，也请核对公式、引用、正负号、小数点和单位。两词之间不同的字符会在原句中另行标出。词串边缘以外的差异仍需查看原文。</p>
+        <p>下划线来自 Paper Lens 的检测窗口。原分严格大于参考线时提示。整窗中的词会一并被标出，不能据此认定每个词的来源。未评估位置不进入高亮覆盖分母。百分比表示可比词中位于提示窗的比例。</p>
+        <p>当前稿进入快速检查时不使用两份参考。载入可选报告时核对版本、正文指纹、窗口和阈值，外接读数不重跑，报告没有签名。更改当前稿会移除报告。旧稿改动后需要再次核对。</p>
+        <p>页面不保存草稿，不访问网络。位置导出只含位置、类别和检测读数。CSV 行按同段、同一匹配类别与同窗合并。文本去除开头 BOM，换行统一为 LF。UTF-16 区间左闭右开，编号从零起。界面行列从 1 起。</p>
+      </div>
+    </details>
+  </section>
+</main>
+<script>@JS@</script>
+</body></html>

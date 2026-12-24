@@ -1,0 +1,35 @@
+{
+  "identity": "ae87db386656951b2328eee424ceefb71cacbb5d10322f60e2e7bce0f4e0e884",
+  "classifiers": {
+    "desklib": {
+      "component": "desklib",
+      "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "n": 129297,
+      "clipped": 47,
+      "batch": 192,
+      "seconds": 889.74500000017,
+      "perInputMs": 6.881404827646194,
+      "coldStarts": [
+        17.73399999999674
+      ]
+    },
+    "luca": {
+      "component": "luca",
+      "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "n": 129297,
+      "clipped": 47,
+      "batch": 192,
+      "seconds": 1110.5649999998277,
+      "perInputMs": 8.589255744524836,
+      "coldStarts": [
+        12.047000000020489
+      ]
+    }
+  }
+}

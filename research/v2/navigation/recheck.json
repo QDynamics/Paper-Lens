@@ -1,0 +1,631 @@
+{
+  "rule": "00b7709bc779b22f01f4aebbf93a3ebd2dc8cfd6980ed3f47538f14691364d91",
+  "test": "30f7d17942715c42571a67c2f6fed30503e8e4476334906d41dec7d1a1a571a7",
+  "sample": "a7910beb7895dd9b0ee00a2c1779212af381fa2297a4c7b97fda8d9508b4dc80",
+  "verification": "3893a5d83db4057a027540767d2520e17ec5a63baecd7b5f49a229fdb125d728",
+  "ledger": {
+    "named": 0,
+    "papers": [
+      {
+        "name": "10085298",
+        "stats": {
+          "full": [
+            45,
+            7,
+            139,
+            77,
+            0,
+            6,
+            7
+          ],
+          "named": [
+            34,
+            0,
+            120,
+            103,
+            0,
+            0,
+            0
+          ],
+          "figures": [
+            49,
+            0,
+            62,
+            77,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "name": "10704436",
+        "stats": {
+          "full": [
+            15,
+            0,
+            56,
+            20,
+            0,
+            0,
+            0
+          ],
+          "named": [
+            5,
+            0,
+            39,
+            47,
+            0,
+            0,
+            0
+          ],
+          "figures": [
+            15,
+            0,
+            46,
+            20,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "name": "9128250",
+        "stats": {
+          "full": [
+            58,
+            9,
+            189,
+            39,
+            0,
+            9,
+            7
+          ],
+          "named": [
+            44,
+            0,
+            152,
+            68,
+            0,
+            0,
+            0
+          ],
+          "figures": [
+            65,
+            2,
+            104,
+            39,
+            0,
+            2,
+            0
+          ]
+        }
+      },
+      {
+        "name": "9625767",
+        "stats": {
+          "full": [
+            16,
+            0,
+            41,
+            43,
+            0,
+            0,
+            0
+          ],
+          "named": [
+            13,
+            0,
+            32,
+            55,
+            0,
+            0,
+            0
+          ],
+          "figures": [
+            16,
+            0,
+            32,
+            43,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "name": "9700154",
+        "stats": {
+          "full": [
+            62,
+            2,
+            110,
+            56,
+            0,
+            2,
+            2
+          ],
+          "named": [
+            45,
+            0,
+            66,
+            97,
+            0,
+            0,
+            0
+          ],
+          "figures": [
+            49,
+            0,
+            75,
+            56,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      {
+        "name": "9971737",
+        "stats": {
+          "full": [
+            43,
+            10,
+            112,
+            23,
+            0,
+            10,
+            10
+          ],
+          "named": [
+            29,
+            0,
+            96,
+            30,
+            0,
+            0,
+            0
+          ],
+          "figures": [
+            51,
+            0,
+            43,
+            23,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "physics": [
+      [
+        1,
+        "Y",
+        true,
+        false
+      ],
+      [
+        2,
+        "N",
+        true,
+        false
+      ],
+      [
+        3,
+        "Y",
+        true,
+        false
+      ],
+      [
+        4,
+        "Y",
+        true,
+        false
+      ],
+      [
+        5,
+        "Y",
+        true,
+        false
+      ],
+      [
+        6,
+        "U",
+        true,
+        false
+      ],
+      [
+        7,
+        "Y",
+        true,
+        false
+      ],
+      [
+        8,
+        "U",
+        true,
+        false
+      ],
+      [
+        9,
+        "Y",
+        true,
+        false
+      ],
+      [
+        10,
+        "N",
+        true,
+        false
+      ],
+      [
+        11,
+        "Y",
+        true,
+        false
+      ],
+      [
+        12,
+        "Y",
+        true,
+        false
+      ],
+      [
+        13,
+        "U",
+        true,
+        false
+      ],
+      [
+        14,
+        "Y",
+        true,
+        false
+      ],
+      [
+        15,
+        "U",
+        true,
+        false
+      ],
+      [
+        16,
+        "Y",
+        true,
+        false
+      ],
+      [
+        17,
+        "Y",
+        true,
+        false
+      ],
+      [
+        18,
+        "Y",
+        true,
+        false
+      ],
+      [
+        19,
+        "N",
+        true,
+        false
+      ],
+      [
+        20,
+        "U",
+        true,
+        false
+      ],
+      [
+        21,
+        "U",
+        true,
+        false
+      ],
+      [
+        22,
+        "N",
+        true,
+        false
+      ],
+      [
+        23,
+        "Y",
+        true,
+        false
+      ],
+      [
+        24,
+        "Y",
+        true,
+        false
+      ],
+      [
+        25,
+        "Y",
+        true,
+        false
+      ],
+      [
+        26,
+        "Y",
+        true,
+        false
+      ],
+      [
+        27,
+        "Y",
+        true,
+        false
+      ],
+      [
+        28,
+        "Y",
+        true,
+        false
+      ],
+      [
+        29,
+        "Y",
+        true,
+        false
+      ],
+      [
+        30,
+        "U",
+        true,
+        false
+      ],
+      [
+        31,
+        "Y",
+        true,
+        false
+      ],
+      [
+        32,
+        "Y",
+        true,
+        false
+      ],
+      [
+        33,
+        "N",
+        true,
+        false
+      ],
+      [
+        34,
+        "U",
+        true,
+        false
+      ],
+      [
+        35,
+        "N",
+        true,
+        false
+      ],
+      [
+        36,
+        "Y",
+        true,
+        false
+      ],
+      [
+        37,
+        "Y",
+        true,
+        false
+      ],
+      [
+        38,
+        "Y",
+        true,
+        false
+      ],
+      [
+        39,
+        "Y",
+        true,
+        false
+      ],
+      [
+        40,
+        "U",
+        true,
+        false
+      ],
+      [
+        41,
+        "Y",
+        true,
+        false
+      ],
+      [
+        42,
+        "U",
+        true,
+        false
+      ],
+      [
+        43,
+        "Y",
+        true,
+        false
+      ],
+      [
+        44,
+        "U",
+        true,
+        false
+      ],
+      [
+        45,
+        "U",
+        true,
+        false
+      ],
+      [
+        46,
+        "U",
+        true,
+        false
+      ],
+      [
+        47,
+        "Y",
+        true,
+        false
+      ],
+      [
+        48,
+        "N",
+        true,
+        false
+      ],
+      [
+        49,
+        "N",
+        true,
+        false
+      ],
+      [
+        50,
+        "Y",
+        true,
+        false
+      ],
+      [
+        51,
+        "Y",
+        true,
+        false
+      ],
+      [
+        52,
+        "Y",
+        true,
+        false
+      ],
+      [
+        53,
+        "Y",
+        true,
+        false
+      ],
+      [
+        54,
+        "N",
+        true,
+        false
+      ],
+      [
+        55,
+        "N",
+        true,
+        false
+      ],
+      [
+        56,
+        "Y",
+        true,
+        false
+      ],
+      [
+        57,
+        "Y",
+        true,
+        false
+      ],
+      [
+        58,
+        "Y",
+        true,
+        false
+      ],
+      [
+        59,
+        "Y",
+        true,
+        false
+      ],
+      [
+        60,
+        "U",
+        true,
+        false
+      ],
+      [
+        61,
+        "Y",
+        true,
+        false
+      ],
+      [
+        62,
+        "U",
+        true,
+        false
+      ],
+      [
+        63,
+        "Y",
+        true,
+        false
+      ],
+      [
+        64,
+        "Y",
+        true,
+        false
+      ]
+    ]
+  },
+  "counts": {
+    "explicit": 64,
+    "next": 0
+  },
+  "performance": {
+    "full": {
+      "tp": 239,
+      "fp": 28,
+      "fn": 647,
+      "null": 258,
+      "onNull": 0,
+      "other": 27,
+      "sameNumber": 26,
+      "precision": 0.8951310861423221,
+      "recall": 0.2697516930022573,
+      "f1": 0.41457068516912404
+    },
+    "named": {
+      "tp": 170,
+      "fp": 0,
+      "fn": 505,
+      "null": 400,
+      "onNull": 0,
+      "other": 0,
+      "sameNumber": 0,
+      "precision": 1.0,
+      "recall": 0.2518518518518518,
+      "f1": 0.40236686390532544
+    },
+    "figures": {
+      "tp": 245,
+      "fp": 2,
+      "fn": 362,
+      "null": 258,
+      "onNull": 0,
+      "other": 2,
+      "sameNumber": 0,
+      "precision": 0.9919028340080972,
+      "recall": 0.40362438220757824,
+      "f1": 0.5737704918032787
+    }
+  }
+}

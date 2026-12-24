@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "edge": "150.0.4078.83",
+  "views": 60,
+  "charts": 240,
+  "jointCounts": 480,
+  "stressCounts": 360,
+  "widths": [
+    1360,
+    1024,
+    768,
+    600,
+    390,
+    320
+  ],
+  "files": {
+    "docs/Sections.html": "a748917e23da7bad812690a81b4a79e77818b6d3ca63fee0b5f238de6f557e73",
+    "scripts/section_page.py": "e6a544c9bb91d8de1d414725c3df7ef70482db0833f22fb65eb586712efc82f9",
+    "test/section-page.cjs": "4972cec7150ef46d6abed0d12b30e77e62222e0e10a1c8491c9da96069fb1df5",
+    "ui/scope.js": "a6c53fb903ae07ac8f82fec6b5670389a309ded8f3bef45f5573d7119877551b",
+    "ui/scope.css": "613975db8b6742d170ebd9723072a3ae8ffedb248d93f457443a3242415945b7",
+    "ui/scope.html": "af99831e03eb4e96f74c384e937727f5f011d2ef017ce940ccc22166b888ced6",
+    "research/v2/whole-analysis.json": "24c7dc00f48e573a3baf6d2b5db12e03d46413f061784533c3bf779cfdba5c5f",
+    "research/v2/second-read.json": "a3a406a47a9655b46e1a7e7bd8088a0d23a6741179829a2a26720bfd199d5138"
+  },
+  "errors": [],
+  "external": []
+}

@@ -1,0 +1,175 @@
+{
+  "version": "2.0.0",
+  "files": {
+    "docs/Drafts.html": "369c1fa20f0fbd95f023cf3ca80f3019b1948b165195976fd69d211253f5eacc",
+    "test/drafts.cjs": "e301475fafaf2de1856412c83a52fc79f86152d1113a406e6240194595c6cfeb",
+    "ui/pair-core.js": "62a16cbfb506078a4c9b5bde92e05dfce52e0489eb56b9d2519af38fde0a672d",
+    "ui/overlap-core.js": "b16538761ae5e647ab13f96e5bca31c889f74eb8686664a6dd43fcd3b767d4c6",
+    "ui/draft-review.js": "212ae10b641670cbbebdeb0f1dd0204eb49000bdce6d8869716312cdc5495e31",
+    "ui/draft-worker.js": "d1ae47fb0ec5793780bfb88ee71b0999266a2bbeaf903139fc6b18204e8c7854",
+    "ui/drafts.html": "d113d65357897c5b88e80fe0f8a49c8b36667d84cc4804ffd6a5a6354807e268",
+    "ui/drafts.css": "928288e2e5d855dd8d40308bf743183ca50d305b94b8d0de7bb42bca874f582b",
+    "ui/drafts.js": "921f2bb2e49a9e0595aaac63a1c3d031a1832883fd5d302285f12e89c014eeea",
+    "scripts/drafts_page.py": "14a8ebad53ae3552f9b1416bba8946b5842f4186cc0a9e494dcdedfd864e4402",
+    "test/change-review.test.js": "9b7abfe6060e17b6fad3bbd5c96c56fe78e00e76a01dbf4388111f4fee39560a",
+    "ui/draft-detail.js": "133254e872d2fb96327b94854d62fc74330333423dee01ed5ddf381a3106cac8",
+    "ui/draft-changes.js": "42e71fa893f11be1065237a1de35841304c84fabf4c46086e73ee412667c5aaa",
+    "scripts/change-csv.cjs": "3b95f8c282fdc67ce4c1f7f88a2bfd4f38cb05c85a85ac737185e6b692d617b7",
+    "test/ambiguity.test.js": "f397605f63295d99f460d01c0a7558c6ee5d570aef0eba350446c171802e5931",
+    "ui/ambiguity.js": "d7665845f3ffc2080b66cc7a09273b2132752607ea87e71e4f184507d29ffa3a",
+    "examples/selection-a.md": "9d387d0eca9efbc383108339798834084ff786d5de255268e5c0d22b89f67438",
+    "examples/selection-c.md": "d5108b000513045bd025117a0d614e32895efcf25788f262f5003399adccfe70",
+    "test/drafts.test.js": "333a0b29c7cde2aaf63b52d899a3ebe8f744dfd24faffc8a2e022b181aa0d89f",
+    "examples/draft-a.txt": "40d7424f1ad916f74ecf3a884ebc6100e478c618e3eb5ca2b2f9a1ed54fa5d00",
+    "examples/draft-b.txt": "d2c2634b5038e2aabefcc16fa57cdf9d49d122a9e715e52632b4964d9584787a",
+    "examples/draft-c.txt": "ffdeefbbabe4ffbbbc1693e5ea4e86f9fb96d239efadb30e29551a91b7a9bf8d"
+  },
+  "widths": [
+    1440,
+    1120,
+    900,
+    768,
+    500,
+    390,
+    320
+  ],
+  "checked": [
+    "UTF-16 locations, two opposing signs, four match counts, zero flagged, seven widths",
+    "Click, arrow key, shared and unmatched locations, all match lengths",
+    "Edits invalidate analysis and repeated references expose distinct positions",
+    "Load three BOM/CRLF drafts, attach genuine general report and export position-only CSV",
+    "Physics report, stale text, modified cutoff, rejection of malformed UTF-8",
+    "Reopened real CPU reports for two local classifiers on the same fictional source",
+    "A rejected replacement clears the prior report. Six words match but remain unscored",
+    "Text pasted with markup is displayed literally",
+    "8,820-word layout, cross-page keys, cancelling a scan, clear and reload without saved text",
+    "Two versions at seven widths, both cross-readings, window text, six counts, switch and CSV bytes",
+    "Two real quick reports, missing document, changed A or C, stale fingerprints, incompatible budget, remove",
+    "Held file read blocks early checks and editing C discards the pending report",
+    "Four separate local CPU reports, both sets of cutoffs, both CSV files, reject mixed classifier selections",
+    "One-to-two transition at 150, unsupported short abstract, figure role, changed sign and repeated phrasing",
+    "Both compound forms, alternate six-word contexts, seven widths, keyboard cycling, CSV and edit reset",
+    "Repeated 8,820-word paired draft, paging and switching modes preserves inactive input and discards stale results"
+  ],
+  "real": [
+    {
+      "engine": "desklib",
+      "assessed": 256,
+      "alertWords": 197,
+      "compared": 4,
+      "coverage": 76.953125,
+      "device": "cpu",
+      "precision": "fp32",
+      "revision": "fe9b4da50ee2cca5c877d607640681609170e363"
+    },
+    {
+      "engine": "luca",
+      "assessed": 256,
+      "alertWords": 197,
+      "compared": 4,
+      "coverage": 76.953125,
+      "device": "cpu",
+      "precision": "fp32",
+      "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349"
+    }
+  ],
+  "compared": [
+    {
+      "engine": "desklib",
+      "device": "cpu",
+      "precision": "fp32",
+      "matched": 88,
+      "counts": [
+        2,
+        0,
+        0,
+        88,
+        0,
+        0
+      ],
+      "sizes": [
+        89,
+        90
+      ],
+      "grid": [
+        [
+          {
+            "raw": 11.446661949157715,
+            "cutoff": 6.680768013000488,
+            "above": true
+          },
+          {
+            "raw": 11.446661949157715,
+            "cutoff": 6.466039180755615,
+            "above": true
+          }
+        ],
+        [
+          {
+            "raw": 11.491463661193848,
+            "cutoff": 6.680768013000488,
+            "above": true
+          },
+          {
+            "raw": 11.491463661193848,
+            "cutoff": 6.466039180755615,
+            "above": true
+          }
+        ]
+      ]
+    },
+    {
+      "engine": "luca",
+      "device": "cpu",
+      "precision": "fp32",
+      "matched": 88,
+      "counts": [
+        2,
+        0,
+        0,
+        88,
+        0,
+        0
+      ],
+      "sizes": [
+        89,
+        90
+      ],
+      "grid": [
+        [
+          {
+            "raw": 0.8360519409179688,
+            "cutoff": 0.3300403976440407,
+            "above": true
+          },
+          {
+            "raw": 0.8360519409179688,
+            "cutoff": 0.40155261993407976,
+            "above": true
+          }
+        ],
+        [
+          {
+            "raw": 0.8359889984130859,
+            "cutoff": 0.3300403976440407,
+            "above": true
+          },
+          {
+            "raw": 0.8359889984130859,
+            "cutoff": 0.40155261993407976,
+            "above": true
+          }
+        ]
+      ]
+    }
+  ],
+  "long": {
+    "elapsedMs": 841,
+    "words": 8820,
+    "current": "8,820 词"
+  },
+  "engine": "150.0.4078.83",
+  "workers": 39,
+  "errors": [],
+  "requests": []
+}

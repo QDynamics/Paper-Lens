@@ -1,0 +1,39 @@
+{
+  "utc": "2026-12-24T09:59:19.463Z",
+  "app": "385ac662b7afea8a4639fb731d3e435989aa5411fa8f08b96eaca7c22b1fde57",
+  "draft": "d9e841973844dae8ecb180187a6ee0402b8c7f53395997b84a1bef9bc64f5704",
+  "words": 8397,
+  "windows": 76,
+  "engines": [
+    {
+      "name": "desklib",
+      "device": "cuda",
+      "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+      "inputs": 413,
+      "omissions": 337,
+      "excluded": 108,
+      "matchingPrimary": 76,
+      "fingerprint": "9bc09a6bdb8222387da12b0b2dc1d345698b59a30030cf1d675d32464f47b443",
+      "above": 0,
+      "rejectAfterEdit": true,
+      "restoreAfterUndo": true
+    },
+    {
+      "name": "luca",
+      "device": "cuda",
+      "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+      "inputs": 413,
+      "omissions": 337,
+      "excluded": 108,
+      "matchingPrimary": 76,
+      "fingerprint": "9bc09a6bdb8222387da12b0b2dc1d345698b59a30030cf1d675d32464f47b443",
+      "above": 3,
+      "rejectAfterEdit": true,
+      "restoreAfterUndo": true
+    }
+  ],
+  "workers": 2,
+  "errors": 0,
+  "requests": 0,
+  "version": "150.0.4078.83"
+}

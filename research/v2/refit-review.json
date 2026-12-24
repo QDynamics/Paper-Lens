@@ -1,0 +1,226 @@
+{
+  "experiment": "Re-fit with the local default versus OPENBLAS_NUM_THREADS=OMP_NUM_THREADS=1",
+  "inputs": "bab31870aeec6da436e050ff7e8b516f403f743dc7828ecd1d993a5ba3981568",
+  "profiles": {
+    "base": "9ce9ac7c5ed7c5c11233d7534706d6714ef8c6cda82edab2bde13236eed7bd00",
+    "cuts": "5be230fe7d9a538b99920f3eca7522732aecd135fa2c9bd4d36c69bf2354cae9",
+    "probe": "f6ea092c97096cfe4b64bf89386f40e818aabe08cd3d86ff46e010cabcafe151",
+    "counts": {
+      "arxiv": 4910,
+      "gemini-2.0-flash": 6525,
+      "gpt-3.5-turbo": 6423
+    },
+    "terms": {
+      "120": {
+        "axis": {
+          "different": 64,
+          "max": 2.636779683484747e-16,
+          "total": 68
+        },
+        "center": {
+          "different": 0,
+          "max": 0.0,
+          "total": 68
+        },
+        "scale": {
+          "different": 0,
+          "max": 0.0,
+          "total": 68
+        }
+      },
+      "60": {
+        "axis": {
+          "different": 60,
+          "max": 2.220446049250313e-16,
+          "total": 68
+        },
+        "center": {
+          "different": 0,
+          "max": 0.0,
+          "total": 68
+        },
+        "scale": {
+          "different": 0,
+          "max": 0.0,
+          "total": 68
+        }
+      }
+    }
+  },
+  "panels": {
+    "body/cal": {
+      "rows": 3000,
+      "different": 2609,
+      "largest": 3.9968028886505635e-15,
+      "decisions": {
+        "p05": {
+          "frozen": 2005,
+          "refitted": 2005,
+          "wrongTable": 2006,
+          "changes": [],
+          "mixedChanges": [
+            76
+          ]
+        },
+        "p01": {
+          "frozen": 1881,
+          "refitted": 1881,
+          "wrongTable": 1882,
+          "changes": [],
+          "mixedChanges": [
+            554
+          ]
+        }
+      }
+    },
+    "body/test": {
+      "rows": 3000,
+      "different": 2599,
+      "largest": 3.1086244689504383e-15,
+      "decisions": {
+        "p05": {
+          "frozen": 2012,
+          "refitted": 2012,
+          "wrongTable": 2012,
+          "changes": [],
+          "mixedChanges": []
+        },
+        "p01": {
+          "frozen": 1871,
+          "refitted": 1871,
+          "wrongTable": 1871,
+          "changes": [],
+          "mixedChanges": []
+        }
+      }
+    },
+    "stress": {
+      "rows": 30,
+      "different": 23,
+      "largest": 1.3322676295501878e-15,
+      "decisions": {
+        "p05": {
+          "frozen": 1,
+          "refitted": 1,
+          "wrongTable": 1,
+          "changes": [],
+          "mixedChanges": []
+        },
+        "p01": {
+          "frozen": 0,
+          "refitted": 0,
+          "wrongTable": 0,
+          "changes": [],
+          "mixedChanges": []
+        }
+      }
+    },
+    "short/cal": {
+      "rows": 3000,
+      "different": 2495,
+      "largest": 2.6645352591003757e-15,
+      "decisions": {
+        "p05": {
+          "frozen": 1930,
+          "refitted": 1930,
+          "wrongTable": 1930,
+          "changes": [],
+          "mixedChanges": []
+        },
+        "p01": {
+          "frozen": 1688,
+          "refitted": 1688,
+          "wrongTable": 1688,
+          "changes": [],
+          "mixedChanges": []
+        }
+      }
+    },
+    "short/test": {
+      "rows": 3000,
+      "different": 2513,
+      "largest": 2.220446049250313e-15,
+      "decisions": {
+        "p05": {
+          "frozen": 1918,
+          "refitted": 1918,
+          "wrongTable": 1918,
+          "changes": [],
+          "mixedChanges": []
+        },
+        "p01": {
+          "frozen": 1678,
+          "refitted": 1678,
+          "wrongTable": 1678,
+          "changes": [],
+          "mixedChanges": []
+        }
+      }
+    },
+    "span": {
+      "rows": 4271,
+      "different": 3795,
+      "largest": 2.6645352591003757e-15,
+      "decisions": {
+        "p05": {
+          "frozen": 432,
+          "refitted": 432,
+          "wrongTable": 432,
+          "changes": [],
+          "mixedChanges": []
+        },
+        "p01": {
+          "frozen": 133,
+          "refitted": 133,
+          "wrongTable": 133,
+          "changes": [],
+          "mixedChanges": []
+        }
+      }
+    },
+    "challenge": {
+      "rows": 12,
+      "different": 9,
+      "largest": 1.3322676295501878e-15,
+      "decisions": {
+        "p05": {
+          "frozen": 0,
+          "refitted": 0,
+          "wrongTable": 0,
+          "changes": [],
+          "mixedChanges": []
+        },
+        "p01": {
+          "frozen": 0,
+          "refitted": 0,
+          "wrongTable": 0,
+          "changes": [],
+          "mixedChanges": []
+        }
+      }
+    }
+  },
+  "thresholdPairs": {
+    "body": {
+      "p01": [
+        0.3590997305514506,
+        0.3590997305514508
+      ],
+      "p05": [
+        -0.17807595299274973,
+        -0.17807595299274945
+      ]
+    },
+    "short": {
+      "p01": [
+        0.5955543790418286,
+        0.5955543790418286
+      ],
+      "p05": [
+        0.071000148389138,
+        0.07100014838913768
+      ]
+    }
+  },
+  "scope": "Raw scores with non-empty Contrast only. Counts include ineligible rows. General length cutoffs for diagnostics. Mixing fitted values and old thresholds is an error case, not a shipping path."
+}

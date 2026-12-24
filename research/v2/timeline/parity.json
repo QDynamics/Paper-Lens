@@ -1,0 +1,12 @@
+{
+  "reference": "2c766968fa8b23106b1585f64a9326d0bd196959cbbd387fa82c83eb0b932ac7",
+  "compared": {
+    "papers": 1716,
+    "pairs": 14312,
+    "unchanged": 6,
+    "budgets": 28624,
+    "terms": 1112691,
+    "ranges": 1891218
+  },
+  "direct": 6576
+}

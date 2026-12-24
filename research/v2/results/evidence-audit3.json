@@ -1,0 +1,707 @@
+{
+ "wave": 3,
+ "stats": {
+  "supported": {
+   "n": 13,
+   "reference": {
+    "supported": 8,
+    "insufficient": 5
+   }
+  },
+  "conflict": {
+   "n": 5,
+   "reference": {
+    "insufficient": 5
+   }
+  },
+  "insufficient": {
+   "n": 24,
+   "reference": {
+    "supported": 3,
+    "insufficient": 21
+   }
+  },
+  "removed": {
+   "n": 0,
+   "reference": {}
+  },
+  "changed": {
+   "n": 0,
+   "reference": {}
+  }
+ },
+ "judgments": [
+  {
+   "i": 1,
+   "paper": "PMC8613206",
+   "target": [
+    669,
+    672
+   ],
+   "match": [
+    13983,
+    13986
+   ],
+   "digest": "99c67aec19b4593a77e5ef779b665f2d14d42dcc149306c6827d092019dd073d",
+   "label": "insufficient",
+   "why": "Overall and assembly efficiencies are different stages.",
+   "status": "conflict"
+  },
+  {
+   "i": 2,
+   "paper": "PMC6935578",
+   "target": [
+    1142,
+    1147
+   ],
+   "match": [
+    15256,
+    15261
+   ],
+   "digest": "d3bd959e679411d924219c5e39ac625609527eb72e6a01a77642bf7924daf9b3",
+   "label": "supported",
+   "why": "Same diagnostic, same negative predictive value and surrounding results.",
+   "status": "insufficient"
+  },
+  {
+   "i": 3,
+   "paper": "PMC4850973",
+   "target": [
+    654,
+    659
+   ],
+   "match": [
+    10943,
+    10948
+   ],
+   "digest": "5cd5f98942d755d65ebb92fcc87cb4a055e2d23e3361c213ccdf0d806a3a5600",
+   "label": "supported",
+   "why": "Same detector, efficiency metric and laser wavelength.",
+   "status": "supported"
+  },
+  {
+   "i": 4,
+   "paper": "PMC7569859",
+   "target": [
+    885,
+    889
+   ],
+   "match": [
+    28118,
+    28122
+   ],
+   "digest": "851b4e2563f67394120840ddee2d5c90d5bf8319320409d7004fb1eefbb70b4f",
+   "label": "supported",
+   "why": "The fall time of the same detector type matches at the stated bias and diameter.",
+   "status": "supported"
+  },
+  {
+   "i": 5,
+   "paper": "PMC7801464",
+   "target": [
+    642,
+    647
+   ],
+   "match": [
+    7969,
+    7975
+   ],
+   "digest": "46906553839024b74cd09dbf8ba2a90ac6ff9dc2df780a3174fd0b9aa081dca3",
+   "label": "insufficient",
+   "why": "A visibility cannot be established from a frequency shift alone.",
+   "status": "insufficient"
+  },
+  {
+   "i": 6,
+   "paper": "PMC5096623",
+   "target": [
+    1102,
+    1103
+   ],
+   "match": [
+    14720,
+    14721
+   ],
+   "digest": "f92b5c00006eb44ab56e71364bdd8f6a903a87efb6d5308caccc3679cd3111ca",
+   "label": "supported",
+   "why": "Same range endpoint, follow-up duration and reported event counts.",
+   "status": "insufficient"
+  },
+  {
+   "i": 7,
+   "paper": "PMC4369729",
+   "target": [
+    1009,
+    1012
+   ],
+   "match": [
+    11547,
+    11550
+   ],
+   "digest": "0495c2832add25311ee4a2da12dbfa4cd92c660213e7b26b202688cb8042a2b4",
+   "label": "insufficient",
+   "why": "The broad lower bound does not establish the specific value at the stated temperature.",
+   "status": "conflict"
+  },
+  {
+   "i": 8,
+   "paper": "PMC4960621",
+   "target": [
+    788,
+    802
+   ],
+   "match": [
+    29279,
+    29293
+   ],
+   "digest": "019ac17c7d7e37b26901edbcdbed8b0a20153db744c909535ed12769dff190c4",
+   "label": "insufficient",
+   "why": "The output and number agree but the comparison and noise figure are not identified in the evidence clause.",
+   "status": "insufficient"
+  },
+  {
+   "i": 9,
+   "paper": "PMC8610429",
+   "target": [
+    1370,
+    1375
+   ],
+   "match": [
+    8249,
+    8254
+   ],
+   "digest": "c7a486e6b049b8755c0724ebf47abf5032b9da35a5f310ac11b5a03d98d63531",
+   "label": "supported",
+   "why": "The same imaging method and sensitivity are reported with a reference standard in the body.",
+   "status": "supported"
+  },
+  {
+   "i": 10,
+   "paper": "PMC8900602",
+   "target": [
+    1342,
+    1347
+   ],
+   "match": [
+    57621,
+    57626
+   ],
+   "digest": "9739d8682eb27ffced97cee89dfa923ffe136c714f8dc3befe39230466c9ca37",
+   "label": "insufficient",
+   "why": "The interaction is an unresolved reference in the body.",
+   "status": "supported"
+  },
+  {
+   "i": 11,
+   "paper": "PMC4545452",
+   "target": [
+    1218,
+    1223
+   ],
+   "match": [
+    11155,
+    11156
+   ],
+   "digest": "a79c6d95d8096e46c86ffa9cf968d5f6d69b9bdd92451c270ac995c585ae5451",
+   "label": "insufficient",
+   "why": "A rate change is unrelated to the number of series.",
+   "status": "insufficient"
+  },
+  {
+   "i": 12,
+   "paper": "PMC4934352",
+   "target": [
+    793,
+    796
+   ],
+   "match": [
+    35189,
+    35193
+   ],
+   "digest": "9660f609558d54351ff7d41b4e630dd80ec5ef74c1139003a9ca132405b7745d",
+   "label": "insufficient",
+   "why": "Internal efficiency under different coating and spectral conditions cannot verify the target.",
+   "status": "insufficient"
+  },
+  {
+   "i": 13,
+   "paper": "PMC4554017",
+   "target": [
+    1060,
+    1063
+   ],
+   "match": [
+    17070,
+    17071
+   ],
+   "digest": "cf2af296c3cf323ed5f77373734447f6e423507c2971f97844d9c8ca6c1a8c86",
+   "label": "insufficient",
+   "why": "The number of survivors does not measure this percentage change.",
+   "status": "insufficient"
+  },
+  {
+   "i": 14,
+   "paper": "PMC7062865",
+   "target": [
+    941,
+    945
+   ],
+   "match": [
+    12912,
+    12917
+   ],
+   "digest": "6555368275fc4e1c4c21b75aeed5ff10dc95338724fb5a87f178f167f21559a4",
+   "label": "insufficient",
+   "why": "Lesion proportion and count of scans are distinct.",
+   "status": "insufficient"
+  },
+  {
+   "i": 15,
+   "paper": "PMC4650348",
+   "target": [
+    1765,
+    1767
+   ],
+   "match": [
+    11922,
+    11923
+   ],
+   "digest": "e34db63522afb6bcadc7e8a6e0de629ef9e1a9ae8eac8ded0623aedfeccc4bd8",
+   "label": "insufficient",
+   "why": "Age and number of cases are distinct.",
+   "status": "insufficient"
+  },
+  {
+   "i": 16,
+   "paper": "PMC8523570",
+   "target": [
+    623,
+    624
+   ],
+   "match": [
+    23204,
+    23205
+   ],
+   "digest": "f752bbbb4d640aca8cff070a99a284edb8b60fe999ebe833dcd18cd8ca35c7f1",
+   "label": "insufficient",
+   "why": "A factor in a formula does not verify this enhancement factor.",
+   "status": "insufficient"
+  },
+  {
+   "i": 17,
+   "paper": "PMC6763470",
+   "target": [
+    688,
+    692
+   ],
+   "match": [
+    9798,
+    9802
+   ],
+   "digest": "2c9436d966556c7dcea826e68dc1e0ce2fd15c7b4fa0c579a83879188ec5c8d7",
+   "label": "insufficient",
+   "why": "The exponent is consistent in context. The quantity anchor omits the sign and the inferred exponent on both sides.",
+   "status": "supported"
+  },
+  {
+   "i": 18,
+   "paper": "PMC8080810",
+   "target": [
+    477,
+    482
+   ],
+   "match": [
+    15443,
+    15449
+   ],
+   "digest": "5e5435820e5e70e80e2f1404ca477fc0ea2901ab97be8c53e8b18e805e7002b3",
+   "label": "insufficient",
+   "why": "Resolution of field imaging and charge control are different.",
+   "status": "insufficient"
+  },
+  {
+   "i": 19,
+   "paper": "PMC8766649",
+   "target": [
+    1058,
+    1061
+   ],
+   "match": [
+    13899,
+    13904
+   ],
+   "digest": "2130d300f5a1c1027ca6f79f73ae987ac2d6fe7aec770dd609efed5b645821c8",
+   "label": "insufficient",
+   "why": "Correlation of methods with observed outcomes and agreement between observers differ.",
+   "status": "insufficient"
+  },
+  {
+   "i": 20,
+   "paper": "PMC5451377",
+   "target": [
+    714,
+    718
+   ],
+   "match": [
+    10226,
+    10227
+   ],
+   "digest": "34236139ce6b326d9e53aabb680843e5272bf29490e661bf4824bded161c37bf",
+   "label": "insufficient",
+   "why": "Order and argument of a correlation function are not its measured value.",
+   "status": "insufficient"
+  },
+  {
+   "i": 21,
+   "paper": "PMC6558785",
+   "target": [
+    633,
+    634
+   ],
+   "match": [
+    13021,
+    13022
+   ],
+   "digest": "c5c471d8a6ebec430a2ec251589e124bde8d43f57e2aec28b8211d38d62737b4",
+   "label": "insufficient",
+   "why": "Both digits are part of a tracer label.",
+   "status": "insufficient"
+  },
+  {
+   "i": 22,
+   "paper": "PMC5915496",
+   "target": [
+    1167,
+    1171
+   ],
+   "match": [
+    9725,
+    9729
+   ],
+   "digest": "2be9e121ba02c7c4ade6e0a3a133e4ab615ae30292841a46486ac9a60ab6e0a2",
+   "label": "supported",
+   "why": "The same outcome for the same severity interval with the same comparator and significance.",
+   "status": "insufficient"
+  },
+  {
+   "i": 23,
+   "paper": "PMC4807346",
+   "target": [
+    700,
+    704
+   ],
+   "match": [
+    8688,
+    8692
+   ],
+   "digest": "5ce5ef26c1751e4dc1a6bd3369a40e7eaa93fa6acecdff374d1c60e3dc867044",
+   "label": "supported",
+   "why": "The angular contrast, population of measurements and reported null finding coincide.",
+   "status": "supported"
+  },
+  {
+   "i": 24,
+   "paper": "PMC4821258",
+   "target": [
+    157,
+    164
+   ],
+   "match": [
+    3502,
+    3509
+   ],
+   "digest": "773fe500a21b47ddfad7ff1b1993111146ca6f3e7c635c2948187d3466785941",
+   "label": "insufficient",
+   "why": "Wavelength and layer thickness are different.",
+   "status": "insufficient"
+  },
+  {
+   "i": 25,
+   "paper": "PMC5656632",
+   "target": [
+    466,
+    474
+   ],
+   "match": [
+    13525,
+    13533
+   ],
+   "digest": "ac382140730bb7728e6dcdb5f942f29bc414e6e5a9db4ac7950db1c869d72213",
+   "label": "insufficient",
+   "why": "The aperture and resonance conditions are missing from the body sentence.",
+   "status": "supported"
+  },
+  {
+   "i": 26,
+   "paper": "PMC9110518",
+   "target": [
+    295,
+    297
+   ],
+   "match": [
+    5568,
+    5570
+   ],
+   "digest": "6d6c98b1960f37c113666495b8cfdf4f7a07ee8c0ab1072cf5772ad8f04aefb4",
+   "label": "insufficient",
+   "why": "The overall number agrees but the inclusion criteria are absent from the excerpt.",
+   "status": "insufficient"
+  },
+  {
+   "i": 27,
+   "paper": "PMC6627855",
+   "target": [
+    977,
+    980
+   ],
+   "match": [
+    8424,
+    8427
+   ],
+   "digest": "0ac89bfefc5808f46a14aaa127fae18d561ec5c6e8cd4cf5088977d5997e21dc",
+   "label": "insufficient",
+   "why": "Isotope identifier, not a length measurement.",
+   "status": "supported"
+  },
+  {
+   "i": 28,
+   "paper": "PMC4972322",
+   "target": [
+    1688,
+    1691
+   ],
+   "match": [
+    18648,
+    18649
+   ],
+   "digest": "8655c3a69c6fa796fdf0187e13ee62516be50e978355173192d6492b045c1df6",
+   "label": "insufficient",
+   "why": "Thresholds on different quantities cannot verify one another.",
+   "status": "insufficient"
+  },
+  {
+   "i": 29,
+   "paper": "PMC4367371",
+   "target": [
+    527,
+    533
+   ],
+   "match": [
+    25397,
+    25402
+   ],
+   "digest": "85f6255f12bfc617c0f293bd2d99ea04c8d3f8523cdb73862e85b112df2b9bda",
+   "label": "insufficient",
+   "why": "Global and local extrema and angle definitions differ.",
+   "status": "insufficient"
+  },
+  {
+   "i": 30,
+   "paper": "PMC6271938",
+   "target": [
+    760,
+    763
+   ],
+   "match": [
+    4661,
+    4662
+   ],
+   "digest": "dc0f6ca56606f3074caed8e287dd19087f21ffa55c074b178d1a175b70d58953",
+   "label": "insufficient",
+   "why": "A compound index does not measure a duration.",
+   "status": "insufficient"
+  },
+  {
+   "i": 31,
+   "paper": "PMC5778017",
+   "target": [
+    518,
+    522
+   ],
+   "match": [
+    11014,
+    11018
+   ],
+   "digest": "577d788215cf01f88ebc55de2b67a0c89ef4c7854aba39bb40cf6d256b0c3c71",
+   "label": "insufficient",
+   "why": "The installed system and earlier free-space operation differ.",
+   "status": "conflict"
+  },
+  {
+   "i": 32,
+   "paper": "PMC7542686",
+   "target": [
+    1170,
+    1175
+   ],
+   "match": [
+    8860,
+    8865
+   ],
+   "digest": "eba42d65cfc3c2cf1dd3cc4bfd984b87d4604ed25781e1bd1a424d8f3e80f48d",
+   "label": "insufficient",
+   "why": "The chosen significance value concerns a different covariate in a longer list.",
+   "status": "insufficient"
+  },
+  {
+   "i": 33,
+   "paper": "PMC8110494",
+   "target": [
+    670,
+    672
+   ],
+   "match": [
+    12135,
+    12138
+   ],
+   "digest": "af673028ce31a8bcdcaa92c38f627d77d88db077e33d2e44ef8fcb50468403b2",
+   "label": "insufficient",
+   "why": "An age bound and number of patients in opposite groups differ.",
+   "status": "insufficient"
+  },
+  {
+   "i": 34,
+   "paper": "PMC6629822",
+   "target": [
+    1649,
+    1655
+   ],
+   "match": [
+    14640,
+    14646
+   ],
+   "digest": "a0667c2414d976ff3cf6f2be84b5a840ae4cde511d02d7a7c06838e42fc0a7d5",
+   "label": "supported",
+   "why": "Same disease, location, fraction and denominator.",
+   "status": "supported"
+  },
+  {
+   "i": 35,
+   "paper": "PMC5701907",
+   "target": [
+    1181,
+    1184
+   ],
+   "match": [
+    18510,
+    18513
+   ],
+   "digest": "267f0377de3189c3e83540745677f6800d2616c7b3916d1ddf0477348019df29",
+   "label": "supported",
+   "why": "The same metric and population are stated. Agreement does not validate the suggested implications.",
+   "status": "supported"
+  },
+  {
+   "i": 36,
+   "paper": "PMC7567830",
+   "target": [
+    865,
+    871
+   ],
+   "match": [
+    6693,
+    6704
+   ],
+   "digest": "0e172c2bd28b561d0b95d5150ddb1c4e4190e33884444664a656fb0a51e96fd1",
+   "label": "insufficient",
+   "why": "A significance threshold and an estimated outcome cannot be compared.",
+   "status": "conflict"
+  },
+  {
+   "i": 37,
+   "paper": "PMC4905705",
+   "target": [
+    1120,
+    1122
+   ],
+   "match": [
+    7234,
+    7238
+   ],
+   "digest": "49d1499e221631713d801f32af3f1c2d1b6cb39b4f46d8b8073e47034d2255ff",
+   "label": "insufficient",
+   "why": "The selected endpoints are the cohort size and accuracy. Correct size occurs at another location.",
+   "status": "insufficient"
+  },
+  {
+   "i": 38,
+   "paper": "PMC7005758",
+   "target": [
+    737,
+    742
+   ],
+   "match": [
+    22513,
+    22518
+   ],
+   "digest": "5dca96d1584fc3c9a1819fd683b71ed3c5c42ac9b1c9cec7998c4768e315738a",
+   "label": "supported",
+   "why": "The evidence explicitly states a much longer excited-state lifetime than this time scale at the stated temperature.",
+   "status": "supported"
+  },
+  {
+   "i": 39,
+   "paper": "PMC5838197",
+   "target": [
+    984,
+    988
+   ],
+   "match": [
+    20954,
+    20958
+   ],
+   "digest": "c386ad6354603a9f72ecb82956e4cad045d504c43df6fa60760985d763bee162",
+   "label": "insufficient",
+   "why": "Approximate equality cannot establish a strict lower bound.",
+   "status": "conflict"
+  },
+  {
+   "i": 40,
+   "paper": "PMC5784151",
+   "target": [
+    806,
+    813
+   ],
+   "match": [
+    17971,
+    17978
+   ],
+   "digest": "5191ca825859dd96b15ccc9471659f6446e73b8c31820c43203f3ff23845b468",
+   "label": "supported",
+   "why": "The same maximum, thickness and substrate.",
+   "status": "supported"
+  },
+  {
+   "i": 41,
+   "paper": "PMC7837835",
+   "target": [
+    878,
+    879
+   ],
+   "match": [
+    15406,
+    15408
+   ],
+   "digest": "4af281b47ab70c15ba5b1babcb2ff61d8b2d370c2723caad9262c2c3ed869148",
+   "label": "insufficient",
+   "why": "A subgroup count differs from a separate published cohort.",
+   "status": "insufficient"
+  },
+  {
+   "i": 42,
+   "paper": "PMC4668675",
+   "target": [
+    1542,
+    1546
+   ],
+   "match": [
+    12116,
+    12120
+   ],
+   "digest": "3aa462099106632eded3cc9b83024ac2d2580a4006fd4dcb07fd8ee5f74ad345",
+   "label": "insufficient",
+   "why": "The evidence line reproduces the list but gives no denominator or test-completion condition.",
+   "status": "supported"
+  }
+ ]
+}

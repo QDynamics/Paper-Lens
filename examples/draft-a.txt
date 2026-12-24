@@ -1,0 +1,5 @@
+We varied the delay between the two microwave pulses while holding the applied field fixed. A second interferometer tracked the oscillator phase during each run. We divided the fringe amplitude by its value at zero delay.
+
+At a delay of 4 ms the envelope had fallen below half its initial value. The normalization used a separate reference measurement at the start of each scan. Only three delays were sampled.
+
+This measurement alone cannot distinguish field noise from a drift in the microwave gain. We therefore repeated the scan with the two inputs exchanged.

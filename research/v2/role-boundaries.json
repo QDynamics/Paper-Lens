@@ -1,0 +1,313 @@
+{
+ "original": {
+  "test": {
+   "papers": 226,
+   "sourceSentences": 1349,
+   "parsed": 1361,
+   "visible": 1047,
+   "clues": 1333,
+   "covered": 1033,
+   "correct": 824,
+   "skippedPapers": 1
+  },
+  "physics": {
+   "papers": 52,
+   "sourceSentences": 295,
+   "parsed": 295,
+   "visible": 216,
+   "clues": 284,
+   "covered": 216,
+   "correct": 137
+  }
+ },
+ "current": {
+  "test": {
+   "papers": 226,
+   "sourceSentences": 1349,
+   "parsed": 1361,
+   "visible": 1047,
+   "clues": 1333,
+   "covered": 1033,
+   "correct": 824,
+   "skippedPapers": 1
+  },
+  "physics": {
+   "papers": 52,
+   "sourceSentences": 295,
+   "parsed": 294,
+   "visible": 216,
+   "clues": 283,
+   "covered": 217,
+   "correct": 137
+  }
+ },
+ "changes": {
+  "physics/22": {
+   "number": 84,
+   "hash": "346543a97c915225026bd39e6c5e57593110c511c2e497085ee0cae4982f30af",
+   "given": [
+    [
+     0,
+     173
+    ],
+    [
+     174,
+     204
+    ],
+    [
+     205,
+     423
+    ],
+    [
+     424,
+     522
+    ],
+    [
+     523,
+     543
+    ],
+    [
+     544,
+     681
+    ],
+    [
+     682,
+     935
+    ]
+   ],
+   "truth": [
+    0,
+    1,
+    3,
+    3,
+    4,
+    3,
+    3
+   ],
+   "oldMapping": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "newMapping": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    4,
+    5
+   ],
+   "archive": {
+    "skips": 0,
+    "items": [
+     [
+      [
+       0,
+       173
+      ],
+      0,
+      1,
+      9342,
+      [
+       82,
+       86
+      ],
+      true
+     ],
+     [
+      [
+       174,
+       204
+      ],
+      1,
+      0,
+      12706,
+      [
+       189,
+       193
+      ],
+      true
+     ],
+     [
+      [
+       205,
+       423
+      ],
+      2,
+      1,
+      2682,
+      [
+       205,
+       212
+      ],
+      false
+     ],
+     [
+      [
+       424,
+       522
+      ],
+      2,
+      3,
+      4568,
+      [
+       456,
+       462
+      ],
+      false
+     ],
+     [
+      [
+       523,
+       543
+      ],
+      2,
+      3,
+      3301,
+      [
+       523,
+       525
+      ],
+      false
+     ],
+     [
+      [
+       544,
+       681
+      ],
+      3,
+      2,
+      22685,
+      [
+       564,
+       571
+      ],
+      true
+     ],
+     [
+      [
+       682,
+       935
+      ],
+      3,
+      2,
+      40522,
+      [
+       690,
+       699
+      ],
+      true
+     ]
+    ]
+   },
+   "release": {
+    "items": [
+     [
+      [
+       0,
+       173
+      ],
+      0,
+      1,
+      9342,
+      [
+       82,
+       86
+      ],
+      true
+     ],
+     [
+      [
+       174,
+       204
+      ],
+      1,
+      0,
+      16612,
+      [
+       189,
+       193
+      ],
+      true
+     ],
+     [
+      [
+       205,
+       423
+      ],
+      2,
+      3,
+      3507,
+      [
+       244,
+       248
+      ],
+      false
+     ],
+     [
+      [
+       424,
+       522
+      ],
+      2,
+      3,
+      1267,
+      [
+       456,
+       462
+      ],
+      false
+     ],
+     [
+      [
+       523,
+       681
+      ],
+      3,
+      2,
+      26341,
+      [
+       564,
+       571
+      ],
+      true
+     ],
+     [
+      [
+       682,
+       935
+      ],
+      3,
+      2,
+      40522,
+      [
+       690,
+       699
+      ],
+      true
+     ]
+    ],
+    "skips": 0
+   }
+  }
+ },
+ "checks": {
+  "test": "8944d5f86646117a2e705e418e623ad25aa2c1dec87b0681ab0500d51478809f",
+  "physics": "bb5e798fc06da78c503c735f69553d9391f8a52ea65feb6fb201db52c3bab43c"
+ },
+ "methods": {
+  "research/v2/role-parity.cjs": "b8c5ab7f4c8762d51d68bc28714b93278c3499fa89b2c2ac3bde92fea03011e4",
+  "research/v2/role_parity.py": "0adbef9a711476194622aa5c5a5f70b6a47f1bca5537f7aa12017436546592c1",
+  "lib/abstract-roles.js": "1e9066d149dd5fcd694be26751f75f72ee248699caa341e7b12877c5c333ea03",
+  "lib/discourse.js": "d8f088fce5133e6c7ebe284cd7d3b7d9ff5f8ab3ee643b127a1fb8373b505904",
+  "lib/journal.js": "11a25e99044dea768096e47de19ff38533906f3eb17a002ac2e24a5699032fdc",
+  "lib/typesetting.js": "988e3a78fa501426b4fd7e579a5abff8a3af488e1809a512bfc39c2efaf04373",
+  "lib/manuscript.js": "9dc1c9b48ba7f7af4567a95bc5a5c525bbd76bddc853ebc571fb892a92f0a1f8",
+  "lib/audit.js": "c7270b0afc80135b6d8788e902cfa656ef58bcedcadd7ef61cd62a7858a618cf"
+ }
+}

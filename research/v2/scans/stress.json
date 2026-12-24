@@ -1,0 +1,16 @@
+{
+  "methods": {
+    "research/v2/scan_transfer.py": "33f66e28d70b395ac55e9282cb876acfa12488cd3042a4fe6c17715868e2830c",
+    "research/v2/scan-audit.cjs": "5dc9831115346ce867666a3682e7c00f4d4c06acf9750328fc420bad560b9e24",
+    "research/v2/papers.py": "dd026a690f82fb700d2cdbfc332b1dbac33cd5a080dd0dbc232a7ac0874d8d6d",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/scan-windows.js": "ff6fdc3b6fed6d9cc0005ec2f35bdd0b80a64f048a6a60369b010005378d53d3",
+    "lib/phrasing.js": "2a934cd97b1a2bfa24af32f586a9ff0eb361030789e79631e97a65c1610dd871"
+  },
+  "selection": "3ca9bd5d66f559f057c839b4d0b1b1a925a2f00f4cb7e9f69379a7b3d24dd1d5",
+  "outcomes": "24378375527ac6934d82e331540f9e893e53d43c1c6dc5899bce162e2942d8ae",
+  "clip": "639713516d0177302dafff947d734e60d17ddccd5519017528898d53797101ed",
+  "ledger": "6f139dd41b0326c1433c1fe63662b3b59a4ee5ece513c7a154338488e2fc36c1",
+  "length": 3959,
+  "weights": "a7ac165f3b43992959f431ab2da5403f2e5aca862fa7569ac23a1944e04b6c40"
+}

@@ -1,0 +1,434 @@
+[
+  {
+    "i": 1,
+    "abstract": "Adjusting the angle of linear polarization of the incident light enables one-way propagation of SPPs on the gold film.",
+    "introduction": "Efforts to shrink photonic devices and improve propagation efficiency have prompted studies of how SPPs travel along one-dimensional metallic structures and across two-dimensional ones. Their confinement of light beyond the diffraction limit and their sensitivity to nearby materials have driven advances in subwavelength optics, photonic information, optoelectronics and quantum information.",
+    "figure": "The CSRR extends from an inner radius ra of 40 nm to an outer radius rb of 90 nm."
+  },
+  {
+    "i": 2,
+    "abstract": "Optimizing both grating levels together lets us direct light efficiently while matching the grating mode to the fibre mode. We propose this approach for silicon nitride films of arbitrary thickness and demonstrate numerically that it yields efficient dual-level couplers on several silicon nitride photonic platforms.",
+    "introduction": "Some properties of silicon, however, make it difficult to build efficient devices for these applications.",
+    "figure": "The bottom SiN waveguide has a fixed thickness chosen for the specific application and an etching depth e, while the top Si GC has a specified thickness and is fully etched."
+  },
+  {
+    "i": 3,
+    "abstract": "Measurements deep in tissue require a physical link from an implant to the external readout electronics, which can restrict the patient's movement and increase the risk of infection.",
+    "introduction": "Temperature is useful in these and other contexts because thermoregulatory processes play an essential role in maintaining normal cellular functions through a homeostatic balance between energy production and dissipation coordinated by metabolic mechanisms, local tissue perfusion, and hemodynamics [-].",
+    "figure": "Supplementary Figure 1 gives the dimensions and refractive index profiles. One of the three parts of the system is a distributed Bragg reflector (DBR) with alternating layers of silicon oxides (SiOx) and silicon nitrides (SiNy). Doubling the thickness of the central SiOx layer relative to the other layers creates a defect cavity."
+  },
+  {
+    "i": 4,
+    "abstract": "Although this broad research field offers methods for generating either low phase noise micro- or mm waves, no universal system applicable to low phase noise generation for both micro and mm waves has yet been demonstrated.",
+    "introduction": "The traditional route to low phase noise frequency synthesis multiplies the frequency of a low phase noise microwave reference oscillator by N (×N). Phase noise matters, for example, in Doppler radar, where it strongly affects sensitivity.",
+    "figure": "The DC signal from the PFD measures the relative phase noise of the two optical inputs through the delay response H(jf) of the imbalanced Mach-Zehnder interferometer (iMZI), as detailed in the supplementary material."
+  },
+  {
+    "i": 5,
+    "abstract": "The resulting lattice consists of intersecting cylindrical waveguides, each with a core and cladding. To form it, we simultaneously pass two arrays of intersecting microscale beams through a photoreactive polymer blend. The beams induce photopolymerization, which in turn induces phase separation.",
+    "introduction": "One way to raise conversion and electrical output is to collect more of the incoming light and guide it through the device with fewer losses.",
+    "figure": "LED illumination is directed through the photomask at an oblique angle of incidence (Figure 1b)."
+  },
+  {
+    "i": 6,
+    "abstract": "As the waveguide tapers, one hybrid mode nears cut-off and the other tends toward a short-range surface plasmon mode whose fields are localized.",
+    "introduction": "Compared with free-space methods, an on-chip approach can facilitate the development of miniaturized systems that house both electronic and photonic components such as lasers, waveguides, sensors and detectors.",
+    "figure": "A silicon dioxide (SiO 2) spacer separates the Si 3 N 4 core from the gold (Au) film in Fig. 1. This arrangement lets us treat the tapered coupler as a hybrid of a dielectric waveguide with a Si 3 N 4 core and an overlying dielectric-metal-dielectric (DMD) waveguide with Au as the metal."
+  },
+  {
+    "i": 7,
+    "abstract": "Previous experiments on photonic NC and DSS used metallic photonic crystals at microwave frequencies.",
+    "introduction": "Much recent work on band structures focuses on the unusual physics and possible applications of degeneracies such as Dirac and Weyl points. A more familiar example of the insight band structure provides is how the energy gap distinguishes metals, semiconductors and insulators.",
+    "figure": "Figure 1b,c shows the band structure we calculated for the metallic PhC in CST Microwave Studio, treating the metal as a perfect electric conductor (PEC) and imposing periodic boundaries in all three dimensions."
+  },
+  {
+    "i": 8,
+    "abstract": "Each frequency component stops and reflects at a different position along the crystal, so the location of the trapped light depends on its colour. We trace this behaviour to the gradual change in local dispersion, which slows the incident wave to a stop.",
+    "introduction": "Early efforts to slow light substantially relied on quantum effects such as electromagnetically induced transparency and optical coherence, but the need for ultracold gases or a narrow operating bandwidth limited practical use.",
+    "figure": "The general layout and main operating principle of the proposed configuration are shown in Fig. 1(a)."
+  },
+  {
+    "i": 9,
+    "abstract": "We formed a low-finesse Fabry-Pérot interferometer by depositing a chitosan polymer matrix inside the holes of the MOF, with the chitosan film serving as the sensing material.",
+    "introduction": "Apart from affecting people with dry skin, low humidity also affects individuals with eczema, leading to increased skin irritation.",
+    "figure": "The error bars in Fig. 5 represent a standard deviation of 40 pm in the wavelengths measured at different humidity levels. To test the same probe for hysteresis, we repeated the measurement five times as we raised and lowered the humidity in the climate chamber."
+  },
+  {
+    "i": 10,
+    "abstract": "We also demonstrated in situ monitoring of three VOCs (acetone, ethanol, and isoprene) by measuring their characteristic absorption at wavelengths λ = 3.0–3.6 μm.",
+    "introduction": "Gas chromatography–mass spectrometry (GC–MS) can accurately analyse gases, but its bulky equipment is unsuitable for point-of-use (POU) and real-time measurements. Alongside such analytical techniques, a second common approach to VOC analysis uses solid-state sensors based on metal-oxide semiconductors (MOS), electrochemical sensing (EC) or photoionization detection (PID).",
+    "figure": "A 3 μm layer of thermal oxide separates the SiN from the Si and provides the low-index lower cladding."
+  },
+  {
+    "i": 11,
+    "abstract": "Transparency can be tuned at the EP even while the system rotates. Orthogonal rotation preserves the EP condition and produces a frequency shift independent of the direction of rotation.",
+    "introduction": "In a typical experiment, two resonators are coupled so that the gain in one balances the loss in the other.",
+    "figure": "Specifically, Figure 1a shows the forward probing scheme and Figure 1b the backward scheme used to demonstrate the system’s nonreciprocity."
+  },
+  {
+    "i": 12,
+    "abstract": "The processing conditions favour modulation over BDA, which generally limits the responsivity obtained with this approach.",
+    "introduction": "To implement the diverse advanced functions required by these emerging applications, both the scale and complexity of photonic integrated circuits (PICs) on silicon-on-insulator (SOI) substrates are growing rapidly.",
+    "figure": "After converting the absorption coefficient α to propagation loss in dB/cm, we plotted the results as discrete points in Fig. 1(d)."
+  },
+  {
+    "i": 13,
+    "abstract": "During implant insertion, for instance, initial protein adsorption is required to start wound healing, but it also triggers immune reactions leading to inflammatory responses.",
+    "introduction": "Conditioning films are one focus of biofilm research. A persistent difficulty that motivates this work is that biofilms, although common, remain difficult to control fully [,,].",
+    "figure": "We measured SAW signals with an oscillator circuit built in our laboratory []. The SAW resonator sensor set the oscillation frequency, as described previously."
+  },
+  {
+    "i": 14,
+    "abstract": "Depending on its chirality, a ferroelectric domain wall either strongly enhances or almost completely quenches second harmonic generation at the interface above it. We attribute this unusual nonlinear optical filtering to polar alignment between monolayer MoS2 and the adjacent ferroelectric oxide film. Polar domains provide further control over the response.",
+    "introduction": "Where the two materials meet, a wider range of properties may emerge. Much of the behavior at this interface remains unexplored.",
+    "figure": "The crystal orientation of MoS2 on the Gel-Film was determined by polarized SHG measurements (Supplementary Fig. 4b)."
+  },
+  {
+    "i": 15,
+    "abstract": "We chose a shielded quadrature hybrid with 16 legs. It was 20 cm long and had an inner diameter of 16 cm.",
+    "introduction": "However, they barely fit in most preclinical scanners, and nearly all in vivo MRI is currently performed in clinical scanners, leading to higher study costs and suboptimal imaging protocols [–].",
+    "figure": "The tissue near the spine consists mainly of muscle and is more homogeneous and more similar across rabbits, which makes comparisons easier (Fig 6C and 6D). SNR maps for coronal slices through this region also show an increase in SNR."
+  },
+  {
+    "i": 16,
+    "abstract": "With the aim of improving photovoltaic performance by increasing photon harvesting, the study presents the main findings of an experimental and theoretical comparison of optical and electrical properties after integrating a specially designed one-dimensional photonic crystal (1D-PC) into CdTe solar cells.",
+    "introduction": "Solar cells (SC) can collect photon energy from the sun simply, efficiently and at low cost. This makes them the most promising of the renewable alternatives to fossil fuels for meeting this energy need.",
+    "figure": "Figure 1a shows the FTO/SnO2/CdS/CdTe/MoO3 solar cell. Figure 1b shows the cell with the additional layers, FTO/SnO2/CdS/CdTe/MoO3/(MgF2/MoO3)N."
+  },
+  {
+    "i": 17,
+    "abstract": "Both schemes improve coupling over the original structure, although each poses fabrication challenges. We obtained this comparison by combining coupling calculations with waveguide modelling.",
+    "introduction": "In a PCSEL, the refractive index of the photonic crystal (PC) varies periodically. This variation produces Bragg diffraction and the in-plane feedback needed for lasing (Kurosaka et al. ).",
+    "figure": "Four bands, a, b, c, and d, have been identified at the Γ point in the band diagram, and their normalized frequencies have been measured from these diagrams."
+  },
+  {
+    "i": 18,
+    "abstract": "Radiometric imaging maps the distribution of charge carriers in the c-Si substrate. This distribution is a key parameter for producing high-quality PSi films.",
+    "introduction": "One promising material for these applications is porous silicon (PSi) in the form of thin films.",
+    "figure": "The usual recommendation is to measure the nominal resistivity of the c-Si substrate. This average hides local variations in the carrier distribution. Such variations can affect PSi formation during etching because the electric field strength varies with position, causing pores to nucleate unevenly."
+  },
+  {
+    "i": 19,
+    "abstract": "Here, we introduce a transient loss boundary into a photon-populated cavity to act as a ‘photon brake’ and probe photon dynamics by varying the ‘brake timing’ and ‘brake strength’.",
+    "introduction": "The high quality factors (Q) attainable in single-mode or multimode resonant cavities provide a way to adjust the strength of light–matter interactions. Strong interactions are essential in applications ranging from quantum electrodynamics to photonic memory and optical information processing.",
+    "figure": "Sampling the signal in the far field shows that the main pulse carries most of the spectral energy. The oscillations that persist in the output reveal the cavity modes (Fig. 1b)."
+  },
+  {
+    "i": 20,
+    "abstract": "We experimentally characterized bending effects in several commercially available solid and hollow dielectric waveguides at V-band (50–75 GHz). In practical installations, bending loss joins attenuation and group delay as a key factor in determining the capacity and energy efficiency of these wired links.",
+    "introduction": "These waveguides can have metal or foam shielding or be left unshielded. Their cross sections include hollow circles and solid rectangles.",
+    "figure": "The metallic part of the latter module (Fig. 1b) consists of three sections, as shown in the cross-sectional view in Fig. 1b."
+  },
+  {
+    "i": 21,
+    "abstract": "We demonstrate mass spectrometry with arrays of 20 multiplexed nanomechanical resonators. Each resonator has its own resonance frequency, which allows us to address it individually.",
+    "introduction": "MS is particularly well suited to the analysis of light molecules because it relies on ionization, which poses problems for high-mass species.",
+    "figure": "Probing the full array of N NEMS thus takes a duty cycle of NτPLL. For each resonator the phase lock loop (PLL) locked on, waited for an interval τPLL and recorded one frequency point before switching to the next resonator."
+  },
+  {
+    "i": 22,
+    "abstract": "Here we demonstrate a simple route to chip-scale ultraviolet comb generators that combine a gap-free frequency span of 128 terahertz with high conversion efficiency.",
+    "introduction": "Broad UV spectra expand the options for trapping and cooling atoms and ions for atomic clocks and quantum memories. They also enable precision spectroscopy for chemical detection and trace gas monitoring by mapping UV absorbance.",
+    "figure": "A photonic material such as AlN has intrinsic second- and third-order susceptibilities, χ(2) and χ(3), that make this process possible."
+  },
+  {
+    "i": 23,
+    "abstract": "We demonstrate full on-chip piezoelectric transduction of SMRs for the first time and examine the effect of focusing a laser Doppler vibrometer on them. The motivation is the substantial heat dissipated in the sensor during conventional optical readout, which changes the measurement and increases frequency noise.",
+    "introduction": "In this configuration we measure the resonance frequency of the device. Reducing mechanical losses raises the quality factor and improves performance and stability.",
+    "figure": "Indeed, water density is inversely proportional to temperature and decreases faster than the Young’s modulus of the resonator’s structural material."
+  },
+  {
+    "i": 24,
+    "abstract": "The waveguide turns through 90 degrees within an area of just 2.4 × 2.4 μm2. The design gives a reported transmission efficiency of up to 0.18 dB.",
+    "introduction": "A 5 μm radius, 90-degree circular bend in a 400 × 220 nm silicon strip waveguide was designed.",
+    "figure": "Figure 1d shows the simulated optical field when a continuous wave enters the device through the input port. To assess the effect of fabrication variations on practical performance, we also simulated the same bends with pillar diameters varied by ± 10%."
+  },
+  {
+    "i": 25,
+    "abstract": "Ultrafast transient absorption spectroscopy reveals that the chelating agent helps control the distribution of quantum well thicknesses.",
+    "introduction": "During LED operation, halogen phase segregation in mixed Cl/Br perovskites shifts the emission away from the desired wavelength. This shift compromises a benefit of partial Br and Cl substitution, which gives the bandgap needed for blue emission at the desired CIE coordinates (CIEy < 0.16).",
+    "figure": "When we adjusted the ligand stoichiometry in the precursor solution to <n> = 3, the emission shifted toward the red to about 510 nm. The absorption spectrum broadened and lost its distinct features."
+  },
+  {
+    "i": 26,
+    "abstract": "A Gabor filter is a Gaussian quadrature filter tuned to a particular frequency. We show how to adapt these filters to reconstruct the frequency field of the wrapped phase.",
+    "introduction": "These methods recover the ideal wrapped phase when the interferograms have high contrast, uniform illumination and no noise.",
+    "figure": "However, the first-order local approximation of the signal phase around a site (x 0, y 0) is a plane with local frequencies (slopes) u 0 and v 0."
+  },
+  {
+    "i": 27,
+    "abstract": "The quasiparticles in superconductors are highly coherent, so we expect to be able to control the motion of charges collectively.",
+    "introduction": "Given the nonlinear light–matter interactions during an ultrashort pulse, we can expect petahertz control of the polarized current in superconducting materials.",
+    "figure": "We kept the angle of incidence below three degrees in both SHG and THG measurements to minimize surface SHG. We discuss the unusual dependence of SHG on polarization below."
+  },
+  {
+    "i": 28,
+    "abstract": "In this study, a deep learning method is introduced to estimate an image with high phase sensitivity and high spatial resolution using a trained neural network in an attempt to avoid the trade-off between the two.",
+    "introduction": "Of the three gratings in a Talbot-Lau interferometer, the source grating imparts the quasi-coherence needed to use an incoherent beam. The other two are the phase and analyzer gratings. This ability to work with incoherent beams explains the widespread use of Talbot-Lau interferometry with neutron and conventional X-ray sources.",
+    "figure": "We approximated a differential phase contrast image by computing a differential image from the measured projection."
+  },
+  {
+    "i": 29,
+    "abstract": "Above the transition temperature Tc, the diamagnetic response follows an unusual exponential temperature dependence with a characteristic scale that varies strongly with Tc. We found this common behavior in strontium titanate, strontium ruthenate and the high-Tc cuprates by measuring the nonlinear magnetic response, a uniquely sensitive probe of the superconducting precursor.",
+    "introduction": "The materials we examine include SrTiO3 (STO) and Sr2RuO4 (SRO), along with two cuprates, La2-xSrxCuO4 (LSCO) and HgBa2CuO4+δ (Hg1201).",
+    "figure": "A relatively low yield stress is observed, followed by plastic deformation and hysteresis. Such features are not uncommon in single-crystal oxide ceramics under compression but, to our knowledge, have not been explored in the cuprates."
+  },
+  {
+    "i": 30,
+    "abstract": "We developed a porous catalytic film from ZIF and coated conducting glass with it. The coated glass serves as a counter electrode (CE) that replaces costly platinum in quantum dot-sensitized solar cells (QDSSCs).",
+    "introduction": "The CE therefore plays an important role in determining the light-to-electric conversion efficiency of QDSSCs.",
+    "figure": "Calcining the film at 450°C in flowing N2 removes some of the H and O from the MOFs in the gas stream. Figure 1a shows the rhombic dodecahedral metal framework of ZIF-67."
+  },
+  {
+    "i": 31,
+    "abstract": "When the two ferromagnetic electrodes are parallel, the spin-up conductance equals the spin-down conductance in the absence of RSOI.",
+    "introduction": "The degrees of freedom of QDs can be controlled well enough to add or remove electrons. Coupling two or more dots forms an artificial molecule, or multiple-QD system, which can in turn exchange electrons with electrodes through tunnel barriers.",
+    "figure": "We first set ϕ = 0 and φR = Π/2. Figure 2 plots total AR conductance against Fermi energy εF for parallel (P) and antiparallel (AP) configurations at several values of the coherent indirect coupling α."
+  },
+  {
+    "i": 32,
+    "abstract": "We monitored the rat's temperature using the proton resonant frequency (PRF) method. In the 3-Tesla MRI system we used this HTS cryo-system to demonstrate operation of a 40-mm-diameter Bi2Sr2Ca2Cu3Ox (Bi-2223) surface resonator at 77 K.",
+    "introduction": "Studies in humans and small animals, as well as tests on in-vitro samples, have reported that HTS surface resonators improve the signal-to-noise ratio (SNR).",
+    "figure": "The external air circulation system blew fresh air through the gradient at a flow rate of 0.16 m3/s."
+  },
+  {
+    "i": 33,
+    "abstract": "To investigate the mechanism, we examined how thermal energy affects the time course of charge injection.",
+    "introduction": "Typical QLEDs consist of a p-type polymeric hole transport layer (HTL), a QD emitter and an n-type ZnO electron transport layer (ETL), stacked in sequence between a transparent anode and a metallic cathode.",
+    "figure": "The temperature dependence of the luminance-voltage characteristics is shown separately for each QLED color. Fig 1a shows the red device, Fig 1b the green and Fig 1c the blue. Supplementary Figs. 1 and 2 give related performance data and a detailed discussion."
+  },
+  {
+    "i": 34,
+    "abstract": "Transmission electron microscopy revealed the formation of Si QDs after annealing at 900°C.",
+    "introduction": "Even in theory, a single p-n junction crystalline silicon solar cell can convert only 29.8% of the incident power because of unavoidable losses at longer and shorter wavelengths []. Silicon-based cells have nonetheless come into widespread use because silicon is abundant and fabrication is mature and free of contaminants.",
+    "figure": "At wavelengths below 400 nm, the as-deposited a-Si/SiC MLs absorb light strongly, with optical absorption above 105 cm-1."
+  },
+  {
+    "i": 35,
+    "abstract": "The system spans radio frequency (RF), MW and terahertz frequencies, reaching much higher frequencies than electrical circuits. Dispensing with the circuits used in traditional MW interferometry also removes Nyquist thermal noise as a limit on sensitivity to the phase and amplitude of the MW field.",
+    "introduction": "These recent successes have prompted researchers to investigate whether atoms in Rydberg states can measure MW and RF electric fields.",
+    "figure": "To understand the absorption of the probe laser Ω12, we switch on the control fields one at a time in sequence for the two sub-systems."
+  },
+  {
+    "i": 36,
+    "abstract": "We discovered a pressure-induced phase transition near 2 GPa in NbIrTe4, a layered van der Waals material. We also found a superconducting phase with a dome-shaped boundary.",
+    "introduction": "A free-standing monolayer of Bi2212, Bi2Sr2CaCu2O8,[ ] was then fabricated and reported to retain all the fundamental physics of the parent bulk and to be indistinguishable from it.",
+    "figure": "Figure 1a–d shows how the electrical resistance in the ab-plane varies with temperature at high pressures. For comparison, at ambient pressure the temperature dependence of the resistivity in the Weyl-semimetal state was predominantly metallic, with no evidence of superconductivity down to 1.6 K (Figure S1, Supporting Information)."
+  },
+  {
+    "i": 37,
+    "abstract": "In this study, we developed nanocarriers based on cadmium sulphoselenide/zinc sulfide quantum dots (CdSSe/ZnS QDs) for in vitro gene delivery.",
+    "introduction": "Glioblastoma is highly infiltrative and relatively resistant to conventional therapy. Despite the use of standard treatments, current therapies remain inadequate for patients with glioblastoma (Adamson et al., ).",
+    "figure": "Figure 4 shows confocal images taken 4 h after tumor cells were transfected with the different nanoplexes."
+  },
+  {
+    "i": 38,
+    "abstract": "Existing quantum dot patterning techniques struggle to produce full-colour pixel arrays with sub-micron features and high fidelity while preserving device performance. The highly saturated colour gamuts and other excellent optoelectronic properties of electroluminescent quantum dot light-emitting diodes make them attractive for this application.",
+    "introduction": "Patterning is difficult mainly because the QDs have already been synthesised and are suspended as a colloid.",
+    "figure": "To achieve single-QD-particle resolution in the printed QD array (Fig. 1b, left), a hard template with sub-10 nm resolution was prepared by directed self-assembly of polystyrene-b-polydimethylsiloxane block copolymers (Supplementary Fig. 1)."
+  },
+  {
+    "i": 39,
+    "abstract": "We used microrings and microdisks with outer diameters D of 2 or 1.5 μm. For the rings, we varied the inner diameter d from 20% to 70% of D.",
+    "introduction": "In addition, a small size is highly desirable to increase the spectral interval between modes, reduce the active region volume and achieve a high component density in an optical circuit.",
+    "figure": "We first deposited the main silicon dioxide (SiO2) mask on the heterostructure by atomic layer deposition. Spin coating a negative resist (AZ® nLOF, MicroChemicals GmbH, Ulm, Germany) onto the SiO2 produced the second mask, completing the two-mask stack used to begin MD and MR fabrication."
+  },
+  {
+    "i": 40,
+    "abstract": "This transient noise has various features in the time–frequency representation, which are thought to reflect environmental and instrumental origins.",
+    "introduction": "In September 2015, the Laser Interferometer Gravitational-wave Observatory (LIGO) in Livingston, Louisiana and Hanford, Washington, USA, made the first observation of a gravitational wave, emitted by two coalescing black holes. Other sources of gravitational waves include merging compact star binaries and supernova explosions.",
+    "figure": "The dataset includes 8535 transient noise events represented over four time intervals of 0.5, 1.0, 2.0 and 4.0 s."
+  },
+  {
+    "i": 41,
+    "abstract": "The tristable non-volatile memory has two terminals and a metal-insulator-metal structure, with a stack of three layers between the two metals. We fabricated it using a simple solution process.",
+    "introduction": "To store data at high density in a single NVM device, researchers often use a metal-insulator-metal (MIM) structure that requires little scaling down.",
+    "figure": "A few folded and disordered regions can be observed at the edges, indicating possible lattice defects, dislocations or local stresses in the MoS2 layer."
+  },
+  {
+    "i": 42,
+    "abstract": "We then developed a temperature compensation scheme by modifying the inputs to the RBF ANN. We passed the temperature-related terms to the network for training.",
+    "introduction": "IFOGs are used to measure rotation and indicate the precise orientation of an inertial measurement unit.",
+    "figure": "Figure 4 shows the three layers of the RBF ANN, with N input neurons, K hidden neurons and M output neurons. The key design question is how to set the center cj and width σj of the kernel function."
+  },
+  {
+    "i": 43,
+    "abstract": "In the presence of resonant tunneling, when the coupling light is resonant with the corresponding transition, the real parts of the third-order and fifth-order susceptibilities are enhanced, accompanied by nonlinear absorption.",
+    "introduction": "Researchers have proposed many ways to investigate EIG in different media. The grating arises from a periodic spatial modulation of atomic absorption and dispersion.",
+    "figure": "Fano interference increases the cross-Kerr nonlinear coefficient. As a result, higher diffraction orders have nonzero intensity in the Fraunhofer pattern."
+  },
+  {
+    "i": 44,
+    "abstract": "We used microscopic particle simulations with the PIC method to study the plasma magnetic nozzle effect and MPDT performance under different magnetic fields. We propose a new way to use superconducting magnets to confine high-energy plasma at extremely high temperatures.",
+    "introduction": "How the magnetic field interacts with the plasma therefore matters for improving both impulse and thrust.",
+    "figure": "Common propellants for MPDT include inert gases, alkali metals and molecular hydrogen."
+  },
+  {
+    "i": 45,
+    "abstract": "We measured how voltage varies with current in superconducting films cooled to low temperatures and exposed to high magnetic fields.",
+    "introduction": "Typically, in type-II superconductors under an applied magnetic field (B), depinning occurs at lower I, making the depairing current a theoretical upper bound.",
+    "figure": "The measured dV/dI distinguishes a low-resistance (LR) state at small ∣I∣ from a high-resistance (HR) state at large ∣I∣. Fig. 1b shows this dependence on I at B⊥ = 12 T and T = 60mK."
+  },
+  {
+    "i": 46,
+    "abstract": "The results indicate that solvent polarity and the surface trap state caused the large Stokes shift between the maximum absorption wavelength and the emission wavelength of TGA@CdS QDs.",
+    "introduction": "Untreated wastewater containing cobalt ions can seriously harm people, animals, plants and microorganisms if released into the environment. The widespread use of cobalt salts produces large amounts of this wastewater.",
+    "figure": "Stretching of the hydroxyl bond in the -COOH group produces the strong absorption peak at 3424.23 cm−1. The solvent may account for the broadening of this hydroxyl band."
+  },
+  {
+    "i": 47,
+    "abstract": "We consider whether inter-valley coherent (IVC) fluctuations mediate pairing and find that strong fluctuations lead to chiral unconventional superconductivity. Our reason for considering IVC is that a Hartree-Fock analysis constrained by experiments points to this form of symmetry breaking.",
+    "introduction": "Close to charge neutrality, an isospin index describes low-energy electrons in RTG, as it does in monolayer graphene. This index specifies both valley and spin.",
+    "figure": "However, it is useful to build intuition for the band structure using an approximate 2-band model that describes the low-energy physics in each valley."
+  },
+  {
+    "i": 48,
+    "abstract": "A superconducting STM tip improves our energy resolution enough to see impurity states move through the Fermi level as we vary the distance between tip and sample.",
+    "introduction": "The system is predicted to host a topological superfluid and Majorana zero-mode states.",
+    "figure": "Spatially resolved scanning tunneling spectra show a flat gap at most locations (Fig. 1b, c). On the cleaved surfaces of these samples we find no excess Fe atoms or clusters."
+  },
+  {
+    "i": 49,
+    "abstract": "To characterize TMR sensors on AFM cantilevers as deflection sensors, the AFM is equipped with a laser beam deflection setup that measures cantilever deflection independently.",
+    "introduction": "AFMs are often part of quality control systems in the fabrication of micro- and nanostructures, especially in industry. State-of-the-art instruments can resolve features down to the atomic scale using microfabricated silicon and silicon-nitride cantilevers with optical readout [].",
+    "figure": "The microscope uses an infinity-corrected objective together with an ocular lens. This arrangement lets the same objective illuminate the sample and focus the laser beam on the cantilever."
+  },
+  {
+    "i": 50,
+    "abstract": "The MNs provide additional paths for electrons, reducing the initial resistance and increasing sensitivity when the sensor deforms. In the AgNWs & MNs-PDMS sensors, magnetostriction drives the change in resistance.",
+    "introduction": "Nanomaterials are essential to flexible sensors because of their small size and properties such as surface effects and quantum tunneling [–].",
+    "figure": "Thus, MNs and AgNWs at mass ratios of 0:1, 1:5, 1:2, and 1:1 were ultrasonically dispersed in absolute ethanol."
+  },
+  {
+    "i": 51,
+    "abstract": "We used a mathematical simulation to improve the sensitivity of an SPR sensor operating in the visible range at 633 nm.",
+    "introduction": "Without biomolecule labeling, a minute change in the refractive index (RI) can be detected in the sensing medium [].",
+    "figure": "The sensing medium has a refractive index of 1.330–1.335. The sensor uses a CaF2 prism with Ag, with a refractive index of 1.4329 and a thickness of 50 nm. The other layers are 20 nm of Al2O3, 1 nm of nickel and 0.75 nm of BlueP/WS2."
+  },
+  {
+    "i": 52,
+    "abstract": "We observe good gate-tunable current rectification with a rectification ratio of 103 at V gs = 10 V, which may provide evidence for the heterojunction.",
+    "introduction": "Bulk MoS2 is a semiconductor with an indirect bandgap of 1.2 eV. In a single layer the gap is direct and measures 1.8 eV. Among TMDCs, MoS2 attracts growing interest for optoelectronic devices because of its suitable bandgap, relatively high carrier mobility and strong light absorption.",
+    "figure": "Figure 1(b) sketches the photodetector and the junction between the multilayer and single-layer regions of MoS2."
+  },
+  {
+    "i": 53,
+    "abstract": "We propose a solution-based oxidative etching process that exploits the moderate chemical reactivity of Te to adjust thickness after growth. A major obstacle to realizing the full potential of these devices is the lack of a scalable way to control thickness and tune local properties.",
+    "introduction": "Much of the work in this field appears to focus on compound 2D materials because so many exist. Examples include transition metal disulfides, metal halides and transition metal carbides and nitrides.",
+    "figure": "The length and width could exceed 100 and 30 μm, respectively."
+  },
+  {
+    "i": 54,
+    "abstract": "During fixation, microsaccades move the image across several dozen to several hundred photoreceptors on the retina. They are the largest and fastest eye movements during fixation and have the same physical properties as saccades on a smaller scale.",
+    "introduction": "Microsaccades, the largest and fastest fixational eye movements, shift the retinal image across several dozen to several hundred photoreceptors and have the same physical characteristics as saccades on a smaller scale.",
+    "figure": "While fixating the central red spot, subjects continuously indicated whether the target had faded or was fading by pressing a button and whether it had intensified or was intensifying by releasing it. We recorded from one eye only, patching the eye without the piezoelectric sensor. The rest of the procedure was as described above."
+  },
+  {
+    "i": 55,
+    "abstract": "Here we experimentally demonstrate self-powered photodetectors based on a novel combination of topological insulators (TIs) and transition metal chalcogenides (TMDs), with ultra-low dark current and high sensitivity.",
+    "introduction": "Surface oxidation, high contact resistance and relatively low mobilities commonly limit optoelectronics based on transition metal chalcogenides (TMDs). Despite these difficulties, the distinctive physical properties of TMDs have prompted extensive work on their use as active materials in high-performance optoelectronics [–].",
+    "figure": "The Raman spectra show a Stokes shift of 25 cm−1, providing evidence that the MoS2 film consists of multiple layers []."
+  },
+  {
+    "i": 56,
+    "abstract": "In films deposited at 500 °C, the Ge concentration drops significantly from the substrate interface toward the free surface. At 300 °C it stays constant throughout the film. The Ge depth profile thus depends strongly on deposition temperature.",
+    "introduction": "Si photodetectors are usually limited to wavelengths of 1.1–1.2 μm. The main aim is to extend their sensitivity further into the near infrared (NIR) and develop optoelectronics for that range.",
+    "figure": "Selected area electron diffraction (SAED) also shows that the GeSiO film is amorphous (Fig. 2b)."
+  },
+  {
+    "i": 57,
+    "abstract": "In thin nanowires of the TKI SmB6, magnetoresistance (MR) shows hysteresis at temperatures up to 8 K. This observation reveals strong magnetism at the surface of SmB6.",
+    "introduction": "But dominant bulk conduction in most TIs hinders direct investigation of these novel surface states.",
+    "figure": "As the temperature rises from 2 to 8 K, the sharp change in MR gradually diminishes and the hysteresis disappears. We have shifted the double-sweep MR curves vertically to make the different temperatures easier to compare."
+  },
+  {
+    "i": 58,
+    "abstract": "Here, CuSCN thin films were exposed to chlorine in a dry etching system to improve their electrical properties, yielding a maximum hole concentration of 3 × 1018 cm–3.",
+    "introduction": "Improving the conductivity of p-AlGaN could considerably expand the use of AlGaN in deep UV optoelectronics. Increasing the Al content lowers both hole concentration and conductivity, raising device resistance and making it harder to form an ohmic contact with the metal.",
+    "figure": "We therefore measured current as a function of voltage (I–V) before and after exposing the CuSCN thin films to Cl2 to compare their electrical properties."
+  },
+  {
+    "i": 59,
+    "abstract": "Multiplication of hot carriers spreads the photoactive region over a few micrometers, restricting the use of graphene in high-resolution applications. Its intrinsic hot-carrier dynamics also cause the photoresponse to deviate from linearity at low incident powers, limiting the linear dynamic range (LDR).",
+    "introduction": "This happens because graphene has relatively few available electronic states per unit energy below 1 eV.",
+    "figure": "Raman spectra were collected at successive positions across the laser-exposed region before and after illumination, as shown in Fig. 1B."
+  },
+  {
+    "i": 60,
+    "abstract": "We applied current pulses with densities of ≃107 A/cm2 to star-patterned epitaxial Mn2Au(001) thin films. Both longitudinal resistance and planar Hall voltage changed reversibly and consistently.",
+    "introduction": "However, actively manipulating and reading out the orientation of the Néel vector (staggered moment) is challenging.",
+    "figure": "In the plane of the film, the epitaxial relation to the Ta(001) buffer aligns the [100] direction of Mn2Au parallel to [100] in Ta. X-ray diffraction showed that the (001) axis of the Mn2Au films is perpendicular to their surface."
+  },
+  {
+    "i": 61,
+    "abstract": "The film was deposited on a silicon substrate Si < 100 > at a substrate temperature of T S = 293 K.",
+    "introduction": "A magnetic field may allow control over the electrical properties of multiferroic materials. Materials of this kind on the nanometer scale have attracted particular attention [–].",
+    "figure": "Across a 3 × 3 μm2 patch of the surface, the root-mean-square variation in height was 1.522 nm."
+  },
+  {
+    "i": 62,
+    "abstract": "Optimizing the geometry of metal–insulator–metal (MIM) nanodisks increased the spatial overlap of localized surface plasmon resonance (LSPR) waves with the surroundings, yielding a sensitivity of 1500 nm/RIU. We demonstrated flexible LSPR biosensors by integrating these nanodisks with a biocompatible polydimethylsiloxane (PDMS) substrate.",
+    "introduction": "Light incident on a metal can drive opposite charges at its surface or interface to oscillate coherently. This produces surface plasmon resonance (SPR), whose localized form is LSPR.",
+    "figure": "Furthermore, this sensor can be integrated into a PDMS fluidic chamber to form an on-chip microfluidic biosensor that operates on a nonplanar surface."
+  },
+  {
+    "i": 63,
+    "abstract": "At low temperatures we find that the negative magnetoresistance depends on the direction of the magnetic field. Above a critical field, a component with fourfold symmetry appears in the angular dependence.",
+    "introduction": "The dimensionality of these compounds can be adjusted by varying n, which increases octahedral connectivity and reduces U [].",
+    "figure": "The MR is about 2 orders of magnitude smaller than in polycrystalline samples, where it was attributed to a topological transition of a Dirac node and enhanced paramagnetism []. Here the MR is quasilinear and grows in magnitude as the temperature falls."
+  },
+  {
+    "i": 64,
+    "abstract": "The tests show that the measured resonant frequency varies approximately linearly with applied pressure. At the same time, high temperatures cause pressure signal drift and change the response sensitivity.",
+    "introduction": "The standard LTCC process produces high-density circuits through steps such as punching, screen printing, stacking and co-firing [,,]. LTCC, which consists mainly of ceramic particles, glasses and organic components, can be formed into a green tape of uniform thickness and density.",
+    "figure": "As the sweep approaches the sensor's self-resonant frequency f0, the antenna impedance changes abruptly. The change appears in its real and imaginary parts as well as in its amplitude and phase."
+  },
+  {
+    "i": 65,
+    "abstract": "High-performance dual-band detection in the long and very long wavelength infrared (LWIR & VLWIR) remains difficult to demonstrate with InAs/InAs1−xSbx T2SLs. This challenge persists despite the significantly longer minority carrier lifetime reported for these materials among type-II superlattices.",
+    "introduction": "The advantage of detecting two or more spectral bands is easiest to see by comparing color photographs and television pictures with their black-and-white counterparts.",
+    "figure": "The optical characterization of the photodetectors was performed at 77 K under front-side illumination."
+  },
+  {
+    "i": 66,
+    "abstract": "We used the Lifshitz-Kosevich formula to extract the corresponding quantum electronic parameters, including the effective cyclotron mass and the Dingle temperature.",
+    "introduction": "Large, unsaturated magnetoresistance with quadratic field (H2) dependence and transverse and longitudinal linear magnetoresistance in nonmagnetic semimetals are unusual phenomena whose origins remain under debate in condensed matter physics.",
+    "figure": "The magnetization of NbAs2 varies linearly with field, much as it does in graphite. To identify the intrinsic magnetic properties of NbAs2, we measured magnetization as a function of both field and temperature (Fig. 5(a,b))."
+  },
+  {
+    "i": 67,
+    "abstract": "Our devices use a doped silicon rib waveguide with a novel end-fire input coupling to a silicon nitride waveguide.",
+    "introduction": "On-chip avalanche photodetectors (APDs) can detect light rapidly at sensitivities down to the single-photon level and fit into waveguide-based designs. These features make them indispensable for a fully integrated photonics platform.",
+    "figure": "We fitted a smooth curve to the measurements and used the device response at 1 GHz as the reference for determining the 3 dB bandwidth."
+  },
+  {
+    "i": 68,
+    "abstract": "Our self-powered UV detector responds in about 0.04 s and shows excellent spectral selectivity. It is a photoelectrochemical cell with a ZnO/ZnS core-shell nanorod array as the active photoanode and deionized water as the electrolyte.",
+    "introduction": "Researchers have tested several wide-bandgap semiconductors in UV photodetectors that use photoconduction. These include ZnO [], TiO2 [], SnO2 [], K2Nb8O21 [] and ZnS [, ].",
+    "figure": "As shown in the cross-sectional image, the ZnO nanorods on the FTO glass substrate are about 4–5 μm long."
+  },
+  {
+    "i": 69,
+    "abstract": "The magnetic field changes the shear modulus through magnetoelastic coupling, and the speed of the waves, known as Love waves, changes with it.",
+    "introduction": "Common requirements for sensors include operation at ambient temperature without cooling, small dimensions for high spatial resolution or limited installation space, and low energy consumption.",
+    "figure": "A 12 nm Cr layer on each side of the 300 nm Au improves adhesion. Ion-beam etching patterns the Au into 25 doublefinger pairs with a period of 28 μm and a finger width of 3.5 μm."
+  },
+  {
+    "i": 70,
+    "abstract": "We find a crossover from negative to positive magnetoresistance as the temperature increases in a longitudinal magnetic field.",
+    "introduction": "Topological insulators (TIs) are one class of topological quantum matter, with an energy gap in the bulk and conducting Dirac-cone-like topological surface states (TSSs) at the crystal boundary. Topological materials hold considerable promise for tabletop experiments and applications in topological quantum computing, spintronics and low-dissipation electronics.",
+    "figure": "The fluctuations we saw in MR had no regular period. The most likely explanations are universal conductance fluctuations (UCF) or quantum interference from electrons traveling in closed loops that enclose random areas."
+  },
+  {
+    "i": 71,
+    "abstract": "Photoluminescence (PL) spectroscopy showed a weak yellow luminescence peak in every sample due to N-SLG. PL, energy dispersive x-ray (EDX) spectroscopy and x-ray photoelectron (XPS) spectroscopy also revealed traces of oxygen, carbon and nitrogen, from either contamination or doping during GaN growth.",
+    "introduction": "Common methods for growing GaN epitaxially include metal organic chemical vapour deposition (MOCVD), molecular beam epitaxy (MBE), hydride vapour phase epitaxy (HVPE) and chemical vapour deposition (CVD).",
+    "figure": "The dominant peak confirms that GaN grows along the c-axis."
+  },
+  {
+    "i": 72,
+    "abstract": "From the FET characteristics we obtained an electron concentration of 3.6 × 1017 cm−3. The electrons had a mobility of 215.25 cm2 V−1 s−1.",
+    "introduction": "Thus, the 1D nanostructure exhibits greater sensitivity to light and chemical molecules than thin films and bulk material.",
+    "figure": "The SAED pattern indicates that InSb nanowires grow preferentially along [220], in agreement with XRD. Together with the HRTEM image, it also confirms that the synthesized wires are single crystals with the zincblende structure."
+  }
+]

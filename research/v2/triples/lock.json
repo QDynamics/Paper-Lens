@@ -1,0 +1,27 @@
+{
+  "data": {
+    "cohort.json": "06933431a73e442a072f2bac2f7842a68a26a6b24a2edf5847d17ef6a58d0170",
+    "inputs.json": "4708422b2c69f65ad1a136eaaf65d33fc4e4bbb3f9e4fcbcf4672de694674170",
+    "base.jsonl.gz": "fcbee519ccb0a6b17418e479e0b877a61ddab9e2fa44a16ecddc2b7423a57a70",
+    "timing.json": "08f730dacb27a9844611be8a6bb0855006505562ab94303a87a132f1607e0187",
+    "filter.json": "448517e37f3dabd1daa0892c630b0540f1d8980e4dbc850642dfe1598f3797a3",
+    "direction.json": "040724102d66c67705c42a22c636a608121211870ab51dfdea6c4febef8460cb",
+    "clean.json": "1ea2a56b312bdd7c9588011ad944f907224b0a91cb1b025491dbd5d4ea206f6d",
+    "development.json": "864a2ea34983ca6919fbe05aa04030065fd8cdc5a0f293f0326c4611fa4e7f7e"
+  },
+  "scripts": {
+    "fresh_eval.py": "476dd35ed5e8b7b401a68751ae68365b72724a48aa8f34e24c844fb15bc04cf9",
+    "fresh_score.py": "318f2a915d7ea04f8777da09fbe6f7f34dc225da4a50e694afc232931183365b",
+    "fresh_clean.py": "063b4aa4b4847f5d0eeb5095b67120786f7f2379ffb62b4f024676384704b96a",
+    "fresh_compare.py": "286c434ed5c7eb5d9236c7c0bfe80c9752da59d206b766529fac90b4ae21cce9",
+    "fresh-filter.cjs": "0eabc9e3ee12629432e3564bdda9ed6aace98c6146dba10a3edd1a39539621d1"
+  },
+  "gate": {
+    "size": 180,
+    "maxFalse": 0.075,
+    "allowance": 0.02,
+    "gain": 0.05
+  },
+  "seed": 20261223,
+  "draws": 10000
+}

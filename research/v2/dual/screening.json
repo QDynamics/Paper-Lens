@@ -1,0 +1,91 @@
+{
+  "inputs": {
+    "dag-dev.parquet": "b10730090ece7ca3cd5ad9fd2163d74f17c72024c6f28181b7e9f05b9312935e",
+    "dag-test.parquet": "38dc1ff1aa5f47ba736fa12863b3eb4cdff8755947eae3e757beaf35698d7f94",
+    "dag-dev-labels.parquet": "aa3167ed11f6651323f6ac1382fcdca8787316b60b052d472e1700d9e43e8dac",
+    "dag-test-labels.parquet": "6ad83d08f9149be0edad6564bcae127d2c1ca304887aeff6b54318eba98a1351"
+  },
+  "figures": {
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "research/v2/dual-figure.cjs": "a23705267f0f71d1cbe027b2acdb50b0deaf48b7c729dc8855e8483116298160",
+    "research/v2/field-overlap.cjs": "5717bc4be0ee690c9ba11bc7885f2d4218e2121159b2dca31fe02db078ab024a",
+    "research/v2/ledger-input.cjs": "edba842e4dc65c29170b1dc5c76e9cf99e3e8cc08e9df11a8dd836e1968b0cca",
+    "research/v2/paragraph_source.py": "c432b831860c1b8d14007ced154c7eca5be56c3be3fa5cd6ca7fb49e17eaf3f0"
+  },
+  "history": {
+    "previous": 1086257,
+    "candidates": 41164,
+    "earlier": [
+      57,
+      345,
+      675,
+      757,
+      910,
+      1592,
+      2237,
+      2441,
+      2728,
+      3220,
+      3226,
+      3370,
+      4359,
+      4477,
+      4821
+    ],
+    "other": [
+      345,
+      498,
+      757,
+      1430,
+      1592,
+      1762,
+      2353,
+      2441,
+      2611,
+      3226,
+      3270,
+      3996,
+      4477,
+      4788
+    ]
+  },
+  "counts": {
+    "cal": {
+      "papers": 1280,
+      "tokens": 6935899,
+      "total": 58108,
+      "eligible": 56379,
+      "numbered": 10802,
+      "invalid": 0,
+      "clean": 1274,
+      "original": 9368,
+      "changed": 9256,
+      "noFigure": 115,
+      "paraphrase": 371,
+      "mixed": 1009,
+      "early": 5,
+      "other": 3
+    },
+    "test": {
+      "papers": 3619,
+      "tokens": 19645160,
+      "total": 164652,
+      "eligible": 159938,
+      "numbered": 30362,
+      "invalid": 0,
+      "clean": 3602,
+      "original": 26458,
+      "changed": 25994,
+      "mixed": 2765,
+      "noFigure": 311,
+      "paraphrase": 997,
+      "other": 11,
+      "early": 10
+    }
+  },
+  "articles": "1f008d16cdeade122d81cb25264701cd102be6a3267e231d9435f89053a6b049",
+  "unit": "2adb2734b2f56b39f57256c31b069557cec0fd30d0672e01ffa79bec05bb6a9b",
+  "ledger": "f4f50c50e91399b99739b4d1e5d6419a0b935ee4192f2e33d081873ff511becc"
+}

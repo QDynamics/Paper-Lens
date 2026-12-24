@@ -22,10 +22,24 @@ function button(label, cls, action) {
 const spacer = () => el('span','spacer');
 const plural = (n,word) => n.toLocaleString('en-US')+' '+word+(n===1?'':'s');
 let current, notes=[], active=-1, hidden=[], page='detector';
-let format='auto', filename='', baseline='', history=[], future=[], typing=0;
+let format='auto', filename='', baseline='', history=[], future=[], typing=null;
 let timer, notice, stale=false, previous='', selected=null, inputBefore=null;
 let savedText = '';
-const detector=require('detector').create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show});
+let project=null,hostSection=null,exampleProfile=false;
+$('profile').addEventListener('change',()=>{exampleProfile=false;});
+function sourceMap(){return project&&!stale&&draft.value===project.snapshot?project.map:null;}
+let computing=false,documentId=0;
+const detector=require('detector').create({$,el,button,spacer,plural,draft,mirror,scroller,host,sync,show,markUp,
+  localOnly:()=>!!(project||hostSection)});
+const science=require('workbench').create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,markUp,
+  activePage:()=>page,sourceReady:()=>!stale&&draft.value===savedText,sourceMap});
+const jobs=require('compute').scheduler(accept,message=>{
+  computing=false;
+  $('computing').textContent=message;
+  $('computing').hidden=false;
+  $('scroller').hidden=true;
+  toast(message);
+});
 function toast(message) {
   clearTimeout(notice);
   $('toast').textContent=message;
@@ -34,31 +48,41 @@ function toast(message) {
 }
 function capture() {
   return {text:draft.value, start:draft.selectionStart,end:draft.selectionEnd,
-    scroll:draft.scrollTop,hidden:hidden.slice(),format,filename,baseline};
+    scroll:draft.scrollTop,hidden:hidden.slice(),format,filename,baseline,documentId,project,
+    profile:$('profile').value,exampleProfile,rawOnly:$('rawOnly').checked&&!$('rawOnly').disabled};
 }
 function push(state) {
   history.push(state);
   if (history.length>80) history.shift();
   future=[];
-  typing=0;
+  typing=null;
 }
 function load(state) {
+  if(state.documentId!==documentId){
+    documentId=state.documentId;
+    science.reset(state.profile,state.rawOnly);
+    detector.reset();
+    jobs.clear();
+  }else if(draft.value!==state.text)science.discard();
+  exampleProfile=!!state.exampleProfile;
   filename=state.filename;
   format=state.format;
   baseline=state.baseline;
+  project=state.project||null;
   hidden=state.hidden;
   $('filename').textContent=filename;
   previous=draft.value=state.text;
   draft.setSelectionRange(state.start,state.end);
   draft.scrollTop=state.scroll;
-  active=-1; selected=null; typing=0;
+  active=-1; selected=null; typing=null; inputBefore=null;
   refresh();
 }
-function openText(text,name,lang='auto') {
-  detector.reset();
-  if (current) push(capture());
+function openText(text,name,lang='auto',map=null,profile=null) {
+  if (current||draft.value) push(capture());
   const normal=text.replace(/\r\n?/g,'\n');
-  load({text:normal,start:0,end:0,scroll:0,hidden:[],format:lang,filename:name,baseline:normal});
+  const example=!host&&name==='Example abstract'&&normal===sample;
+  load({text:normal,start:0,end:0,scroll:0,hidden:[],format:lang,filename:name,baseline:normal,documentId:documentId+1,
+    project:map?{map,snapshot:normal}:null,profile:example?'abstract':profile,exampleProfile:example});
   show('detector');
   if(!normal) draft.focus();
 }
@@ -83,6 +107,8 @@ function sync() {
   mirror.scrollLeft=draft.scrollLeft;
 }
 function markUp() {
+  if(computing){mirror.replaceChildren();return;}
+  if(science.paint())return;
   if(page==='detector')return detector.paint();
   mirror.replaceChildren();
   if (!$('highlights').checked) return;
@@ -131,6 +157,7 @@ function change(n) {
   draft.scrollTop=scroll;
   moveDismissed(previous,draft.value);
   previous=draft.value;
+  science.discard();
   selected=null;
   refresh();
   reveal(active,false);
@@ -149,7 +176,10 @@ function renderNotes() {
     box.append(el('p','',current.m.n?'No more suggestions from these checks. Read through the claims, units and limitations before sharing.':'Write or paste a passage to start reviewing.'));
     return;
   }
-  for (const [i,n] of notes.entries()) {
+  const first=Math.max(0,active-35),limit=Math.min(first+120,notes.length);
+  if(first)box.append(button('Earlier suggestions','link',()=>pick(first-1)));
+  for (let i=first;i<limit;i++) {
+    const n=notes[i];
     const isOpen=active===i;
     const entry=el('article','note '+n.kind+(isOpen?' open':''));
     const head=button(null,'note-head',()=>pick(active===i?-1:i));
@@ -175,6 +205,7 @@ function renderNotes() {
     }
     box.append(entry);
   }
+  if(limit<notes.length)box.append(button('More suggestions · '+(notes.length-limit),'link',()=>pick(limit)));
 }
 function comparison(data,target,details) {
   target.replaceChildren();
@@ -300,17 +331,40 @@ function renderStyle() {
     }
   }
 }
+function calculating(){
+  computing=true;
+  $('computing').textContent='Reading the updated manuscript…';
+  $('computing').hidden=false;
+  $('scroller').hidden=true;
+  $('counts').textContent='Updating…';
+  $('undo').disabled=!history.length;
+  $('redo').disabled=!future.length;
+  $('send').disabled=stale||draft.value===savedText;
+  mirror.replaceChildren();
+}
 function refresh() {
   clearTimeout(timer);
-  if(!current || previous!==draft.value) previous=draft.value;
-  current=review(previous,format);
+  $('filePosition').hidden=!project;
+  $('filePosition').title='';
+  $('filePosition').textContent=sourceMap()?project.map.files.length+' files':project?'Detached draft':'';
+  previous=draft.value;
+  const options=science.options();
+  if(previous.length+options.prior.length>=4500||options.data.some(d=>d.points.length>1000))calculating();
+  jobs.compute(previous,format,options);
+}
+function accept(result){
+  computing=false;
+  $('computing').hidden=true;
+  $('scroller').hidden=false;
+  current=result.editorial;
   notes=current.notes.filter(n=>!hidden.some(h=>n.start===h.start && n.quote===h.quote));
   active=notes.length ? Math.max(0, Math.min(active,notes.length-1)) : -1;
-  $('counts').textContent=plural(current.m.n,'word')+'  ·  '+plural(current.m.lines.length,'sentence');
+  $('counts').textContent=plural(result.doc.words,'word')+'  ·  '+plural(result.doc.sentences.length,'sentence');
   $('undo').disabled=!history.length;
   $('redo').disabled=!future.length;
   $('send').disabled=stale || previous===savedText;
-  detector.update(previous,format);
+  detector.update(previous,format,result.legacy);
+  science.apply(result);
   markUp();
   benchmark();
   renderNotes();
@@ -322,14 +376,20 @@ function show(view) {
     $(b.dataset.view+'-view').hidden=b.dataset.view!==page;
     b.setAttribute('aria-pressed',String(b.dataset.view===page));
   }
+  if(computing||!current)return;
+  science.pageChanged();
   if(view==='style') renderStyle();
   if(view==='model') benchmark();
   detector.update(draft.value,format);
   markUp();
   scroller.scrollTop=0;
 }
-function checkSelection() {
-  if(!current) return;
+function checkSelection(event) {
+  if(!current||computing||page==='science')return;
+  if(page==='detector'&&science.inspecting()){
+    if(event?.type==='click'&&draft.selectionStart===draft.selectionEnd)science.locate(draft.selectionStart);
+    return;
+  }
   const a=draft.selectionStart,b=draft.selectionEnd;
   if(a===b) {
     if(selected){selected=null;benchmark();}
@@ -341,7 +401,7 @@ function checkSelection() {
     }
   } else {
     selected=null;
-    if(b-a>=model.min) {
+    if(b-a>=model.min&&b-a<15000) {
       const part=review(draft.value.slice(a,b),format);
       if(part.benchmark) selected=part;
     }
@@ -349,6 +409,19 @@ function checkSelection() {
   }
 }
 
+// A burst of adjacent keystrokes can share an undo step. Never let a
+// selection replacement or paste absorb another draft or the next edit.
+function rememberInput(e,prior,newDocument){
+  if(prior.text===draft.value)return;
+  const now=performance.now(),type=e.inputType;
+  const single=type==='insertText'&&e.data&&e.data.length<=2&&[...e.data].length===1;
+  const deletion=(type==='deleteContentBackward'||type==='deleteContentForward')&&
+    prior.text.length-draft.value.length===1;
+  const groups=!newDocument&&inputBefore&&prior.start===prior.end&&
+    draft.selectionStart===draft.selectionEnd&&(single||deletion);
+  if(!groups||typing?.type!==type||prior.start!==typing.end||now-typing.time>750)push(prior);
+  typing=groups?{type,time:now,end:draft.selectionEnd}:null;
+}
 draft.addEventListener('beforeinput',e=>{
   if(['historyUndo','historyRedo'].includes(e.inputType)){
     e.preventDefault();undo(e.inputType==='historyRedo');return;
@@ -356,18 +429,31 @@ draft.addEventListener('beforeinput',e=>{
   inputBefore=capture();
 });
 draft.addEventListener('input',e=>{
+  // Some tools emit one event per line after committing the full value.
+  // Keep the existing scan and history when no characters changed.
+  if(previous===draft.value){inputBefore=null;return;}
   const prior=inputBefore||{...capture(),text:previous};
-  const now=Date.now();
-  if(!typing || now-typing>750 || !['insertText','deleteContentBackward','deleteContentForward'].includes(e.inputType))
-    push(prior);
-  typing=now;
+  // A replacement of the built-in example is a new draft. Do not silently
+  // score an unlabelled paste against the example's abstract reference.
+  const replaced=exampleProfile&&(!draft.value||prior.start===0&&prior.end===previous.length&&!draft.value.includes(sample));
+  rememberInput(e,prior,replaced);
+  if(replaced){
+    exampleProfile=false;
+    documentId++;
+    $('filename').textContent=filename='Untitled draft';
+    baseline='';
+    $('profile').value='auto';
+    hidden=[];
+  }
   inputBefore=null;
   moveDismissed(previous,draft.value);
   previous=draft.value;
   selected=null;
+  jobs.invalidate();
+  science.discard();
   if(previous.length>4500) {
     clearTimeout(timer);
-    mirror.replaceChildren();
+    calculating();
     timer=setTimeout(refresh,210);
   } else refresh();
 });
@@ -377,7 +463,7 @@ draft.addEventListener('select',checkSelection);
 draft.addEventListener('keyup',e=>{if(e.key.startsWith('Arrow'))checkSelection();});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape') menu(false);
-  if(e.target===ref || $('guide').open || $('reportDialog').open || !(e.ctrlKey||e.metaKey) || e.altKey) return;
+  if((e.target!==draft&&e.target.matches('textarea,input'))||document.querySelector('dialog[open]')||!(e.ctrlKey||e.metaKey)||e.altKey)return;
   const key=e.key.toLowerCase();
   if(key==='z'||key==='y') {e.preventDefault();undo(e.shiftKey||key==='y');}
   if(key==='s'&&!host){e.preventDefault();download();}
@@ -408,7 +494,26 @@ $('fileButton').onclick=()=>menu($('fileMenu').hidden);
 document.addEventListener('click',e=>{if(!e.target.closest('#fileButton'))menu(false);});
 $('start').onclick=$('new').onclick=()=>openText('','Untitled draft');
 $('example').onclick=()=>openText(sample,'Example abstract');
+$('study').onclick=()=>{openText(require('fiction'),'Example manuscript.md');show('science');};
 $('load').onclick=()=>$('file').click();
+$('loadProject').onclick=()=>$('projectFiles').click();
+$('projectFiles').onchange=async()=>{
+  const files=Array.from($('projectFiles').files);
+  $('projectFiles').value='';
+  if(!files.length)return;
+  if(files.length>120||files.reduce((s,f)=>s+f.size,0)>2000000)return toast('Choose up to 120 LaTeX files totalling at most 2 MB.');
+  const before=draft.value;
+  try{
+    const {assemble,stamp}=require('../lib/project');
+    const supplied=await Promise.all(files.map(async f=>({name:f.name,text:new TextDecoder('utf-8',{fatal:true}).decode(await f.arrayBuffer())})));
+    const joined=assemble(supplied,null,{flat:true});
+    const map=await stamp(joined,require('../lib/audit').fingerprint);
+    if(before!==draft.value)return toast('The draft changed while loading. Select the files again.');
+    openText(joined.text,'Combined '+map.root,'latex',map);
+    show('science');
+    toast(map.files.length+' files combined. Saving makes one new file.'+(map.ignored?' '+map.ignored+' unreferenced files ignored.':''));
+  }catch(error){toast(error.message||'Could not read this LaTeX project.');}
+};
 $('file').onchange=async()=>{
   const file=$('file').files[0];
   if(!file)return;
@@ -435,20 +540,31 @@ if (host) {
   $('source').hidden=$('send').hidden=false;
   $('retention').textContent='Apply to VS Code replaces the reviewed passage in the editor. You can undo the change there. Save the document in VS Code when ready. Copy any unfinished work before closing the panel.';
   $('send').onclick=()=>{
-    if(stale)return;
+    if(stale||project)return;
     $('send').disabled=true;
     host.postMessage({action:'apply',text:draft.value,original:savedText});
   };
   window.addEventListener('message',e=>{
     const msg=e.data;
+    if(msg?.action==='localResult'||msg?.action==='localError'){science.message(msg);return;}
     if(msg.action?.startsWith('check')||msg.action==='imageReport'){detector.message(msg);return;}
     if(msg.action==='open'){
       detector.enableImages(!!msg.ocr);
       $('source').textContent=msg.name;
       savedText=msg.text.replace(/\r\n?/g,'\n');
-      openText(savedText,msg.name,msg.format);
-      if(msg.view==='review')show('review');
-      host.postMessage({action:'loaded',length:draft.value.length});
+      hostSection=['abstract','introduction','results','discussion'].includes(msg.section)?msg.section:null;
+      $('sectionOnly').hidden=!hostSection;
+      openText(savedText,msg.name,msg.format,msg.project,hostSection);
+      if(hostSection){
+        $('retention').textContent='Apply to VS Code replaces only this section body. The original heading stays in the editor. Use Undo in VS Code to reverse a change.';
+      }
+      if(msg.project){
+        $('send').hidden=$('checkOnline').hidden=true;
+        $('retention').textContent='The joined draft stays separate. Use Show in editor to edit an original, then reopen the project. Local draft changes detach the source map until undone.';
+        toast('Combined project. Edit the original files in VS Code. Copy any changes you make here.');
+      }
+      if(['review','science'].includes(msg.view))show(msg.view);
+      host.postMessage({action:'loaded',length:draft.value.length,profile:$('profile').value});
     }
     if(msg.action==='applied'){
       savedText=msg.text;
@@ -457,7 +573,9 @@ if (host) {
     }
     if(msg.action==='copied')toast('Copied draft');
     if(msg.action==='stale'){
+      science.message(msg);
       stale=true;$('send').disabled=true;$('send').textContent='Source changed';
+      if(project){$('filePosition').textContent='Reopen project';$('filePosition').title='';}
       toast('Source changed. Copy this draft or reopen the review before applying.');
     }
     if(msg.action==='failed') {

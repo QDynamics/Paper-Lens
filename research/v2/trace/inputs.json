@@ -1,0 +1,29 @@
+{
+  "topics": "66a0f3b060964fdac7f95b8d860cb7dd60daf0d9e4aa90557b45e1b8365ac564",
+  "methods": {
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/context.js": "cd5ab0dfc98c556a2b01f2beddebd56507d7b24aa5dc6792d086f30899bd5fce",
+    "lib/phrasing.js": "2a934cd97b1a2bfa24af32f586a9ff0eb361030789e79631e97a65c1610dd871",
+    "lib/abstract-language.json": "ea959a68c7f7ed7d68ec395061c58d02720603907bf00d0319dd51d508dad207",
+    "research/v2/trace-pieces.cjs": "1cf8245454da4afe580ffba2de94716144ced2ea53ac662ccb46417b138bed82",
+    "research/v2/trace_prepare.py": "2211d31208d6b12adaa1dd03ce39209fd58432b73e3d701d41c8f577331eb3ba"
+  },
+  "units": "eff48954e14795cd908ce967a8872c5892f77bbd9572638bb0bd7b73c2952740",
+  "requests": "73d929811f06d3a7dc9b7494fd78af12b59a343f30bcf8cd79a6baed1589faa2",
+  "stats": {
+    "derive/abstract": 575,
+    "cal/abstract": 516,
+    "derive/ok": 794,
+    "cal/ok": 869,
+    "cal/short": 5,
+    "derive/short": 3,
+    "valid/ok": 322,
+    "valid/abstract": 215,
+    "valid/short": 2,
+    "test/abstract": 289,
+    "test/ok": 434
+  },
+  "rows": 54641
+}

@@ -1,0 +1,8 @@
+source,received,overlapExclusions,assessable,includedBeforePairing,tokens,requests,windows,desklibClips,lucaClips,missing,refused,other-format,empty,differentWindows,noOpening,differentRole,noGroupThreshold,ok,duplicate,priorArchive,priorPaper,prior,calibration
+aig-original,3607,3,2648,2645,688470,3607,6648,0,0,0,0,0,0,0,1,0,958,2648,3,3,0,0,0
+aig-reworded,3607,3,2538,2535,660427,3607,6406,0,0,0,0,0,0,0,1,0,1068,2538,3,3,0,0,0
+aig-mixed,3607,3,2602,2599,673585,3607,6541,0,0,0,0,0,0,0,1,0,1004,2602,3,3,0,0,0
+idm-original,1000,15,907,892,424852,998,3796,0,0,0,0,0,2,0,10,0,81,907,0,15,15,7,0
+idm-generated,1000,1,737,736,183807,996,1800,0,0,0,0,0,4,0,0,5,254,737,0,1,1,1,0
+pmc-early,913,2,655,653,459253,659,4001,0,0,254,0,0,0,0,0,0,4,655,0,0,0,1,1
+pmc-later,466,0,427,427,307304,428,2663,0,0,38,0,0,0,0,0,0,1,427,0,0,0,0,0

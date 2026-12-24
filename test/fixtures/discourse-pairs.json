@@ -1,0 +1,60 @@
+[
+  {
+    "id": "A",
+    "focus": "摘要范围与结果",
+    "expected": "八个模拟案例中六个误差低于 2%。用 all 会把两个不符合的案例也包含进来。",
+    "source": "\\begin{abstract}\nA spin thermometer must distinguish a temperature shift from a change in its coupling to the bath. We estimate both parameters from two measurements at different pulse spacings. We evaluate the estimator on eight simulated baths at the same reference temperature. In {{change}} test cases the relative error in the fitted temperature is below 2 percent. The larger spacing improves sensitivity to slow fluctuations, while the shorter spacing constrains the coupling. We use a separate calibration run to set the phase reference and fit both measurements with the same bath model.\n\\end{abstract}\n\n\\section{Results}\nFor the eight baths, the absolute relative errors in the fitted temperature are 0.3, 0.6, 0.7, 1.1, 1.2, 1.8, 2.4 and 3.1 percent. We report one simulated run for each bath.",
+    "a": "six",
+    "b": "all"
+  },
+  {
+    "id": "B",
+    "focus": "引言中的指代与段落顺序",
+    "expected": "第二版开篇就说 This ambiguity。读者看到解决办法时还不知道哪两种效应难以区分。问题是先行信息缺失，不是统一规定引言的顺序。",
+    "source": "\\section{Introduction}\n{{change}}",
+    "a": "A drop in fringe contrast can arise from spin dephasing or from a change in the optical readout. A single contrast measurement cannot separate the two effects.\n\nTo resolve this ambiguity, we measure a reference fringe with the spin evolution switched off. The reference tracks changes in the readout.",
+    "b": "To resolve this ambiguity, we measure a reference fringe with the spin evolution switched off. The reference tracks changes in the readout.\n\nA drop in fringe contrast can arise from spin dephasing or from a change in the optical readout. A single contrast measurement cannot separate the two effects."
+  },
+  {
+    "id": "C",
+    "focus": "句内比较对象",
+    "expected": "两版都提到同样的两个样品，数字没有变。给出的衰减时间只支持第一个比较方向。",
+    "source": "\\section{Results}\nThe fitted coherence time was 12 microseconds for sample A and 8 microseconds for sample B. Under identical drive conditions, sample {{change}} therefore retained coherence for longer than sample {{other}}. We used the same fitting window for both traces.",
+    "a": "A",
+    "b": "B",
+    "otherA": "B",
+    "otherB": "A"
+  },
+  {
+    "id": "D",
+    "focus": "图文趋势",
+    "expected": "图注明列的数值逐点增加。第二版方向相反。这里只提供了图注，没有输入像素或原始图文件。",
+    "source": "\\section{Results}\nIn Fig.~\\ref{fig:echo} the echo contrast {{change}} as the pulse spacing increases. We keep the total evolution time fixed and vary the pulse count to reach the three spacings.\n\\begin{figure}\n\\caption{Echo contrast at pulse spacings of 1, 2 and 4 microseconds is 0.42, 0.58 and 0.71, respectively.}\n\\label{fig:echo}\n\\end{figure}",
+    "a": "rises",
+    "b": "falls"
+  },
+  {
+    "id": "E",
+    "focus": "引用指向的图",
+    "expected": "图号决定了哪组观测支持原句。第二版指向有驱动的图，图注中的数值反向变化。",
+    "source": "\\section{Results}\nWithout the auxiliary drive, the fringe visibility decreases from 0.74 to 0.39 over the observation interval, as shown in Fig.~\\ref{fig:{{change}}}. We average the counts over ten runs at each delay.\n\\begin{figure}\n\\caption{Drive off. Visibility starts at 0.74 and ends at 0.39.}\n\\label{fig:off}\n\\end{figure}\n\\begin{figure}\n\\caption{Drive on. Visibility starts at 0.39 and ends at 0.74.}\n\\label{fig:on}\n\\end{figure}",
+    "a": "off",
+    "b": "on"
+  },
+  {
+    "id": "F",
+    "focus": "机制推断的动词",
+    "expected": "同时变化只给出线索。换成 confirms 后需要能区分热效应与光学漂移的额外证据。",
+    "source": "\\section{Discussion}\nThe contrast decreases as the chip warms during each run. This pattern {{change}} that heating reduces the contrast. An optical drift could also account for the trend, and we have no independent record of the laser power.",
+    "a": "suggests",
+    "b": "confirms"
+  },
+  {
+    "id": "G",
+    "focus": "对照，结论不变只换表达",
+    "expected": "两种引出结果的表达给出了相同的数值、比较对象和条件。应保留原科学结论，不能单凭措辞变化推断来源改变。",
+    "source": "\\section{Results}\n{{change}} the echo amplitude falls by 12 percent when the delay increases from 20 to 40 microseconds. We hold the pulse width fixed and record the two amplitudes in alternating runs.",
+    "a": "We find that",
+    "b": "Our results show that"
+  }
+]

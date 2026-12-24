@@ -1,0 +1,186 @@
+[
+  {
+    "name": "desklib",
+    "repo": "desklib/ai-text-detector-academic-v1.01",
+    "sha": "fe9b4da50ee2cca5c877d607640681609170e363",
+    "files": [
+      {
+        "name": "README.md",
+        "length": 6409,
+        "digest": "232f87e948f6f820a116d7e6304431058e42d72e"
+      },
+      {
+        "name": "added_tokens.json",
+        "length": 23,
+        "digest": "8ee2b3623dc526b123cde0aaa401755b82299af2"
+      },
+      {
+        "name": "config.json",
+        "length": 890,
+        "digest": "8461c98809a6dbd9cb48614822890fd5f91aedb9"
+      },
+      {
+        "name": "model.safetensors",
+        "length": 1736100972,
+        "digest": "8873c1810aefb8653a1e9dc802d8b8c44da8406f615b7c8280efe561ab6867e8"
+      },
+      {
+        "name": "special_tokens_map.json",
+        "length": 286,
+        "digest": "2c9cb07c8fdeeb5ac3ceafb170592e990b204dcd"
+      },
+      {
+        "name": "spm.model",
+        "length": 2464616,
+        "digest": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      {
+        "name": "tokenizer.json",
+        "length": 8656624,
+        "digest": "12cc2e86bad0e731393847b017b32a7405ebd4f8"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "length": 1315,
+        "digest": "d97990f914148256b78fc640156dbce40981c8f7"
+      }
+    ]
+  },
+  {
+    "name": "luca",
+    "repo": "Lukkinen/ai-text-detector",
+    "sha": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+    "files": [
+      {
+        "name": "README.md",
+        "length": 5646,
+        "digest": "443e86dc6566533dad8173fff87c702410b26c08"
+      },
+      {
+        "name": "deberta-base-rev2/added_tokens.json",
+        "length": 23,
+        "digest": "8ee2b3623dc526b123cde0aaa401755b82299af2"
+      },
+      {
+        "name": "deberta-base-rev2/config.json",
+        "length": 882,
+        "digest": "9257a285de0439dbdae2ffc66b5c40ea2ce647bf"
+      },
+      {
+        "name": "deberta-base-rev2/model.safetensors",
+        "length": 735353252,
+        "digest": "44134942a9c6b3342303e422e8a0785111662b54cba3215b055fffe6563d310a"
+      },
+      {
+        "name": "deberta-base-rev2/special_tokens_map.json",
+        "length": 286,
+        "digest": "2c9cb07c8fdeeb5ac3ceafb170592e990b204dcd"
+      },
+      {
+        "name": "deberta-base-rev2/spm.model",
+        "length": 2464616,
+        "digest": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      {
+        "name": "deberta-base-rev2/thresholds.json",
+        "length": 79,
+        "digest": "fae300d3e1e5642794026e77228585a5949ad401"
+      },
+      {
+        "name": "deberta-base-rev2/tokenizer.json",
+        "length": 8656877,
+        "digest": "c24becd48d6994b06ba26661029feeb37ab3505d"
+      },
+      {
+        "name": "deberta-base-rev2/tokenizer_config.json",
+        "length": 1315,
+        "digest": "d97990f914148256b78fc640156dbce40981c8f7"
+      },
+      {
+        "name": "deberta-base-v2/added_tokens.json",
+        "length": 23,
+        "digest": "8ee2b3623dc526b123cde0aaa401755b82299af2"
+      },
+      {
+        "name": "deberta-base-v2/config.json",
+        "length": 882,
+        "digest": "9257a285de0439dbdae2ffc66b5c40ea2ce647bf"
+      },
+      {
+        "name": "deberta-base-v2/model.safetensors",
+        "length": 735353252,
+        "digest": "a81a60b63a71d29ab4f4c6da16a5f655bbca6925de2466d9a41bb7c9ff8302e1"
+      },
+      {
+        "name": "deberta-base-v2/special_tokens_map.json",
+        "length": 286,
+        "digest": "2c9cb07c8fdeeb5ac3ceafb170592e990b204dcd"
+      },
+      {
+        "name": "deberta-base-v2/spm.model",
+        "length": 2464616,
+        "digest": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      {
+        "name": "deberta-base-v2/thresholds.json",
+        "length": 105,
+        "digest": "fe484bec46dd263d82bc006ac00534ab12161350"
+      },
+      {
+        "name": "deberta-base-v2/tokenizer.json",
+        "length": 8656877,
+        "digest": "c24becd48d6994b06ba26661029feeb37ab3505d"
+      },
+      {
+        "name": "deberta-base-v2/tokenizer_config.json",
+        "length": 1315,
+        "digest": "d97990f914148256b78fc640156dbce40981c8f7"
+      },
+      {
+        "name": "deberta-base-v3/added_tokens.json",
+        "length": 23,
+        "digest": "8ee2b3623dc526b123cde0aaa401755b82299af2"
+      },
+      {
+        "name": "deberta-base-v3/config.json",
+        "length": 882,
+        "digest": "9257a285de0439dbdae2ffc66b5c40ea2ce647bf"
+      },
+      {
+        "name": "deberta-base-v3/model.safetensors",
+        "length": 735353252,
+        "digest": "4b7a2a6938bd11161aed2f718925f3da348a5c7ea0fb8e016b2a4e357dee4b42"
+      },
+      {
+        "name": "deberta-base-v3/special_tokens_map.json",
+        "length": 286,
+        "digest": "2c9cb07c8fdeeb5ac3ceafb170592e990b204dcd"
+      },
+      {
+        "name": "deberta-base-v3/spm.model",
+        "length": 2464616,
+        "digest": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+      },
+      {
+        "name": "deberta-base-v3/thresholds.json",
+        "length": 94,
+        "digest": "4c18fdcff56ab31355caf073ba7b817c04ca515a"
+      },
+      {
+        "name": "deberta-base-v3/tokenizer.json",
+        "length": 8656877,
+        "digest": "c24becd48d6994b06ba26661029feeb37ab3505d"
+      },
+      {
+        "name": "deberta-base-v3/tokenizer_config.json",
+        "length": 1315,
+        "digest": "d97990f914148256b78fc640156dbce40981c8f7"
+      },
+      {
+        "name": "model.json",
+        "length": 5831,
+        "digest": "341829764cf1d64f6cefe8f2146d9b10c63bfad1"
+      }
+    ]
+  }
+]

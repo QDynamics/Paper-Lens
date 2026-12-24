@@ -1,0 +1,12 @@
+{
+ "methods": {
+  "lib/claim-match.js": "7ce2590962dbfd6397c9dae12a26b0482a740d232ddb08e4f30f5183ad71edaa",
+  "lib/claim-strength.js": "05f816f0082e2eca3fca6909733b5109b6bd88820599a434977ea96d14b18395",
+  "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+  "lib/revision.js": "835dba531ff5b83932ada0b941159e8426a8eb5ffb2a37c4f96649955d59a546",
+  "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+  "research/v2/argument_sources.py": "01f0db4e0bf225193ecceebdcafcd75b8893e7f2b0a167686ecb6bd3f9868e30",
+  "research/v2/claim-score.cjs": "6388142f81d27e9454f14fe20807cefd22847c092dc9baad6415842f755ca15c"
+ },
+ "train": "4338352b1c3d5564136734cc13d3eac7ab4373e0dcaa8b64e73f31a9a68136d6"
+}

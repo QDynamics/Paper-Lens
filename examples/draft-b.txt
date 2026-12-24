@@ -1,0 +1,5 @@
+The measurement began with a calibration at zero delay. We then acquired a reference fringe before each sequence and compared the normalized echo at three pulse separations.
+
+The visibility remained < 0.50 at the longest delay in all four runs. In Fig. 2(a), the mean visibility falls from 0.81 at 1 ms to 0.43 at 4 ms. The error bars show the standard error across runs.
+
+This measurement alone cannot distinguish field noise from a drift in the microwave gain. A change in gain can reduce the fringe amplitude even if the phase distribution stays fixed.

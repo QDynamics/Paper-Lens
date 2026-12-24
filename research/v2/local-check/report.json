@@ -1,0 +1,21 @@
+{
+  "documents": 2419,
+  "sentences": 19575,
+  "rows": 39150,
+  "outputs": 4838,
+  "requests": 21992,
+  "engines": [
+    "desklib",
+    "luca"
+  ],
+  "digest": "ff0f3952157465cae72a80185b23fe7fd49a07ca9ed61d386dfd97420f6a435b",
+  "correctedStrings": 211,
+  "rejoined": 13,
+  "maximumDifferenceFromEarlierRendering": {
+    "desklib": 0.7531366348266602,
+    "luca": 0.9143557548522949
+  },
+  "source": "9bb3de71908edcd3728ed468da2bb74231b2c3ddde6c7d6487e9be48156937f0",
+  "patch": "6fc0579efff1c4d76534deb9011cc0576dd47518c800b5fe118c99886643cc54",
+  "joined": "a6355b8b2319c3190189363183d379053c31af020928cfba45e18a5da6b644c4"
+}

@@ -1,0 +1,30 @@
+{
+  "n": 13957,
+  "selection": {
+    "other/probe": 1,
+    "quantum/overlap": 634,
+    "other/previous": 3438,
+    "other/repeated": 125,
+    "quantum/probe": 58,
+    "quantum/known": 33,
+    "other/known": 354,
+    "other/legacy": 4036,
+    "cross/legacy": 134,
+    "quantum/legacy": 596,
+    "cross/known": 11,
+    "quantum/repeated": 4,
+    "quantum/fit": 1290,
+    "quantum/cal": 1290,
+    "quantum/test": 820,
+    "cross/test": 957,
+    "other/fit": 2800,
+    "other/cal": 3000,
+    "other/test": 3800,
+    "other/reserve": 26619
+  },
+  "batch": 64,
+  "order": "7b6b3711d210ccd3cb83b714297a066d2232c90944ef2cca0c5fb9701a5d1eb7",
+  "excludeFrom": "2022-11-01",
+  "fields": "d50e523b20d8e6f8a95478fc8c392fb28aa329ab322589ab6e05d440a3287786",
+  "endpoint": "https://export.arxiv.org/api/query"
+}

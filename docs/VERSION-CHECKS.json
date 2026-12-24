@@ -1,0 +1,35 @@
+{
+  "version": "2.0.0",
+  "edge": "150.0.4078.83",
+  "widths": [
+    1440,
+    1100,
+    980,
+    960,
+    768,
+    720,
+    600,
+    500,
+    390,
+    320
+  ],
+  "settings": 440,
+  "actualRates": 672,
+  "matrices": 168,
+  "rankings": 1400,
+  "contrasts": 1050,
+  "downloads": 2,
+  "files": {
+    "docs/DetectorVersions.html": "25c82ca37627c53c50a11a1f3d17952900c9b75b649154c028d3f9d8e59230aa",
+    "test/version-page.cjs": "8410069eda684448ab5ce00365ee20faed9d619744ae1703055fb44436a445b2",
+    "scripts/version_page.py": "b3005cbb343cbcf8f28683f938a648305248b5e81d5692e80061ad8b957df16c",
+    "ui/version-view.html": "8613a5931bc1ccf2cbb384e717ec24aefd375e0b82dc30ea5343eecdd1be5e03",
+    "ui/version-view.css": "0a9d275e02127fc83034a127e9ad2c0238b2b70bf65f83d5eaaa29b984a968f9",
+    "ui/version-view.js": "fc07e8990b169eee1fe15011c05531de3c64c1529175358542fa2129e10b8f0a",
+    "research/v2/version-results.json": "9cd47b55230d9dd1255c423e238cae82e48e7a91c913b4da1369b7bafa55e007",
+    "research/v2/version-rates.csv": "62726b6d2fd610aeb2dfc220e87478eeb4418a128c781a84b531749ef52b4089",
+    "research/v2/version-order.csv": "e453a774438b617c35e211bc1e851544976f0f7da533464fd9fef9e035199300"
+  },
+  "errors": [],
+  "requests": []
+}

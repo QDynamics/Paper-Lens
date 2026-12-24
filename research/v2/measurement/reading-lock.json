@@ -1,0 +1,11 @@
+{
+  "labels": "adce3f1b5703f048d247697cc33f4c73d4a4176c609bf18d7ae1e7b169ab042c",
+  "candidate": "f0675d33fd8088ac815d7e537a075a4b3f51f1291a218e52140be64af09ea117",
+  "n": 20,
+  "counts": {
+    "present": 266,
+    "absent": 54
+  },
+  "model": "gpt-6.3-astra",
+  "scope": "One developer annotated displayed sentences before seeing either output on these excerpts."
+}

@@ -1,0 +1,34 @@
+{
+  "requests": "73d929811f06d3a7dc9b7494fd78af12b59a343f30bcf8cd79a6baed1589faa2",
+  "results": "9bb3de71908edcd3728ed468da2bb74231b2c3ddde6c7d6487e9be48156937f0",
+  "times": {
+    "desklib": {
+      "component": "desklib",
+      "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "minutes": 6.41506666666634,
+      "inputs": 54641,
+      "setup": [
+        17.514999999955762
+      ],
+      "ms": 7.044234183122206,
+      "clipped": 0
+    },
+    "luca": {
+      "component": "luca",
+      "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+      "device": "cuda",
+      "precision": "fp16",
+      "torch": "2.8.0+cu126",
+      "minutes": 8.533583333332595,
+      "inputs": 54641,
+      "setup": [
+        13.39100000000326
+      ],
+      "ms": 9.370527625774708,
+      "clipped": 0
+    }
+  }
+}

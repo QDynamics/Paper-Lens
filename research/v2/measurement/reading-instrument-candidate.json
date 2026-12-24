@@ -1,0 +1,5613 @@
+{
+  "overall": {
+    "questions": 320,
+    "answerable": 266,
+    "first": 184,
+    "top3": 203,
+    "absent": 54,
+    "abstained": 49,
+    "falseLinks": 5
+  },
+  "role": {
+    "abstract": {
+      "questions": 140,
+      "answerable": 124,
+      "first": 94,
+      "top3": 101,
+      "absent": 16,
+      "abstained": 13,
+      "falseLinks": 3
+    },
+    "introduction": {
+      "questions": 100,
+      "answerable": 77,
+      "first": 55,
+      "top3": 59,
+      "absent": 23,
+      "abstained": 22,
+      "falseLinks": 1
+    },
+    "figure": {
+      "questions": 80,
+      "answerable": 65,
+      "first": 35,
+      "top3": 43,
+      "absent": 15,
+      "abstained": 14,
+      "falseLinks": 1
+    }
+  },
+  "question": {
+    "Question": {
+      "questions": 20,
+      "answerable": 15,
+      "first": 6,
+      "top3": 8,
+      "absent": 5,
+      "abstained": 5,
+      "falseLinks": 0
+    },
+    "Method": {
+      "questions": 20,
+      "answerable": 20,
+      "first": 17,
+      "top3": 17,
+      "absent": 0,
+      "abstained": 0,
+      "falseLinks": 0
+    },
+    "Mechanism": {
+      "questions": 40,
+      "answerable": 39,
+      "first": 28,
+      "top3": 32,
+      "absent": 1,
+      "abstained": 0,
+      "falseLinks": 1
+    },
+    "Baseline": {
+      "questions": 20,
+      "answerable": 16,
+      "first": 9,
+      "top3": 11,
+      "absent": 4,
+      "abstained": 3,
+      "falseLinks": 1
+    },
+    "Quantitative result": {
+      "questions": 20,
+      "answerable": 13,
+      "first": 13,
+      "top3": 13,
+      "absent": 7,
+      "abstained": 5,
+      "falseLinks": 2
+    },
+    "Scope": {
+      "questions": 20,
+      "answerable": 20,
+      "first": 18,
+      "top3": 18,
+      "absent": 0,
+      "abstained": 0,
+      "falseLinks": 0
+    },
+    "Result": {
+      "questions": 20,
+      "answerable": 20,
+      "first": 17,
+      "top3": 19,
+      "absent": 0,
+      "abstained": 0,
+      "falseLinks": 0
+    },
+    "Prior work": {
+      "questions": 20,
+      "answerable": 20,
+      "first": 17,
+      "top3": 18,
+      "absent": 0,
+      "abstained": 0,
+      "falseLinks": 0
+    },
+    "Gap": {
+      "questions": 20,
+      "answerable": 16,
+      "first": 9,
+      "top3": 9,
+      "absent": 4,
+      "abstained": 4,
+      "falseLinks": 0
+    },
+    "Limitation": {
+      "questions": 20,
+      "answerable": 19,
+      "first": 12,
+      "top3": 12,
+      "absent": 1,
+      "abstained": 1,
+      "falseLinks": 0
+    },
+    "Contribution": {
+      "questions": 20,
+      "answerable": 3,
+      "first": 3,
+      "top3": 3,
+      "absent": 17,
+      "abstained": 17,
+      "falseLinks": 0
+    },
+    "Observation": {
+      "questions": 20,
+      "answerable": 19,
+      "first": 14,
+      "top3": 19,
+      "absent": 1,
+      "abstained": 0,
+      "falseLinks": 1
+    },
+    "Comparison": {
+      "questions": 20,
+      "answerable": 18,
+      "first": 10,
+      "top3": 12,
+      "absent": 2,
+      "abstained": 2,
+      "falseLinks": 0
+    },
+    "Interpretation": {
+      "questions": 20,
+      "answerable": 17,
+      "first": 7,
+      "top3": 8,
+      "absent": 3,
+      "abstained": 3,
+      "falseLinks": 0
+    },
+    "Causal claim": {
+      "questions": 20,
+      "answerable": 11,
+      "first": 4,
+      "top3": 4,
+      "absent": 9,
+      "abstained": 9,
+      "falseLinks": 0
+    }
+  },
+  "rows": [
+    {
+      "paper": "PMC6411987",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        2,
+        7
+      ],
+      "found": [
+        2
+      ],
+      "digest": "44c69d58f4f2a1edca98071d6c939d123a5e8bfabf661edb7644faa2e0014bc0",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        3,
+        4,
+        8
+      ],
+      "found": [
+        3,
+        8
+      ],
+      "digest": "44c69d58f4f2a1edca98071d6c939d123a5e8bfabf661edb7644faa2e0014bc0",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        4,
+        6
+      ],
+      "found": [
+        1,
+        2,
+        7
+      ],
+      "digest": "44c69d58f4f2a1edca98071d6c939d123a5e8bfabf661edb7644faa2e0014bc0",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        2,
+        3,
+        8
+      ],
+      "found": [
+        3,
+        5
+      ],
+      "digest": "44c69d58f4f2a1edca98071d6c939d123a5e8bfabf661edb7644faa2e0014bc0",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        3,
+        5,
+        8
+      ],
+      "found": [
+        5,
+        3,
+        8
+      ],
+      "digest": "44c69d58f4f2a1edca98071d6c939d123a5e8bfabf661edb7644faa2e0014bc0",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "found": [
+        8,
+        3,
+        4,
+        1
+      ],
+      "digest": "44c69d58f4f2a1edca98071d6c939d123a5e8bfabf661edb7644faa2e0014bc0",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        3,
+        5,
+        8
+      ],
+      "found": [
+        5,
+        3,
+        8,
+        4,
+        7
+      ],
+      "digest": "44c69d58f4f2a1edca98071d6c939d123a5e8bfabf661edb7644faa2e0014bc0",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        2,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        2
+      ],
+      "digest": "259b7c1e5d1d15497ba1567a0a0defb8ce6cafcffa854a41fe6e3f09bbd534ed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "found": [
+        5,
+        7,
+        8,
+        3
+      ],
+      "digest": "259b7c1e5d1d15497ba1567a0a0defb8ce6cafcffa854a41fe6e3f09bbd534ed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "found": [
+        7,
+        8,
+        3,
+        5
+      ],
+      "digest": "259b7c1e5d1d15497ba1567a0a0defb8ce6cafcffa854a41fe6e3f09bbd534ed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        7,
+        8
+      ],
+      "found": [
+        7
+      ],
+      "digest": "259b7c1e5d1d15497ba1567a0a0defb8ce6cafcffa854a41fe6e3f09bbd534ed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "259b7c1e5d1d15497ba1567a0a0defb8ce6cafcffa854a41fe6e3f09bbd534ed",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        1,
+        4,
+        5,
+        6,
+        2,
+        3
+      ],
+      "digest": "cb161e18f251e21f893b6c284446bbc0732be0a5315382a689315eed1870b245",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        2,
+        5,
+        6
+      ],
+      "found": [
+        6,
+        2,
+        5
+      ],
+      "digest": "cb161e18f251e21f893b6c284446bbc0732be0a5315382a689315eed1870b245",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [],
+      "digest": "cb161e18f251e21f893b6c284446bbc0732be0a5315382a689315eed1870b245",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6411987",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        4,
+        6
+      ],
+      "found": [],
+      "digest": "cb161e18f251e21f893b6c284446bbc0732be0a5315382a689315eed1870b245",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        1,
+        4
+      ],
+      "found": [
+        7,
+        4
+      ],
+      "digest": "ca670b813515b8f11f0c8bc0385de1eea1ac78a47ca8c9b2465ea75807f4a210",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        1,
+        2,
+        3,
+        6,
+        8,
+        11
+      ],
+      "found": [
+        1
+      ],
+      "digest": "ca670b813515b8f11f0c8bc0385de1eea1ac78a47ca8c9b2465ea75807f4a210",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        2,
+        6
+      ],
+      "found": [
+        2,
+        6,
+        8,
+        1
+      ],
+      "digest": "ca670b813515b8f11f0c8bc0385de1eea1ac78a47ca8c9b2465ea75807f4a210",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        4,
+        6,
+        7
+      ],
+      "found": [
+        11,
+        4,
+        10,
+        2,
+        7
+      ],
+      "digest": "ca670b813515b8f11f0c8bc0385de1eea1ac78a47ca8c9b2465ea75807f4a210",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        5,
+        10,
+        11
+      ],
+      "found": [
+        10,
+        11,
+        5,
+        8,
+        9
+      ],
+      "digest": "ca670b813515b8f11f0c8bc0385de1eea1ac78a47ca8c9b2465ea75807f4a210",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        1,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11
+      ],
+      "found": [
+        10
+      ],
+      "digest": "ca670b813515b8f11f0c8bc0385de1eea1ac78a47ca8c9b2465ea75807f4a210",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        4,
+        5,
+        7,
+        10,
+        11
+      ],
+      "found": [
+        10,
+        11,
+        5,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "digest": "ca670b813515b8f11f0c8bc0385de1eea1ac78a47ca8c9b2465ea75807f4a210",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        7,
+        8
+      ],
+      "found": [
+        4
+      ],
+      "digest": "a3784d087ebcda2340bad38a7c29f59d2d32e5114027072631e3e244c91cb973",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        5
+      ],
+      "found": [],
+      "digest": "a3784d087ebcda2340bad38a7c29f59d2d32e5114027072631e3e244c91cb973",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        4,
+        7,
+        8
+      ],
+      "found": [
+        4
+      ],
+      "digest": "a3784d087ebcda2340bad38a7c29f59d2d32e5114027072631e3e244c91cb973",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [],
+      "found": [
+        2
+      ],
+      "digest": "a3784d087ebcda2340bad38a7c29f59d2d32e5114027072631e3e244c91cb973",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [
+        5,
+        6
+      ],
+      "found": [
+        5
+      ],
+      "digest": "a3784d087ebcda2340bad38a7c29f59d2d32e5114027072631e3e244c91cb973",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        5,
+        2,
+        1
+      ],
+      "digest": "3e297f2cc4b0d9b0f92ce692655222cf5d25c1add03b5fa45e3513c9e6acb949",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        5
+      ],
+      "found": [],
+      "digest": "3e297f2cc4b0d9b0f92ce692655222cf5d25c1add03b5fa45e3513c9e6acb949",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        6
+      ],
+      "found": [
+        6,
+        5
+      ],
+      "digest": "3e297f2cc4b0d9b0f92ce692655222cf5d25c1add03b5fa45e3513c9e6acb949",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC4883295",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [],
+      "found": [],
+      "digest": "3e297f2cc4b0d9b0f92ce692655222cf5d25c1add03b5fa45e3513c9e6acb949",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [],
+      "found": [],
+      "digest": "27fff0c5a521c502012c6f0ee4c2d84ec44953a3c6fcaa576d2c6f30484e13f7",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        1,
+        2,
+        3
+      ],
+      "found": [
+        2,
+        3,
+        1
+      ],
+      "digest": "27fff0c5a521c502012c6f0ee4c2d84ec44953a3c6fcaa576d2c6f30484e13f7",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        2
+      ],
+      "found": [],
+      "digest": "27fff0c5a521c502012c6f0ee4c2d84ec44953a3c6fcaa576d2c6f30484e13f7",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [],
+      "found": [],
+      "digest": "27fff0c5a521c502012c6f0ee4c2d84ec44953a3c6fcaa576d2c6f30484e13f7",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        3
+      ],
+      "found": [
+        3
+      ],
+      "digest": "27fff0c5a521c502012c6f0ee4c2d84ec44953a3c6fcaa576d2c6f30484e13f7",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        2,
+        3
+      ],
+      "found": [
+        3
+      ],
+      "digest": "27fff0c5a521c502012c6f0ee4c2d84ec44953a3c6fcaa576d2c6f30484e13f7",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        3
+      ],
+      "found": [
+        3
+      ],
+      "digest": "27fff0c5a521c502012c6f0ee4c2d84ec44953a3c6fcaa576d2c6f30484e13f7",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        2,
+        8,
+        1,
+        3,
+        4,
+        5,
+        7
+      ],
+      "digest": "e644b6bd7305cf5891461029f3756d838139f500fc36844042abce9c2f8d9f90",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        6
+      ],
+      "found": [
+        2
+      ],
+      "digest": "e644b6bd7305cf5891461029f3756d838139f500fc36844042abce9c2f8d9f90",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        6,
+        7
+      ],
+      "found": [
+        2
+      ],
+      "digest": "e644b6bd7305cf5891461029f3756d838139f500fc36844042abce9c2f8d9f90",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        4,
+        6,
+        7
+      ],
+      "digest": "e644b6bd7305cf5891461029f3756d838139f500fc36844042abce9c2f8d9f90",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "e644b6bd7305cf5891461029f3756d838139f500fc36844042abce9c2f8d9f90",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        2,
+        3,
+        4,
+        5,
+        1
+      ],
+      "digest": "2e15a329589912d073387bd09857dff0c7e21e3b6a9d59de2d8a91d88913dfd9",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        2
+      ],
+      "found": [
+        6
+      ],
+      "digest": "2e15a329589912d073387bd09857dff0c7e21e3b6a9d59de2d8a91d88913dfd9",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        4,
+        6
+      ],
+      "found": [
+        4
+      ],
+      "digest": "2e15a329589912d073387bd09857dff0c7e21e3b6a9d59de2d8a91d88913dfd9",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5375841",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        3,
+        4,
+        6
+      ],
+      "found": [],
+      "digest": "2e15a329589912d073387bd09857dff0c7e21e3b6a9d59de2d8a91d88913dfd9",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [],
+      "found": [],
+      "digest": "ef7dd2db6dcb649ac1b0d558aad643e62d7bd60557ce2d79139ce77d3e8b311c",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "found": [
+        5
+      ],
+      "digest": "ef7dd2db6dcb649ac1b0d558aad643e62d7bd60557ce2d79139ce77d3e8b311c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        4,
+        5
+      ],
+      "found": [
+        4,
+        5,
+        1,
+        2,
+        3,
+        6
+      ],
+      "digest": "ef7dd2db6dcb649ac1b0d558aad643e62d7bd60557ce2d79139ce77d3e8b311c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [],
+      "found": [
+        6
+      ],
+      "digest": "ef7dd2db6dcb649ac1b0d558aad643e62d7bd60557ce2d79139ce77d3e8b311c",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "found": [
+        3,
+        6,
+        2,
+        1
+      ],
+      "digest": "ef7dd2db6dcb649ac1b0d558aad643e62d7bd60557ce2d79139ce77d3e8b311c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "found": [
+        6,
+        3,
+        2,
+        1
+      ],
+      "digest": "ef7dd2db6dcb649ac1b0d558aad643e62d7bd60557ce2d79139ce77d3e8b311c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "found": [
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "digest": "ef7dd2db6dcb649ac1b0d558aad643e62d7bd60557ce2d79139ce77d3e8b311c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        3,
+        1,
+        7,
+        8
+      ],
+      "digest": "0e9fcaebf5729f2ceef039997d2ec790b9fcf5a5ccd6250c1f09afe22b57f702",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        2,
+        3
+      ],
+      "found": [
+        3,
+        4
+      ],
+      "digest": "0e9fcaebf5729f2ceef039997d2ec790b9fcf5a5ccd6250c1f09afe22b57f702",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        3
+      ],
+      "found": [
+        3,
+        4
+      ],
+      "digest": "0e9fcaebf5729f2ceef039997d2ec790b9fcf5a5ccd6250c1f09afe22b57f702",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "found": [
+        3,
+        4,
+        6
+      ],
+      "digest": "0e9fcaebf5729f2ceef039997d2ec790b9fcf5a5ccd6250c1f09afe22b57f702",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "0e9fcaebf5729f2ceef039997d2ec790b9fcf5a5ccd6250c1f09afe22b57f702",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "found": [
+        1,
+        2,
+        3
+      ],
+      "digest": "b3e48d893d9326e3a25e3b290f96675973e2f77327ec60cd870c681dcaf817da",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        4,
+        5
+      ],
+      "found": [
+        4
+      ],
+      "digest": "b3e48d893d9326e3a25e3b290f96675973e2f77327ec60cd870c681dcaf817da",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        2,
+        3,
+        6
+      ],
+      "found": [
+        3
+      ],
+      "digest": "b3e48d893d9326e3a25e3b290f96675973e2f77327ec60cd870c681dcaf817da",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6562409",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [],
+      "found": [],
+      "digest": "b3e48d893d9326e3a25e3b290f96675973e2f77327ec60cd870c681dcaf817da",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        3
+      ],
+      "found": [],
+      "digest": "122eda7341807d8167e03dbcdb4c2addc3a8406888c90532427828e9dece78ff",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        4
+      ],
+      "digest": "122eda7341807d8167e03dbcdb4c2addc3a8406888c90532427828e9dece78ff",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        3,
+        6
+      ],
+      "found": [
+        3
+      ],
+      "digest": "122eda7341807d8167e03dbcdb4c2addc3a8406888c90532427828e9dece78ff",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        8
+      ],
+      "found": [
+        8
+      ],
+      "digest": "122eda7341807d8167e03dbcdb4c2addc3a8406888c90532427828e9dece78ff",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        6,
+        7
+      ],
+      "found": [
+        7,
+        4,
+        6,
+        2
+      ],
+      "digest": "122eda7341807d8167e03dbcdb4c2addc3a8406888c90532427828e9dece78ff",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "found": [
+        4,
+        9,
+        3
+      ],
+      "digest": "122eda7341807d8167e03dbcdb4c2addc3a8406888c90532427828e9dece78ff",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        6,
+        7,
+        8
+      ],
+      "found": [
+        7,
+        4,
+        8,
+        6
+      ],
+      "digest": "122eda7341807d8167e03dbcdb4c2addc3a8406888c90532427828e9dece78ff",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        2,
+        4,
+        8,
+        1,
+        3,
+        7
+      ],
+      "digest": "76496c07ceabf91e51bfdf1644040f93721cce3352d3264fa46a505cce161aed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        4,
+        8
+      ],
+      "found": [
+        4
+      ],
+      "digest": "76496c07ceabf91e51bfdf1644040f93721cce3352d3264fa46a505cce161aed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        4
+      ],
+      "digest": "76496c07ceabf91e51bfdf1644040f93721cce3352d3264fa46a505cce161aed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "found": [
+        4,
+        5,
+        7
+      ],
+      "digest": "76496c07ceabf91e51bfdf1644040f93721cce3352d3264fa46a505cce161aed",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "76496c07ceabf91e51bfdf1644040f93721cce3352d3264fa46a505cce161aed",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "digest": "97258106c8a5f4f3a61e3c6584b4af4568e7385ee3f676794fa5977ba218f389",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [],
+      "found": [],
+      "digest": "97258106c8a5f4f3a61e3c6584b4af4568e7385ee3f676794fa5977ba218f389",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        3,
+        4
+      ],
+      "found": [],
+      "digest": "97258106c8a5f4f3a61e3c6584b4af4568e7385ee3f676794fa5977ba218f389",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8434403",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [],
+      "found": [],
+      "digest": "97258106c8a5f4f3a61e3c6584b4af4568e7385ee3f676794fa5977ba218f389",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [],
+      "found": [],
+      "digest": "6c716961bd635b0efe898e8dc1db17a7d5900f0633e342cf4be172d51218ac0c",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        1,
+        2
+      ],
+      "found": [
+        1,
+        3
+      ],
+      "digest": "6c716961bd635b0efe898e8dc1db17a7d5900f0633e342cf4be172d51218ac0c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        2
+      ],
+      "found": [
+        2
+      ],
+      "digest": "6c716961bd635b0efe898e8dc1db17a7d5900f0633e342cf4be172d51218ac0c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [],
+      "found": [],
+      "digest": "6c716961bd635b0efe898e8dc1db17a7d5900f0633e342cf4be172d51218ac0c",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [],
+      "found": [],
+      "digest": "6c716961bd635b0efe898e8dc1db17a7d5900f0633e342cf4be172d51218ac0c",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        1,
+        2
+      ],
+      "found": [
+        1,
+        2
+      ],
+      "digest": "6c716961bd635b0efe898e8dc1db17a7d5900f0633e342cf4be172d51218ac0c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        2
+      ],
+      "found": [
+        1,
+        3
+      ],
+      "digest": "6c716961bd635b0efe898e8dc1db17a7d5900f0633e342cf4be172d51218ac0c",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "digest": "0bcbc7d0156fcea87c522de1e073fa6af4df372edc4f6e881e24edd0be9c96e5",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [],
+      "found": [],
+      "digest": "0bcbc7d0156fcea87c522de1e073fa6af4df372edc4f6e881e24edd0be9c96e5",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        5,
+        6,
+        7
+      ],
+      "found": [],
+      "digest": "0bcbc7d0156fcea87c522de1e073fa6af4df372edc4f6e881e24edd0be9c96e5",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        5,
+        6,
+        7
+      ],
+      "found": [
+        5,
+        7,
+        4,
+        3
+      ],
+      "digest": "0bcbc7d0156fcea87c522de1e073fa6af4df372edc4f6e881e24edd0be9c96e5",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [
+        3
+      ],
+      "found": [
+        3
+      ],
+      "digest": "0bcbc7d0156fcea87c522de1e073fa6af4df372edc4f6e881e24edd0be9c96e5",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        3,
+        5,
+        1,
+        4
+      ],
+      "digest": "534e29543b94648d82b012a44df2059868c903e82fe14cabfb89d2ffaaaa8ab2",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        2
+      ],
+      "found": [
+        2
+      ],
+      "digest": "534e29543b94648d82b012a44df2059868c903e82fe14cabfb89d2ffaaaa8ab2",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        3,
+        6
+      ],
+      "found": [
+        4
+      ],
+      "digest": "534e29543b94648d82b012a44df2059868c903e82fe14cabfb89d2ffaaaa8ab2",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC7118124",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        6
+      ],
+      "found": [
+        6
+      ],
+      "digest": "534e29543b94648d82b012a44df2059868c903e82fe14cabfb89d2ffaaaa8ab2",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        1
+      ],
+      "found": [],
+      "digest": "1fa172f208155709b54512462facb68cd6f28eff0694b7519b3abaf5b8ef1de4",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        1,
+        2
+      ],
+      "found": [
+        1
+      ],
+      "digest": "1fa172f208155709b54512462facb68cd6f28eff0694b7519b3abaf5b8ef1de4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        2,
+        3
+      ],
+      "found": [
+        3,
+        2,
+        1
+      ],
+      "digest": "1fa172f208155709b54512462facb68cd6f28eff0694b7519b3abaf5b8ef1de4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        1,
+        3
+      ],
+      "found": [],
+      "digest": "1fa172f208155709b54512462facb68cd6f28eff0694b7519b3abaf5b8ef1de4",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [],
+      "found": [],
+      "digest": "1fa172f208155709b54512462facb68cd6f28eff0694b7519b3abaf5b8ef1de4",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        1,
+        3
+      ],
+      "found": [
+        1,
+        3
+      ],
+      "digest": "1fa172f208155709b54512462facb68cd6f28eff0694b7519b3abaf5b8ef1de4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        1,
+        3
+      ],
+      "found": [
+        2,
+        3,
+        1
+      ],
+      "digest": "1fa172f208155709b54512462facb68cd6f28eff0694b7519b3abaf5b8ef1de4",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        3,
+        7,
+        6
+      ],
+      "digest": "dadea38bca657a1fdba45b658d2335b0f7d362712346493d7e0b033858c07376",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        7,
+        8
+      ],
+      "found": [],
+      "digest": "dadea38bca657a1fdba45b658d2335b0f7d362712346493d7e0b033858c07376",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        7
+      ],
+      "found": [],
+      "digest": "dadea38bca657a1fdba45b658d2335b0f7d362712346493d7e0b033858c07376",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        2,
+        5
+      ],
+      "found": [
+        4,
+        8,
+        3,
+        6
+      ],
+      "digest": "dadea38bca657a1fdba45b658d2335b0f7d362712346493d7e0b033858c07376",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [
+        4,
+        8
+      ],
+      "found": [
+        4
+      ],
+      "digest": "dadea38bca657a1fdba45b658d2335b0f7d362712346493d7e0b033858c07376",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [],
+      "found": [
+        6
+      ],
+      "digest": "a62e4b6ec19338597250b81f8044bdacdeda47cb49b00d7a9871a2ddc22b6c5c",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        5,
+        6
+      ],
+      "found": [
+        2,
+        6
+      ],
+      "digest": "a62e4b6ec19338597250b81f8044bdacdeda47cb49b00d7a9871a2ddc22b6c5c",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        4,
+        5,
+        3
+      ],
+      "digest": "a62e4b6ec19338597250b81f8044bdacdeda47cb49b00d7a9871a2ddc22b6c5c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9218127",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [],
+      "found": [],
+      "digest": "a62e4b6ec19338597250b81f8044bdacdeda47cb49b00d7a9871a2ddc22b6c5c",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        1,
+        2
+      ],
+      "found": [],
+      "digest": "97caf5bea04f01d38d6d24e6e9df1f233808bdab01e9426f0d07962889637d63",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        2,
+        5
+      ],
+      "found": [
+        2,
+        5
+      ],
+      "digest": "97caf5bea04f01d38d6d24e6e9df1f233808bdab01e9426f0d07962889637d63",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "found": [
+        3,
+        4,
+        6,
+        5
+      ],
+      "digest": "97caf5bea04f01d38d6d24e6e9df1f233808bdab01e9426f0d07962889637d63",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        3
+      ],
+      "found": [],
+      "digest": "97caf5bea04f01d38d6d24e6e9df1f233808bdab01e9426f0d07962889637d63",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [],
+      "found": [],
+      "digest": "97caf5bea04f01d38d6d24e6e9df1f233808bdab01e9426f0d07962889637d63",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "found": [
+        4
+      ],
+      "digest": "97caf5bea04f01d38d6d24e6e9df1f233808bdab01e9426f0d07962889637d63",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        3,
+        4,
+        6
+      ],
+      "found": [
+        4,
+        6,
+        3
+      ],
+      "digest": "97caf5bea04f01d38d6d24e6e9df1f233808bdab01e9426f0d07962889637d63",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        1,
+        6,
+        7,
+        8,
+        2,
+        3,
+        4
+      ],
+      "digest": "cb0af38f917a968b4b986e45f4a0f732fb585a84270bea2211d3ac9a5ba3f252",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        4,
+        5
+      ],
+      "digest": "cb0af38f917a968b4b986e45f4a0f732fb585a84270bea2211d3ac9a5ba3f252",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        4,
+        5
+      ],
+      "digest": "cb0af38f917a968b4b986e45f4a0f732fb585a84270bea2211d3ac9a5ba3f252",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        7
+      ],
+      "digest": "cb0af38f917a968b4b986e45f4a0f732fb585a84270bea2211d3ac9a5ba3f252",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "cb0af38f917a968b4b986e45f4a0f732fb585a84270bea2211d3ac9a5ba3f252",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "found": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "digest": "7781e640a6ecb95fcdd80e636118ec0fd4a0be9f39f3dfb1acb7b5444cb66359",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        1,
+        3
+      ],
+      "found": [
+        4,
+        2,
+        1
+      ],
+      "digest": "7781e640a6ecb95fcdd80e636118ec0fd4a0be9f39f3dfb1acb7b5444cb66359",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [],
+      "found": [],
+      "digest": "7781e640a6ecb95fcdd80e636118ec0fd4a0be9f39f3dfb1acb7b5444cb66359",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9370496",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [],
+      "found": [],
+      "digest": "7781e640a6ecb95fcdd80e636118ec0fd4a0be9f39f3dfb1acb7b5444cb66359",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        1,
+        2,
+        3
+      ],
+      "found": [
+        3
+      ],
+      "digest": "ba070ab4e09726e4f599325593ad6d30eb1bb86d12befda21250c606fae09d03",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        2,
+        3
+      ],
+      "found": [],
+      "digest": "ba070ab4e09726e4f599325593ad6d30eb1bb86d12befda21250c606fae09d03",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        4
+      ],
+      "found": [
+        3
+      ],
+      "digest": "ba070ab4e09726e4f599325593ad6d30eb1bb86d12befda21250c606fae09d03",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        2,
+        3
+      ],
+      "found": [
+        3,
+        2
+      ],
+      "digest": "ba070ab4e09726e4f599325593ad6d30eb1bb86d12befda21250c606fae09d03",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [],
+      "found": [
+        2
+      ],
+      "digest": "ba070ab4e09726e4f599325593ad6d30eb1bb86d12befda21250c606fae09d03",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        2,
+        3,
+        4
+      ],
+      "found": [
+        4,
+        3
+      ],
+      "digest": "ba070ab4e09726e4f599325593ad6d30eb1bb86d12befda21250c606fae09d03",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        4
+      ],
+      "found": [
+        3,
+        4
+      ],
+      "digest": "ba070ab4e09726e4f599325593ad6d30eb1bb86d12befda21250c606fae09d03",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        4,
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "digest": "9116f4fed6774a3296c78c4d255bbdc8904ba726186b9c216abda1f48cb56f9d",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        2,
+        7,
+        8
+      ],
+      "found": [
+        7,
+        2
+      ],
+      "digest": "9116f4fed6774a3296c78c4d255bbdc8904ba726186b9c216abda1f48cb56f9d",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        2,
+        7,
+        8
+      ],
+      "found": [
+        7,
+        2
+      ],
+      "digest": "9116f4fed6774a3296c78c4d255bbdc8904ba726186b9c216abda1f48cb56f9d",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        3,
+        4,
+        6
+      ],
+      "found": [],
+      "digest": "9116f4fed6774a3296c78c4d255bbdc8904ba726186b9c216abda1f48cb56f9d",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "9116f4fed6774a3296c78c4d255bbdc8904ba726186b9c216abda1f48cb56f9d",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        2,
+        4,
+        6
+      ],
+      "found": [
+        2,
+        4,
+        6
+      ],
+      "digest": "db444ac08a3510f77be07c39572f7f618879f98b79478cc1e7d6df30ccf5eb0d",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        3,
+        4,
+        5
+      ],
+      "found": [
+        4,
+        3,
+        5
+      ],
+      "digest": "db444ac08a3510f77be07c39572f7f618879f98b79478cc1e7d6df30ccf5eb0d",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        3
+      ],
+      "found": [],
+      "digest": "db444ac08a3510f77be07c39572f7f618879f98b79478cc1e7d6df30ccf5eb0d",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC5753057",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        3
+      ],
+      "found": [],
+      "digest": "db444ac08a3510f77be07c39572f7f618879f98b79478cc1e7d6df30ccf5eb0d",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        2,
+        9
+      ],
+      "found": [
+        2,
+        9
+      ],
+      "digest": "441ff8d9ea59a87436db44e37ac84db450371541dc233d575d38d618555b3c8c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        3,
+        4,
+        5,
+        10
+      ],
+      "found": [
+        6
+      ],
+      "digest": "441ff8d9ea59a87436db44e37ac84db450371541dc233d575d38d618555b3c8c",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        10
+      ],
+      "found": [
+        2,
+        6,
+        7,
+        10,
+        5,
+        9,
+        4
+      ],
+      "digest": "441ff8d9ea59a87436db44e37ac84db450371541dc233d575d38d618555b3c8c",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        7
+      ],
+      "found": [
+        5,
+        6
+      ],
+      "digest": "441ff8d9ea59a87436db44e37ac84db450371541dc233d575d38d618555b3c8c",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        6
+      ],
+      "found": [
+        6
+      ],
+      "digest": "441ff8d9ea59a87436db44e37ac84db450371541dc233d575d38d618555b3c8c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        5,
+        6,
+        7
+      ],
+      "found": [
+        10
+      ],
+      "digest": "441ff8d9ea59a87436db44e37ac84db450371541dc233d575d38d618555b3c8c",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "found": [
+        10,
+        3,
+        8,
+        6
+      ],
+      "digest": "441ff8d9ea59a87436db44e37ac84db450371541dc233d575d38d618555b3c8c",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "found": [
+        2
+      ],
+      "digest": "da8216dca4839ec45996fa22bc9c609a22e5d32f07b3b1b37f0cdb6da9bb24ac",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        2,
+        6
+      ],
+      "found": [
+        2,
+        8
+      ],
+      "digest": "da8216dca4839ec45996fa22bc9c609a22e5d32f07b3b1b37f0cdb6da9bb24ac",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        2,
+        6,
+        8
+      ],
+      "found": [
+        8,
+        1,
+        7,
+        2
+      ],
+      "digest": "da8216dca4839ec45996fa22bc9c609a22e5d32f07b3b1b37f0cdb6da9bb24ac",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        4,
+        7
+      ],
+      "found": [
+        1,
+        4
+      ],
+      "digest": "da8216dca4839ec45996fa22bc9c609a22e5d32f07b3b1b37f0cdb6da9bb24ac",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "da8216dca4839ec45996fa22bc9c609a22e5d32f07b3b1b37f0cdb6da9bb24ac",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "digest": "28ee27383c557dc67ddc3d58c4a345d57ceaf0d15666360f1a9ab4f999207a41",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [],
+      "found": [],
+      "digest": "28ee27383c557dc67ddc3d58c4a345d57ceaf0d15666360f1a9ab4f999207a41",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        4,
+        6
+      ],
+      "found": [],
+      "digest": "28ee27383c557dc67ddc3d58c4a345d57ceaf0d15666360f1a9ab4f999207a41",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8748738",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        4,
+        6
+      ],
+      "found": [
+        6
+      ],
+      "digest": "28ee27383c557dc67ddc3d58c4a345d57ceaf0d15666360f1a9ab4f999207a41",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        2
+      ],
+      "found": [],
+      "digest": "43b83ee3be4ec5ae9c49f36dc371792c6fb9d2d8c1bf391f019584bcefa05731",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        2
+      ],
+      "found": [
+        2,
+        4
+      ],
+      "digest": "43b83ee3be4ec5ae9c49f36dc371792c6fb9d2d8c1bf391f019584bcefa05731",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "found": [
+        1,
+        5
+      ],
+      "digest": "43b83ee3be4ec5ae9c49f36dc371792c6fb9d2d8c1bf391f019584bcefa05731",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        5,
+        6
+      ],
+      "found": [
+        5
+      ],
+      "digest": "43b83ee3be4ec5ae9c49f36dc371792c6fb9d2d8c1bf391f019584bcefa05731",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        4
+      ],
+      "found": [
+        4
+      ],
+      "digest": "43b83ee3be4ec5ae9c49f36dc371792c6fb9d2d8c1bf391f019584bcefa05731",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        2,
+        4
+      ],
+      "found": [
+        4,
+        2,
+        3
+      ],
+      "digest": "43b83ee3be4ec5ae9c49f36dc371792c6fb9d2d8c1bf391f019584bcefa05731",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        4,
+        7,
+        3,
+        5,
+        2
+      ],
+      "digest": "43b83ee3be4ec5ae9c49f36dc371792c6fb9d2d8c1bf391f019584bcefa05731",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        3,
+        2,
+        8,
+        1
+      ],
+      "digest": "51d1b8926b47fe351ba551cbbe3a9c44ced0ef8d6482a7d2434dbe4c72428c15",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        4,
+        8
+      ],
+      "found": [
+        4,
+        8
+      ],
+      "digest": "51d1b8926b47fe351ba551cbbe3a9c44ced0ef8d6482a7d2434dbe4c72428c15",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "found": [
+        4,
+        8
+      ],
+      "digest": "51d1b8926b47fe351ba551cbbe3a9c44ced0ef8d6482a7d2434dbe4c72428c15",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        6,
+        5
+      ],
+      "digest": "51d1b8926b47fe351ba551cbbe3a9c44ced0ef8d6482a7d2434dbe4c72428c15",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "51d1b8926b47fe351ba551cbbe3a9c44ced0ef8d6482a7d2434dbe4c72428c15",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "found": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "digest": "5a74cdf661523938023f6497119bc5d415f163406ca66c7942d04cd934714e54",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        2,
+        4,
+        6
+      ],
+      "found": [
+        2
+      ],
+      "digest": "5a74cdf661523938023f6497119bc5d415f163406ca66c7942d04cd934714e54",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [],
+      "found": [],
+      "digest": "5a74cdf661523938023f6497119bc5d415f163406ca66c7942d04cd934714e54",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8145501",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [],
+      "found": [],
+      "digest": "5a74cdf661523938023f6497119bc5d415f163406ca66c7942d04cd934714e54",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [],
+      "found": [],
+      "digest": "05c1264f459117d5baf9f107edbb513b981d3d621937a42c63a78136e0996779",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        2
+      ],
+      "found": [],
+      "digest": "05c1264f459117d5baf9f107edbb513b981d3d621937a42c63a78136e0996779",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        4
+      ],
+      "found": [
+        4,
+        2
+      ],
+      "digest": "05c1264f459117d5baf9f107edbb513b981d3d621937a42c63a78136e0996779",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        2,
+        3
+      ],
+      "found": [
+        5
+      ],
+      "digest": "05c1264f459117d5baf9f107edbb513b981d3d621937a42c63a78136e0996779",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        3,
+        5
+      ],
+      "found": [
+        5,
+        3
+      ],
+      "digest": "05c1264f459117d5baf9f107edbb513b981d3d621937a42c63a78136e0996779",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        2,
+        3,
+        4
+      ],
+      "found": [],
+      "digest": "05c1264f459117d5baf9f107edbb513b981d3d621937a42c63a78136e0996779",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        3,
+        4,
+        5
+      ],
+      "found": [
+        5,
+        3,
+        1
+      ],
+      "digest": "05c1264f459117d5baf9f107edbb513b981d3d621937a42c63a78136e0996779",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "found": [
+        4,
+        5,
+        6,
+        8,
+        1,
+        3,
+        7
+      ],
+      "digest": "2708bbfe26901386b270e3d279af656bf68b016cb05c508ebc153e0b50231346",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        7
+      ],
+      "found": [
+        7,
+        4
+      ],
+      "digest": "2708bbfe26901386b270e3d279af656bf68b016cb05c508ebc153e0b50231346",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        7,
+        8
+      ],
+      "found": [
+        7,
+        6,
+        4
+      ],
+      "digest": "2708bbfe26901386b270e3d279af656bf68b016cb05c508ebc153e0b50231346",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        8
+      ],
+      "found": [
+        8,
+        3
+      ],
+      "digest": "2708bbfe26901386b270e3d279af656bf68b016cb05c508ebc153e0b50231346",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "2708bbfe26901386b270e3d279af656bf68b016cb05c508ebc153e0b50231346",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "found": [
+        5,
+        2,
+        4
+      ],
+      "digest": "37a7a09baf3d82befdcb0e6aabe92864e2bc29da7aed288ea89f4f0babd759ba",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        2,
+        4,
+        5
+      ],
+      "found": [
+        5
+      ],
+      "digest": "37a7a09baf3d82befdcb0e6aabe92864e2bc29da7aed288ea89f4f0babd759ba",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        2,
+        5,
+        6
+      ],
+      "found": [
+        6
+      ],
+      "digest": "37a7a09baf3d82befdcb0e6aabe92864e2bc29da7aed288ea89f4f0babd759ba",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9416132",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        2,
+        5,
+        6
+      ],
+      "found": [
+        6
+      ],
+      "digest": "37a7a09baf3d82befdcb0e6aabe92864e2bc29da7aed288ea89f4f0babd759ba",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        1,
+        2
+      ],
+      "found": [],
+      "digest": "be04ed0d08e5dcaf2bde63b0f8310f5e45c390848bf59dadf22c95de7b6111d4",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        2,
+        3,
+        4
+      ],
+      "found": [
+        2,
+        7
+      ],
+      "digest": "be04ed0d08e5dcaf2bde63b0f8310f5e45c390848bf59dadf22c95de7b6111d4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        1,
+        7
+      ],
+      "found": [
+        1,
+        2,
+        4
+      ],
+      "digest": "be04ed0d08e5dcaf2bde63b0f8310f5e45c390848bf59dadf22c95de7b6111d4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        3
+      ],
+      "found": [
+        5,
+        3,
+        6,
+        4
+      ],
+      "digest": "be04ed0d08e5dcaf2bde63b0f8310f5e45c390848bf59dadf22c95de7b6111d4",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        5,
+        6
+      ],
+      "found": [
+        5,
+        6
+      ],
+      "digest": "be04ed0d08e5dcaf2bde63b0f8310f5e45c390848bf59dadf22c95de7b6111d4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        5,
+        7
+      ],
+      "digest": "be04ed0d08e5dcaf2bde63b0f8310f5e45c390848bf59dadf22c95de7b6111d4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        5,
+        6,
+        2
+      ],
+      "digest": "be04ed0d08e5dcaf2bde63b0f8310f5e45c390848bf59dadf22c95de7b6111d4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        8
+      ],
+      "digest": "c10f84911ebaf7deeb09c30e99bd31f61c1a6deeafd23de920bb0d144070c565",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        5,
+        8
+      ],
+      "found": [],
+      "digest": "c10f84911ebaf7deeb09c30e99bd31f61c1a6deeafd23de920bb0d144070c565",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        4,
+        5,
+        8
+      ],
+      "found": [
+        4
+      ],
+      "digest": "c10f84911ebaf7deeb09c30e99bd31f61c1a6deeafd23de920bb0d144070c565",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        5,
+        8
+      ],
+      "found": [
+        8,
+        2,
+        3
+      ],
+      "digest": "c10f84911ebaf7deeb09c30e99bd31f61c1a6deeafd23de920bb0d144070c565",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "c10f84911ebaf7deeb09c30e99bd31f61c1a6deeafd23de920bb0d144070c565",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        1,
+        2,
+        6
+      ],
+      "digest": "3ee5291aad822c46866dd1cadd5925b2634e999f885dafd4b960818ad812b0b4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        4
+      ],
+      "found": [
+        4
+      ],
+      "digest": "3ee5291aad822c46866dd1cadd5925b2634e999f885dafd4b960818ad812b0b4",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [],
+      "found": [],
+      "digest": "3ee5291aad822c46866dd1cadd5925b2634e999f885dafd4b960818ad812b0b4",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7181036",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [],
+      "found": [],
+      "digest": "3ee5291aad822c46866dd1cadd5925b2634e999f885dafd4b960818ad812b0b4",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        1
+      ],
+      "found": [
+        2
+      ],
+      "digest": "15c20e65444b1829ff24f29c7151ddf2ead8dea6acb05e0a6475be494ec2ccec",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        3
+      ],
+      "digest": "15c20e65444b1829ff24f29c7151ddf2ead8dea6acb05e0a6475be494ec2ccec",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        7
+      ],
+      "found": [
+        6
+      ],
+      "digest": "15c20e65444b1829ff24f29c7151ddf2ead8dea6acb05e0a6475be494ec2ccec",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [],
+      "found": [],
+      "digest": "15c20e65444b1829ff24f29c7151ddf2ead8dea6acb05e0a6475be494ec2ccec",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        5,
+        6
+      ],
+      "found": [
+        5,
+        6
+      ],
+      "digest": "15c20e65444b1829ff24f29c7151ddf2ead8dea6acb05e0a6475be494ec2ccec",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        3,
+        4
+      ],
+      "found": [
+        4,
+        7,
+        8
+      ],
+      "digest": "15c20e65444b1829ff24f29c7151ddf2ead8dea6acb05e0a6475be494ec2ccec",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        5,
+        6,
+        3,
+        7
+      ],
+      "digest": "15c20e65444b1829ff24f29c7151ddf2ead8dea6acb05e0a6475be494ec2ccec",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        4,
+        2,
+        3,
+        5,
+        6,
+        8,
+        1
+      ],
+      "digest": "242776f6d8ac40c5217bae0f282035c607fda4a705463edfadcb0ead31633937",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [],
+      "found": [],
+      "digest": "242776f6d8ac40c5217bae0f282035c607fda4a705463edfadcb0ead31633937",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        7,
+        8
+      ],
+      "found": [],
+      "digest": "242776f6d8ac40c5217bae0f282035c607fda4a705463edfadcb0ead31633937",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        2,
+        5,
+        8
+      ],
+      "found": [
+        2
+      ],
+      "digest": "242776f6d8ac40c5217bae0f282035c607fda4a705463edfadcb0ead31633937",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "242776f6d8ac40c5217bae0f282035c607fda4a705463edfadcb0ead31633937",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        2,
+        3,
+        4
+      ],
+      "found": [
+        1,
+        2,
+        4,
+        3
+      ],
+      "digest": "e0fac8804bd9458ff9713f9a62bea8ae99a2e96a74707c2fd6139ff5a68a3522",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        2,
+        3
+      ],
+      "found": [
+        2
+      ],
+      "digest": "e0fac8804bd9458ff9713f9a62bea8ae99a2e96a74707c2fd6139ff5a68a3522",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        3,
+        4
+      ],
+      "found": [
+        1
+      ],
+      "digest": "e0fac8804bd9458ff9713f9a62bea8ae99a2e96a74707c2fd6139ff5a68a3522",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC9572375",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [],
+      "found": [],
+      "digest": "e0fac8804bd9458ff9713f9a62bea8ae99a2e96a74707c2fd6139ff5a68a3522",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        2,
+        3
+      ],
+      "found": [
+        4,
+        2
+      ],
+      "digest": "9d945f61d2a6d9ede5c70b9c27c6517bdee8d9e539707a7eb6e2a76b611e76fd",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "found": [
+        3,
+        1,
+        4
+      ],
+      "digest": "9d945f61d2a6d9ede5c70b9c27c6517bdee8d9e539707a7eb6e2a76b611e76fd",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        2,
+        4
+      ],
+      "found": [
+        2,
+        1,
+        3
+      ],
+      "digest": "9d945f61d2a6d9ede5c70b9c27c6517bdee8d9e539707a7eb6e2a76b611e76fd",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        4
+      ],
+      "found": [],
+      "digest": "9d945f61d2a6d9ede5c70b9c27c6517bdee8d9e539707a7eb6e2a76b611e76fd",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [],
+      "found": [],
+      "digest": "9d945f61d2a6d9ede5c70b9c27c6517bdee8d9e539707a7eb6e2a76b611e76fd",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        1,
+        2,
+        4
+      ],
+      "found": [
+        2
+      ],
+      "digest": "9d945f61d2a6d9ede5c70b9c27c6517bdee8d9e539707a7eb6e2a76b611e76fd",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "found": [
+        3,
+        1
+      ],
+      "digest": "9d945f61d2a6d9ede5c70b9c27c6517bdee8d9e539707a7eb6e2a76b611e76fd",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "digest": "6204136763efdc4a12c82b0ce52bf053d27d6ecd8a1cdbe7d73f1314d3868018",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [],
+      "found": [],
+      "digest": "6204136763efdc4a12c82b0ce52bf053d27d6ecd8a1cdbe7d73f1314d3868018",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        3,
+        7
+      ],
+      "found": [],
+      "digest": "6204136763efdc4a12c82b0ce52bf053d27d6ecd8a1cdbe7d73f1314d3868018",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        6,
+        7,
+        8
+      ],
+      "found": [
+        6,
+        7
+      ],
+      "digest": "6204136763efdc4a12c82b0ce52bf053d27d6ecd8a1cdbe7d73f1314d3868018",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "6204136763efdc4a12c82b0ce52bf053d27d6ecd8a1cdbe7d73f1314d3868018",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "digest": "b28e9ffa7fa1df69bb75e4756b6251abe9e716ea9e1480996bb7be2b866936fd",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        5,
+        6
+      ],
+      "found": [],
+      "digest": "b28e9ffa7fa1df69bb75e4756b6251abe9e716ea9e1480996bb7be2b866936fd",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        4,
+        5
+      ],
+      "found": [],
+      "digest": "b28e9ffa7fa1df69bb75e4756b6251abe9e716ea9e1480996bb7be2b866936fd",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7958118",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        4,
+        5,
+        6
+      ],
+      "found": [
+        5
+      ],
+      "digest": "b28e9ffa7fa1df69bb75e4756b6251abe9e716ea9e1480996bb7be2b866936fd",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        3,
+        7
+      ],
+      "found": [
+        7
+      ],
+      "digest": "4fd4e3716289b33d2d2be2fdf83514e658112fc32f42d230afa50282644590eb",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        3
+      ],
+      "found": [
+        3,
+        1
+      ],
+      "digest": "4fd4e3716289b33d2d2be2fdf83514e658112fc32f42d230afa50282644590eb",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        2,
+        4,
+        6
+      ],
+      "found": [
+        4,
+        6,
+        2,
+        7,
+        3
+      ],
+      "digest": "4fd4e3716289b33d2d2be2fdf83514e658112fc32f42d230afa50282644590eb",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        4,
+        5
+      ],
+      "found": [
+        4,
+        5
+      ],
+      "digest": "4fd4e3716289b33d2d2be2fdf83514e658112fc32f42d230afa50282644590eb",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        5
+      ],
+      "found": [
+        5
+      ],
+      "digest": "4fd4e3716289b33d2d2be2fdf83514e658112fc32f42d230afa50282644590eb",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        3,
+        4,
+        5
+      ],
+      "found": [
+        5,
+        4
+      ],
+      "digest": "4fd4e3716289b33d2d2be2fdf83514e658112fc32f42d230afa50282644590eb",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        4,
+        5,
+        6
+      ],
+      "found": [
+        5,
+        1,
+        4,
+        7
+      ],
+      "digest": "4fd4e3716289b33d2d2be2fdf83514e658112fc32f42d230afa50282644590eb",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        6,
+        7
+      ],
+      "found": [],
+      "digest": "3f731c4138dbb5f2cd18ec15c858d3a07549badb7b2b68ce4a7f86ab09b6424e",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        3,
+        4,
+        5,
+        8
+      ],
+      "found": [
+        4
+      ],
+      "digest": "3f731c4138dbb5f2cd18ec15c858d3a07549badb7b2b68ce4a7f86ab09b6424e",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        3,
+        5,
+        8
+      ],
+      "found": [
+        4
+      ],
+      "digest": "3f731c4138dbb5f2cd18ec15c858d3a07549badb7b2b68ce4a7f86ab09b6424e",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        3,
+        6,
+        7
+      ],
+      "found": [
+        3,
+        6,
+        7,
+        5,
+        1
+      ],
+      "digest": "3f731c4138dbb5f2cd18ec15c858d3a07549badb7b2b68ce4a7f86ab09b6424e",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "3f731c4138dbb5f2cd18ec15c858d3a07549badb7b2b68ce4a7f86ab09b6424e",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "found": [
+        5,
+        1,
+        3,
+        2,
+        4
+      ],
+      "digest": "0631691fa9827edb0932c3d6e3643c7f54048175c12196f4e8fc3cd35ea32b7f",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        3,
+        6
+      ],
+      "found": [
+        5
+      ],
+      "digest": "0631691fa9827edb0932c3d6e3643c7f54048175c12196f4e8fc3cd35ea32b7f",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        5,
+        6
+      ],
+      "found": [
+        4,
+        6
+      ],
+      "digest": "0631691fa9827edb0932c3d6e3643c7f54048175c12196f4e8fc3cd35ea32b7f",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6895127",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [],
+      "found": [],
+      "digest": "0631691fa9827edb0932c3d6e3643c7f54048175c12196f4e8fc3cd35ea32b7f",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        2
+      ],
+      "found": [
+        2
+      ],
+      "digest": "6be0c9d8ebd637fb91be70927addb22249dba4019f5b14f56969bf845e695144",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        3,
+        5,
+        6,
+        9
+      ],
+      "found": [
+        6
+      ],
+      "digest": "6be0c9d8ebd637fb91be70927addb22249dba4019f5b14f56969bf845e695144",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        1,
+        5,
+        6
+      ],
+      "found": [
+        1
+      ],
+      "digest": "6be0c9d8ebd637fb91be70927addb22249dba4019f5b14f56969bf845e695144",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        1,
+        5,
+        6
+      ],
+      "found": [
+        1,
+        5
+      ],
+      "digest": "6be0c9d8ebd637fb91be70927addb22249dba4019f5b14f56969bf845e695144",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        4
+      ],
+      "found": [
+        4
+      ],
+      "digest": "6be0c9d8ebd637fb91be70927addb22249dba4019f5b14f56969bf845e695144",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "found": [
+        4,
+        5
+      ],
+      "digest": "6be0c9d8ebd637fb91be70927addb22249dba4019f5b14f56969bf845e695144",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        3,
+        4,
+        5,
+        6,
+        9
+      ],
+      "found": [
+        4,
+        6,
+        3,
+        9,
+        1,
+        5
+      ],
+      "digest": "6be0c9d8ebd637fb91be70927addb22249dba4019f5b14f56969bf845e695144",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ],
+      "found": [
+        1
+      ],
+      "digest": "26bdcac807a4a4237446adb3b01a7ce25f7492a2b46cf9a41718a897ddc607d8",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        6,
+        7
+      ],
+      "found": [],
+      "digest": "26bdcac807a4a4237446adb3b01a7ce25f7492a2b46cf9a41718a897ddc607d8",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        6,
+        7
+      ],
+      "found": [],
+      "digest": "26bdcac807a4a4237446adb3b01a7ce25f7492a2b46cf9a41718a897ddc607d8",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        3,
+        5
+      ],
+      "found": [
+        2,
+        5,
+        7
+      ],
+      "digest": "26bdcac807a4a4237446adb3b01a7ce25f7492a2b46cf9a41718a897ddc607d8",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "26bdcac807a4a4237446adb3b01a7ce25f7492a2b46cf9a41718a897ddc607d8",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        3,
+        4,
+        6
+      ],
+      "found": [
+        6,
+        3,
+        4
+      ],
+      "digest": "cc53e036ab211451e398d1f0065561406ba5ac2f606ba0b9357f3b85b68217c7",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        3,
+        6
+      ],
+      "found": [],
+      "digest": "cc53e036ab211451e398d1f0065561406ba5ac2f606ba0b9357f3b85b68217c7",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        2,
+        4,
+        6
+      ],
+      "found": [
+        2
+      ],
+      "digest": "cc53e036ab211451e398d1f0065561406ba5ac2f606ba0b9357f3b85b68217c7",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6318297",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        4,
+        6
+      ],
+      "found": [
+        2
+      ],
+      "digest": "cc53e036ab211451e398d1f0065561406ba5ac2f606ba0b9357f3b85b68217c7",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        1,
+        2
+      ],
+      "found": [],
+      "digest": "6848eab966dfb4292c9b4c36ac2498fc5d7715dec406d1220d8e24024ff88aed",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        3,
+        4
+      ],
+      "found": [
+        4,
+        5,
+        3
+      ],
+      "digest": "6848eab966dfb4292c9b4c36ac2498fc5d7715dec406d1220d8e24024ff88aed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        1,
+        5
+      ],
+      "found": [
+        1
+      ],
+      "digest": "6848eab966dfb4292c9b4c36ac2498fc5d7715dec406d1220d8e24024ff88aed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        3,
+        6,
+        1,
+        7,
+        5
+      ],
+      "digest": "6848eab966dfb4292c9b4c36ac2498fc5d7715dec406d1220d8e24024ff88aed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [],
+      "found": [
+        1
+      ],
+      "digest": "6848eab966dfb4292c9b4c36ac2498fc5d7715dec406d1220d8e24024ff88aed",
+      "hit": false,
+      "top3": false,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        5,
+        1,
+        4,
+        6,
+        3
+      ],
+      "digest": "6848eab966dfb4292c9b4c36ac2498fc5d7715dec406d1220d8e24024ff88aed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "found": [
+        5,
+        3,
+        6,
+        4
+      ],
+      "digest": "6848eab966dfb4292c9b4c36ac2498fc5d7715dec406d1220d8e24024ff88aed",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "digest": "e6c96b850b1d94e9734fe87cda189bb0410159c6f642a846aa3801ec9c739184",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [],
+      "found": [],
+      "digest": "e6c96b850b1d94e9734fe87cda189bb0410159c6f642a846aa3801ec9c739184",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [],
+      "found": [],
+      "digest": "e6c96b850b1d94e9734fe87cda189bb0410159c6f642a846aa3801ec9c739184",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        5,
+        6,
+        7
+      ],
+      "found": [
+        7,
+        2,
+        6,
+        8
+      ],
+      "digest": "e6c96b850b1d94e9734fe87cda189bb0410159c6f642a846aa3801ec9c739184",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "e6c96b850b1d94e9734fe87cda189bb0410159c6f642a846aa3801ec9c739184",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        1
+      ],
+      "found": [
+        1,
+        4
+      ],
+      "digest": "731703a4a5dfeca8307b85d28cf20ca24b834c0ef18688a427a7ad2f7079be4b",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        1,
+        4,
+        5
+      ],
+      "found": [
+        4,
+        1
+      ],
+      "digest": "731703a4a5dfeca8307b85d28cf20ca24b834c0ef18688a427a7ad2f7079be4b",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "found": [
+        3,
+        2
+      ],
+      "digest": "731703a4a5dfeca8307b85d28cf20ca24b834c0ef18688a427a7ad2f7079be4b",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC7648838",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        3
+      ],
+      "found": [],
+      "digest": "731703a4a5dfeca8307b85d28cf20ca24b834c0ef18688a427a7ad2f7079be4b",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [],
+      "found": [],
+      "digest": "6e359ba5c3248b338ac994c30e918a35db17442e5baa112203ce74dae017b51e",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        1,
+        2,
+        5,
+        6,
+        9
+      ],
+      "found": [
+        1,
+        2
+      ],
+      "digest": "6e359ba5c3248b338ac994c30e918a35db17442e5baa112203ce74dae017b51e",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "found": [
+        4,
+        2,
+        1,
+        5,
+        3,
+        7
+      ],
+      "digest": "6e359ba5c3248b338ac994c30e918a35db17442e5baa112203ce74dae017b51e",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        3,
+        6,
+        9
+      ],
+      "found": [
+        3,
+        6,
+        7
+      ],
+      "digest": "6e359ba5c3248b338ac994c30e918a35db17442e5baa112203ce74dae017b51e",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "found": [
+        4,
+        5,
+        6,
+        8,
+        3
+      ],
+      "digest": "6e359ba5c3248b338ac994c30e918a35db17442e5baa112203ce74dae017b51e",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "found": [
+        4,
+        5,
+        8,
+        9
+      ],
+      "digest": "6e359ba5c3248b338ac994c30e918a35db17442e5baa112203ce74dae017b51e",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "found": [
+        5,
+        4,
+        6,
+        7,
+        3,
+        8,
+        1
+      ],
+      "digest": "6e359ba5c3248b338ac994c30e918a35db17442e5baa112203ce74dae017b51e",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        6,
+        4,
+        5,
+        7
+      ],
+      "digest": "a250ad24d96822533ac163bb3ef39eb0f2a02740f5308b6eb6472c0e17e1e993",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        1
+      ],
+      "found": [],
+      "digest": "a250ad24d96822533ac163bb3ef39eb0f2a02740f5308b6eb6472c0e17e1e993",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        1
+      ],
+      "found": [
+        1
+      ],
+      "digest": "a250ad24d96822533ac163bb3ef39eb0f2a02740f5308b6eb6472c0e17e1e993",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        1,
+        2,
+        3,
+        5,
+        8
+      ],
+      "found": [
+        8,
+        2,
+        3,
+        5
+      ],
+      "digest": "a250ad24d96822533ac163bb3ef39eb0f2a02740f5308b6eb6472c0e17e1e993",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "a250ad24d96822533ac163bb3ef39eb0f2a02740f5308b6eb6472c0e17e1e993",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        5,
+        6,
+        2
+      ],
+      "digest": "bb11c23110d959cb6571437dd34b33f70513284dffdad54325d7acadcbb41b01",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        4
+      ],
+      "found": [
+        4,
+        1
+      ],
+      "digest": "bb11c23110d959cb6571437dd34b33f70513284dffdad54325d7acadcbb41b01",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "found": [],
+      "digest": "bb11c23110d959cb6571437dd34b33f70513284dffdad54325d7acadcbb41b01",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC8839030",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        1,
+        2,
+        6
+      ],
+      "found": [],
+      "digest": "bb11c23110d959cb6571437dd34b33f70513284dffdad54325d7acadcbb41b01",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "abstract",
+      "question": "Question",
+      "gold": [
+        2,
+        3,
+        8
+      ],
+      "found": [
+        2
+      ],
+      "digest": "16d2385f22f4f102f2edd31e8194cd9b0574312effd993ec79bc529d40feb0e5",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "abstract",
+      "question": "Method",
+      "gold": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "found": [
+        3,
+        5,
+        4
+      ],
+      "digest": "16d2385f22f4f102f2edd31e8194cd9b0574312effd993ec79bc529d40feb0e5",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "abstract",
+      "question": "Mechanism",
+      "gold": [
+        5,
+        6,
+        11
+      ],
+      "found": [
+        9,
+        11,
+        6
+      ],
+      "digest": "16d2385f22f4f102f2edd31e8194cd9b0574312effd993ec79bc529d40feb0e5",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "abstract",
+      "question": "Baseline",
+      "gold": [
+        3,
+        4,
+        7
+      ],
+      "found": [
+        3
+      ],
+      "digest": "16d2385f22f4f102f2edd31e8194cd9b0574312effd993ec79bc529d40feb0e5",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "abstract",
+      "question": "Quantitative result",
+      "gold": [],
+      "found": [],
+      "digest": "16d2385f22f4f102f2edd31e8194cd9b0574312effd993ec79bc529d40feb0e5",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "abstract",
+      "question": "Scope",
+      "gold": [
+        3,
+        4,
+        6,
+        7,
+        8,
+        11
+      ],
+      "found": [
+        6,
+        1
+      ],
+      "digest": "16d2385f22f4f102f2edd31e8194cd9b0574312effd993ec79bc529d40feb0e5",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "abstract",
+      "question": "Result",
+      "gold": [
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "found": [
+        5,
+        11,
+        9,
+        3,
+        6,
+        10
+      ],
+      "digest": "16d2385f22f4f102f2edd31e8194cd9b0574312effd993ec79bc529d40feb0e5",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "introduction",
+      "question": "Prior work",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "found": [
+        1,
+        2,
+        3,
+        7,
+        8
+      ],
+      "digest": "c50bc539075f18109da80e9fac9765ea00c9ad6245746f68cc4e37cdfa3f9002",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "introduction",
+      "question": "Gap",
+      "gold": [
+        3,
+        4
+      ],
+      "found": [],
+      "digest": "c50bc539075f18109da80e9fac9765ea00c9ad6245746f68cc4e37cdfa3f9002",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "introduction",
+      "question": "Limitation",
+      "gold": [
+        2,
+        3,
+        4
+      ],
+      "found": [
+        4
+      ],
+      "digest": "c50bc539075f18109da80e9fac9765ea00c9ad6245746f68cc4e37cdfa3f9002",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "introduction",
+      "question": "Mechanism",
+      "gold": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "found": [
+        6,
+        4,
+        3,
+        1,
+        2,
+        5
+      ],
+      "digest": "c50bc539075f18109da80e9fac9765ea00c9ad6245746f68cc4e37cdfa3f9002",
+      "hit": true,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "introduction",
+      "question": "Contribution",
+      "gold": [],
+      "found": [],
+      "digest": "c50bc539075f18109da80e9fac9765ea00c9ad6245746f68cc4e37cdfa3f9002",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "figure",
+      "question": "Observation",
+      "gold": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "found": [
+        4,
+        2,
+        6,
+        3,
+        5
+      ],
+      "digest": "4583ea1ed79e7ec14a3e34c9a90e0021db46e45e22ec3b10dc01681cf78b0da9",
+      "hit": false,
+      "top3": true,
+      "empty": false
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "figure",
+      "question": "Comparison",
+      "gold": [
+        3,
+        4,
+        6
+      ],
+      "found": [],
+      "digest": "4583ea1ed79e7ec14a3e34c9a90e0021db46e45e22ec3b10dc01681cf78b0da9",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "figure",
+      "question": "Interpretation",
+      "gold": [
+        2,
+        4,
+        5
+      ],
+      "found": [],
+      "digest": "4583ea1ed79e7ec14a3e34c9a90e0021db46e45e22ec3b10dc01681cf78b0da9",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    },
+    {
+      "paper": "PMC6803903",
+      "role": "figure",
+      "question": "Causal claim",
+      "gold": [
+        6
+      ],
+      "found": [],
+      "digest": "4583ea1ed79e7ec14a3e34c9a90e0021db46e45e22ec3b10dc01681cf78b0da9",
+      "hit": false,
+      "top3": false,
+      "empty": true
+    }
+  ],
+  "pointers": {
+    "total": 477,
+    "short": 432,
+    "sentence": 45,
+    "wrong": 0
+  }
+}

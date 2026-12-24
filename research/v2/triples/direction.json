@@ -1,0 +1,28 @@
+{
+  "cohort": "4708422b2c69f65ad1a136eaaf65d33fc4e4bbb3f9e4fcbcf4672de694674170",
+  "weights": "70a3cd81633f1b8c68faef26bb03f2dcb9e8239e51e15686a246190bcf846280",
+  "source": {
+    "lib/note-pattern.js": "09596dbbcb986553025f99b9585d91051eed67fc36ec8adcb34b74b802bcba98",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "research/v2/fresh-pattern.cjs": "11cbb6d150e176d6590711cd5864ac347cfac33885926c3981381e16938384f0",
+    "research/v2/fresh_direction.py": "ece742cea3d973f937fd47d723a35b72384eee8bc742474a158a1b53498c76c2"
+  },
+  "units": 5068,
+  "information": {
+    "papers": 536,
+    "venues": {
+      "NeurIPS": 196,
+      "ACL": 168,
+      "ICML": 172
+    },
+    "pairs": 2534,
+    "features": 130436,
+    "used": {
+      "g": 245,
+      "reversal": 1372,
+      "unstable": 530,
+      "rare": 127217,
+      "w": 1072
+    }
+  }
+}

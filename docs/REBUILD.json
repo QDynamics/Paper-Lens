@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "commandListSHA256": "91611773aa5e688b5c32b4c34e9c65b0ba9f3adfebe09e0b7c3da0a7c15da636",
+  "sourceMode": "local source cache",
+  "scoreMode": "reuse and verify each input hash",
+  "steps": 272,
+  "seconds": 10358.105,
+  "phases": [
+    {
+      "phase": "public",
+      "steps": 9,
+      "seconds": 215.887
+    },
+    {
+      "phase": "baseline",
+      "steps": 6,
+      "seconds": 90.122
+    },
+    {
+      "phase": "physics",
+      "steps": 5,
+      "seconds": 25.418
+    },
+    {
+      "phase": "transfer",
+      "steps": 14,
+      "seconds": 202.737
+    },
+    {
+      "phase": "editing",
+      "steps": 14,
+      "seconds": 135.89
+    },
+    {
+      "phase": "papers",
+      "steps": 5,
+      "seconds": 162.815
+    },
+    {
+      "phase": "mixed",
+      "steps": 11,
+      "seconds": 473.309
+    },
+    {
+      "phase": "temporal",
+      "steps": 3,
+      "seconds": 38.589
+    },
+    {
+      "phase": "figure",
+      "steps": 4,
+      "seconds": 168.79
+    },
+    {
+      "phase": "quarters",
+      "steps": 5,
+      "seconds": 337.643
+    },
+    {
+      "phase": "matched",
+      "steps": 10,
+      "seconds": 140.791
+    },
+    {
+      "phase": "conpara",
+      "steps": 8,
+      "seconds": 16.058
+    },
+    {
+      "phase": "snap",
+      "steps": 8,
+      "seconds": 298.502
+    },
+    {
+      "phase": "measurement",
+      "steps": 17,
+      "seconds": 291.299
+    },
+    {
+      "phase": "conditions",
+      "steps": 10,
+      "seconds": 310.66
+    },
+    {
+      "phase": "participants",
+      "steps": 4,
+      "seconds": 137.287
+    },
+    {
+      "phase": "fields",
+      "steps": 8,
+      "seconds": 255.958
+    },
+    {
+      "phase": "paragraphs",
+      "steps": 11,
+      "seconds": 286.633
+    },
+    {
+      "phase": "dual",
+      "steps": 7,
+      "seconds": 325.389
+    },
+    {
+      "phase": "intent",
+      "steps": 4,
+      "seconds": 3.239
+    },
+    {
+      "phase": "triples",
+      "steps": 15,
+      "seconds": 238.409
+    },
+    {
+      "phase": "observations",
+      "steps": 3,
+      "seconds": 88.917
+    },
+    {
+      "phase": "timeline",
+      "steps": 10,
+      "seconds": 231.986
+    },
+    {
+      "phase": "quantum-revisions",
+      "steps": 10,
+      "seconds": 124.438
+    },
+    {
+      "phase": "argument",
+      "steps": 5,
+      "seconds": 16.494
+    },
+    {
+      "phase": "roles",
+      "steps": 8,
+      "seconds": 17.276
+    },
+    {
+      "phase": "scans",
+      "steps": 11,
+      "seconds": 206.595
+    },
+    {
+      "phase": "layout-check",
+      "steps": 11,
+      "seconds": 585.057
+    },
+    {
+      "phase": "navigation",
+      "steps": 10,
+      "seconds": 52.484
+    },
+    {
+      "phase": "sentence-location",
+      "steps": 24,
+      "seconds": 406.342
+    },
+    {
+      "phase": "confirm",
+      "steps": 2,
+      "seconds": 4473.091
+    }
+  ],
+  "scoreRows": {
+    "desklib": 1320802,
+    "luca": 962932,
+    "conpara": 11513
+  },
+  "ledgers": {
+    "desklib": {
+      ".": 10584,
+      "extra": 21618,
+      "challenge": 20,
+      "verified": 2508,
+      "transfer": 52515,
+      "contexts": 59134,
+      "strict": 4358,
+      "context-check": 9369,
+      "captions": 6700,
+      "editing": 23088,
+      "authors": 1101,
+      "papers": 111427,
+      "mixed": 92453,
+      "temporal": 6482,
+      "figure-study": 33152,
+      "quarters": 357870,
+      "matched-study": 457,
+      "matched-app": 80,
+      "snap-validation": 18463,
+      "snap-test": 88968,
+      "measurement": 6470,
+      "instrument-study": 705,
+      "local-edits": 432,
+      "postedit": 789,
+      "fields": 38847,
+      "paragraphs": 129297,
+      "dual-figures": 86905,
+      "triples": 43885,
+      "triple-physics": 11603,
+      "timeline": 10028,
+      "quantum-revisions": 348,
+      "scans": 24312,
+      "layout-check": 8324,
+      "trace": 54641,
+      "brief": 3509,
+      "trace-rendered": 347,
+      "local-check": 13
+    },
+    "luca": {
+      ".": 10584,
+      "extra": 21618,
+      "challenge": 20,
+      "verified": 2508,
+      "transfer": 52515,
+      "contexts": 59134,
+      "strict": 4358,
+      "context-check": 9369,
+      "captions": 6700,
+      "editing": 23088,
+      "authors": 1101,
+      "papers": 111427,
+      "mixed": 92453,
+      "temporal": 6482,
+      "figure-study": 33152,
+      "matched-study": 457,
+      "matched-app": 80,
+      "snap-validation": 18463,
+      "snap-test": 88968,
+      "measurement": 6470,
+      "instrument-study": 705,
+      "local-edits": 432,
+      "postedit": 789,
+      "fields": 38847,
+      "paragraphs": 129297,
+      "dual-figures": 86905,
+      "triples": 43885,
+      "triple-physics": 11603,
+      "timeline": 10028,
+      "quantum-revisions": 348,
+      "scans": 24312,
+      "layout-check": 8324,
+      "trace": 54641,
+      "brief": 3509,
+      "trace-rendered": 347,
+      "local-check": 13
+    },
+    "conpara": {
+      "conpara-cal": 2131,
+      "conpara-test": 9382
+    }
+  },
+  "compared": 434,
+  "changed": 0,
+  "scope": "Reparse raw inputs and recompute statistics. Supplied human annotations, frozen references, timings and evaluation fixtures remain inputs. Counts span studies with repeated data."
+}

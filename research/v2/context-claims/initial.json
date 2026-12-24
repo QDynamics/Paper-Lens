@@ -1,0 +1,281 @@
+{
+ "n": 34,
+ "pass": 15,
+ "markers": 19,
+ "located": 0,
+ "linked": 33,
+ "rows": [
+  {
+   "id": "component-vs-total",
+   "expected": "insufficient",
+   "actual": "conflict",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "two-totals",
+   "expected": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "two-internal",
+   "expected": "supported",
+   "actual": "supported",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "internal-external",
+   "expected": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "device-limit",
+   "expected": "insufficient",
+   "actual": "conflict",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "range-end",
+   "expected": "insufficient",
+   "actual": "conflict",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "design-equal",
+   "expected": "insufficient",
+   "actual": "none",
+   "linked": false,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "qualitative-comparator",
+   "expected": "insufficient",
+   "actual": "conflict",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "approx-bound",
+   "expected": "insufficient",
+   "actual": "conflict",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "approx-tex",
+   "expected": "insufficient",
+   "actual": "conflict",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "exact-strict",
+   "expected": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "exact-inclusive",
+   "expected": "supported",
+   "actual": "supported",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "exponent",
+   "expected": "insufficient",
+   "actual": "supported",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "isotope",
+   "expected": "insufficient",
+   "actual": "supported",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "distance",
+   "expected": "supported",
+   "actual": "supported",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "voltage-sign",
+   "expected": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "p-value",
+   "expected": "insufficient",
+   "actual": "conflict",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "selection",
+   "expected": "insufficient",
+   "actual": "supported",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "equal-cohort",
+   "expected": "supported",
+   "actual": "supported",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "different-resonance",
+   "expected": "insufficient",
+   "actual": "supported",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "equal-resonance",
+   "expected": "supported",
+   "actual": "supported",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "per-trial",
+   "expected": "insufficient",
+   "actual": "supported",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "same-basis",
+   "expected": "conflict",
+   "actual": "conflict",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "same-efficiency",
+   "expected": "supported",
+   "actual": "supported",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "antecedent",
+   "expected": "insufficient",
+   "actual": "supported",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "aperture",
+   "expected": "insufficient",
+   "actual": "supported",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "optical-state",
+   "expected": "insufficient",
+   "actual": "supported",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "same-state",
+   "expected": "supported",
+   "actual": "supported",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "respectively",
+   "expected": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "predicted",
+   "expected": "insufficient",
+   "actual": "conflict",
+   "linked": true,
+   "exact": false,
+   "pass": false
+  },
+  {
+   "id": "conservative",
+   "expected": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "bound-interval",
+   "expected": "insufficient",
+   "actual": "insufficient",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "tuning-time",
+   "expected": "supported",
+   "actual": "supported",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  },
+  {
+   "id": "paired-identical",
+   "expected": "supported",
+   "actual": "supported",
+   "linked": true,
+   "exact": null,
+   "pass": true
+  }
+ ]
+}

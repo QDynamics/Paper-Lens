@@ -1,0 +1,273 @@
+{
+  "passed": [
+    28,
+    28
+  ],
+  "statusAndPanel": [
+    28,
+    28
+  ],
+  "anchor": [
+    12,
+    12
+  ],
+  "pointLinks": [
+    13,
+    13
+  ],
+  "abstention": [
+    15,
+    15
+  ],
+  "rows": [
+    {
+      "key": "point-linked",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "reverse-subject",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "converted",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "unit-delta",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "delta-error",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "relative",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "relative-wrong-reference",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "all-different-scales",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "crosses",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "crossing-unspecified",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "negated",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "means",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "absent-point",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "uncertain",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "overlap-centres",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-panel",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-legend",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-x",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "wrong-y",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "shifted-grid",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "matched-on-different-grids",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "single-point",
+      "expected": "supported",
+      "actual": "supported",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "single-point-error",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "located": true,
+      "linked": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "indirect-point",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "other-measurand",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "unmatched-condition",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "stated-condition",
+      "expected": "conflict",
+      "actual": "conflict",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    },
+    {
+      "key": "multiple-clauses",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "correct": true,
+      "extras": [],
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+ "data/test/10085298_spans.tsv": [
+  84369,
+  "bcff6d70f05d190798e788682a355340ced9ded7052d371e3dfe063a35365d09"
+ ],
+ "data/test/10704436_spans.tsv": [
+  27306,
+  "1bac1f706df222fa37e751319845b48020b65d2df563295ac843a399bb8909d1"
+ ],
+ "data/test/9128250_spans.tsv": [
+  61896,
+  "7ba6d7338e58af4fa779e06cbd951e4e24c0883d43d9ad53effc213a7aa87814"
+ ],
+ "data/test/9625767_spans.tsv": [
+  32498,
+  "795f8c71e7622f4322ef4fdb87dff735d63d1319547482aa433842a1679b4007"
+ ],
+ "data/test/9700154_spans.tsv": [
+  58174,
+  "056b87d1fb2f234aa82f260e77fb7f586dea4e21ce22552a55eea7a9d16ee00e"
+ ],
+ "data/test/9971737_spans.tsv": [
+  57266,
+  "2410f8f671dba99d18c9716a32de8263318042c614ffdd75e4a74e70ef3af6eb"
+ ],
+ "data/train+dev/10087260_spans.tsv": [
+  70625,
+  "796a16ffd1355522f37140d614bb88233f6e6a2bd3cfaf41c9f38eb6870a7961"
+ ],
+ "data/train+dev/10790433_spans.tsv": [
+  71506,
+  "a6b0ab02de83aef4aad2daa7f793af6deb6e956bdae02e097b1086530de65af4"
+ ],
+ "data/train+dev/11238593_spans.tsv": [
+  33904,
+  "bd811252b2afe09467cc4dc44646063d94170494dd647122e8aea8b7c6df8ef3"
+ ],
+ "data/train+dev/11777939_spans.tsv": [
+  52011,
+  "26d7f2bd36317d2991116b9ad624148734ba0feb59ad45c8dca5d0fe061931e9"
+ ],
+ "data/train+dev/14707117_spans.tsv": [
+  69097,
+  "cbd31298abeb1076e2df9e0f89f2f3f77ec05f326a2e23815be509310ad45f2e"
+ ],
+ "data/train+dev/15314656_spans.tsv": [
+  45154,
+  "4003468c65ecbdda186a2cbcbec9927813c6b18a53214d57682fa8854366a0ce"
+ ],
+ "data/train+dev/16602827_spans.tsv": [
+  76048,
+  "83e4261ec9e5c11b0d4d1e2b66eea3d3130ad837f06a1d9048f6c5b05c5e677b"
+ ],
+ "data/train+dev/16729043_spans_test.tsv": [
+  70898,
+  "2a856afb11117307d7467d381b4bb0839c666103149ba9c422d8ccc6ad6b05db"
+ ],
+ "data/train+dev/16848641_spans.tsv": [
+  51451,
+  "b11e0810a285c186903c9cd14c0f4c64da4d5328cc645f8c3affdf5770532a4a"
+ ],
+ "data/train+dev/17276402_spans.tsv": [
+  22572,
+  "08596d4abfe448a563caffaac7f92558b2bed6e3049b2a247c784b8263c48a57"
+ ],
+ "data/train+dev/18583988_spans_test.tsv": [
+  31567,
+  "7828e2fd5417734a0e230977a218a6d435fbee6170f18c8ff345622a14ebec94"
+ ],
+ "data/train+dev/18604198_spans.tsv": [
+  53801,
+  "c6b85ac7d9522563bf536a1b569ecc077b1ed9cccf3b76ec6f05fd1c47a791b6"
+ ],
+ "data/train+dev/19734906_spans.tsv": [
+  46063,
+  "f3da9e06408a729fecf076e46183fcfd2ad02e3f3652d1d919a82e11fd37fea4"
+ ],
+ "data/train+dev/24835508_spans.tsv": [
+  50537,
+  "1d97237738533ec0a28bb10b6eb85f2e9402edafc5f29928bdac468a14ed49ed"
+ ],
+ "mulms_corpus.zip": [
+  7376886,
+  "e1088e88fec44fad3dcd2fb2deb1faaf2cd582f95b08298dbdd32697ac556c6d"
+ ]
+}

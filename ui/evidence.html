@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-SCRIPT_DIGEST'; style-src 'sha256-STYLE_DIGEST'; connect-src 'none'; img-src data:">
+<link rel="icon" href="data:,">
+<title>科研写作检测实测 · Paper Lens 2.0</title>
+<style>/*STYLESHEET*/</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <div class="brand">
+   <svg width="32" height="35" viewBox="0 0 32 35" fill="none" aria-hidden="true">
+    <path d="M3 2H22L28 8V31H3Z" fill="#e2f1ec" stroke="#155852" stroke-width="2"/>
+    <path d="M9 8H19M9 13H15" stroke="#155852" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="19" cy="20" r="7.5" fill="white" stroke="#155852" stroke-width="2.5"/>
+    <path d="M24 26L30 32" stroke="#155852" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="19" cy="20" r="3" fill="#c55831"/>
+   </svg>
+   <span>Paper Lens</span><small>2.0</small>
+  </div>
+  <div id="source" role="group" aria-label="实验来源" class="switch">
+    <button type="button" data-family="archive" aria-pressed="true">历史语料<span>16</span></button>
+    <button type="button" data-family="fresh" aria-pressed="false">新稿压力测试<span>5</span></button>
+  </div>
+  <div class="tools">
+   <button type="button" id="export" title="下载本组记录和区间（CSV）">
+    <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 13v4h14v-4M10 2v10M5 8l5 5 5-5"/></svg>
+    导出本组
+   </button>
+   <button type="button" id="print" title="打印本组结果" aria-label="打印本组结果">
+    <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7V2h10v5M5 15H2V7h16v8h-3M5 12h10v6H5zM14 9.5h1"/></svg>
+   </button>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <noscript>本地可视化需要 JavaScript。可直接阅读 research/v2/CALIBRATION.md 和 REPORT.md 中的静态表格。</noscript>
+ <section class="heading" aria-labelledby="headline">
+  <div><div id="overline" class="overline"></div><h1 id="headline">科研写作检测实测</h1></div>
+  <div id="role" role="group" aria-label="论文部分">
+   <button type="button" data-role="abstract" aria-pressed="true">摘要</button>
+   <button type="button" data-role="introduction" aria-pressed="false">引言</button>
+   <button type="button" data-role="figure" aria-pressed="false">图解读</button>
+  </div>
+ </section>
+ <div class="filters">
+   <label class="group" for="cohort">测试组<select id="cohort"></select></label>
+   <label class="task" for="task">写作任务<select id="task"></select></label>
+   <div class="budget">
+    <span id="bl">校准目标</span>
+    <div class="switch" id="budget" role="group" aria-labelledby="bl">
+      <button data-budget="p05" type="button" aria-pressed="true">5%</button>
+      <button data-budget="p01" type="button" aria-pressed="false">1%</button>
+    </div>
+   </div>
+   <a href="#notes" id="how">如何读图 <span aria-hidden="true">↓</span></a>
+ </div>
+ <div id="scope"></div>
+ <div class="grid">
+  <section class="chart" aria-labelledby="ctitle">
+   <div class="charthead">
+    <h2 id="ctitle">按原校准线的实测结果</h2>
+    <div class="legend">
+     <span><svg width="29" height="12" viewBox="0 0 29 12" aria-hidden="true"><path d="M2 2v8m0-4h25m0-4v8" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="6" r="3.5" fill="currentColor"/></svg>点估计与 95% 区间</span>
+     <span><i></i>校准目标</span>
+    </div>
+   </div>
+   <div class="columns" aria-hidden="true"><span>方法</span><span id="origLabel"></span><span id="altLabel"></span></div>
+   <div id="rows" role="group" aria-label="选择方法查看详情"></div>
+   <div class="axis" aria-hidden="true"><span>选择一行查看详情</span><div id="originalAxis"></div><div id="variantAxis"></div></div>
+   <p class="foot" id="plotNote"></p>
+  </section>
+  <aside aria-labelledby="dtitle">
+   <div class="overline" id="detailLabel"></div>
+   <h2 id="dtitle"></h2>
+   <div id="delta"></div>
+  </aside>
+ </div>
+ <p class="sr" id="status" role="status" aria-atomic="true"></p>
+ <section class="contrast">
+   <div><h2 id="warning"></h2><p id="context"></p></div>
+   <button id="other" type="button"></button>
+ </section>
+ <section id="notes" tabindex="-1" aria-label="统计说明">
+  <h2>怎样解释这组数字</h2>
+  <div id="why"></div>
+  <details id="precision">
+   <summary>查看各方法的精确区间和定线敏感性</summary>
+   <div id="values"></div>
+  </details>
+  <details id="files">
+   <summary>查看分组标识与原始结果文件</summary>
+   <div id="provenance"></div>
+  </details>
+ </section>
+</main>
+<footer class="wrap">Paper Lens 2.0　·　离线实测记录<span>任何一项率都不能解释为某段文字的作者身份概率。</span></footer>
+<script>/*APPLICATION*/</script>
+</body>
+</html>

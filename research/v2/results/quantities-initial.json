@@ -1,0 +1,278 @@
+{
+  "n": 31,
+  "passed": 6,
+  "anchors": 17,
+  "links": 15,
+  "stats": {
+    "supported": {
+      "n": 6,
+      "pass": 3,
+      "emitted": 13
+    },
+    "conflict": {
+      "n": 9,
+      "pass": 0,
+      "emitted": 0
+    },
+    "insufficient": {
+      "n": 15,
+      "pass": 2,
+      "emitted": 4
+    },
+    "none": {
+      "n": 1,
+      "pass": 1,
+      "emitted": 14
+    }
+  },
+  "rows": [
+    {
+      "key": "mixed-units",
+      "expected": "supported",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "mixed-wrong",
+      "expected": "conflict",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "different-setting",
+      "expected": "insufficient",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "body-no-setting",
+      "expected": "insufficient",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "same-support-decoy",
+      "expected": "conflict",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "same-sample-decoy",
+      "expected": "conflict",
+      "actual": "insufficient",
+      "anchor": true,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "ambiguous-domain",
+      "expected": "insufficient",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "state-decoy",
+      "expected": "conflict",
+      "actual": "supported",
+      "anchor": true,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "bad-state",
+      "expected": "insufficient",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "bare-number",
+      "expected": "supported",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": true
+    },
+    {
+      "key": "uncertainty-interval",
+      "expected": "insufficient",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "different-errors",
+      "expected": "insufficient",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "same-errors",
+      "expected": "supported",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": true
+    },
+    {
+      "key": "different-statistic",
+      "expected": "insufficient",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "mismatched-quantity",
+      "expected": "insufficient",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "wrong-direction",
+      "expected": "conflict",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "by-versus-to",
+      "expected": "insufficient",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "uncertain-bound",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "anchor": true,
+      "linked": true,
+      "pass": true
+    },
+    {
+      "key": "bound-with-setting",
+      "expected": "supported",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "multiple-quantities",
+      "expected": "conflict",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "multiple-frequency",
+      "expected": "supported",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "relative-object",
+      "expected": "conflict",
+      "actual": "insufficient",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "multiple-candidates",
+      "expected": "insufficient",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "wrong-dimension",
+      "expected": "conflict",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "dimension-omitted",
+      "expected": "insufficient",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "angle-conversion",
+      "expected": "supported",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": true
+    },
+    {
+      "key": "rate-trap",
+      "expected": "insufficient",
+      "actual": "supported",
+      "anchor": true,
+      "linked": true,
+      "pass": false
+    },
+    {
+      "key": "independent-methods",
+      "expected": "conflict",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "negated-claim",
+      "expected": "insufficient",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": false
+    },
+    {
+      "key": "future-target",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "anchor": true,
+      "linked": true,
+      "pass": true
+    },
+    {
+      "key": "condition-does-not-count",
+      "expected": "none",
+      "actual": "none",
+      "anchor": false,
+      "linked": false,
+      "pass": true
+    }
+  ]
+}

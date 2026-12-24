@@ -1,0 +1,28 @@
+{
+  "optics": {
+    "query": "(TITLE:photonic* OR TITLE:resonator* OR TITLE:\"optical cavity\" OR TITLE:\"optical fiber\" OR TITLE:\"optical fibre\" OR TITLE:\"nonlinear optical\" OR TITLE:nanophotonic* OR TITLE:waveguide*) AND (ABSTRACT:efficiency OR ABSTRACT:voltage OR ABSTRACT:frequency OR ABSTRACT:power OR ABSTRACT:loss OR ABSTRACT:temperature OR ABSTRACT:linewidth OR ABSTRACT:sensitivity OR ABSTRACT:resolution OR ABSTRACT:lifetime OR ABSTRACT:coupling) AND FIRST_PDATE:[2012-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 2415,
+    "rows": 2415,
+    "pageCounts": [
+      2415,
+      2415,
+      2415
+    ],
+    "eligible": 2281,
+    "chosen": 700,
+    "selectedIds": "895320236fb0a9ae921711b7278658b7bac87ae293b62e405eb211b719c82725"
+  },
+  "devices": {
+    "query": "(TITLE:qubit* OR TITLE:\"quantum dot\" OR TITLE:\"quantum dots\" OR TITLE:\"single photon\" OR TITLE:\"spin transport\" OR TITLE:magnetomet* OR TITLE:interferomet* OR TITLE:\"quantum efficiency\" OR TITLE:\"quantum well\" OR TITLE:superconduct*) AND (ABSTRACT:efficiency OR ABSTRACT:voltage OR ABSTRACT:frequency OR ABSTRACT:power OR ABSTRACT:loss OR ABSTRACT:temperature OR ABSTRACT:linewidth OR ABSTRACT:sensitivity OR ABSTRACT:resolution OR ABSTRACT:lifetime OR ABSTRACT:coupling) AND FIRST_PDATE:[2012-01-01 TO 2022-10-31] AND OPEN_ACCESS:Y AND IN_EPMC:Y AND HAS_FT:Y AND LANG:eng AND LICENSE:\"cc by\"",
+    "hits": 2738,
+    "rows": 2738,
+    "pageCounts": [
+      2738,
+      2738,
+      2738
+    ],
+    "eligible": 2206,
+    "chosen": 700,
+    "selectedIds": "bb6f5427ba564bc05b615182240824cd98a1941bce638daeccf25a3e70b932bd"
+  }
+}

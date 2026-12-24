@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "edge": "150.0.4078.83",
+  "fingerprints": {
+    "Start.html": "f885060f13710a226e37cf9fb546937075accd69cb3cbaad95b8cc45d33cd25b",
+    "dist/Paper Lens.html": "385ac662b7afea8a4639fb731d3e435989aa5411fa8f08b96eaca7c22b1fde57",
+    "docs/Compare.html": "e88e7b424205ffddd4baa19a4f994c30353f5c904b03e7cc0a94ca7e918113ba",
+    "docs/Drafts.html": "369c1fa20f0fbd95f023cf3ca80f3019b1948b165195976fd69d211253f5eacc",
+    "docs/Benchmarks.html": "e423bccaa2275d7be401dcac448c17b8a668bbdbaf9315e8aee54aee2da49344",
+    "docs/Sections.html": "a748917e23da7bad812690a81b4a79e77818b6d3ca63fee0b5f238de6f557e73",
+    "docs/DetectorVersions.html": "25c82ca37627c53c50a11a1f3d17952900c9b75b649154c028d3f9d8e59230aa"
+  },
+  "methods": {
+    "test/desktop.py": "2796ce2577bb096827fb3142e897e0fba32b8213ef9b5d6a955b52474021efa5",
+    "test/desktop.cjs": "2c5172fd2dd3966b5d86bbd4f7df92e84c2247df86f372d278c9831975059aa9",
+    "scripts/desktop.py": "428560a8e37e0e94266cd1a4d21fd8493c9910340485b02e080e3e60a0053e3f",
+    "scripts/packaged_docs.py": "a292d07460924d6813ef24bfbfbe795ed122d57089b5dd66674df3a3d1604864",
+    "test/package_links.py": "7302a69c119660679120cafa52334298cc9cfcc3046f0d803afcb6b2980d2402"
+  },
+  "widths": [
+    1360,
+    1000,
+    768,
+    500,
+    390,
+    320
+  ],
+  "results": [
+    "Landing page at six widths",
+    "Editor opens and the fictional manuscript shows both issues",
+    "Three-draft view shows the two opposite signs and zero flagged words",
+    "Two versions separate a changed comparison rule from wording and text alignment",
+    "Saved-report example has a single differing decision",
+    "Benchmark controls ready",
+    "Paired section display and method controls ready",
+    "Fixed settings and equal false-positive rate on the same 141 introduction pairs",
+    "Local VSIX saved without change"
+  ],
+  "errors": [],
+  "hosts": []
+}

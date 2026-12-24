@@ -1,0 +1,23 @@
+{
+  "inputs": {
+    "test": 3915,
+    "cal": 1200,
+    "physics": 321
+  },
+  "candidates": 1200,
+  "duplicates": 0,
+  "testIDs": 552,
+  "initial": 266,
+  "skipped": {
+    "test-length": 12,
+    "cal-overlap": 4,
+    "physics-length": 22
+  },
+  "priorOverlap": [
+    "048e08b9a43587c30f1e",
+    "405fef0f85d010990fc5",
+    "5435be3d1615e85cfd2f",
+    "8750ba8bbc93775f7e70"
+  ],
+  "windows": 59134
+}

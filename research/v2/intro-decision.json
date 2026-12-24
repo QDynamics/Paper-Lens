@@ -1,0 +1,47 @@
+{
+  "schema": "paper-lens-intro-decision/1",
+  "heldThresholds": true,
+  "originalChecks": {
+    "aig": {
+      "original": 219,
+      "denominator": 2422,
+      "atMostFivePercent": false
+    },
+    "idm": {
+      "original": 43,
+      "denominator": 892,
+      "atMostFivePercent": true
+    },
+    "pmc-early": {
+      "original": 36,
+      "denominator": 653,
+      "atMostFivePercent": false
+    },
+    "pmc-later": {
+      "original": 27,
+      "denominator": 427,
+      "atMostFivePercent": false
+    }
+  },
+  "variantGains": {
+    "reworded": {
+      "point": 0.11312964492155243,
+      "low": 0.09372419488026425,
+      "high": 0.13170933113129646,
+      "positiveLowerBound": true
+    },
+    "mixed": {
+      "point": -0.05284888521882741,
+      "low": -0.07555739058629232,
+      "high": -0.030966143682906688,
+      "positiveLowerBound": false
+    }
+  },
+  "conditionsMet": false,
+  "changeDefault": false,
+  "sources": {
+    "intro-summary.json": "dfb8689dcb548fb29bdd7ea9f9c9267cb271ad37ee4aa30eedf7c232769dac26",
+    "intro-order.json": "35184c954ea7ca1afb1d9c6e1e318551ee60b38cb97432b9ab37a2ba16f1cc6d",
+    "intro_tables.py": "2ae3eacf1d7c77d1c5babb9861bf53d9ae0135a267965ad7ad5c2ecb4c9f3056"
+  }
+}

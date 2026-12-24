@@ -1,0 +1,4337 @@
+{
+  "dev": {
+    "papers": 37,
+    "n": 66,
+    "counts": {
+      "R": 46,
+      "M": 20
+    },
+    "input": "227842c0ab6e882164449f0ffd8edd216487f30331c1ca815e73c49d61852fa6",
+    "rows": [
+      {
+        "order": 1,
+        "key": "human_0124",
+        "owner": "d5a6e872d3b84f7dda6fc85d7d8c1acb9dbd2bc9bd624c1e64a56f43749a621c",
+        "role": "R",
+        "why": "由图说明绕数非零所对应的非周期性",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 2,
+        "key": "human_0211",
+        "owner": "cbbad99ee2427451323edf1ca271e7350c9118c37887a72b4a941fc666899334",
+        "role": "R",
+        "why": "解释不同预测时长下损失的变化",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 3,
+        "key": "human_0158",
+        "owner": "6d11b7efcbb18ebc1554f6bac9b85f798c9d3a82ae5143f6b3ee5f175bac420a",
+        "role": "M",
+        "why": "定义极化方向和能量而未读出结果",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 4,
+        "key": "human_0545",
+        "owner": "f5f8dc424d2f26bf931932281a7391889a41742c05215edcd796f2096881b354",
+        "role": "M",
+        "why": "介绍仿真条件和网格",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 5,
+        "key": "human_0193",
+        "owner": "cb09aac60c8725c9e089f5ef909b49923be9e47f0a394a056a4903b8d2830b51",
+        "role": "R",
+        "why": "借箭头的几何偏转说明手性来源",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 6,
+        "key": "human_0759",
+        "owner": "0e3fde0e2fe6699d211c8b2383f93ef7f5bc05d5e94990c1214c5397ebd92106",
+        "role": "M",
+        "why": "介绍机械结构和方程",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 7,
+        "key": "human_0266",
+        "owner": "49f986365e3e687807fff6b6953d9c864fcf61671f866bed980032a7d31c1ae5",
+        "role": "R",
+        "why": "两幅子图揭示权重对比例的非线性依赖",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 8,
+        "key": "human_0905",
+        "owner": "8682249df624efce2dd33b7866518be1ecca158f0c46d1bba6024279f6094083",
+        "role": "R",
+        "why": "绿色和白色区域导致不同决策",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 9,
+        "key": "human_0298",
+        "owner": "3d98eed2c8e755f8d334b76240f2b8299784be342dba0e5bb7b171c58c868f8e",
+        "role": "R",
+        "why": "几个算法在不同阶数下有性能差异",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 10,
+        "key": "human_0219",
+        "owner": "8bf0356ec2290c35d5c2af8b3668182a67d97cc465d818c5ae835cee34f99a17",
+        "role": "R",
+        "why": "从占据图辨认不同路径",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 11,
+        "key": "human_0003",
+        "owner": "306ed7c60eb632b9670b8f8eaa460d75218626e411cf1eec6679837f6dab55cf",
+        "role": "R",
+        "why": "从模拟和观测共同推断可察觉事件",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 12,
+        "key": "human_0170",
+        "owner": "8682249df624efce2dd33b7866518be1ecca158f0c46d1bba6024279f6094083",
+        "role": "R",
+        "why": "观察到与另一种噪声相似的趋势",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 13,
+        "key": "human_0739",
+        "owner": "49f92992efc0f3424073313a32d0ea4e355cae08db39ed877158b32e2766de37",
+        "role": "R",
+        "why": "训练量增加时预测分布收窄",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 14,
+        "key": "human_0254",
+        "owner": "e8ed1c4ae452014c3c711709fcf4d71bf5bcf0fe6f2e032381552c6696bacba9",
+        "role": "R",
+        "why": "特定能段显现共振",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 15,
+        "key": "human_0524",
+        "owner": "e42e66d7be9aad6dacac35736631c7e7999d63344c1875a273139f5fb3ccffcb",
+        "role": "R",
+        "why": "用图中时间平均温度估算初始值",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 16,
+        "key": "human_0432",
+        "owner": "45f6d58c1e973eefb61e5eb9c99122fdff13939b846518a3ecf398da2cb652bb",
+        "role": "R",
+        "why": "比较不同系统随核心数增长的延迟",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 17,
+        "key": "human_0729",
+        "owner": "43fc83a454a55cb33fe93a30eec32e0a0b45a03a0344b09e3d8f98eb5cb6683e",
+        "role": "R",
+        "why": "将模型性能相当的判断溯源至箱线图",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 18,
+        "key": "human_0924",
+        "owner": "43fc83a454a55cb33fe93a30eec32e0a0b45a03a0344b09e3d8f98eb5cb6683e",
+        "role": "R",
+        "why": "展示两个区域图的共同连通性质",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 19,
+        "key": "human_0874",
+        "owner": "a3cc8aade45ca82533ee64dd3ee8b3783cbcd9234f8f518d168819372b14dbfd",
+        "role": "M",
+        "why": "说明如何选择测量参数",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 20,
+        "key": "human_0608",
+        "owner": "3585709b8c6c6eb4e7e16ebc7e0471c9b3e7aac572275a82ba405517316c618a",
+        "role": "R",
+        "why": "找到特定时间段的预测失效",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 21,
+        "key": "human_0383",
+        "owner": "5716546b1c0020e1921b7d633c50b60606d7743561abc7ad9e25310d6e7a8c01",
+        "role": "R",
+        "why": "图中展示大波数下的幂律衰减",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 22,
+        "key": "human_0438",
+        "owner": "a99421ebb6f1420cc3d3d782838d6e0b6389908014b8916009b2b3f296d74430",
+        "role": "R",
+        "why": "较热盘的偏心率在边界附近并未降为零",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 23,
+        "key": "human_0185",
+        "owner": "aa170546c58f5d9be8e415a7486a10850b489f175a357de3c5e2ed557e562c85",
+        "role": "M",
+        "why": "示意训练流程",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 24,
+        "key": "human_0962",
+        "owner": "7232aa9ef7b96e96013092a5e8f3c383b4151270e8414351d33026cac8a82b5e",
+        "role": "R",
+        "why": "从结果看控制器不保证理想适应",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 25,
+        "key": "human_0731",
+        "owner": "a3e4a967a32ecddff37ceabbeb04d4ebfd67388b0aed1af913c73d74098fcc3e",
+        "role": "R",
+        "why": "两种算法均检出了均值的跳变",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 26,
+        "key": "human_0511",
+        "owner": "481c923b75b0f65752d1e786fe552aef6278f39db46164a8db9dfec19baa7a7f",
+        "role": "M",
+        "why": "说明推导所对应图示由哪两项组成",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 27,
+        "key": "human_0578",
+        "owner": "a99421ebb6f1420cc3d3d782838d6e0b6389908014b8916009b2b3f296d74430",
+        "role": "R",
+        "why": "薄盘区间增长率突变",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 28,
+        "key": "human_0684",
+        "owner": "a260f86e63138d4b80b2dd26f2e020db093154ccee2433130f540f900dd13395",
+        "role": "R",
+        "why": "图中吞吐量随范围变化仍得以保持",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 29,
+        "key": "human_0559",
+        "owner": "cb09aac60c8725c9e089f5ef909b49923be9e47f0a394a056a4903b8d2830b51",
+        "role": "M",
+        "why": "预测超螺旋会影响此类曲线，未从曲线提取结果",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 30,
+        "key": "human_0910",
+        "owner": "1e00ab0a34bbc2b2ea14acef1c80e1b83ce4990e494888d26b5c0ad4a0bafaf6",
+        "role": "R",
+        "why": "图中解析结果与模拟一致",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 31,
+        "key": "human_0348",
+        "owner": "a1ff19d11337bae16f3248c0e08b93f633b953724b1786f77a6b505e6bf801c9",
+        "role": "R",
+        "why": "与正态分布相比尾部更重",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 32,
+        "key": "human_0678",
+        "owner": "45f6d58c1e973eefb61e5eb9c99122fdff13939b846518a3ecf398da2cb652bb",
+        "role": "R",
+        "why": "描述系统相对基线有提升",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 33,
+        "key": "human_0846",
+        "owner": "a1ff19d11337bae16f3248c0e08b93f633b953724b1786f77a6b505e6bf801c9",
+        "role": "M",
+        "why": "指引交割时间和各图所含曲面",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 34,
+        "key": "human_0544",
+        "owner": "3d98eed2c8e755f8d334b76240f2b8299784be342dba0e5bb7b171c58c868f8e",
+        "role": "R",
+        "why": "对比了算法的精度",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 35,
+        "key": "human_0259",
+        "owner": "df1aa08457f237e56e25499e17f45805e2c4bd4bfc2451f1aa23bc27b9884edd",
+        "role": "M",
+        "why": "介绍两个市场的样本",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 36,
+        "key": "human_0704",
+        "owner": "a260f86e63138d4b80b2dd26f2e020db093154ccee2433130f540f900dd13395",
+        "role": "R",
+        "why": "图例支持延时与重叠失衡的关联",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 37,
+        "key": "human_0464",
+        "owner": "189f4c822c9e30c28da19d6107d58b9dd25126d4d564fd87977a365334c6b5ae",
+        "role": "R",
+        "why": "从频谱辨认几乎所有本征值具有虚部",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 38,
+        "key": "human_0720",
+        "owner": "8682249df624efce2dd33b7866518be1ecca158f0c46d1bba6024279f6094083",
+        "role": "M",
+        "why": "说明检验结果如何着色",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 39,
+        "key": "human_0830",
+        "owner": "f5f8dc424d2f26bf931932281a7391889a41742c05215edcd796f2096881b354",
+        "role": "R",
+        "why": "指明有利于放大的泵浦强度区间",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 40,
+        "key": "human_0452",
+        "owner": "8682249df624efce2dd33b7866518be1ecca158f0c46d1bba6024279f6094083",
+        "role": "M",
+        "why": "交代分行画出的变量",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 41,
+        "key": "human_0493",
+        "owner": "a260f86e63138d4b80b2dd26f2e020db093154ccee2433130f540f900dd13395",
+        "role": "R",
+        "why": "两个系统的吞吐量表现类似",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 42,
+        "key": "human_0548",
+        "owner": "306ed7c60eb632b9670b8f8eaa460d75218626e411cf1eec6679837f6dab55cf",
+        "role": "R",
+        "why": "从恒星质量关系读出公转周期范围",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 43,
+        "key": "human_0854",
+        "owner": "189f4c822c9e30c28da19d6107d58b9dd25126d4d564fd87977a365334c6b5ae",
+        "role": "R",
+        "why": "由曲线形状判断可拟合的函数",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 44,
+        "key": "human_0407",
+        "owner": "e418c89d0460ff7b3e6c0ad3e73b3564dee9ea123ac8a77d0418faec77fd91c7",
+        "role": "R",
+        "why": "两统计量在极限区间功效相同",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 45,
+        "key": "human_0591",
+        "owner": "1e00ab0a34bbc2b2ea14acef1c80e1b83ce4990e494888d26b5c0ad4a0bafaf6",
+        "role": "R",
+        "why": "比较不同能量到达过程下的中断",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 46,
+        "key": "human_0092",
+        "owner": "bda2c802475c96691fbeee425aa5ee94612f65b0bacaef3dcc712ecc8c6b04fc",
+        "role": "R",
+        "why": "图中可见嵌入效果的改善",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 47,
+        "key": "human_0307",
+        "owner": "a3e4a967a32ecddff37ceabbeb04d4ebfd67388b0aed1af913c73d74098fcc3e",
+        "role": "M",
+        "why": "说明多次模拟如何叠在图中",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 48,
+        "key": "human_0050",
+        "owner": "5716546b1c0020e1921b7d633c50b60606d7743561abc7ad9e25310d6e7a8c01",
+        "role": "M",
+        "why": "指明前一工作研究对象和本工作装置",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 49,
+        "key": "human_0698",
+        "owner": "b13326c72439ea56385801f6bd4e739507d1a59f5350a778918e0cecc4d053b9",
+        "role": "M",
+        "why": "介绍系统流程与模块分工",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 50,
+        "key": "human_0566",
+        "owner": "a99421ebb6f1420cc3d3d782838d6e0b6389908014b8916009b2b3f296d74430",
+        "role": "R",
+        "why": "小半径下两种边界的增长率趋同",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 51,
+        "key": "human_0273",
+        "owner": "5716546b1c0020e1921b7d633c50b60606d7743561abc7ad9e25310d6e7a8c01",
+        "role": "R",
+        "why": "模拟与理论符合良好",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 52,
+        "key": "human_0717",
+        "owner": "481c923b75b0f65752d1e786fe552aef6278f39db46164a8db9dfec19baa7a7f",
+        "role": "R",
+        "why": "图中依赖关系平缓",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 53,
+        "key": "human_0376",
+        "owner": "481c923b75b0f65752d1e786fe552aef6278f39db46164a8db9dfec19baa7a7f",
+        "role": "M",
+        "why": "给出构造示意和张量定义",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 54,
+        "key": "human_0668",
+        "owner": "96213a51df2ec25d4cf4487584e121d567474a7c1a28a5d66e3519bc73df994f",
+        "role": "R",
+        "why": "一种酶的均场预测吻合仿真",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 55,
+        "key": "human_0230",
+        "owner": "48313ad58989fddf739de97d23ce3213fb73881dbbe8b2cf1ff5e059735aa523",
+        "role": "R",
+        "why": "误差控制所需的计算量更大",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 56,
+        "key": "human_0367",
+        "owner": "45f6d58c1e973eefb61e5eb9c99122fdff13939b846518a3ecf398da2cb652bb",
+        "role": "R",
+        "why": "从延时波动判断最差情形不稳定",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 57,
+        "key": "human_0249",
+        "owner": "aa12cdfd58a4d355c1ea7b4751431895f71e445ed11a4e0325d9d2351cda261f",
+        "role": "R",
+        "why": "性能高于有监督学习的既有结果",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 58,
+        "key": "human_0968",
+        "owner": "64cffe69a69a78bcd0c529a7e02cd6fdba23f24a42690aa915bdce7662e1607a",
+        "role": "M",
+        "why": "给几何参数下定义",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 59,
+        "key": "human_0168",
+        "owner": "189f4c822c9e30c28da19d6107d58b9dd25126d4d564fd87977a365334c6b5ae",
+        "role": "R",
+        "why": "谱上部出现窄的局域带",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 60,
+        "key": "human_0881",
+        "owner": "43fc83a454a55cb33fe93a30eec32e0a0b45a03a0344b09e3d8f98eb5cb6683e",
+        "role": "M",
+        "why": "结果解读来自表，图仅说明绘制何值",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 61,
+        "key": "human_0209",
+        "owner": "189f4c822c9e30c28da19d6107d58b9dd25126d4d564fd87977a365334c6b5ae",
+        "role": "R",
+        "why": "参照线表明实测趋势符合预期",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 62,
+        "key": "human_0885",
+        "owner": "f5f8dc424d2f26bf931932281a7391889a41742c05215edcd796f2096881b354",
+        "role": "R",
+        "why": "低泵浦强度未产生明显增益",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 63,
+        "key": "human_0783",
+        "owner": "b13326c72439ea56385801f6bd4e739507d1a59f5350a778918e0cecc4d053b9",
+        "role": "M",
+        "why": "反应与分支的示意例子",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 64,
+        "key": "human_0032",
+        "owner": "1e00ab0a34bbc2b2ea14acef1c80e1b83ce4990e494888d26b5c0ad4a0bafaf6",
+        "role": "R",
+        "why": "初始储能越高中断越少",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 65,
+        "key": "human_0251",
+        "owner": "481c923b75b0f65752d1e786fe552aef6278f39db46164a8db9dfec19baa7a7f",
+        "role": "M",
+        "why": "解释彩色带对应的参数不确定度",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 66,
+        "key": "human_0292",
+        "owner": "2fc062e9496c419133bc72fa264df54b693e43ba00262de5b4546bd1755b5ef9",
+        "role": "M",
+        "why": "假想的类比图，实际比较来自表",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      }
+    ],
+    "primary": {
+      "n": 66,
+      "papers": 37,
+      "positive": 46,
+      "negative": 20,
+      "methods": {
+        "mention": {
+          "tp": 46,
+          "fp": 20,
+          "fn": 0,
+          "tn": 0,
+          "anchored": 17,
+          "known": 46,
+          "positions": 87,
+          "precision": {
+            "value": 0.696969696969697,
+            "ci": [
+              0.5714285714285714,
+              0.8135593220338984
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.8214285714285714,
+            "ci": [
+              0.7272727272727273,
+              0.897196261682243
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.3695652173913043,
+            "ci": [
+              0.21739130434782608,
+              0.5416666666666666
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "tp": 15,
+          "fp": 2,
+          "fn": 31,
+          "tn": 18,
+          "anchored": 6,
+          "known": 46,
+          "positions": 20,
+          "precision": {
+            "value": 0.8823529411764706,
+            "ci": [
+              0.7058823529411765,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.32608695652173914,
+            "ci": [
+              0.21568627450980393,
+              0.4324549549549547
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.47619047619047616,
+            "ci": [
+              0.3389830508474576,
+              0.5925925925925926
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.13043478260869565,
+            "ci": [
+              0.044444444444444446,
+              0.23215323920265765
+            ],
+            "valid": 10000
+          }
+        },
+        "suggested": {
+          "tp": 46,
+          "fp": 0,
+          "fn": 0,
+          "tn": 20,
+          "anchored": 41,
+          "known": 46,
+          "positions": 74,
+          "precision": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.8913043478260869,
+            "ci": [
+              0.8085106382978723,
+              0.972972972972973
+            ],
+            "valid": 10000
+          }
+        }
+      },
+      "diff": {
+        "mention": {
+          "precision": {
+            "value": 0.303030303030303,
+            "ci": [
+              0.18644067796610164,
+              0.4285714285714286
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.1785714285714286,
+            "ci": [
+              0.10280373831775702,
+              0.2727272727272727
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.5217391304347826,
+            "ci": [
+              0.3666463414634147,
+              0.6600094339622641
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "precision": {
+            "value": 0.11764705882352944,
+            "ci": [
+              0.0,
+              0.2941176470588235
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.6739130434782609,
+            "ci": [
+              0.567545045045045,
+              0.7843137254901961
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.5238095238095238,
+            "ci": [
+              0.40740740740740744,
+              0.6610169491525424
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.7608695652173912,
+            "ci": [
+              0.6382978723404256,
+              0.8717948717948718
+            ],
+            "valid": 10000
+          }
+        }
+      }
+    },
+    "positive": {
+      "n": 66,
+      "papers": 37,
+      "positive": 46,
+      "negative": 20,
+      "methods": {
+        "mention": {
+          "tp": 46,
+          "fp": 20,
+          "fn": 0,
+          "tn": 0,
+          "anchored": 17,
+          "known": 46,
+          "positions": 87,
+          "precision": {
+            "value": 0.696969696969697,
+            "ci": [
+              0.5714285714285714,
+              0.8135593220338984
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.8214285714285714,
+            "ci": [
+              0.7272727272727273,
+              0.897196261682243
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.3695652173913043,
+            "ci": [
+              0.21739130434782608,
+              0.5416666666666666
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "tp": 15,
+          "fp": 2,
+          "fn": 31,
+          "tn": 18,
+          "anchored": 6,
+          "known": 46,
+          "positions": 20,
+          "precision": {
+            "value": 0.8823529411764706,
+            "ci": [
+              0.7058823529411765,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.32608695652173914,
+            "ci": [
+              0.21568627450980393,
+              0.4324549549549547
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.47619047619047616,
+            "ci": [
+              0.3389830508474576,
+              0.5925925925925926
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.13043478260869565,
+            "ci": [
+              0.044444444444444446,
+              0.23215323920265765
+            ],
+            "valid": 10000
+          }
+        },
+        "suggested": {
+          "tp": 46,
+          "fp": 0,
+          "fn": 0,
+          "tn": 20,
+          "anchored": 41,
+          "known": 46,
+          "positions": 74,
+          "precision": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.8913043478260869,
+            "ci": [
+              0.8085106382978723,
+              0.972972972972973
+            ],
+            "valid": 10000
+          }
+        }
+      },
+      "diff": {
+        "mention": {
+          "precision": {
+            "value": 0.303030303030303,
+            "ci": [
+              0.18644067796610164,
+              0.4285714285714286
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.1785714285714286,
+            "ci": [
+              0.10280373831775702,
+              0.2727272727272727
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.5217391304347826,
+            "ci": [
+              0.3666463414634147,
+              0.6600094339622641
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "precision": {
+            "value": 0.11764705882352944,
+            "ci": [
+              0.0,
+              0.2941176470588235
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.6739130434782609,
+            "ci": [
+              0.567545045045045,
+              0.7843137254901961
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.5238095238095238,
+            "ci": [
+              0.40740740740740744,
+              0.6610169491525424
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.7608695652173912,
+            "ci": [
+              0.6382978723404256,
+              0.8717948717948718
+            ],
+            "valid": 10000
+          }
+        }
+      }
+    },
+    "negative": {
+      "n": 66,
+      "papers": 37,
+      "positive": 46,
+      "negative": 20,
+      "methods": {
+        "mention": {
+          "tp": 46,
+          "fp": 20,
+          "fn": 0,
+          "tn": 0,
+          "anchored": 17,
+          "known": 46,
+          "positions": 87,
+          "precision": {
+            "value": 0.696969696969697,
+            "ci": [
+              0.5714285714285714,
+              0.8135593220338984
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.8214285714285714,
+            "ci": [
+              0.7272727272727273,
+              0.897196261682243
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.3695652173913043,
+            "ci": [
+              0.21739130434782608,
+              0.5416666666666666
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "tp": 15,
+          "fp": 2,
+          "fn": 31,
+          "tn": 18,
+          "anchored": 6,
+          "known": 46,
+          "positions": 20,
+          "precision": {
+            "value": 0.8823529411764706,
+            "ci": [
+              0.7058823529411765,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.32608695652173914,
+            "ci": [
+              0.21568627450980393,
+              0.4324549549549547
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.47619047619047616,
+            "ci": [
+              0.3389830508474576,
+              0.5925925925925926
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.13043478260869565,
+            "ci": [
+              0.044444444444444446,
+              0.23215323920265765
+            ],
+            "valid": 10000
+          }
+        },
+        "suggested": {
+          "tp": 46,
+          "fp": 0,
+          "fn": 0,
+          "tn": 20,
+          "anchored": 41,
+          "known": 46,
+          "positions": 74,
+          "precision": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.8913043478260869,
+            "ci": [
+              0.8085106382978723,
+              0.972972972972973
+            ],
+            "valid": 10000
+          }
+        }
+      },
+      "diff": {
+        "mention": {
+          "precision": {
+            "value": 0.303030303030303,
+            "ci": [
+              0.18644067796610164,
+              0.4285714285714286
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.1785714285714286,
+            "ci": [
+              0.10280373831775702,
+              0.2727272727272727
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.5217391304347826,
+            "ci": [
+              0.3666463414634147,
+              0.6600094339622641
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "precision": {
+            "value": 0.11764705882352944,
+            "ci": [
+              0.0,
+              0.2941176470588235
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.6739130434782609,
+            "ci": [
+              0.567545045045045,
+              0.7843137254901961
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.5238095238095238,
+            "ci": [
+              0.40740740740740744,
+              0.6610169491525424
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.7608695652173912,
+            "ci": [
+              0.6382978723404256,
+              0.8717948717948718
+            ],
+            "valid": 10000
+          }
+        }
+      }
+    }
+  },
+  "test": {
+    "papers": 37,
+    "n": 63,
+    "counts": {
+      "M": 18,
+      "R": 44,
+      "U": 1
+    },
+    "input": "dadae74d0b6b861f5fa44ec10aab2bdde9e92894dc1765a9fa065ffaeebf4cbb",
+    "rows": [
+      {
+        "order": 1,
+        "key": "human_0662",
+        "owner": "2b98b5feb5acdc537751d7abd625117f31142a71ff9a14345ed680e097b7f4f1",
+        "role": "M",
+        "why": "研究模型流程与组件说明",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 2,
+        "key": "human_0488",
+        "owner": "cd9f271d6df21782891fef35cebcd0f773eb9e61c7bdf4667828effe0e5ebfa3",
+        "role": "R",
+        "why": "统计差异高于临界值",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 3,
+        "key": "human_0592",
+        "owner": "b9fb173962dc7b5ffc9bddad981a216b32c33ff64ace28ec74c423df46a5d60e",
+        "role": "R",
+        "why": "两组误差分布的尾部长度有别",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 4,
+        "key": "human_0870",
+        "owner": "5d1b365daf237c9ecad09cdf7cded6c775025762f185981cbf24e4d4dbb7bb33",
+        "role": "R",
+        "why": "一个时期的中位排名相近",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 5,
+        "key": "human_0311",
+        "owner": "d5b9b4c559469bc8621929cd073f7ce1793eac611619382f94e17f057122d7b5",
+        "role": "R",
+        "why": "高压缩下保持单调性的程度有差异",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 6,
+        "key": "human_0418",
+        "owner": "66b18e03bcac3f19483ec13823fd0a65d1a90c69eb174f8b59b08f7251fec061",
+        "role": "R",
+        "why": "图形分割成七个区域",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 7,
+        "key": "human_0153",
+        "owner": "6f40029d6504e9de31a6f7f209f43d4b90090f238a1f9c399251e15ffb890be8",
+        "role": "M",
+        "why": "用图介绍装置依赖的输入和假想失效条件",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 8,
+        "key": "human_0261",
+        "owner": "6d7052c7254a2aa09087e6b8df86a6081742085422a7ff4746b18e19492ed5a4",
+        "role": "U",
+        "why": "展示两类能级，无法分辨动量关系是否来自图中观察",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 9,
+        "key": "human_0166",
+        "owner": "a8454231390cee02d62a397fb404e04e5c2fe963b16db314c1f0097f6518559a",
+        "role": "M",
+        "why": "给出极限构型示意，结论来自随后的推导",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 10,
+        "key": "human_0025",
+        "owner": "6f40029d6504e9de31a6f7f209f43d4b90090f238a1f9c399251e15ffb890be8",
+        "role": "R",
+        "why": "处理延迟在增加实例后上升",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 11,
+        "key": "human_0463",
+        "owner": "000b6de463952bc6274c3279660c8898f3b3d267cebb3369ae54b9aabed29401",
+        "role": "R",
+        "why": "两种算法误差表现接近",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 12,
+        "key": "human_0866",
+        "owner": "5d1b365daf237c9ecad09cdf7cded6c775025762f185981cbf24e4d4dbb7bb33",
+        "role": "R",
+        "why": "把图示作分布不集中的例子",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 13,
+        "key": "human_0667",
+        "owner": "a2710e2caac7d1e6e4c2be317d9a5ecb25c4ca108b31b134ad908c24245af187",
+        "role": "R",
+        "why": "估计量表现与已有文献相符",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 14,
+        "key": "human_0245",
+        "owner": "41d0245bd9e03c9a7443d532b2185bc41933037a257a21ea064bc4d38e98c6fd",
+        "role": "R",
+        "why": "从方案比较指出结果差异明显",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 15,
+        "key": "human_0937",
+        "owner": "3eace51c0fa970a598a0d6dd31114a1296c43ba4ab21b05763c675c14434d6e6",
+        "role": "M",
+        "why": "说明代数项与示意单元之间的编码关系",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 16,
+        "key": "human_0581",
+        "owner": "27776dd1779010d6bbee3bd2b975fe3a0c304ca8036decc20acf67d8fb857e00",
+        "role": "M",
+        "why": "框架及三种组件的说明",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 17,
+        "key": "human_0156",
+        "owner": "580bec0fad3a6fe5b159205a0665c4122dd3a37c4b728b6168d2ec308f28fd7f",
+        "role": "R",
+        "why": "平均灭绝时间随容量线性变化",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 18,
+        "key": "human_0682",
+        "owner": "3eace51c0fa970a598a0d6dd31114a1296c43ba4ab21b05763c675c14434d6e6",
+        "role": "R",
+        "why": "比较图中靠近两端的格点行",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 19,
+        "key": "human_0335",
+        "owner": "41d0245bd9e03c9a7443d532b2185bc41933037a257a21ea064bc4d38e98c6fd",
+        "role": "R",
+        "why": "第一次变换后余下自由度和另一方案相同",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 20,
+        "key": "human_0320",
+        "owner": "1af13c5ffb1e74f4c9aa35c00475dab29fbd8fff340a5e9ab1a91bffd4bd4276",
+        "role": "R",
+        "why": "结果位置在虚线下方",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 21,
+        "key": "human_0797",
+        "owner": "d6b6f964bb46bc5df978c785157caf092f37bab4c9322189f386dd4d969f819f",
+        "role": "R",
+        "why": "整体表现较好但存在特定方向混淆",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 22,
+        "key": "human_0080",
+        "owner": "d5b9b4c559469bc8621929cd073f7ce1793eac611619382f94e17f057122d7b5",
+        "role": "M",
+        "why": "图解计算步骤和假设",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 23,
+        "key": "human_0352",
+        "owner": "d6b6f964bb46bc5df978c785157caf092f37bab4c9322189f386dd4d969f819f",
+        "role": "M",
+        "why": "检测网络和方法示意",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 24,
+        "key": "human_0790",
+        "owner": "7b091fb59efb675d5b51b44c26d72b01eed36d8d68720db1b3bcd226a5525257",
+        "role": "R",
+        "why": "发现与转变有关的时延值",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 25,
+        "key": "human_0142",
+        "owner": "cc46d9f5081d4485a20768be747b91f30420d955a7231265db55b5003f58580e",
+        "role": "M",
+        "why": "图示计算操作的流程",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 26,
+        "key": "human_0736",
+        "owner": "580bec0fad3a6fe5b159205a0665c4122dd3a37c4b728b6168d2ec308f28fd7f",
+        "role": "M",
+        "why": "定位组成模型并叙述定义",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 27,
+        "key": "human_0733",
+        "owner": "8bfac325e0da1c290a842ddda8449f36ca7942ddf2208a09c8e25ff69f107050",
+        "role": "R",
+        "why": "三种算法的轨迹接近",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 28,
+        "key": "human_0981",
+        "owner": "a2710e2caac7d1e6e4c2be317d9a5ecb25c4ca108b31b134ad908c24245af187",
+        "role": "R",
+        "why": "无观测误差时各方法都恢复了正确的成分数",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 29,
+        "key": "human_0597",
+        "owner": "3bc5ac29fb62e1b36ac50111e5d6f11516211e8835bc4abf42574ea5887f311a",
+        "role": "R",
+        "why": "混淆矩阵显示错误率改善",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 30,
+        "key": "human_0922",
+        "owner": "e6a2eff19bf32278112ec3c2919d9fc5858e17d61881f1f398f91b2ce929c114",
+        "role": "R",
+        "why": "在常见条件下剥离所需半径可能较小",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 31,
+        "key": "human_0990",
+        "owner": "a5bd2e434917415a39c314e9158e00176912bde38dda9a9342c155353708e97a",
+        "role": "R",
+        "why": "从图中区分近似恒定的四段区间",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 32,
+        "key": "human_0075",
+        "owner": "8edf5136d45faae37f5cea9837f17589fc63b91b00142fa58646e8c12a251b0c",
+        "role": "R",
+        "why": "由左右图读出二对一映射",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 33,
+        "key": "human_0229",
+        "owner": "4e85b4f49529a0c91e207208d1a8bb12226bd07e71afd97c0c93e716ba0f6420",
+        "role": "R",
+        "why": "多次训练收敛稳定",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 34,
+        "key": "human_0993",
+        "owner": "58b85cb008c3ef0545298653f4f981a2ff553ae9c4836269662e979d22911764",
+        "role": "R",
+        "why": "价格随风电占比上升而降低",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 35,
+        "key": "human_0625",
+        "owner": "58b85cb008c3ef0545298653f4f981a2ff553ae9c4836269662e979d22911764",
+        "role": "R",
+        "why": "将等值线偏心归因于两个成分的差异",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 36,
+        "key": "human_0057",
+        "owner": "3eace51c0fa970a598a0d6dd31114a1296c43ba4ab21b05763c675c14434d6e6",
+        "role": "M",
+        "why": "指定格子的拓扑和边界后推导对偶关系",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 37,
+        "key": "human_0546",
+        "owner": "e6a2eff19bf32278112ec3c2919d9fc5858e17d61881f1f398f91b2ce929c114",
+        "role": "R",
+        "why": "成核时间分布有指数尾",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 38,
+        "key": "human_0890",
+        "owner": "7b091fb59efb675d5b51b44c26d72b01eed36d8d68720db1b3bcd226a5525257",
+        "role": "R",
+        "why": "观察到中心与各自平均活动相对齐",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 39,
+        "key": "human_0670",
+        "owner": "d5b9b4c559469bc8621929cd073f7ce1793eac611619382f94e17f057122d7b5",
+        "role": "M",
+        "why": "分步列出特征提取方法",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 40,
+        "key": "human_0028",
+        "owner": "06010d0dfffe42a34b58cc4ab3ca5fd494a7239d1a30e59ddfdf2f4cc4afaed9",
+        "role": "R",
+        "why": "各套软件表现可区分",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 41,
+        "key": "human_0191",
+        "owner": "6f40029d6504e9de31a6f7f209f43d4b90090f238a1f9c399251e15ffb890be8",
+        "role": "R",
+        "why": "图示传统方案的最大吞吐量",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 42,
+        "key": "human_0016",
+        "owner": "15e45f8d525ce17b5b0ec9460c0e9eac54ab4e984426bef01c9135fe4b563024",
+        "role": "M",
+        "why": "介绍图中拟合范围和事件标记",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 43,
+        "key": "human_0599",
+        "owner": "d6b6f964bb46bc5df978c785157caf092f37bab4c9322189f386dd4d969f819f",
+        "role": "M",
+        "why": "给出方向类别的图例",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 44,
+        "key": "human_0938",
+        "owner": "31c5ca4422147b8e9de3ef2a4bc68aab824b50a4ac2d9278a7178994c3cbf2d4",
+        "role": "R",
+        "why": "解释被引论文图中的模式振荡",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 45,
+        "key": "human_0564",
+        "owner": "a8454231390cee02d62a397fb404e04e5c2fe963b16db314c1f0097f6518559a",
+        "role": "R",
+        "why": "从图读出交点的单调变化和饱和",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 46,
+        "key": "human_0366",
+        "owner": "c1d561e67959b5613eafcdd5d674b8e7f40ff2c0043ce9f599f04a028f0e03e3",
+        "role": "R",
+        "why": "比较两种曲率在特定条件下的相对大小",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 47,
+        "key": "human_0012",
+        "owner": "a5bd2e434917415a39c314e9158e00176912bde38dda9a9342c155353708e97a",
+        "role": "R",
+        "why": "图中预测近似无偏但部分等级有偏差",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 48,
+        "key": "human_0384",
+        "owner": "4e85b4f49529a0c91e207208d1a8bb12226bd07e71afd97c0c93e716ba0f6420",
+        "role": "M",
+        "why": "图用于说明训练算法，效率评论没有直接指图",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 49,
+        "key": "human_0197",
+        "owner": "b1ad52bfd5bfb68da07961ef1b526443edd245dce595cda8b94fa0cd73234a3e",
+        "role": "R",
+        "why": "由出度对比判定枢纽节点",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 50,
+        "key": "human_0309",
+        "owner": "663902d29d26979db09b9157ecb7d27b60b1576db931fddb4840977d29dcbb57",
+        "role": "M",
+        "why": "数据结构示意",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 51,
+        "key": "human_0257",
+        "owner": "6f40029d6504e9de31a6f7f209f43d4b90090f238a1f9c399251e15ffb890be8",
+        "role": "M",
+        "why": "依托图示设定一个假想例子",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 52,
+        "key": "human_0322",
+        "owner": "1af13c5ffb1e74f4c9aa35c00475dab29fbd8fff340a5e9ab1a91bffd4bd4276",
+        "role": "R",
+        "why": "补充图所涉两项指标缺乏显著变化",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 53,
+        "key": "human_0657",
+        "owner": "a036e48d933d67476afb084728c4a3d7d8f5419067eb0c4c0d3bee1dadb81d0c",
+        "role": "R",
+        "why": "图中初始上升由价格变化引起",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 54,
+        "key": "human_0242",
+        "owner": "31c5ca4422147b8e9de3ef2a4bc68aab824b50a4ac2d9278a7178994c3cbf2d4",
+        "role": "M",
+        "why": "说明曲线展示的模型与自变量",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 55,
+        "key": "human_0201",
+        "owner": "3bc5ac29fb62e1b36ac50111e5d6f11516211e8835bc4abf42574ea5887f311a",
+        "role": "R",
+        "why": "部分噪声下达到临界强度才出现快速退化",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 56,
+        "key": "human_0538",
+        "owner": "a8454231390cee02d62a397fb404e04e5c2fe963b16db314c1f0097f6518559a",
+        "role": "R",
+        "why": "随温度上升直至达到上限",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 57,
+        "key": "human_0744",
+        "owner": "31c5ca4422147b8e9de3ef2a4bc68aab824b50a4ac2d9278a7178994c3cbf2d4",
+        "role": "M",
+        "why": "展示由公式求得的解",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 58,
+        "key": "human_0373",
+        "owner": "4f86f2faf2668ed6cad35b9f3fd11a2ce7226988e3960cf073d03a15266a3f67",
+        "role": "R",
+        "why": "给出衰变分支比的上下界",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 59,
+        "key": "human_0679",
+        "owner": "025fb3c08b14de7204fea16fa4f6cec80e4b2aa0b5bf09fc8542012212e63c1d",
+        "role": "R",
+        "why": "并行度匹配时速度近似按比例增加",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 2
+          },
+          "same": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 60,
+        "key": "human_0175",
+        "owner": "8e1c2b51dd304c1162d258295a712bf003665b9e165404608b5c5f86781c9a36",
+        "role": "R",
+        "why": "未超核心数时开销接近恒定",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          }
+        }
+      },
+      {
+        "order": 61,
+        "key": "human_0821",
+        "owner": "31c5ca4422147b8e9de3ef2a4bc68aab824b50a4ac2d9278a7178994c3cbf2d4",
+        "role": "R",
+        "why": "图示所有模式处于势垒下方",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          }
+        }
+      },
+      {
+        "order": 62,
+        "key": "human_0398",
+        "owner": "8bfac325e0da1c290a842ddda8449f36ca7942ddf2208a09c8e25ff69f107050",
+        "role": "R",
+        "why": "指出测试序列的特定分层出现定量跃变",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "same": {
+            "hit": 1,
+            "located": 1,
+            "n": 1
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 1,
+            "n": 2
+          }
+        }
+      },
+      {
+        "order": 63,
+        "key": "human_0934",
+        "owner": "3778b278e3c4ccd53d2bac74d2f5d38595bcd0cf565faaa1302c4a60c0715832",
+        "role": "R",
+        "why": "虚线所示模拟支持预期的尾部形式",
+        "scores": {
+          "mention": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          },
+          "same": {
+            "hit": 0,
+            "located": 0,
+            "n": 0
+          },
+          "suggested": {
+            "hit": 1,
+            "located": 0,
+            "n": 1
+          }
+        }
+      }
+    ],
+    "primary": {
+      "n": 62,
+      "papers": 36,
+      "positive": 44,
+      "negative": 18,
+      "methods": {
+        "mention": {
+          "tp": 44,
+          "fp": 18,
+          "fn": 0,
+          "tn": 0,
+          "anchored": 13,
+          "known": 44,
+          "positions": 80,
+          "precision": {
+            "value": 0.7096774193548387,
+            "ci": [
+              0.6027397260273972,
+              0.8245614035087719
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.8301886792452831,
+            "ci": [
+              0.7521367521367521,
+              0.9038461538461539
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.29545454545454547,
+            "ci": [
+              0.16279069767441862,
+              0.4418604651162791
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 28,
+          "tn": 18,
+          "anchored": 5,
+          "known": 44,
+          "positions": 18,
+          "precision": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.36363636363636365,
+            "ci": [
+              0.21951219512195122,
+              0.5238095238095238
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.5333333333333333,
+            "ci": [
+              0.36,
+              0.6875
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.11363636363636363,
+            "ci": [
+              0.02564102564102564,
+              0.21428571428571427
+            ],
+            "valid": 10000
+          }
+        },
+        "suggested": {
+          "tp": 35,
+          "fp": 4,
+          "fn": 9,
+          "tn": 14,
+          "anchored": 23,
+          "known": 44,
+          "positions": 61,
+          "precision": {
+            "value": 0.8974358974358975,
+            "ci": [
+              0.7948717948717948,
+              0.9761904761904762
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.7954545454545454,
+            "ci": [
+              0.6756756756756757,
+              0.9024390243902439
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.8433734939759037,
+            "ci": [
+              0.75,
+              0.9230769230769231
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.5227272727272727,
+            "ci": [
+              0.36358800773694394,
+              0.675
+            ],
+            "valid": 10000
+          }
+        }
+      },
+      "diff": {
+        "mention": {
+          "precision": {
+            "value": 0.18775847808105872,
+            "ci": [
+              0.10391380520690872,
+              0.275
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": -0.20454545454545459,
+            "ci": [
+              -0.32432432432432434,
+              -0.09756097560975607
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.013184814730620609,
+            "ci": [
+              -0.06523765144454796,
+              0.08887270765911541
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.22727272727272724,
+            "ci": [
+              -0.0222222222222222,
+              0.45
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "precision": {
+            "value": -0.10256410256410253,
+            "ci": [
+              -0.20512820512820518,
+              -0.023809523809523836
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.43181818181818177,
+            "ci": [
+              0.24390243902439024,
+              0.6046511627906976
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.31004016064257034,
+            "ci": [
+              0.14177978883861242,
+              0.49425353112917225
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.40909090909090906,
+            "ci": [
+              0.2093023255813954,
+              0.5919056811913944
+            ],
+            "valid": 10000
+          }
+        }
+      }
+    },
+    "positive": {
+      "n": 63,
+      "papers": 37,
+      "positive": 45,
+      "negative": 18,
+      "methods": {
+        "mention": {
+          "tp": 45,
+          "fp": 18,
+          "fn": 0,
+          "tn": 0,
+          "anchored": 13,
+          "known": 44,
+          "positions": 81,
+          "precision": {
+            "value": 0.7142857142857143,
+            "ci": [
+              0.6029411764705882,
+              0.8305084745762712
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.8333333333333334,
+            "ci": [
+              0.7522935779816514,
+              0.9074074074074074
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.29545454545454547,
+            "ci": [
+              0.16277498428661222,
+              0.4444444444444444
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 29,
+          "tn": 18,
+          "anchored": 5,
+          "known": 44,
+          "positions": 18,
+          "precision": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.35555555555555557,
+            "ci": [
+              0.21049571603427175,
+              0.5116279069767442
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.5245901639344263,
+            "ci": [
+              0.34778428093645486,
+              0.676923076923077
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.11363636363636363,
+            "ci": [
+              0.025,
+              0.21428571428571427
+            ],
+            "valid": 10000
+          }
+        },
+        "suggested": {
+          "tp": 35,
+          "fp": 4,
+          "fn": 10,
+          "tn": 14,
+          "anchored": 23,
+          "known": 44,
+          "positions": 61,
+          "precision": {
+            "value": 0.8974358974358975,
+            "ci": [
+              0.7941176470588235,
+              0.9761904761904762
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.7777777777777778,
+            "ci": [
+              0.6585365853658537,
+              0.8888888888888888
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.8333333333333334,
+            "ci": [
+              0.7352941176470589,
+              0.9135802469135802
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.5227272727272727,
+            "ci": [
+              0.36363636363636365,
+              0.6744186046511628
+            ],
+            "valid": 10000
+          }
+        }
+      },
+      "diff": {
+        "mention": {
+          "precision": {
+            "value": 0.18315018315018317,
+            "ci": [
+              0.09634544085874923,
+              0.27370197366188087
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": -0.2222222222222222,
+            "ci": [
+              -0.3414634146341463,
+              -0.11111111111111116
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.0,
+            "ci": [
+              -0.08387941034999866,
+              0.07719417569245252
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.22727272727272724,
+            "ci": [
+              0.0,
+              0.45238095238095244
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "precision": {
+            "value": -0.10256410256410253,
+            "ci": [
+              -0.20588235294117652,
+              -0.023809523809523836
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.4222222222222222,
+            "ci": [
+              0.2368421052631579,
+              0.5957446808510638
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.3087431693989071,
+            "ci": [
+              0.1398593990755008,
+              0.49158480074142696
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.40909090909090906,
+            "ci": [
+              0.21153846153846154,
+              0.5957549099836333
+            ],
+            "valid": 10000
+          }
+        }
+      }
+    },
+    "negative": {
+      "n": 63,
+      "papers": 37,
+      "positive": 44,
+      "negative": 19,
+      "methods": {
+        "mention": {
+          "tp": 44,
+          "fp": 19,
+          "fn": 0,
+          "tn": 0,
+          "anchored": 13,
+          "known": 44,
+          "positions": 81,
+          "precision": {
+            "value": 0.6984126984126984,
+            "ci": [
+              0.5846153846153846,
+              0.8153846153846154
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.822429906542056,
+            "ci": [
+              0.7378640776699029,
+              0.8983050847457628
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.29545454545454547,
+            "ci": [
+              0.16277498428661222,
+              0.4444444444444444
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "tp": 16,
+          "fp": 0,
+          "fn": 28,
+          "tn": 19,
+          "anchored": 5,
+          "known": 44,
+          "positions": 18,
+          "precision": {
+            "value": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.36363636363636365,
+            "ci": [
+              0.21568627450980393,
+              0.5238392857142853
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.5333333333333333,
+            "ci": [
+              0.3548387096774194,
+              0.687525614754098
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.11363636363636363,
+            "ci": [
+              0.025,
+              0.21428571428571427
+            ],
+            "valid": 10000
+          }
+        },
+        "suggested": {
+          "tp": 35,
+          "fp": 4,
+          "fn": 9,
+          "tn": 15,
+          "anchored": 23,
+          "known": 44,
+          "positions": 61,
+          "precision": {
+            "value": 0.8974358974358975,
+            "ci": [
+              0.7941176470588235,
+              0.9761904761904762
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.7954545454545454,
+            "ci": [
+              0.6792452830188679,
+              0.9024390243902439
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.8433734939759037,
+            "ci": [
+              0.7472461273666093,
+              0.9230769230769231
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.5227272727272727,
+            "ci": [
+              0.36363636363636365,
+              0.6744186046511628
+            ],
+            "valid": 10000
+          }
+        }
+      },
+      "diff": {
+        "mention": {
+          "precision": {
+            "value": 0.1990231990231991,
+            "ci": [
+              0.1118633139909736,
+              0.295014861798543
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": -0.20454545454545459,
+            "ci": [
+              -0.3207547169811321,
+              -0.09756097560975607
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.02094358743384761,
+            "ci": [
+              -0.058358442138154165,
+              0.09800018414879218
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.22727272727272724,
+            "ci": [
+              0.0,
+              0.45238095238095244
+            ],
+            "valid": 10000
+          }
+        },
+        "same": {
+          "precision": {
+            "value": -0.10256410256410253,
+            "ci": [
+              -0.20588235294117652,
+              -0.023809523809523836
+            ],
+            "valid": 10000
+          },
+          "recall": {
+            "value": 0.43181818181818177,
+            "ci": [
+              0.2432432432432433,
+              0.6086956521739131
+            ],
+            "valid": 10000
+          },
+          "f1": {
+            "value": 0.31004016064257034,
+            "ci": [
+              0.13937108880683685,
+              0.49371069182389943
+            ],
+            "valid": 10000
+          },
+          "anchor": {
+            "value": 0.40909090909090906,
+            "ci": [
+              0.21153846153846154,
+              0.5957549099836333
+            ],
+            "valid": 10000
+          }
+        }
+      }
+    }
+  },
+  "decision": {
+    "enabled": true,
+    "requirements": {
+      "positive": true,
+      "negative": true,
+      "accuracy": true,
+      "improvement": true,
+      "anchors": true
+    }
+  }
+}

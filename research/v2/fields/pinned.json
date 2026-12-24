@@ -1,0 +1,89 @@
+{
+  "revision": "7843f674c6d167e4e7baa1dc32b62530a6fa4ee6",
+  "files": [
+    {
+      "path": "GPABench2/CS/gpt_task1_prompt1.json",
+      "size": 73428427,
+      "sha": "6a87695c4128bb94296dafca8500eb9e77f1378e",
+      "digest": "f0485b1e13f646b70d2dfcd5d0c907e4092cc7f63d6a2c9acd0a6327b35b93f1"
+    },
+    {
+      "path": "GPABench2/CS/gpt_task1_prompt4.json",
+      "size": 74850956,
+      "sha": "51634033af36a1c60475b8e02cda58c0cd14a165",
+      "digest": "f9ab01f0708dc76a2ab82547f10afa9322a53bf171756c7f76a14f83bf0fc7bf"
+    },
+    {
+      "path": "GPABench2/CS/gpt_task2_prompt1.json",
+      "size": 52276278,
+      "sha": "70d7e58d2282026b9b92afbc979db1e976dccabd",
+      "digest": "01258312e21ce87b1f2e67744557b5b859f8c4d248cb6fcfe951f7b949ff3ff9"
+    },
+    {
+      "path": "GPABench2/CS/gpt_task2_prompt4.json",
+      "size": 53122386,
+      "sha": "5bd984f815ffa630689ee6eb1c0db0f9a4b8d5b0",
+      "digest": "18a928884a7a7e1df91e1684549d872a1794d9c3f997b4d2811771a2c3414763"
+    },
+    {
+      "path": "GPABench2/CS/gpt_task3_prompt1.json",
+      "size": 57636477,
+      "sha": "e7b7c062a27312d348e455a10037fa350bdd092b",
+      "digest": "9e2876e56633a2dd6de2f01fb90506125a4985020b51ff05a23fa3eece79545f"
+    },
+    {
+      "path": "GPABench2/CS/gpt_task3_prompt4.json",
+      "size": 68445633,
+      "sha": "54dac3c887506fac9237a4224b43e1d637d78d66",
+      "digest": "57df82546c1f9a8d8c8d125c5797bc82db8913095762949909edc3644ce47f16"
+    },
+    {
+      "path": "GPABench2/CS/ground.json",
+      "size": 61731773,
+      "sha": "2c0e4f1ea89e07e9f77fb094f3729e253dfd1623",
+      "digest": "e9b4ab917d2db57e2142997aae8febaaea490acd963438fc1564fd0ee8bca9a7"
+    },
+    {
+      "path": "GPABench2/PHX/gpt_task1_prompt1.json",
+      "size": 65722120,
+      "sha": "6f53395e2c982f4eced5536194204dc6bebc3547",
+      "digest": "fee75e61972cfe1d7a116552010a05193de3f4f9473217de084145fe5e252a31"
+    },
+    {
+      "path": "GPABench2/PHX/gpt_task1_prompt4.json",
+      "size": 74391425,
+      "sha": "243bfe34fbe8295c24e44fae8fe895a2fcc1c60f",
+      "digest": "e462c7cb9e203dc4b1205e28a214a2f6f30779e58fd4eb6f44cd4760f66e9380"
+    },
+    {
+      "path": "GPABench2/PHX/gpt_task2_prompt1.json",
+      "size": 49676367,
+      "sha": "410806968e6626e3ab947baa4137a6768fb7a438",
+      "digest": "4d0b32ae913004ef1b28a8316e9c06061ed000ff1972d6c9d0a8e2c50248e933"
+    },
+    {
+      "path": "GPABench2/PHX/gpt_task2_prompt4.json",
+      "size": 51469895,
+      "sha": "dd769b9345b180c07371db54b7d77257990a0895",
+      "digest": "ff23a6b5aac9fbc89044730144250d5b8945cfeb8ec7626c522fdd7d01a525df"
+    },
+    {
+      "path": "GPABench2/PHX/gpt_task3_prompt1.json",
+      "size": 60273854,
+      "sha": "b72ba4c15e774972cb62971c25089371f9dad6c6",
+      "digest": "c908c4f24e2a79a55bf6f9af9eb4f5a35bb338723b1e6793e8142cde4ca71dfd"
+    },
+    {
+      "path": "GPABench2/PHX/gpt_task3_prompt4.json",
+      "size": 70023981,
+      "sha": "0a8dd5e88ba846a56f4ac6971f0446f24f96c8e0",
+      "digest": "c2fab580c93caf1a43243efddcb90bf6f7a46d8ae2014641f78d889cc768a5a2"
+    },
+    {
+      "path": "GPABench2/PHX/ground.json",
+      "size": 60205731,
+      "sha": "7df7117893a78c5b0b2d78de041ae0fd2e38f20f",
+      "digest": "518435053da5ca6507e17d90bda9da1dedbb93df7e7cf376a9a5ce9d86ee66af"
+    }
+  ]
+}

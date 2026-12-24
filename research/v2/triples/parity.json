@@ -1,0 +1,18 @@
+{
+  "triples": {
+    "n": 43885,
+    "links": 219411,
+    "maxError": 0.0,
+    "decisions": 87770,
+    "changed": 0,
+    "reference": "2181a63121f74da984c4209337fde0a37c8e53510cb81da66a9573331e79f8ea"
+  },
+  "triple-physics": {
+    "n": 11603,
+    "links": 58015,
+    "maxError": 0.0,
+    "decisions": 23206,
+    "changed": 0,
+    "reference": "48587f19a084c38395cf29a8bf75690d74d4e038374399fdb8d2cdb070a81f95"
+  }
+}

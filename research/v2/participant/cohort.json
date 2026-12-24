@@ -1,0 +1,30 @@
+{
+  "input": "ebaba519f7904f72d96c8c70cf9ce4538b751d59f4c0425360282273c7cc3dc0",
+  "participants": 297,
+  "total": 891,
+  "reason": {
+    "AI/marked": 13,
+    "AI/missing": 2,
+    "Human/marked": 9
+  },
+  "papers": 45,
+  "submitted": 867,
+  "unique": 789,
+  "past": 908202,
+  "overlap": 2,
+  "statuses": {
+    "Human/changed": 343,
+    "Human/same": 82,
+    "Human/same terms": 10,
+    "AI/changed": 349,
+    "AI/same": 71,
+    "AI/same terms": 12
+  },
+  "skipped": {
+    "Human/end/length or section": 10,
+    "AI/end/length or section": 2,
+    "Human/start/length or section": 9
+  },
+  "fingerprint": "5b9413a864d22ed3c41170f6a88f8ad5193075b81ac5f7779b55fc86eb415a55",
+  "internal": "39a86a7ba7340f7a4ac453b795f0a4ee8dbaa9bcd84ad9130a6b652623f634be"
+}

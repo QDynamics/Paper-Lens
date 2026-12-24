@@ -1,0 +1,262 @@
+{
+  "schema": "paper-lens-prior-runs/1",
+  "runs": [
+    {
+      "id": "20261223-1320",
+      "status": "partial",
+      "steps": 67,
+      "lastLog": 67,
+      "compared": null,
+      "different": [],
+      "commands": "d57d4cccbbcfd13ce37c34f374819a4b740dcf2a73ff8f73363c36b56481d7e7",
+      "record": "9a7f6d55a4dea52202f3d4c21d0915f213b74e2554db1211b309fac31481e6a6",
+      "terminalLog": "c2a6c596d2fcf9943507eb12539c6fb0ec1855a49e1240ada2c98835eaeb94d2"
+    },
+    {
+      "id": "20261223-1527",
+      "status": "failed",
+      "steps": 45,
+      "lastLog": 46,
+      "compared": null,
+      "different": [],
+      "commands": "cd36656cf31931330bd27daa25422e31290123b75af98518516a85c37aa3c55f",
+      "record": "42b7f88a20ca462a3ce060b46818ce533b6827071aa2d47e3bd2288339e2f248",
+      "terminalLog": "c4b68d6ebdf9db56b89779fe9a160f986aeed714b13a1dd753f696f5938d2a7d"
+    },
+    {
+      "id": "20261223-1539",
+      "status": "matched",
+      "steps": 101,
+      "lastLog": 101,
+      "compared": 177,
+      "different": [],
+      "commands": "781e0a06103280e143702ab284a476003140c3f98345a212302fc95a2b7a2eff",
+      "record": "4880443d5147c82090a3c992821207afb241ca6206194900c7e0748454556244",
+      "terminalLog": "780f5f69d9a897d4cd28c568f9e21ac762fc8a772e072dca6987ff86440368bc"
+    },
+    {
+      "id": "20261223-1708",
+      "status": "matched",
+      "steps": 118,
+      "lastLog": 118,
+      "compared": 226,
+      "different": [],
+      "commands": "571df4f7b7f3ac29832400d47e02d476d4cc2c8a1b1a947ae872d504e225b360",
+      "record": "0e6c4d5b36c1a2c9e44bbd6788498cf71d46fb7c015b7905e05543060b86a4cc",
+      "terminalLog": "fbc37042a25f1cfa7a6a1020a3394b0e8fa6a5206055f6251e6e671bf3d327c6"
+    },
+    {
+      "id": "20261223-1810",
+      "status": "matched",
+      "steps": 130,
+      "lastLog": 130,
+      "compared": 248,
+      "different": [],
+      "commands": "d43f88724fb3e253f97fad78e293b9a3b6a322b7329bfb37e906356df58598ea",
+      "record": "f4e13c1d65dc8ac1a04c51173aba9ab4eccc44d4f29b0aefb6eb8fdf40462d76",
+      "terminalLog": "2945b9f9002d3452957ab0a67f1f39d8e8fc75fa88cc36cc5b0cec2ed9461d29"
+    },
+    {
+      "id": "20261223-2006",
+      "status": "partial",
+      "steps": 158,
+      "lastLog": 158,
+      "compared": null,
+      "different": [],
+      "commands": "8257f5ce17be362b13e6f94f184bae31641fd328ffc1e8cabd342e469e9394ed",
+      "record": "67c6191702bafeee87a8ed3da09c36f7aa1575362cb5baa4b1f2f9721a1375e8",
+      "terminalLog": "7f070e86ce9a77c61c48b41a12938090254d1989ae456dfd539aa0e5b189aac9"
+    },
+    {
+      "id": "20261223-2111",
+      "status": "matched",
+      "steps": 183,
+      "lastLog": 183,
+      "compared": 320,
+      "different": [],
+      "commands": "93eacf84651800cd4d980db0c2977c95e05ea7f5e10c98da5d41780badf2daa2",
+      "record": "13bfd535cdc452c40523f69f0a2e6020152b5edab3be3488bd5f37623a19afac",
+      "terminalLog": "295c40485b72eabf71e1f18632492b1ab66bd3fef736888fb84276314c51f62d"
+    },
+    {
+      "id": "20261223-2315",
+      "status": "matched",
+      "steps": 226,
+      "lastLog": 226,
+      "compared": 376,
+      "different": [],
+      "commands": "fee246f93cca2329b22e234061e38fa7f4a99bd8f909451f776f443e9c4ca7c9",
+      "record": "bf9cae8e001d2fbe4deb6120b98618d22bb5c096d620305351100976f1fedeb0",
+      "terminalLog": "a7bc0588b94904b9bd457337749e552b28f7d7e60bce1c1dfb7e6b046054fc64"
+    },
+    {
+      "id": "20261224-0135",
+      "status": "failed",
+      "steps": 196,
+      "lastLog": 197,
+      "compared": null,
+      "different": [],
+      "commands": "2815becc7f07f24ea75d3ac1640d394cf6eeb1529a75045bf533137e689d4a71",
+      "record": "d7476da37677229b2c59af46515162b026d2a4c3c38a99f0b6215f2348ac77fe",
+      "terminalLog": "821c7e45bc16358f7d295495eaea108f4e63a68570e9200f2939a497c21767ae"
+    },
+    {
+      "id": "20261224-0220",
+      "status": "failed",
+      "steps": 212,
+      "lastLog": 213,
+      "compared": null,
+      "different": [],
+      "commands": "8052ec31e702231854eaa55203eb638611fb70da6f7443a82dbab4a828e4e48f",
+      "record": "03e0490b4bb1127da637fdf56955690cde0f088219a67e75b865dcee665c040f",
+      "terminalLog": "2780e786da3b17d1ee6f12b000f491862732be80d0dbcb92726cfa6397122412"
+    },
+    {
+      "id": "20261224-0301",
+      "status": "failed",
+      "steps": 231,
+      "lastLog": 232,
+      "compared": null,
+      "different": [],
+      "commands": "08217b473de62656792ff87f6a5ba035d0e36238bfb078f24ee685f06a25732d",
+      "record": "f50425cf2d079aeb74baec379a4bce935f109edc03c712df1e223c53fb1a12f1",
+      "terminalLog": "7c705f250458b2db98dba60019048f6dfbf60fbe9abb811430e750aa4f7ad06f"
+    },
+    {
+      "id": "20261224-0322",
+      "status": "failed",
+      "steps": 18,
+      "lastLog": 19,
+      "compared": null,
+      "different": [],
+      "commands": "c8b676c3167f0b8884d2327ab2342d5b2c8d6d7a12483c5687818f2360a53e03",
+      "record": "7b7c5e540a638111a67b1726ea7904f4efcfae83b0f89debcf9028021762cd03",
+      "terminalLog": "497386bacfce2b72b4ec2e7f55a58256eb94f00dff81c1334f6f5044473c243e"
+    },
+    {
+      "id": "20261224-0329",
+      "status": "different",
+      "steps": 272,
+      "lastLog": 272,
+      "compared": 434,
+      "different": [
+        "research/v2/results/raw-application.json",
+        "research/v2/results/raw-scores.jsonl.gz"
+      ],
+      "commands": "91611773aa5e688b5c32b4c34e9c65b0ba9f3adfebe09e0b7c3da0a7c15da636",
+      "record": "3f310f7dedbe4b26e06793cb1c9aff9109f1df60a2cb5f49926bd6ee3493c15c",
+      "terminalLog": "503303829e24af050cbfc0b42aad32ad7af0afdc7bd6d557891d287a704316f3"
+    },
+    {
+      "id": "20261224-0635",
+      "status": "matched",
+      "steps": 272,
+      "lastLog": 272,
+      "compared": 434,
+      "different": [],
+      "commands": "91611773aa5e688b5c32b4c34e9c65b0ba9f3adfebe09e0b7c3da0a7c15da636",
+      "record": "a80c19b466bbdef43186993b3d0efc10be2f5b3bdd5cd7bb7b665b1886005a8d",
+      "terminalLog": "9b4519abfb9c89c4ce13af5fde9a0697eb7b2a797c57f2ec6e3c0b1c57d0d738"
+    }
+  ],
+  "sources": [
+    {
+      "id": "0103",
+      "checked": 119,
+      "passed": 117,
+      "seconds": 3702.45,
+      "inputs": 417,
+      "changed": 0,
+      "failed": [
+        "instrument_app.py",
+        "new_revision_score.py"
+      ],
+      "rebuilt": null,
+      "log": "633e13373e31ce82ff45c53fa2ca077235647c94265e05e27e0011d077602ea1"
+    },
+    {
+      "id": "0215",
+      "checked": 126,
+      "passed": 124,
+      "seconds": 3886.62,
+      "inputs": 428,
+      "changed": 1,
+      "failed": [
+        "role_parity.py",
+        "stability_run.py"
+      ],
+      "rebuilt": null,
+      "log": "121c7f3bc8bd5ab56bea573d88d5b23afe02621c19f4c046c1e0b73e5e5f39f4"
+    },
+    {
+      "id": "0322",
+      "checked": 126,
+      "passed": 126,
+      "seconds": 4264.88,
+      "inputs": 434,
+      "changed": 0,
+      "failed": [],
+      "rebuilt": null,
+      "log": "63e04883b1bca5cb2b26866856966fe672f5b5abaf69cccd520c3b8021949533"
+    }
+  ],
+  "trials": [
+    {
+      "id": "0249",
+      "checked": 173,
+      "passed": 172,
+      "seconds": 500.22,
+      "inputs": 429,
+      "changed": 0,
+      "failed": [
+        "runtime-stress.cjs"
+      ],
+      "rebuilt": null,
+      "log": "b97540b13dfa56c8738dea6e4115a399e0f9749828dc4f4b7e91c30b1e4b12f7"
+    },
+    {
+      "id": "0347",
+      "checked": 174,
+      "passed": 174,
+      "seconds": 470.36,
+      "inputs": 434,
+      "changed": 0,
+      "failed": [],
+      "rebuilt": 1100,
+      "log": "1ebfd113cecf489ba90606b6451cdef924f19504c613cf34f250f0cae624ef72"
+    },
+    {
+      "id": "0505",
+      "checked": 174,
+      "passed": 174,
+      "seconds": 432.25,
+      "inputs": 434,
+      "changed": 0,
+      "failed": [],
+      "rebuilt": 1156,
+      "log": "29edc046a55bb4fa931d921b83fa52765d3b536d02d459ec354c72ec75c68288"
+    },
+    {
+      "id": "0520",
+      "checked": 174,
+      "passed": 174,
+      "seconds": 430.67,
+      "inputs": 434,
+      "changed": 0,
+      "failed": [],
+      "rebuilt": 1168,
+      "log": "237d12d61d142bfb548f3d53696910b7ec24de31522f9f9acd0c23f9e1cc4147"
+    },
+    {
+      "id": "0617",
+      "checked": 174,
+      "passed": 174,
+      "seconds": 455.04,
+      "inputs": 434,
+      "changed": 0,
+      "failed": [],
+      "rebuilt": 1219,
+      "log": "c0e513e6bf4783eb385ddb9fb4aa9bad22287c33decd7c9893407e3a653c8a61"
+    }
+  ]
+}

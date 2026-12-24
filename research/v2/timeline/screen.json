@@ -1,0 +1,68 @@
+{
+  "source": "225073bf0902d60ab5e732bbd93583ee3bc7463095a71c8e86f19d794ee89011",
+  "code": {
+    "research/v2/timeline_sources.py": "b5626949e1d491dcd4987cb425425e6734a6fef5a8e2ca97620d15139b555aa0",
+    "research/v2/timeline_prepare.py": "16dbe86f005242a6b6a47efa5a686d1716372fc4aeee27e60646d3213f68275d",
+    "research/v2/field-overlap.cjs": "5717bc4be0ee690c9ba11bc7885f2d4218e2121159b2dca31fe02db078ab024a",
+    "research/v2/field-windows.cjs": "7d323d21a44db71c5f9ab425425d6ac78dae2cd14722e778ce8cc335c2f16842",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df"
+  },
+  "input": "47a8ad8e178fe5935553fad368bab55dae208674068529786543d8d2790d2bc4",
+  "documents": 1865,
+  "exempted": 460,
+  "summary": {
+    "other/fit": {
+      "found": 302,
+      "old": 13,
+      "shared": 12,
+      "keep": 278,
+      "authors": 203
+    },
+    "quantum/cal": {
+      "found": 241,
+      "old": 0,
+      "shared": 6,
+      "keep": 235,
+      "authors": 139
+    },
+    "other/cal": {
+      "found": 337,
+      "old": 17,
+      "shared": 24,
+      "keep": 300,
+      "authors": 229
+    },
+    "cross/test": {
+      "found": 185,
+      "old": 8,
+      "shared": 16,
+      "keep": 162,
+      "authors": 118
+    },
+    "quantum/fit": {
+      "found": 219,
+      "old": 0,
+      "shared": 3,
+      "keep": 216,
+      "authors": 119
+    },
+    "other/test": {
+      "found": 408,
+      "old": 14,
+      "shared": 24,
+      "keep": 371,
+      "authors": 294
+    },
+    "quantum/test": {
+      "found": 173,
+      "old": 4,
+      "shared": 16,
+      "keep": 154,
+      "authors": 82
+    }
+  },
+  "old": 1226703,
+  "tested": 14920
+}

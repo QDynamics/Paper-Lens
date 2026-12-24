@@ -1,0 +1,230 @@
+{
+  "papers": 20,
+  "study": "a89a871a2563f4532e86fa022ee1595bdd2829aea0962da9f5c39943ed922152",
+  "overall": {
+    "first": [
+      184,
+      266
+    ],
+    "top3": [
+      203,
+      266
+    ],
+    "abstain": [
+      49,
+      54
+    ]
+  },
+  "prompts": {
+    "Baseline": {
+      "first": [
+        9,
+        16
+      ],
+      "top3": [
+        11,
+        16
+      ],
+      "abstain": [
+        3,
+        4
+      ]
+    },
+    "Causal claim": {
+      "first": [
+        4,
+        11
+      ],
+      "top3": [
+        4,
+        11
+      ],
+      "abstain": [
+        9,
+        9
+      ]
+    },
+    "Comparison": {
+      "first": [
+        10,
+        18
+      ],
+      "top3": [
+        12,
+        18
+      ],
+      "abstain": [
+        2,
+        2
+      ]
+    },
+    "Contribution": {
+      "first": [
+        3,
+        3
+      ],
+      "top3": [
+        3,
+        3
+      ],
+      "abstain": [
+        17,
+        17
+      ]
+    },
+    "Gap": {
+      "first": [
+        9,
+        16
+      ],
+      "top3": [
+        9,
+        16
+      ],
+      "abstain": [
+        4,
+        4
+      ]
+    },
+    "Interpretation": {
+      "first": [
+        7,
+        17
+      ],
+      "top3": [
+        8,
+        17
+      ],
+      "abstain": [
+        3,
+        3
+      ]
+    },
+    "Limitation": {
+      "first": [
+        12,
+        19
+      ],
+      "top3": [
+        12,
+        19
+      ],
+      "abstain": [
+        1,
+        1
+      ]
+    },
+    "Mechanism": {
+      "first": [
+        28,
+        39
+      ],
+      "top3": [
+        32,
+        39
+      ],
+      "abstain": [
+        0,
+        1
+      ]
+    },
+    "Method": {
+      "first": [
+        17,
+        20
+      ],
+      "top3": [
+        17,
+        20
+      ],
+      "abstain": [
+        0,
+        0
+      ]
+    },
+    "Observation": {
+      "first": [
+        14,
+        19
+      ],
+      "top3": [
+        19,
+        19
+      ],
+      "abstain": [
+        0,
+        1
+      ]
+    },
+    "Prior work": {
+      "first": [
+        17,
+        20
+      ],
+      "top3": [
+        18,
+        20
+      ],
+      "abstain": [
+        0,
+        0
+      ]
+    },
+    "Quantitative result": {
+      "first": [
+        13,
+        13
+      ],
+      "top3": [
+        13,
+        13
+      ],
+      "abstain": [
+        5,
+        7
+      ]
+    },
+    "Question": {
+      "first": [
+        6,
+        15
+      ],
+      "top3": [
+        8,
+        15
+      ],
+      "abstain": [
+        5,
+        5
+      ]
+    },
+    "Result": {
+      "first": [
+        17,
+        20
+      ],
+      "top3": [
+        19,
+        20
+      ],
+      "abstain": [
+        0,
+        0
+      ]
+    },
+    "Scope": {
+      "first": [
+        18,
+        20
+      ],
+      "top3": [
+        18,
+        20
+      ],
+      "abstain": [
+        0,
+        0
+      ]
+    }
+  }
+}

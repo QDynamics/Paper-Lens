@@ -1,0 +1,580 @@
+{
+ "wave": 2,
+ "stats": {
+  "supported": {
+   "n": 4,
+   "reference": {
+    "supported": 4
+   }
+  },
+  "conflict": {
+   "n": 0,
+   "reference": {}
+  },
+  "insufficient": {
+   "n": 26,
+   "reference": {
+    "insufficient": 25,
+    "supported": 1
+   }
+  },
+  "removed": {
+   "n": 2,
+   "reference": {
+    "insufficient": 2
+   }
+  },
+  "changed": {
+   "n": 2,
+   "reference": {
+    "insufficient": 2
+   }
+  }
+ },
+ "judgments": [
+  {
+   "i": 1,
+   "paper": "PMC5962555",
+   "target": [
+    814,
+    825
+   ],
+   "match": [
+    11415,
+    11428
+   ],
+   "digest": "ac62eb7ab9476979731d96db11a4c4e15785d1381787a0bb9f7aac2b12b6a97f",
+   "label": "insufficient",
+   "why": "Process fidelity of conversion and ion-photon state fidelity differ.",
+   "status": "insufficient"
+  },
+  {
+   "i": 2,
+   "paper": "PMC7835384",
+   "target": [
+    895,
+    900
+   ],
+   "match": [
+    57766,
+    57767
+   ],
+   "digest": "5b5f3de3384ab490730ff8748b61dde0e5c52976ac50fff381d5b61bdc7c445c",
+   "label": "insufficient",
+   "why": "Reduction factor and a layer index are incomparable.",
+   "status": "insufficient"
+  },
+  {
+   "i": 3,
+   "paper": "PMC7922152",
+   "target": [
+    345,
+    348
+   ],
+   "match": [
+    21245,
+    21246
+   ],
+   "digest": "2cef8f51eab830e7ce4b815bb0015fa3ad05514abd18ac7b0eb31fff42fcc026",
+   "label": "insufficient",
+   "why": "Ranges and centres differ, with missing units and geometry information.",
+   "status": "insufficient"
+  },
+  {
+   "i": 4,
+   "paper": "PMC8146877",
+   "target": [
+    180,
+    186
+   ],
+   "match": [
+    16190,
+    16196
+   ],
+   "digest": "a94aa18239ad1e60ab96126a69103101fbfe71b6b6691a50af0ee18badf2a7dd",
+   "label": "insufficient",
+   "why": "Wavelength and spatial isolation are different lengths.",
+   "status": "insufficient"
+  },
+  {
+   "i": 5,
+   "paper": "PMC7794236",
+   "target": [
+    670,
+    686
+   ],
+   "match": [
+    7218,
+    7225
+   ],
+   "digest": "c6128df75680d072aa27ba54b0f7c63b7e237fb4b3747b68634bf6349b022965",
+   "label": "insufficient",
+   "why": "Spectroscopic coupling and assumed hyperfine coupling have different symbols and roles.",
+   "status": "insufficient"
+  },
+  {
+   "i": 6,
+   "paper": "PMC6749513",
+   "target": [
+    919,
+    920
+   ],
+   "match": [
+    14034,
+    14045
+   ],
+   "digest": "1b1f21c66de498b83f32f2c1f1d397e5c902da2f955efb60275f3beb17aa4e66",
+   "label": "insufficient",
+   "why": "A single noise density cannot specify the factor of reduction.",
+   "status": "insufficient"
+  },
+  {
+   "i": 7,
+   "paper": "PMC7512382",
+   "target": [
+    1551,
+    1556
+   ],
+   "match": [
+    16472,
+    16477
+   ],
+   "digest": "e0b4d7a7c7a1185ba544d7e82ba0e0ce142b731a6941e83463e379402bc8e883",
+   "label": "supported",
+   "why": "Same extraction ratio, power change and noise condition.",
+   "status": "supported"
+  },
+  {
+   "i": 8,
+   "paper": "PMC5577271",
+   "target": [
+    406,
+    408
+   ],
+   "match": [
+    14385,
+    14387
+   ],
+   "digest": "119bd5022de310e7a0ad7ab47219aef73e07506e0b11f6d98c70c813ce9f21b7",
+   "label": "insufficient",
+   "why": "A material phase identifier, not a magnetic field measurement.",
+   "status": "removed"
+  },
+  {
+   "i": 9,
+   "paper": "PMC6354843",
+   "target": [
+    885,
+    890
+   ],
+   "match": [
+    21455,
+    21462
+   ],
+   "digest": "ed23621a23baf8f75a7c7a6a00bcbec354e8e1c9510b1bed9f75704bf1f4ac5e",
+   "label": "insufficient",
+   "why": "The solvent, species and field conditions are not matched.",
+   "status": "insufficient"
+  },
+  {
+   "i": 10,
+   "paper": "PMC4822043",
+   "target": [
+    840,
+    843
+   ],
+   "match": [
+    11243,
+    11249
+   ],
+   "digest": "eeb8fe6b38a90c29e90ca63e2cb096ed701b50a8c4f064355896cff2ff6f2c24",
+   "label": "insufficient",
+   "why": "Photon bandwidth cannot alone establish a memory time-bandwidth product.",
+   "status": "insufficient"
+  },
+  {
+   "i": 11,
+   "paper": "PMC4674779",
+   "target": [
+    658,
+    666
+   ],
+   "match": [
+    3447,
+    3458
+   ],
+   "digest": "5299ba654afb38637cff86f33b5156f40e771a71a4ff74787dd4d4f9823b6e42",
+   "label": "supported",
+   "why": "Same mean fidelity and single-qubit operation. The body adds uncertainty.",
+   "status": "insufficient"
+  },
+  {
+   "i": 12,
+   "paper": "PMC5500578",
+   "target": [
+    492,
+    495
+   ],
+   "match": [
+    13732,
+    13735
+   ],
+   "digest": "14f1896298ab6e6ef7060c82c1445f718b955f7c28444e3ac7e5aa988bcdfb16",
+   "label": "supported",
+   "why": "The same maximum is explicitly reported for on-chip rather than system efficiency.",
+   "status": "supported"
+  },
+  {
+   "i": 13,
+   "paper": "PMC5830408",
+   "target": [
+    223,
+    231
+   ],
+   "match": [
+    14371,
+    14379
+   ],
+   "digest": "c7a1c2072416fb48ad1226e9ebf52a4b05cf198879d611901970f90be0c5deeb",
+   "label": "insufficient",
+   "why": "An example wavelength does not establish the claimed general design requirement.",
+   "status": "insufficient"
+  },
+  {
+   "i": 14,
+   "paper": "PMC7801401",
+   "target": [
+    184,
+    189
+   ],
+   "match": [
+    6084,
+    6089
+   ],
+   "digest": "9d10cac396251661416dc2639d0bfbd3a24e0810e315450929901a6eeb27ee79",
+   "label": "insufficient",
+   "why": "A previous record is compared with a different new measurement.",
+   "status": "insufficient"
+  },
+  {
+   "i": 15,
+   "paper": "PMC6614454",
+   "target": [
+    655,
+    662
+   ],
+   "match": [
+    6740,
+    6742
+   ],
+   "digest": "03b06ef987267114bd38ec0738e597aff610424df20194185e6f5fbc9ce7abcf",
+   "label": "insufficient",
+   "why": "Number of elements and spectral linewidth differ.",
+   "status": "insufficient"
+  },
+  {
+   "i": 16,
+   "paper": "PMC4403339",
+   "target": [
+    854,
+    857
+   ],
+   "match": [
+    3959,
+    3962
+   ],
+   "digest": "b3956bf548788d2e30cd28aad4f48138cd51b366458c0fffee0d7e4a0e4bc14f",
+   "label": "supported",
+   "why": "Both give the same confidence level and comparison class.",
+   "status": "supported"
+  },
+  {
+   "i": 17,
+   "paper": "PMC6113862",
+   "target": [
+    467,
+    472
+   ],
+   "match": [
+    14136,
+    14141
+   ],
+   "digest": "8a8125713038674ee05548c3f230e70a6b9e09cae073ecc42cbceded3a317367",
+   "label": "insufficient",
+   "why": "The temperature agrees but the specimen is only referred to by a pronoun and its identity cannot be established.",
+   "status": "insufficient"
+  },
+  {
+   "i": 18,
+   "paper": "PMC5897416",
+   "target": [
+    615,
+    621
+   ],
+   "match": [
+    12444,
+    12459
+   ],
+   "digest": "69d76d174fb4db463b2dbc226560918d0859db8731348fe5f5be5738853fb69c",
+   "label": "insufficient",
+   "why": "The aggregate matches, but the chosen sentence does not specify selection criteria.",
+   "status": "insufficient"
+  },
+  {
+   "i": 19,
+   "paper": "PMC8704172",
+   "target": [
+    501,
+    507
+   ],
+   "match": [
+    12260,
+    12266
+   ],
+   "digest": "a2256dba5a2293b77753a9cdc460dc253c23d4ec3566748eb6b15ef7f72a404f",
+   "label": "insufficient",
+   "why": "A roughness bound and layer thickness are distinct.",
+   "status": "insufficient"
+  },
+  {
+   "i": 20,
+   "paper": "PMC4468849",
+   "target": [
+    725,
+    731
+   ],
+   "match": [
+    9072,
+    9078
+   ],
+   "digest": "e3ead7f767ce94c1fbb274c528f1f312538881656956be4d4f809963becd45b9",
+   "label": "insufficient",
+   "why": "Matching crossover temperature alone cannot verify the zero-field restriction.",
+   "status": "insufficient"
+  },
+  {
+   "i": 21,
+   "paper": "PMC8021221",
+   "target": [
+    1241,
+    1246
+   ],
+   "match": [
+    15993,
+    15994
+   ],
+   "digest": "55d908670c108b170f94ff37a699808dd073e84d5c2cc03f72251835fb946a30",
+   "label": "insufficient",
+   "why": "The same sentence reports both but the selected quantity is a different observable.",
+   "status": "insufficient"
+  },
+  {
+   "i": 22,
+   "paper": "PMC6992797",
+   "target": [
+    868,
+    870
+   ],
+   "match": [
+    26389,
+    26393
+   ],
+   "digest": "d358538fdcc6795d5a98d8f28dbc0cda1791c1aedaef5e2cc5816ec315d05a9a",
+   "label": "insufficient",
+   "why": "A power of ten in a measured rate is compared to a model discrepancy.",
+   "status": "changed"
+  },
+  {
+   "i": 23,
+   "paper": "PMC8192767",
+   "target": [
+    624,
+    625
+   ],
+   "match": [
+    10938,
+    10944
+   ],
+   "digest": "1278992734ada313b8efbcd875197631ee647570412e6a8d890e6aec3a095a8a",
+   "label": "insufficient",
+   "why": "An energy interval and a dispersion slope do not use the same units.",
+   "status": "insufficient"
+  },
+  {
+   "i": 24,
+   "paper": "PMC5968563",
+   "target": [
+    1441,
+    1447
+   ],
+   "match": [
+    19388,
+    19389
+   ],
+   "digest": "638a8c3027de255e2e79afc94a2ea0f28becbc47fb7854a71e5fd683bd8bf0e1",
+   "label": "insufficient",
+   "why": "A compound label cannot be compared with a spin memory time.",
+   "status": "insufficient"
+  },
+  {
+   "i": 25,
+   "paper": "PMC8184973",
+   "target": [
+    732,
+    736
+   ],
+   "match": [
+    21304,
+    21307
+   ],
+   "digest": "49aa62042a82cd34034533b5901a72b57ef2ac78e5af683aacb8c80496099e89",
+   "label": "insufficient",
+   "why": "Ambiguous rendering of degree signs and minus signs. The target has no units.",
+   "status": "insufficient"
+  },
+  {
+   "i": 26,
+   "paper": "PMC8377713",
+   "target": [
+    800,
+    811
+   ],
+   "match": [
+    7859,
+    7870
+   ],
+   "digest": "95f1c42dc3915b72eec396b0bf7fb4cfb6442f8abf77f402da0b4f58ef09d621",
+   "label": "insufficient",
+   "why": "Number and uncertainty agree. The source, optical band and sample are not stated in the evidence sentence.",
+   "status": "insufficient"
+  },
+  {
+   "i": 27,
+   "paper": "PMC5693967",
+   "target": [
+    780,
+    783
+   ],
+   "match": [
+    19962,
+    19966
+   ],
+   "digest": "84a1d1e917dd532f48ea16118bd9b20324b0a736a677995f6958d923fb24e23c",
+   "label": "insufficient",
+   "why": "The optical depth for the second claim is unspecified, and the second figure is an approximation.",
+   "status": "insufficient"
+  },
+  {
+   "i": 28,
+   "paper": "PMC6779859",
+   "target": [
+    578,
+    580
+   ],
+   "match": [
+    25288,
+    25289
+   ],
+   "digest": "8b85b65ec398a2f8e24eec5ea18e93e7b6d2eb0621ada436b5b83bcb7d425734",
+   "label": "insufficient",
+   "why": "A chemical charge and a system identifier are not observations.",
+   "status": "removed"
+  },
+  {
+   "i": 29,
+   "paper": "PMC4365390",
+   "target": [
+    1084,
+    1090
+   ],
+   "match": [
+    7373,
+    7379
+   ],
+   "digest": "a60667a35be159be3d7e47f38f203bf0ef94a87b60e965256a25247d35576891",
+   "label": "insufficient",
+   "why": "The linked quantity gives the fidelity for another gate, even though the correct value occurs elsewhere in the sentence.",
+   "status": "insufficient"
+  },
+  {
+   "i": 30,
+   "paper": "PMC5490009",
+   "target": [
+    722,
+    724
+   ],
+   "match": [
+    22022,
+    22023
+   ],
+   "digest": "7e63827daa76ad30a10b9b2e4c217cf0fa7e4f02aa2bb945a8ee5716524d378d",
+   "label": "insufficient",
+   "why": "A range of relative improvements differs from a device label.",
+   "status": "insufficient"
+  },
+  {
+   "i": 31,
+   "paper": "PMC6565634",
+   "target": [
+    507,
+    512
+   ],
+   "match": [
+    16085,
+    16090
+   ],
+   "digest": "d43e49c0e7211e059cda4efe0a775500caaa6e017fd32d6ea5ab042926616ba3",
+   "label": "supported",
+   "why": "The same distance, deterministic protocol, variables and microwave regime are stated.",
+   "status": "supported"
+  },
+  {
+   "i": 32,
+   "paper": "PMC4686767",
+   "target": [
+    829,
+    832
+   ],
+   "match": [
+    22608,
+    22611
+   ],
+   "digest": "6d98c98add8604a408df6fa028a5ea4f689a4868f6a1968ab3f250fa6c4c7790",
+   "label": "insufficient",
+   "why": "The percentage and emission process agree. The second passage does not identify the specific device.",
+   "status": "insufficient"
+  },
+  {
+   "i": 33,
+   "paper": "PMC5458551",
+   "target": [
+    543,
+    547
+   ],
+   "match": [
+    11226,
+    11229
+   ],
+   "digest": "5962836dbaf5c198fead258df56c2cf58b9fc0a156fdd4c7841858d468318591",
+   "label": "insufficient",
+   "why": "Initial and final yields refer to distinct stages.",
+   "status": "changed"
+  },
+  {
+   "i": 34,
+   "paper": "PMC7782751",
+   "target": [
+    870,
+    877
+   ],
+   "match": [
+    20364,
+    20365
+   ],
+   "digest": "ac49041dd35ef02e51fd9278ad4c583c7faa79bbfc3e85d16fc86908b5821de8",
+   "label": "insufficient",
+   "why": "An angle and a spectral energy scale cannot be compared.",
+   "status": "insufficient"
+  }
+ ]
+}

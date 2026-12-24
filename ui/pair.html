@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@JS-HASH@'; style-src 'sha256-@CSS-HASH@'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Lens · 同稿对照</title>
+<style>@CSS@</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#14483e"/><g fill="none" stroke-width="2.2"><circle cx="15" cy="18" r="8.5" stroke="#e1f4d9"/><circle cx="23" cy="18" r="8.5" stroke="#f9c375"/><path d="M29 24l4 4" stroke="#f9c375"/></g></svg>Paper Lens<span>同稿对照</span></div>
+  <nav><button id="demo">打开示例</button><button id="reset">清空</button></nav>
+</header>
+<main>
+  <div class="intro"><div>
+    <h1>同一篇稿件，哪些地方判定不同？</h1>
+    <p>用两种设置检查同一篇原文。每次用 <b>Report → Save JSON</b> 保存报告，再按顺序打开。</p>
+  </div><span id="mode">内置示例 · 虚构稿</span></div>
+  <div role="status" id="message" hidden></div>
+  <section class="inputs" aria-label="导入报告">
+    <div class="source" id="slot-a">
+      <div class="source-head"><em>A</em><h2 id="at">第一份报告</h2><button id="openA">打开报告 A</button></div>
+      <p id="ad"></p>
+    </div>
+    <div class="source" id="slot-b">
+      <div class="source-head"><em>B</em><h2 id="bt">第二份报告</h2><button id="openB">打开报告 B</button></div>
+      <p id="bd"></p>
+    </div>
+  </section>
+  <div class="strip">
+    <span id="match"></span>
+    <div><button id="swap">互换 A 和 B</button><button id="openText">载入原文</button><button id="dropText">移除原文</button></div>
+  </div>
+  <div id="review" hidden>
+    <section class="aggregate">
+      <h2 id="headline"></h2>
+      <span id="denominator"></span>
+    </section>
+    <div class="tabs" role="group" aria-label="按结果筛选" id="tabs"></div>
+    <div class="workspace">
+      <section class="inventory" aria-label="主窗口">
+        <div class="listbar">
+          <label>范围 <select id="kind" aria-label="筛选稿件位置"></select></label>
+          <button id="download" title="只导出筛选后的数字、位置和分类，不含原文">导出 CSV ↓</button>
+        </div>
+        <p class="note" id="subhead" aria-live="polite"></p>
+        <div id="rows"></div>
+        <div class="pages" hidden id="paging"><button id="back">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+      </section>
+      <article id="selected" aria-live="polite"></article>
+    </div>
+  </div>
+  <section id="empty" hidden><h2>先打开报告 A</h2><p>只打开一份也能复核每个窗口的原始读数、参考排名和阈值。第二份报告须使用相同原文、格式、选区和章节入口。</p></section>
+  <footer>
+    <p><b>核对范围</b>　只比较主窗口。缺少参考、语言不支持或输入被截断时保留未评估。两次报警也不能证明作者身份。百分位是各自原稿参考中的位置，跨方法不能直接相减。</p>
+    <details><summary>怎样理解这些数字和数据权限？</summary>
+      <p>窗口是评分使用的一段连续正文。覆盖率使用报警窗口的词数除以该报告有参考的词数。上方筛选按钮按窗口计数。不同设置不会在此合成为新判定。5% 与 1% 是单个窗口的原稿误报校准目标。</p>
+      <p>本页核对报告中声明的原文指纹、窗口边界、阈值与判定。没有报告签名或独立作者验证。即使检查通过，文件仍可能经过修改。只打开可信来源的报告。</p>
+      <p>支持 Paper Lens 2.0.0 审计 JSON，每份至多 64 MiB 和 20,000 个主窗口。原文可选，使用不超过 8 MiB 的 UTF-8 文本，换行归一为 LF。位置按审阅时的选区或展开文本计，行列从 1 开始，UTF-16 区间从 0 开始且不含右端。</p>
+      <p>文件只在本页内存中读取。页面不联网，也不持久化稿件。清空会移除当前显示的内容，不会删除磁盘文件或下载记录。导出的 CSV 包含位置和判别值，请按科研记录保管。</p>
+      <p id="digest"></p>
+    </details>
+  </footer>
+</main>
+<input hidden id="fileA" type="file" accept=".json">
+<input hidden id="fileB" type="file" accept=".json">
+<input hidden id="fileText" type="file" accept=".tex,.txt,.md,.ltx">
+<noscript>请在支持 JavaScript 的现代浏览器中本地打开。</noscript>
+<script>@JS@</script>
+</body>
+</html>

@@ -1,0 +1,2242 @@
+[
+  {
+    "paper": "PMC7943573",
+    "id": "PMC7943573-original",
+    "n": 87,
+    "role": "figure60",
+    "ref": "short",
+    "base": -2.374749837687055,
+    "phrase": -2.374749837687055,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "d2458f8162fd1e1353cc37993d5d918cba4b6f4c35c83a5ffa32d6270d5b9422",
+    "desklib": {
+      "margin": -0.16503217816352844,
+      "clipped": false,
+      "raw": [
+        -0.16503217816352844
+      ]
+    },
+    "luca": {
+      "margin": -1.437690258026123,
+      "clipped": false,
+      "raw": [
+        -7.059586048126221,
+        7.812309741973877,
+        1.3907153606414795
+      ]
+    }
+  },
+  {
+    "paper": "PMC7943573",
+    "id": "PMC7943573-generated",
+    "n": 144,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.473282731435601,
+    "phrase": -0.8172655895793702,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "40123fe4f6beb835317b7a5e0436c27b6cb089d9e9cfe9f2e4601172907e2191",
+    "desklib": {
+      "margin": -3.1020445823669434,
+      "clipped": false,
+      "raw": [
+        -3.1020445823669434
+      ]
+    },
+    "luca": {
+      "margin": 1.2983121871948242,
+      "clipped": false,
+      "raw": [
+        10.985812187194824,
+        8.784172058105469,
+        10.1803617477417
+      ]
+    }
+  },
+  {
+    "paper": "PMC8115342",
+    "id": "PMC8115342-original",
+    "n": 88,
+    "role": "figure60",
+    "ref": "short",
+    "base": -2.3918095120099,
+    "phrase": -2.3918095120099,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "7e14c36b85427c64923b4bff36bc6c61686f93b585779c965e67d8605488fc75",
+    "desklib": {
+      "margin": 0.6322678327560425,
+      "clipped": false,
+      "raw": [
+        0.6322678327560425
+      ]
+    },
+    "luca": {
+      "margin": -4.602103233337402,
+      "clipped": false,
+      "raw": [
+        -9.074380874633789,
+        4.647896766662598,
+        -0.457987904548645
+      ]
+    }
+  },
+  {
+    "paper": "PMC8115342",
+    "id": "PMC8115342-generated",
+    "n": 136,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.842831589010144,
+    "phrase": -1.1540963844352545,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "9dbb46abe05ceb19ec4c3589c60fa81b822862f1bb5aa34a365b0948b2127f34",
+    "desklib": {
+      "margin": -2.640019655227661,
+      "clipped": false,
+      "raw": [
+        -2.640019655227661
+      ]
+    },
+    "luca": {
+      "margin": -0.4051218032836914,
+      "clipped": false,
+      "raw": [
+        9.282378196716309,
+        4.961117744445801,
+        8.34346866607666
+      ]
+    }
+  },
+  {
+    "paper": "PMC5861064",
+    "id": "PMC5861064-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.7247360481982033,
+    "phrase": -0.886441600216495,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "c457c4c138a341413d3796d7ca2ccdab1ff8c8a22f50f2b8a2c854f9d5c64665",
+    "desklib": {
+      "margin": -2.172189712524414,
+      "clipped": false,
+      "raw": [
+        -2.172189712524414
+      ]
+    },
+    "luca": {
+      "margin": -0.4805107116699219,
+      "clipped": false,
+      "raw": [
+        -8.996617317199707,
+        8.769489288330078,
+        -3.903773069381714
+      ]
+    }
+  },
+  {
+    "paper": "PMC5861064",
+    "id": "PMC5861064-generated",
+    "n": 136,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.9309591264683823,
+    "phrase": -0.97291017024589,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "200d994ae4e55c170e031b2f26dcff99f64f115bbc777814d0506b94c8e174ea",
+    "desklib": {
+      "margin": -3.591953992843628,
+      "clipped": false,
+      "raw": [
+        -3.591953992843628
+      ]
+    },
+    "luca": {
+      "margin": 0.49200916290283203,
+      "clipped": false,
+      "raw": [
+        10.179509162902832,
+        8.818185806274414,
+        9.92383098602295
+      ]
+    }
+  },
+  {
+    "paper": "PMC6783409",
+    "id": "PMC6783409-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.5504487000519975,
+    "phrase": -0.7351484178161201,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "e8a3a477f0a03862425ca75fbbe1fd7b9716d23e86eec70bf2166cca03af271a",
+    "desklib": {
+      "margin": -0.20866647362709045,
+      "clipped": false,
+      "raw": [
+        -0.20866647362709045
+      ]
+    },
+    "luca": {
+      "margin": 0.9100713729858398,
+      "clipped": false,
+      "raw": [
+        10.59757137298584,
+        8.666621208190918,
+        7.192014694213867
+      ]
+    }
+  },
+  {
+    "paper": "PMC6783409",
+    "id": "PMC6783409-generated",
+    "n": 131,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.0035895177220726,
+    "phrase": -0.9868796331266134,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "4d220c0d550d64c837e0d55d73c815c3c44201403446b52c34f9f33f650778e9",
+    "desklib": {
+      "margin": -0.7148079872131348,
+      "clipped": false,
+      "raw": [
+        -0.7148079872131348
+      ]
+    },
+    "luca": {
+      "margin": 0.3355049514770485,
+      "clipped": false,
+      "raw": [
+        7.987598896026611,
+        5.890921115875244,
+        9.87987995147705
+      ]
+    }
+  },
+  {
+    "paper": "PMC5627088",
+    "id": "PMC5627088-original",
+    "n": 136,
+    "role": "figure120",
+    "ref": "body",
+    "base": -3.0667716779136325,
+    "phrase": -1.0489935088708466,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "0f8c743a1228f3e5d8409835403a3471004a1b99943a10278be11142a2105a9a",
+    "desklib": {
+      "margin": -0.9511081576347351,
+      "clipped": false,
+      "raw": [
+        -0.9511081576347351
+      ]
+    },
+    "luca": {
+      "margin": -1.607834815979004,
+      "clipped": false,
+      "raw": [
+        -6.213258266448975,
+        7.642165184020996,
+        5.400351047515869
+      ]
+    }
+  },
+  {
+    "paper": "PMC5627088",
+    "id": "PMC5627088-generated",
+    "n": 140,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.7380150174262536,
+    "phrase": -0.2530665601994464,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "e63a523fd05ca5521ede1948497eac236ac68f985ac3172ea306d32341c381da",
+    "desklib": {
+      "margin": -2.344540596008301,
+      "clipped": false,
+      "raw": [
+        -2.344540596008301
+      ]
+    },
+    "luca": {
+      "margin": -3.928760108947756,
+      "clipped": false,
+      "raw": [
+        -7.511184215545654,
+        -3.533738613128662,
+        5.615614891052246
+      ]
+    }
+  },
+  {
+    "paper": "PMC7028980",
+    "id": "PMC7028980-original",
+    "n": 77,
+    "role": "figure60",
+    "ref": "short",
+    "base": -1.5472843729177423,
+    "phrase": -1.5472843729177423,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "eee947124717f9afa5d66ab859085498afc497e6203309f1de37aec061b53e69",
+    "desklib": {
+      "margin": 1.948189377784729,
+      "clipped": false,
+      "raw": [
+        1.948189377784729
+      ]
+    },
+    "luca": {
+      "margin": -1.718092918395996,
+      "clipped": false,
+      "raw": [
+        -0.6385807991027832,
+        7.531907081604004,
+        -2.1478805541992188
+      ]
+    }
+  },
+  {
+    "paper": "PMC7028980",
+    "id": "PMC7028980-generated",
+    "n": 136,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.0695012090099445,
+    "phrase": -0.1680998178654175,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "f5c5435937c6007438794b088212bf42eaa013265c6e5406d1b99f2da5da650c",
+    "desklib": {
+      "margin": -1.1514400243759155,
+      "clipped": false,
+      "raw": [
+        -1.1514400243759155
+      ]
+    },
+    "luca": {
+      "margin": 0.40653133392333984,
+      "clipped": false,
+      "raw": [
+        10.09403133392334,
+        8.632369041442871,
+        9.620949745178223
+      ]
+    }
+  },
+  {
+    "paper": "PMC8190433",
+    "id": "PMC8190433-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.191572629005748,
+    "phrase": -0.7428012259585592,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "9789f85f28b6039456c49b2db0d73c4929a267d6f4cec22e224e1cca64467699",
+    "desklib": {
+      "margin": -0.8885829448699951,
+      "clipped": false,
+      "raw": [
+        -0.8885829448699951
+      ]
+    },
+    "luca": {
+      "margin": -11.945481834411623,
+      "clipped": false,
+      "raw": [
+        -9.054553031921387,
+        -4.555507659912109,
+        -2.401106834411621
+      ]
+    }
+  },
+  {
+    "paper": "PMC8190433",
+    "id": "PMC8190433-generated",
+    "n": 135,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.1535595391265543,
+    "phrase": -0.29677557097176854,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "4304ce2f1144939cb0131e5ebdd5d5dae063fd76c8136a310fca8ac6450fc48a",
+    "desklib": {
+      "margin": -4.023024082183838,
+      "clipped": false,
+      "raw": [
+        -4.023024082183838
+      ]
+    },
+    "luca": {
+      "margin": -1.9716044044494652,
+      "clipped": false,
+      "raw": [
+        5.343124866485596,
+        6.697538375854492,
+        7.572770595550537
+      ]
+    }
+  },
+  {
+    "paper": "PMC5895594",
+    "id": "PMC5895594-original",
+    "n": 86,
+    "role": "figure60",
+    "ref": "short",
+    "base": -1.9462122392261647,
+    "phrase": -1.9462122392261647,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "e70eee1fc88fa0b63fcfacca14b802a946a3a8d4589df7ab8fd125ca7ba311bc",
+    "desklib": {
+      "margin": -2.3811726570129395,
+      "clipped": false,
+      "raw": [
+        -2.3811726570129395
+      ]
+    },
+    "luca": {
+      "margin": -1.254638671875,
+      "clipped": false,
+      "raw": [
+        -8.640397071838379,
+        7.995361328125,
+        0.2530466914176941
+      ]
+    }
+  },
+  {
+    "paper": "PMC5895594",
+    "id": "PMC5895594-generated",
+    "n": 136,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.409305269500469,
+    "phrase": -1.0613091473605558,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "6a64174cfe1cb5c3b421a607c54a254beed7c76beded0f192ef6bc627ab07ee8",
+    "desklib": {
+      "margin": -3.8917760848999023,
+      "clipped": false,
+      "raw": [
+        -3.8917760848999023
+      ]
+    },
+    "luca": {
+      "margin": -7.194769916534426,
+      "clipped": false,
+      "raw": [
+        -5.016242980957031,
+        -4.143457412719727,
+        2.349605083465576
+      ]
+    }
+  },
+  {
+    "paper": "PMC5989212",
+    "id": "PMC5989212-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.1558008682042886,
+    "phrase": -0.5086472471315132,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "781c28e08aea47c9566e6155f455d825b802fe19ce676d9a8e04681778595adf",
+    "desklib": {
+      "margin": 0.1734466254711151,
+      "clipped": false,
+      "raw": [
+        0.1734466254711151
+      ]
+    },
+    "luca": {
+      "margin": -5.590295314788818,
+      "clipped": false,
+      "raw": [
+        -7.666707992553711,
+        3.6597046852111816,
+        2.5841574668884277
+      ]
+    }
+  },
+  {
+    "paper": "PMC5989212",
+    "id": "PMC5989212-generated",
+    "n": 130,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.8702841651022883,
+    "phrase": -1.077562533564973,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "43cca3ec2adbd14841420bbcd639e30d66df7675718dc5f3c1dec84d83b021b7",
+    "desklib": {
+      "margin": -1.1287881135940552,
+      "clipped": false,
+      "raw": [
+        -1.1287881135940552
+      ]
+    },
+    "luca": {
+      "margin": -2.9254631996154785,
+      "clipped": false,
+      "raw": [
+        6.7620368003845215,
+        4.616230010986328,
+        5.902829647064209
+      ]
+    }
+  },
+  {
+    "paper": "PMC6684814",
+    "id": "PMC6684814-original",
+    "n": 82,
+    "role": "figure60",
+    "ref": "short",
+    "base": -2.8577933185994375,
+    "phrase": -2.8577933185994375,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "ab8671c3e263d570aca80835cf8f51381fb09f6ea11adf72f59bcaf9b1555afe",
+    "desklib": {
+      "margin": -1.39707612991333,
+      "clipped": false,
+      "raw": [
+        -1.39707612991333
+      ]
+    },
+    "luca": {
+      "margin": -7.954171538352966,
+      "clipped": false,
+      "raw": [
+        -9.819003105163574,
+        1.2958284616470337,
+        -4.004055976867676
+      ]
+    }
+  },
+  {
+    "paper": "PMC6684814",
+    "id": "PMC6684814-generated",
+    "n": 130,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.6032223809652657,
+    "phrase": -1.314543988923865,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "b586f372351a3733ee44bce534d3be3033f4b2d95181761fa62f3b6d51ffce41",
+    "desklib": {
+      "margin": -2.4941956996917725,
+      "clipped": false,
+      "raw": [
+        -2.4941956996917725
+      ]
+    },
+    "luca": {
+      "margin": -7.885316905975344,
+      "clipped": false,
+      "raw": [
+        -2.556286334991455,
+        -1.6847425699234009,
+        1.6590580940246582
+      ]
+    }
+  },
+  {
+    "paper": "PMC6592926",
+    "id": "PMC6592926-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.4816002518126847,
+    "phrase": -1.0855600147704272,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "9703de069e43574c91aa78a300138b6a1369b8db191d64ed72a19a0fbb8fd7bc",
+    "desklib": {
+      "margin": 0.06597939133644104,
+      "clipped": false,
+      "raw": [
+        0.06597939133644104
+      ]
+    },
+    "luca": {
+      "margin": -7.623553395271301,
+      "clipped": false,
+      "raw": [
+        -9.457639694213867,
+        1.6264466047286987,
+        -6.684884548187256
+      ]
+    }
+  },
+  {
+    "paper": "PMC6592926",
+    "id": "PMC6592926-generated",
+    "n": 133,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.8773459601214997,
+    "phrase": -1.0565938665420214,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "bd2af0d73f5536c788c308092ebb29b10abbdd8f65dc04d5a5e001393cb277db",
+    "desklib": {
+      "margin": -1.184920310974121,
+      "clipped": false,
+      "raw": [
+        -1.184920310974121
+      ]
+    },
+    "luca": {
+      "margin": -9.105296579599383,
+      "clipped": false,
+      "raw": [
+        0.0182016771286726,
+        -0.4680253267288208,
+        0.4390784204006195
+      ]
+    }
+  },
+  {
+    "paper": "PMC8516934",
+    "id": "PMC8516934-original",
+    "n": 76,
+    "role": "figure60",
+    "ref": "short",
+    "base": -2.1607489809208484,
+    "phrase": -2.1607489809208484,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "1557e7dd301c971b90d82beff93b38f3ab298c56e0973033822576c81b51e532",
+    "desklib": {
+      "margin": -0.47415396571159363,
+      "clipped": false,
+      "raw": [
+        -0.47415396571159363
+      ]
+    },
+    "luca": {
+      "margin": 0.24509906768798828,
+      "clipped": false,
+      "raw": [
+        9.932599067687988,
+        9.183944702148438,
+        8.095331192016602
+      ]
+    }
+  },
+  {
+    "paper": "PMC8516934",
+    "id": "PMC8516934-generated",
+    "n": 130,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.7101552927662822,
+    "phrase": -0.9051145824679528,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "99efb160e980fc2a3fca9654a569a58b6b6ce226a6999c41334ce470584a4005",
+    "desklib": {
+      "margin": -4.260980129241943,
+      "clipped": false,
+      "raw": [
+        -4.260980129241943
+      ]
+    },
+    "luca": {
+      "margin": 0.8660688400268555,
+      "clipped": false,
+      "raw": [
+        10.553568840026855,
+        8.90071964263916,
+        10.236607551574707
+      ]
+    }
+  },
+  {
+    "paper": "PMC9814269",
+    "id": "PMC9814269-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.8126437631386885,
+    "phrase": -0.2549689039412146,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "1209b0fa57bb2c5090ce58f26cb0af0adcf5cb5fd0f71ad018e8a85cb9f6d2ea",
+    "desklib": {
+      "margin": -2.1977343559265137,
+      "clipped": false,
+      "raw": [
+        -2.1977343559265137
+      ]
+    },
+    "luca": {
+      "margin": -13.234001693725588,
+      "clipped": false,
+      "raw": [
+        -3.977205276489258,
+        -4.154207706451416,
+        -3.689626693725586
+      ]
+    }
+  },
+  {
+    "paper": "PMC9814269",
+    "id": "PMC9814269-generated",
+    "n": 130,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.6073300012395806,
+    "phrase": -0.9053699031709842,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "f8c8fef610c3e6ab27ac9c6dc3a6b8ffd2b4ce0a81fd00f9d6c6d253a6a14070",
+    "desklib": {
+      "margin": 0.12151682376861572,
+      "clipped": false,
+      "raw": [
+        0.12151682376861572
+      ]
+    },
+    "luca": {
+      "margin": 0.5603656768798828,
+      "clipped": false,
+      "raw": [
+        10.247865676879883,
+        7.43037223815918,
+        9.556212425231934
+      ]
+    }
+  },
+  {
+    "paper": "PMC7293285",
+    "id": "PMC7293285-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -3.436161083199058,
+    "phrase": -1.7652054400936577,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "fa3a2902a6d5933836ba22e0ff91b325c1cba6fb8f2c915e4bba9a38611864a3",
+    "desklib": {
+      "margin": -2.436716318130493,
+      "clipped": false,
+      "raw": [
+        -2.436716318130493
+      ]
+    },
+    "luca": {
+      "margin": 0.18796253204345703,
+      "clipped": false,
+      "raw": [
+        9.875462532043457,
+        8.692646026611328,
+        8.755661010742188
+      ]
+    }
+  },
+  {
+    "paper": "PMC7293285",
+    "id": "PMC7293285-generated",
+    "n": 136,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.1034475821324854,
+    "phrase": -0.9215600724484919,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "cc7c50b4a62d7504ddb005ad7e2a2c0b496540a0c5c4ab668769bf1c85ed8f99",
+    "desklib": {
+      "margin": -2.3821053504943848,
+      "clipped": false,
+      "raw": [
+        -2.3821053504943848
+      ]
+    },
+    "luca": {
+      "margin": 0.8658714294433594,
+      "clipped": false,
+      "raw": [
+        10.55337142944336,
+        8.349161148071289,
+        9.987601280212402
+      ]
+    }
+  },
+  {
+    "paper": "PMC6481700",
+    "id": "PMC6481700-original",
+    "n": 80,
+    "role": "figure60",
+    "ref": "short",
+    "base": -2.3816681022978816,
+    "phrase": -2.3816681022978816,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "037f7664529047ce0ac93f7e41b8c3aef77828e4a53e04d99044ac7dbfbba55a",
+    "desklib": {
+      "margin": 0.4237675368785858,
+      "clipped": false,
+      "raw": [
+        0.4237675368785858
+      ]
+    },
+    "luca": {
+      "margin": -2.50008487701416,
+      "clipped": false,
+      "raw": [
+        -8.262228965759277,
+        6.74991512298584,
+        3.4613027572631836
+      ]
+    }
+  },
+  {
+    "paper": "PMC6481700",
+    "id": "PMC6481700-generated",
+    "n": 130,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.248196317831088,
+    "phrase": -0.6844649148308788,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "8f8eedeb6c90c033ad737daf62031bb4886f4393673d75fc3b548b0513bb8fa0",
+    "desklib": {
+      "margin": 1.3498592376708984,
+      "clipped": false,
+      "raw": [
+        1.3498592376708984
+      ]
+    },
+    "luca": {
+      "margin": 0.27574825286865234,
+      "clipped": false,
+      "raw": [
+        9.963248252868652,
+        9.289539337158203,
+        9.585054397583008
+      ]
+    }
+  },
+  {
+    "paper": "PMC5610234",
+    "id": "PMC5610234-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.8376288645481993,
+    "phrase": -1.2182882212031705,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "a63ad19c2aef88ebe6531eb3efb5f4868d799c859a169f40e3ce87b5d6244303",
+    "desklib": {
+      "margin": -2.029985189437866,
+      "clipped": false,
+      "raw": [
+        -2.029985189437866
+      ]
+    },
+    "luca": {
+      "margin": -3.739391326904297,
+      "clipped": false,
+      "raw": [
+        -8.632678031921387,
+        5.510608673095703,
+        -3.0638132095336914
+      ]
+    }
+  },
+  {
+    "paper": "PMC5610234",
+    "id": "PMC5610234-generated",
+    "n": 130,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.5684849783356516,
+    "phrase": -0.4961076348155353,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "5596c0af1b4366519927056f615849a9d2e8cf889801886e5eec6137bb0e2529",
+    "desklib": {
+      "margin": -2.156148672103882,
+      "clipped": false,
+      "raw": [
+        -2.156148672103882
+      ]
+    },
+    "luca": {
+      "margin": -5.288530406951907,
+      "clipped": false,
+      "raw": [
+        -5.705349445343018,
+        -6.37263822555542,
+        4.255844593048096
+      ]
+    }
+  },
+  {
+    "paper": "PMC5717106",
+    "id": "PMC5717106-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.9497808810335,
+    "phrase": -1.5119030007033087,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "9700179915fc4f0704902c0c19ee261842f98d2d84f1cc6a9db056a26bc5b8af",
+    "desklib": {
+      "margin": -1.6178135871887207,
+      "clipped": false,
+      "raw": [
+        -1.6178135871887207
+      ]
+    },
+    "luca": {
+      "margin": -16.014790592193606,
+      "clipped": false,
+      "raw": [
+        -9.182944297790527,
+        -6.926894187927246,
+        -6.4704155921936035
+      ]
+    }
+  },
+  {
+    "paper": "PMC5717106",
+    "id": "PMC5717106-generated",
+    "n": 129,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.4588858205864155,
+    "phrase": -0.23459399352317828,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "660ab751c58a10ecd2bc9d479d5ebe2e98ef786a09313a46f1e4bdbf86e29908",
+    "desklib": {
+      "margin": -3.4450161457061768,
+      "clipped": false,
+      "raw": [
+        -3.4450161457061768
+      ]
+    },
+    "luca": {
+      "margin": -1.1094585037231468,
+      "clipped": false,
+      "raw": [
+        7.064394950866699,
+        6.641350746154785,
+        8.434916496276855
+      ]
+    }
+  },
+  {
+    "paper": "PMC6416327",
+    "id": "PMC6416327-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.3222855115896035,
+    "phrase": -0.4119314887064247,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "5da6ce303f5c3a33ecd7b7cdbbe736daaabac2ee74850694296d9d53f03dfea5",
+    "desklib": {
+      "margin": -0.5326800346374512,
+      "clipped": false,
+      "raw": [
+        -0.5326800346374512
+      ]
+    },
+    "luca": {
+      "margin": -9.57316729426384,
+      "clipped": false,
+      "raw": [
+        -5.678454399108887,
+        -0.3231672942638397,
+        -3.0319371223449707
+      ]
+    }
+  },
+  {
+    "paper": "PMC6416327",
+    "id": "PMC6416327-generated",
+    "n": 134,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.0407660889608352,
+    "phrase": -1.3835007154219197,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "dcc2acdbfb5a18a1b091ab0c6e29ae3b31730a5eee84a07600c312f6211302eb",
+    "desklib": {
+      "margin": -3.5845658779144287,
+      "clipped": false,
+      "raw": [
+        -3.5845658779144287
+      ]
+    },
+    "luca": {
+      "margin": -0.6859574890136741,
+      "clipped": false,
+      "raw": [
+        6.336788654327393,
+        6.311707019805908,
+        8.858417510986328
+      ]
+    }
+  },
+  {
+    "paper": "PMC7148376",
+    "id": "PMC7148376-original",
+    "n": 141,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.9957217890486216,
+    "phrase": -0.7906564160845959,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "4617f8600df265f91f3c1db9a57b7f1bae1811293cdf487b2a2bfcd292b279f8",
+    "desklib": {
+      "margin": 3.9061594009399414,
+      "clipped": false,
+      "raw": [
+        3.9061594009399414
+      ]
+    },
+    "luca": {
+      "margin": -4.094805717468262,
+      "clipped": false,
+      "raw": [
+        -6.634880065917969,
+        5.155194282531738,
+        3.1357040405273438
+      ]
+    }
+  },
+  {
+    "paper": "PMC7148376",
+    "id": "PMC7148376-generated",
+    "n": 132,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.3469835626358506,
+    "phrase": -1.207752275522563,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "343f5c1cd903711484ee8d114469fbc16999908d0fbd34b7cb94bb5d4909a3a5",
+    "desklib": {
+      "margin": -0.8637710809707642,
+      "clipped": false,
+      "raw": [
+        -0.8637710809707642
+      ]
+    },
+    "luca": {
+      "margin": 0.23231166839599382,
+      "clipped": false,
+      "raw": [
+        -0.06893208622932434,
+        8.52450180053711,
+        9.776686668395996
+      ]
+    }
+  },
+  {
+    "paper": "PMC8630047",
+    "id": "PMC8630047-original",
+    "n": 78,
+    "role": "figure60",
+    "ref": "short",
+    "base": -3.258145141752011,
+    "phrase": -3.258145141752011,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "6cdc3f3f0161f2d1a98c45f1dd2d6c771226a765b5e35f19985ca25341c82825",
+    "desklib": {
+      "margin": 3.177330255508423,
+      "clipped": false,
+      "raw": [
+        3.177330255508423
+      ]
+    },
+    "luca": {
+      "margin": -3.784177780151367,
+      "clipped": false,
+      "raw": [
+        -9.312010765075684,
+        5.465822219848633,
+        3.174746513366699
+      ]
+    }
+  },
+  {
+    "paper": "PMC8630047",
+    "id": "PMC8630047-generated",
+    "n": 129,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.6394303868632887,
+    "phrase": 0.08469351648120108,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "97a51854a344128e6268eb62cf3125703a3c9192631e5632aed1345f8d02ac18",
+    "desklib": {
+      "margin": -2.908268451690674,
+      "clipped": false,
+      "raw": [
+        -2.908268451690674
+      ]
+    },
+    "luca": {
+      "margin": -0.035384178161621094,
+      "clipped": false,
+      "raw": [
+        9.652115821838379,
+        0.5210860967636108,
+        7.177815914154053
+      ]
+    }
+  },
+  {
+    "paper": "PMC8358020",
+    "id": "PMC8358020-original",
+    "n": 81,
+    "role": "figure60",
+    "ref": "short",
+    "base": -1.702085470522823,
+    "phrase": -1.702085470522823,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "66181ffb54da05c2b619bee8e8ebd943b2581ca18e235fb492f657200c1165d5",
+    "desklib": {
+      "margin": -1.2192156314849854,
+      "clipped": false,
+      "raw": [
+        -1.2192156314849854
+      ]
+    },
+    "luca": {
+      "margin": -0.2910480499267578,
+      "clipped": false,
+      "raw": [
+        -5.413594722747803,
+        8.958951950073242,
+        7.77290153503418
+      ]
+    }
+  },
+  {
+    "paper": "PMC8358020",
+    "id": "PMC8358020-generated",
+    "n": 129,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.6912858431980244,
+    "phrase": -0.7716926253404962,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "10446c83e645b846b759ff1d37e8a92ee78135ba7a423f0b185d0c704e805b33",
+    "desklib": {
+      "margin": -2.6001155376434326,
+      "clipped": false,
+      "raw": [
+        -2.6001155376434326
+      ]
+    },
+    "luca": {
+      "margin": 0.7815732955932617,
+      "clipped": false,
+      "raw": [
+        10.469073295593262,
+        7.6048407554626465,
+        9.2235689163208
+      ]
+    }
+  },
+  {
+    "paper": "PMC6959315",
+    "id": "PMC6959315-original",
+    "n": 81,
+    "role": "figure60",
+    "ref": "short",
+    "base": -2.3627554062486245,
+    "phrase": -2.3627554062486245,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "1c6381065bbc560c594b41d1dbccd06651d1648c6857009db42aa49120d093ab",
+    "desklib": {
+      "margin": 3.9732632637023926,
+      "clipped": false,
+      "raw": [
+        3.9732632637023926
+      ]
+    },
+    "luca": {
+      "margin": 0.4700174331665039,
+      "clipped": false,
+      "raw": [
+        9.791434288024902,
+        9.720017433166504,
+        9.880646705627441
+      ]
+    }
+  },
+  {
+    "paper": "PMC6959315",
+    "id": "PMC6959315-generated",
+    "n": 128,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.5130629217331444,
+    "phrase": -0.232725112449265,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "0ac6ba5c6933a0fbdd810dfbf92516d195f5ed0be22063e47fb72069c0830329",
+    "desklib": {
+      "margin": -1.102616310119629,
+      "clipped": false,
+      "raw": [
+        -1.102616310119629
+      ]
+    },
+    "luca": {
+      "margin": -0.6764569854736351,
+      "clipped": false,
+      "raw": [
+        4.082703113555908,
+        5.63797664642334,
+        8.867918014526367
+      ]
+    }
+  },
+  {
+    "paper": "PMC7393373",
+    "id": "PMC7393373-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.6180921592048243,
+    "phrase": -0.4153016249445468,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "18c6c95b79f73227a6446460811cfdaa44570fd50961c79e6ffd82ba3f29c741",
+    "desklib": {
+      "margin": -2.1919710636138916,
+      "clipped": false,
+      "raw": [
+        -2.1919710636138916
+      ]
+    },
+    "luca": {
+      "margin": -11.173434019088745,
+      "clipped": false,
+      "raw": [
+        -9.330378532409668,
+        -1.9234340190887451,
+        -2.5604641437530518
+      ]
+    }
+  },
+  {
+    "paper": "PMC7393373",
+    "id": "PMC7393373-generated",
+    "n": 133,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.5728335981166692,
+    "phrase": -0.5296434698263641,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "8b4fe3dee5b397119f66f6e66b45efb185834f7f110ebe134c350491950b6884",
+    "desklib": {
+      "margin": -2.5056052207946777,
+      "clipped": false,
+      "raw": [
+        -2.5056052207946777
+      ]
+    },
+    "luca": {
+      "margin": -0.15076732635498047,
+      "clipped": false,
+      "raw": [
+        9.53673267364502,
+        4.984379291534424,
+        7.144052982330322
+      ]
+    }
+  },
+  {
+    "paper": "PMC6286166",
+    "id": "PMC6286166-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.6104527419923613,
+    "phrase": -0.022375823271421028,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "41791c54b2ac6e7151ca26613659ba91a40f2b4a8d6ecaea2a62752f6e6bf7e3",
+    "desklib": {
+      "margin": -2.2738542556762695,
+      "clipped": false,
+      "raw": [
+        -2.2738542556762695
+      ]
+    },
+    "luca": {
+      "margin": -0.4188733673095726,
+      "clipped": false,
+      "raw": [
+        7.967284202575684,
+        7.76220703125,
+        9.12550163269043
+      ]
+    }
+  },
+  {
+    "paper": "PMC6286166",
+    "id": "PMC6286166-generated",
+    "n": 130,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.834420614413389,
+    "phrase": -1.024355790751108,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "a51348ecd0ac0765b383ff35d089e23dee9ba8d907a120b7124c1da05b45246e",
+    "desklib": {
+      "margin": -0.9270612001419067,
+      "clipped": false,
+      "raw": [
+        -0.9270612001419067
+      ]
+    },
+    "luca": {
+      "margin": -0.4459676742553711,
+      "clipped": false,
+      "raw": [
+        9.241532325744629,
+        8.300130844116211,
+        8.47489070892334
+      ]
+    }
+  },
+  {
+    "paper": "PMC6814829",
+    "id": "PMC6814829-original",
+    "n": 84,
+    "role": "figure60",
+    "ref": "short",
+    "base": -1.5975338493951703,
+    "phrase": -1.5975338493951703,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "80061f1c25b9170a6795a81fab10aba5f83207156e3880c69dd051da99ef2496",
+    "desklib": {
+      "margin": -1.3876028060913086,
+      "clipped": false,
+      "raw": [
+        -1.3876028060913086
+      ]
+    },
+    "luca": {
+      "margin": -15.965710639953613,
+      "clipped": false,
+      "raw": [
+        -7.9466681480407715,
+        -6.715710639953613,
+        -6.776194095611572
+      ]
+    }
+  },
+  {
+    "paper": "PMC6814829",
+    "id": "PMC6814829-generated",
+    "n": 129,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.0465983070109584,
+    "phrase": -0.9386930348103867,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "d10c8dfabf8cc4b784ed27d93cf22b2c669b941a29ef59d80691abab69cc181f",
+    "desklib": {
+      "margin": -1.4851610660552979,
+      "clipped": false,
+      "raw": [
+        -1.4851610660552979
+      ]
+    },
+    "luca": {
+      "margin": -2.3897801017761253,
+      "clipped": false,
+      "raw": [
+        -3.7713167667388916,
+        2.7310543060302734,
+        7.154594898223877
+      ]
+    }
+  },
+  {
+    "paper": "PMC6920441",
+    "id": "PMC6920441-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.1259457752730566,
+    "phrase": -0.8735914146755133,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "ee7e0ae22ad8736e9945cfac95edde6b9185cf3cc5f42c26bfd03f8b4e5ad281",
+    "desklib": {
+      "margin": -1.422492504119873,
+      "clipped": false,
+      "raw": [
+        -1.422492504119873
+      ]
+    },
+    "luca": {
+      "margin": 0.3806915283203125,
+      "clipped": false,
+      "raw": [
+        10.068191528320312,
+        9.44692325592041,
+        3.7774055004119873
+      ]
+    }
+  },
+  {
+    "paper": "PMC6920441",
+    "id": "PMC6920441-generated",
+    "n": 133,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.262148780888171,
+    "phrase": -1.1134460226864429,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "bfd8675d9e10b9b7a4a21a84d7ce2fe836bfcada9d1c49c769f214e2e83d1b55",
+    "desklib": {
+      "margin": -3.1318795680999756,
+      "clipped": false,
+      "raw": [
+        -3.1318795680999756
+      ]
+    },
+    "luca": {
+      "margin": -0.41599803924560774,
+      "clipped": false,
+      "raw": [
+        -5.436059474945068,
+        4.667707920074463,
+        9.128376960754395
+      ]
+    }
+  },
+  {
+    "paper": "PMC7324619",
+    "id": "PMC7324619-original",
+    "n": 78,
+    "role": "figure60",
+    "ref": "short",
+    "base": -1.9734913355417458,
+    "phrase": -1.9734913355417458,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "2e8ab87065be1a9a4e61852a4234a368463e3fd3326f4932eef7824fa35872d0",
+    "desklib": {
+      "margin": 3.6646289825439453,
+      "clipped": false,
+      "raw": [
+        3.6646289825439453
+      ]
+    },
+    "luca": {
+      "margin": -0.23034095764160156,
+      "clipped": false,
+      "raw": [
+        1.0245554447174072,
+        9.019659042358398,
+        2.7641780376434326
+      ]
+    }
+  },
+  {
+    "paper": "PMC7324619",
+    "id": "PMC7324619-generated",
+    "n": 134,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.267910997968671,
+    "phrase": -0.505485624489344,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "2e8c7eae6ea0fe2fcab89ab62ce5ee966178bf6ad42602dbba8d1b1fa22c6774",
+    "desklib": {
+      "margin": -2.9915661811828613,
+      "clipped": false,
+      "raw": [
+        -2.9915661811828613
+      ]
+    },
+    "luca": {
+      "margin": -0.6102294921875,
+      "clipped": false,
+      "raw": [
+        7.80068826675415,
+        8.6397705078125,
+        8.702567100524902
+      ]
+    }
+  },
+  {
+    "paper": "PMC5668304",
+    "id": "PMC5668304-original",
+    "n": 79,
+    "role": "figure60",
+    "ref": "short",
+    "base": -2.483857875158836,
+    "phrase": -2.483857875158836,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "5df5b1c18915669e249bd839aa8c208e2b6d8c11efcfb6a4b83a7c735e43e1a6",
+    "desklib": {
+      "margin": 2.3930773735046387,
+      "clipped": false,
+      "raw": [
+        2.3930773735046387
+      ]
+    },
+    "luca": {
+      "margin": -1.1289253234863281,
+      "clipped": false,
+      "raw": [
+        -6.761990070343018,
+        8.121074676513672,
+        4.7155327796936035
+      ]
+    }
+  },
+  {
+    "paper": "PMC5668304",
+    "id": "PMC5668304-generated",
+    "n": 130,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.5285596163258108,
+    "phrase": -0.5511599923921182,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "aa45c1f9aed74f7fe20dac0e4098298bbf8e5be3ec1a914a5bec0c89bfa23259",
+    "desklib": {
+      "margin": -4.808805465698242,
+      "clipped": false,
+      "raw": [
+        -4.808805465698242
+      ]
+    },
+    "luca": {
+      "margin": 0.2226509475707985,
+      "clipped": false,
+      "raw": [
+        8.143601417541504,
+        8.169572830200195,
+        9.7670259475708
+      ]
+    }
+  },
+  {
+    "paper": "PMC7083904",
+    "id": "PMC7083904-original",
+    "n": 133,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.782083157791266,
+    "phrase": -1.982327730682667,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "3bc5f07df0d8c421d9c0bdee8d354be35a976142418084773ded386ed0e009b2",
+    "desklib": {
+      "margin": -0.34800612926483154,
+      "clipped": false,
+      "raw": [
+        -0.34800612926483154
+      ]
+    },
+    "luca": {
+      "margin": -1.0921035385131859,
+      "clipped": false,
+      "raw": [
+        -7.597276210784912,
+        7.384891510009766,
+        8.452271461486816
+      ]
+    }
+  },
+  {
+    "paper": "PMC7083904",
+    "id": "PMC7083904-generated",
+    "n": 144,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.1360483824209022,
+    "phrase": -1.1549388933539961,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "f45772ea93adde131b72e36c8c796adce5e4016b792c2cc981a04f17185d7ecd",
+    "desklib": {
+      "margin": -3.348705291748047,
+      "clipped": false,
+      "raw": [
+        -3.348705291748047
+      ]
+    },
+    "luca": {
+      "margin": 1.2953781509399391,
+      "clipped": false,
+      "raw": [
+        9.698591232299805,
+        8.818719863891602,
+        10.839753150939941
+      ]
+    }
+  },
+  {
+    "paper": "PMC5899178",
+    "id": "PMC5899178-original",
+    "n": 89,
+    "role": "figure60",
+    "ref": "short",
+    "base": -1.5586063352258515,
+    "phrase": -1.5586063352258515,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "8a7ac6bcec095c5bd1cc7eeff86103750f0aeab748a92e4db9e5e3bb88a5cb44",
+    "desklib": {
+      "margin": 1.235642910003662,
+      "clipped": false,
+      "raw": [
+        1.235642910003662
+      ]
+    },
+    "luca": {
+      "margin": -14.367377758026123,
+      "clipped": false,
+      "raw": [
+        -9.428067207336426,
+        -5.117377758026123,
+        -6.101680278778076
+      ]
+    }
+  },
+  {
+    "paper": "PMC5899178",
+    "id": "PMC5899178-generated",
+    "n": 135,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.4321716397674091,
+    "phrase": -0.45461624414715696,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "ac319780e0373073476f0dc7de979d56cd10a1ee70ecb248205882b704669b4b",
+    "desklib": {
+      "margin": -2.85968279838562,
+      "clipped": false,
+      "raw": [
+        -2.85968279838562
+      ]
+    },
+    "luca": {
+      "margin": -0.052527961730959305,
+      "clipped": false,
+      "raw": [
+        8.99312686920166,
+        6.738917350769043,
+        9.491847038269043
+      ]
+    }
+  },
+  {
+    "paper": "PMC7566640",
+    "id": "PMC7566640-original",
+    "n": 81,
+    "role": null,
+    "ref": "short",
+    "base": -1.9331728332488811,
+    "phrase": -1.9331728332488811,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "600601aeb379a264a62ada7ac457bcaacc4eabb71ab9854bc10c2e747bedd7bf",
+    "desklib": {
+      "margin": 4.07642936706543,
+      "clipped": false,
+      "raw": [
+        4.07642936706543
+      ]
+    },
+    "luca": {
+      "margin": 0.5777769088745117,
+      "clipped": false,
+      "raw": [
+        10.265276908874512,
+        8.716608047485352,
+        9.045866966247559
+      ]
+    }
+  },
+  {
+    "paper": "PMC7566640",
+    "id": "PMC7566640-generated",
+    "n": 138,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.5489052881799816,
+    "phrase": -1.6803483560772698,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "efbe09e43bf262756a489fd45a6e23322535ce2edd5a3f62ade2ab1dc7b3853a",
+    "desklib": {
+      "margin": -2.3427350521087646,
+      "clipped": false,
+      "raw": [
+        -2.3427350521087646
+      ]
+    },
+    "luca": {
+      "margin": -0.7802777862548851,
+      "clipped": false,
+      "raw": [
+        8.62981128692627,
+        4.67117977142334,
+        8.764097213745117
+      ]
+    }
+  },
+  {
+    "paper": "PMC6474611",
+    "id": "PMC6474611-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.104881777458989,
+    "phrase": -0.8967154923493322,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "ac0fa4590dd3021a5da8831cfef10510f6f363e8e3931ca5c7310d2fae63ba21",
+    "desklib": {
+      "margin": -3.302372455596924,
+      "clipped": false,
+      "raw": [
+        -3.302372455596924
+      ]
+    },
+    "luca": {
+      "margin": -2.2565879821777344,
+      "clipped": false,
+      "raw": [
+        -8.6707124710083,
+        6.993412017822266,
+        -5.659300327301025
+      ]
+    }
+  },
+  {
+    "paper": "PMC6474611",
+    "id": "PMC6474611-generated",
+    "n": 139,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.3542098916888143,
+    "phrase": -0.012082330320595178,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "e0c60738ca86d5d3bda2fa82f078961dc6b78fc72f8801b13c17326bd2811bbe",
+    "desklib": {
+      "margin": -2.5582098960876465,
+      "clipped": false,
+      "raw": [
+        -2.5582098960876465
+      ]
+    },
+    "luca": {
+      "margin": -2.819419918060305,
+      "clipped": false,
+      "raw": [
+        -0.1466413289308548,
+        3.4214916229248047,
+        6.724955081939697
+      ]
+    }
+  },
+  {
+    "paper": "PMC4078006",
+    "id": "PMC4078006-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.233553598038584,
+    "phrase": -0.5417241770357324,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "82d3ee821e863f10ee0bc527968052b4ede0a118681333bf7570001d0076bc60",
+    "desklib": {
+      "margin": 4.008901596069336,
+      "clipped": false,
+      "raw": [
+        4.008901596069336
+      ]
+    },
+    "luca": {
+      "margin": -2.5489888191223145,
+      "clipped": false,
+      "raw": [
+        -7.807668209075928,
+        6.7010111808776855,
+        3.066901683807373
+      ]
+    }
+  },
+  {
+    "paper": "PMC4078006",
+    "id": "PMC4078006-generated",
+    "n": 138,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.8347518445189537,
+    "phrase": -1.0033738163095807,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "aeadff99f67fe716afb59704785677555df302df8b9ed56293dac1a7fd9e5fa4",
+    "desklib": {
+      "margin": -2.3153135776519775,
+      "clipped": false,
+      "raw": [
+        -2.3153135776519775
+      ]
+    },
+    "luca": {
+      "margin": -0.2913351058959961,
+      "clipped": false,
+      "raw": [
+        9.396164894104004,
+        7.858513832092285,
+        7.183251857757568
+      ]
+    }
+  },
+  {
+    "paper": "PMC5673969",
+    "id": "PMC5673969-original",
+    "n": 144,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.6645830902833771,
+    "phrase": -0.5240950639765387,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "72d66686bf26831860b3355427e5955f52007cbfb31e39cf0106a5366d03647b",
+    "desklib": {
+      "margin": -0.26017487049102783,
+      "clipped": false,
+      "raw": [
+        -0.26017487049102783
+      ]
+    },
+    "luca": {
+      "margin": -0.3015766143798828,
+      "clipped": false,
+      "raw": [
+        9.346060752868652,
+        8.948423385620117,
+        6.660706996917725
+      ]
+    }
+  },
+  {
+    "paper": "PMC5673969",
+    "id": "PMC5673969-generated",
+    "n": 137,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.9302787303438549,
+    "phrase": -0.5310119695359615,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "4160580ea8e48fbc3da34bebd9887deac1d3f48c40e7d943745abfc6381403ee",
+    "desklib": {
+      "margin": -4.257071495056152,
+      "clipped": false,
+      "raw": [
+        -4.257071495056152
+      ]
+    },
+    "luca": {
+      "margin": 0.8627405166625977,
+      "clipped": false,
+      "raw": [
+        10.550240516662598,
+        9.223751068115234,
+        9.102813720703125
+      ]
+    }
+  },
+  {
+    "paper": "PMC7686359",
+    "id": "PMC7686359-original",
+    "n": 136,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.624207018990522,
+    "phrase": -0.14860285003500434,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "38dbb8d58698b1790256e77c6b2c90ab6a4d8a718c0f59326e04a2e9ac473686",
+    "desklib": {
+      "margin": -2.6014115810394287,
+      "clipped": false,
+      "raw": [
+        -2.6014115810394287
+      ]
+    },
+    "luca": {
+      "margin": -7.873492479324341,
+      "clipped": false,
+      "raw": [
+        -6.429152011871338,
+        1.3765075206756592,
+        -5.591442584991455
+      ]
+    }
+  },
+  {
+    "paper": "PMC7686359",
+    "id": "PMC7686359-generated",
+    "n": 137,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.878444109457304,
+    "phrase": -0.7411000835520078,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "5138c059c757d8c35506d5a2ef611f53ef93ffdfeea97eac10a8a90669255acf",
+    "desklib": {
+      "margin": -2.407656192779541,
+      "clipped": false,
+      "raw": [
+        -2.407656192779541
+      ]
+    },
+    "luca": {
+      "margin": -0.6301131820678734,
+      "clipped": false,
+      "raw": [
+        -1.4740042686462402,
+        0.0071761636063456535,
+        8.914261817932129
+      ]
+    }
+  },
+  {
+    "paper": "PMC6315056",
+    "id": "PMC6315056-original",
+    "n": 137,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.4414132100707198,
+    "phrase": -1.9831181159783184,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "50db8c1f515e280ea06fa3ed647e94873bf93a0d8064f20f7d8980e8fd1d2b07",
+    "desklib": {
+      "margin": -2.4835286140441895,
+      "clipped": false,
+      "raw": [
+        -2.4835286140441895
+      ]
+    },
+    "luca": {
+      "margin": -2.4059839248657227,
+      "clipped": false,
+      "raw": [
+        -6.347676753997803,
+        6.844016075134277,
+        6.353549480438232
+      ]
+    }
+  },
+  {
+    "paper": "PMC6315056",
+    "id": "PMC6315056-generated",
+    "n": 136,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.3977039089920622,
+    "phrase": -0.7373701699101182,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "2fd574100b59023c1b5b41222995e72087b0682a160a57683eb8c5d21a1cff73",
+    "desklib": {
+      "margin": -0.9163724780082703,
+      "clipped": false,
+      "raw": [
+        -0.9163724780082703
+      ]
+    },
+    "luca": {
+      "margin": -5.717091617584231,
+      "clipped": false,
+      "raw": [
+        -5.608317852020264,
+        -3.444714307785034,
+        3.8272833824157715
+      ]
+    }
+  },
+  {
+    "paper": "PMC8042007",
+    "id": "PMC8042007-original",
+    "n": 127,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.6363990744594437,
+    "phrase": -0.6110461253197802,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "214e840cba12ca190df9faecd4585023024dc67a58a3025a0246976edb70460b",
+    "desklib": {
+      "margin": -1.7594702243804932,
+      "clipped": false,
+      "raw": [
+        -1.7594702243804932
+      ]
+    },
+    "luca": {
+      "margin": -0.8765773773193359,
+      "clipped": false,
+      "raw": [
+        8.161437034606934,
+        8.373422622680664,
+        7.576493740081787
+      ]
+    }
+  },
+  {
+    "paper": "PMC8042007",
+    "id": "PMC8042007-generated",
+    "n": 138,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.8373250738729154,
+    "phrase": -0.19280047204341907,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "bfeebe67798d0cdfec65fe303135ad20858e53ce1291e23b2fca7e22d701c81e",
+    "desklib": {
+      "margin": -4.675069332122803,
+      "clipped": false,
+      "raw": [
+        -4.675069332122803
+      ]
+    },
+    "luca": {
+      "margin": 0.5394520187377907,
+      "clipped": false,
+      "raw": [
+        0.6027822494506836,
+        7.79018497467041,
+        10.083827018737793
+      ]
+    }
+  },
+  {
+    "paper": "PMC7360625",
+    "id": "PMC7360625-original",
+    "n": 120,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.7499139978548783,
+    "phrase": -0.8811028308569577,
+    "phraseEngine": "edits",
+    "transferred": false,
+    "hash": "a9ccf73be33807035bc5dbee04cdacd24036a9107fb76a29998ff9e745ec3e28",
+    "desklib": {
+      "margin": 0.3363560736179352,
+      "clipped": false,
+      "raw": [
+        0.3363560736179352
+      ]
+    },
+    "luca": {
+      "margin": -1.3012828826904297,
+      "clipped": false,
+      "raw": [
+        8.38621711730957,
+        5.157638072967529,
+        5.665063381195068
+      ]
+    }
+  },
+  {
+    "paper": "PMC7360625",
+    "id": "PMC7360625-generated",
+    "n": 141,
+    "role": "figure120",
+    "ref": "body",
+    "base": -2.0803389295655195,
+    "phrase": -0.5717748092103982,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "7da59efe7d7c43b82305da8fae65048c4f696b7f806d9b44c02ab6e121f1b48f",
+    "desklib": {
+      "margin": -3.256939649581909,
+      "clipped": false,
+      "raw": [
+        -3.256939649581909
+      ]
+    },
+    "luca": {
+      "margin": -13.42591667175293,
+      "clipped": false,
+      "raw": [
+        -7.740771293640137,
+        -4.17591667175293,
+        -4.4683918952941895
+      ]
+    }
+  },
+  {
+    "paper": "PMC6258709",
+    "id": "PMC6258709-original",
+    "n": 87,
+    "role": "figure60",
+    "ref": "short",
+    "base": -2.197740924561528,
+    "phrase": -2.197740924561528,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "debebb299b3afca3d368f51c1607a2ad0bf1bc08bc1566f252c567f64ee3cff1",
+    "desklib": {
+      "margin": -0.9154274463653564,
+      "clipped": false,
+      "raw": [
+        -0.9154274463653564
+      ]
+    },
+    "luca": {
+      "margin": -0.9088993072509766,
+      "clipped": false,
+      "raw": [
+        8.296296119689941,
+        8.341100692749023,
+        7.572667598724365
+      ]
+    }
+  },
+  {
+    "paper": "PMC6258709",
+    "id": "PMC6258709-generated",
+    "n": 140,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.8536514246559166,
+    "phrase": -0.4737611316001696,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "881339457a45fa6c8cf2b2f8f33aaa7b6bbe1cab9307669fed2efaa28c8f60b9",
+    "desklib": {
+      "margin": -0.6115673780441284,
+      "clipped": false,
+      "raw": [
+        -0.6115673780441284
+      ]
+    },
+    "luca": {
+      "margin": -0.22623687744140852,
+      "clipped": false,
+      "raw": [
+        7.0149054527282715,
+        3.931485414505005,
+        9.318138122558594
+      ]
+    }
+  },
+  {
+    "paper": "PMC8065043",
+    "id": "PMC8065043-original",
+    "n": 78,
+    "role": "figure60",
+    "ref": "short",
+    "base": -1.9346197535804122,
+    "phrase": -1.9346197535804122,
+    "phraseEngine": "contrast",
+    "transferred": true,
+    "hash": "843274d9e93c6d456194f157fc0f857bcd3ad678009d3560e774d53b4efaaa37",
+    "desklib": {
+      "margin": 1.9470643997192383,
+      "clipped": false,
+      "raw": [
+        1.9470643997192383
+      ]
+    },
+    "luca": {
+      "margin": -3.1110763549804688,
+      "clipped": false,
+      "raw": [
+        -7.910526275634766,
+        6.138923645019531,
+        4.489726543426514
+      ]
+    }
+  },
+  {
+    "paper": "PMC8065043",
+    "id": "PMC8065043-generated",
+    "n": 137,
+    "role": "figure120",
+    "ref": "body",
+    "base": -1.5227936222438243,
+    "phrase": -0.8007827443552106,
+    "phraseEngine": "edits",
+    "transferred": true,
+    "hash": "03904661fa3c56e2ec21eb2e19062f58d988dd8ad95a3c0f2a020c14deaf787b",
+    "desklib": {
+      "margin": -3.0754263401031494,
+      "clipped": false,
+      "raw": [
+        -3.0754263401031494
+      ]
+    },
+    "luca": {
+      "margin": -6.173418340682986,
+      "clipped": false,
+      "raw": [
+        -5.740556716918945,
+        -6.819672584533691,
+        3.3709566593170166
+      ]
+    }
+  }
+]

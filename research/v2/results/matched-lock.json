@@ -1,0 +1,216 @@
+{
+  "sha256": "8c087f5dddfe6890d788713b3eedcb3844788114935cacc9b1e600d3de69eba6",
+  "selection": "c87d5a3d17bc6ac8e577dd834c57ada8705d97aaa2a4e645630be872a7eb0b0e",
+  "pictures": "58af28aec1b8036d0825574595305c465901bc4ede030bfaa8e6662495f0f9e3",
+  "model": "gpt-6.3-astra",
+  "origin": "Current main session. Synthetic, not an independent author or blind test.",
+  "settings": {
+    "budgets": "183d242dd863bf6024411f4d6fc668cb76819a4b14fc1666d7a54b7fbab39491",
+    "body-statistics": "6d4d2949f68af96cbb04e0b988fb17a225ac300b75f8e72d3274c144b7debcd5",
+    "abstract-language": "b8828c174c10013e872b6f9f43a0973c666ab83a74b1666b458c5907ec12441a",
+    "body-language": "5a0084e0e04079e47d0c72d65a46e528eb969d0bd5be1c344d618865c3d2b447",
+    "physics-guard": "03d72db74c9e9c8c1245bfcfc31e4e28f49deb237c6aa721b4546924f00ad96b"
+  },
+  "items": [
+    {
+      "number": 1,
+      "paper": "PMC7943573",
+      "sha256": "b2a1569308a9d070d0dfa5968e6a18b90ec6a92b8c24defc8525170fbffda187"
+    },
+    {
+      "number": 2,
+      "paper": "PMC8115342",
+      "sha256": "dba15f4912bb90ed1c91ffefd839f7a5af83ac9cd377c99d2602da30570b8015"
+    },
+    {
+      "number": 3,
+      "paper": "PMC5861064",
+      "sha256": "3b96b17eac6e739c6bd1d50b9a1bbd5ee87c8849ff646c7d1230769b8c1fca7b"
+    },
+    {
+      "number": 4,
+      "paper": "PMC6783409",
+      "sha256": "5fa20c26074b7bf448bcc129c846efca1fc4a1333e9cf43e8a6e155730cbcf24"
+    },
+    {
+      "number": 5,
+      "paper": "PMC5627088",
+      "sha256": "7cbb69619e2e1772a3a10ef699eb0f06c4b41ec1e90e65ff6091291a65d722c6"
+    },
+    {
+      "number": 6,
+      "paper": "PMC7028980",
+      "sha256": "878156ee6c84517939ab83e88318e81c27faaf69be09d9a0fc51f484ed75eba1"
+    },
+    {
+      "number": 7,
+      "paper": "PMC8190433",
+      "sha256": "7746923a6055b76a99e8102f4db85b98cf10aecebb59edfc629140d36de23204"
+    },
+    {
+      "number": 8,
+      "paper": "PMC5895594",
+      "sha256": "c35bdd088e612026623bc9782238fa55e780785f8f7607b633a1c4c82a082c20"
+    },
+    {
+      "number": 9,
+      "paper": "PMC5989212",
+      "sha256": "51c43c8c64066e75c420045ad6b2df4ff4d2e8f73dae259e441cc19dbbc7b58a"
+    },
+    {
+      "number": 10,
+      "paper": "PMC6684814",
+      "sha256": "ad0b24712d0127b07ac421a08e381f337f3491308dd9f114497b30961e090362"
+    },
+    {
+      "number": 11,
+      "paper": "PMC6592926",
+      "sha256": "ec459b58968b555884f772a77ac7d6531777e017608df27f2de74a67888adc35"
+    },
+    {
+      "number": 12,
+      "paper": "PMC8516934",
+      "sha256": "a23201629db71fd62390419a40fc3b488d1b46e0939f5f03e9ef422e1777b9fe"
+    },
+    {
+      "number": 13,
+      "paper": "PMC9814269",
+      "sha256": "768e042d21ba317dc050a41fd075bf1fd6b3dede42f3b5d8ea1890d5d7f2c020"
+    },
+    {
+      "number": 14,
+      "paper": "PMC7293285",
+      "sha256": "16822cdfab30b191678dc0d002cc30a6d935590c05f3c3b759357763cd51c76e"
+    },
+    {
+      "number": 15,
+      "paper": "PMC6481700",
+      "sha256": "9e44d8ce19996cfab66157da64d7b16a353b88c0776d2bcfb4d6405360e71dfe"
+    },
+    {
+      "number": 16,
+      "paper": "PMC5610234",
+      "sha256": "79445f5b68ce0d107a6a8ae55c5f0553c56b00aebb6eba17b1c4e49cc3d18394"
+    },
+    {
+      "number": 17,
+      "paper": "PMC5717106",
+      "sha256": "9f9e714af1fde5e8631012f2c314c5fb915b278e37a78590767665826f3ce8cc"
+    },
+    {
+      "number": 18,
+      "paper": "PMC6416327",
+      "sha256": "f6f2e016138df658770c0ebb4c36df4c5af2bd1fddcba4d1c80212800fe58d75"
+    },
+    {
+      "number": 19,
+      "paper": "PMC7148376",
+      "sha256": "266b508a819cb96824f79b7d13da614dd9b56c09661df50e4e26cd22e3dd37a8"
+    },
+    {
+      "number": 20,
+      "paper": "PMC8630047",
+      "sha256": "95dae1373a00febbab1c109e95f22e36c5706911adb775e7a11f7d953104917c"
+    },
+    {
+      "number": 21,
+      "paper": "PMC8358020",
+      "sha256": "0c95d6016646f67bfc72b9ae952190f3c19f1f75370f66c117ec3432019a6da4"
+    },
+    {
+      "number": 22,
+      "paper": "PMC6959315",
+      "sha256": "1314bf0eb188c7a4e1ed3159d8e6f93966226b8cefe8aeaaba8756e63038df30"
+    },
+    {
+      "number": 23,
+      "paper": "PMC7393373",
+      "sha256": "de6446db4de325b0e04ef57f8e8f0f4905e0a5794d204b61318ffd96e47ebfc4"
+    },
+    {
+      "number": 24,
+      "paper": "PMC6286166",
+      "sha256": "3be283161bf6429a2ee4b3bf8f4c73c0a4580a163b9dc0ec03855a822b27d354"
+    },
+    {
+      "number": 25,
+      "paper": "PMC6814829",
+      "sha256": "73c3269e4d8162b5109567971359082f0253c7b3d76feec590b07dffc17da821"
+    },
+    {
+      "number": 26,
+      "paper": "PMC6920441",
+      "sha256": "bd1b966c6d9f5a649fea792736c924cf61ec108cbd13028195a8aa93ab6b6bdc"
+    },
+    {
+      "number": 27,
+      "paper": "PMC7324619",
+      "sha256": "b3bd1480d361be253da3a932207e4a29c783d5cd945ef423f1f2f5a8d272d683"
+    },
+    {
+      "number": 28,
+      "paper": "PMC5668304",
+      "sha256": "cf743118aee86ca50e22f01b4b67328a98825a8586c56b2d8bfe3f28bf08380a"
+    },
+    {
+      "number": 29,
+      "paper": "PMC7083904",
+      "sha256": "cbd747224474173d14b8c6dd9d7973c34e558ae6742928f6b67c06a4e82462bc"
+    },
+    {
+      "number": 30,
+      "paper": "PMC5899178",
+      "sha256": "697c3c0fe53addabdb6896c4bbcf9511d2e3ead5f28f5021f88e6d4fe43bc390"
+    },
+    {
+      "number": 31,
+      "paper": "PMC7566640",
+      "sha256": "27a79147b7cd6d0518c40638ba4f647b36ba24adfb0e215ad777be1b11d84b0c"
+    },
+    {
+      "number": 32,
+      "paper": "PMC6474611",
+      "sha256": "0c066673d4c2c3480e052850eb1cbe53aadfa2a5d45b5c861e4d97dea92948ee"
+    },
+    {
+      "number": 33,
+      "paper": "PMC4078006",
+      "sha256": "2e4016aaf87744312c8d8e8e7cb38f15f9cc196879471628bf6cd22718806cb0"
+    },
+    {
+      "number": 34,
+      "paper": "PMC5673969",
+      "sha256": "8c26c1bdaa9d84499191af45f5e6c2c6061260c18a01d24f24fc49b4d6b40fa6"
+    },
+    {
+      "number": 35,
+      "paper": "PMC7686359",
+      "sha256": "532d0783938ba35a1c5b12978d8d075b20bde824c1245da368017a3f9460a75a"
+    },
+    {
+      "number": 36,
+      "paper": "PMC6315056",
+      "sha256": "d51d5872113e114926c7a89a6a0f83cc1cd8809bc9d8d7ed6046e821f750e50b"
+    },
+    {
+      "number": 37,
+      "paper": "PMC8042007",
+      "sha256": "8e5225e8d9ae49baf6e176345131bdd6f7a795f84dcdb0f0951206c71096eaa0"
+    },
+    {
+      "number": 38,
+      "paper": "PMC7360625",
+      "sha256": "1635c56be9ff5d5ab4561f88fc52bb088feb52e2fdcab04f5d4d697e7fb8f0a1"
+    },
+    {
+      "number": 39,
+      "paper": "PMC6258709",
+      "sha256": "fb976bd7fd5c70c4fbd6dd20bf5c4f6ed6b89b8acf8abb0ded0d95a9c238b291"
+    },
+    {
+      "number": 40,
+      "paper": "PMC8065043",
+      "sha256": "b3897938b830a4d4cc4a7fc1ddd2e762d8b9ee38940689ac1d7649033cf058ae"
+    }
+  ]
+}

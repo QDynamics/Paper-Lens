@@ -1,0 +1,9 @@
+{
+ "method": "694a2921eeaac3edad89dd4eb44fdf3ff330a4027138b0115ab99d7135025eae",
+ "sample": "e4e28694c08dfb4d4499771518ac9d4743051b26748d8372cc02a34522a210f5",
+ "labels": "9e2ea0f2ab4ceab42a6de7d365fc769a778cb3dee9b69554189ca4ba4ba77bee",
+ "pairs": 112,
+ "eligible": 112,
+ "model": "gpt-6.3-astra",
+ "scope": "One developer session. One key word per answerable side. No external readers."
+}

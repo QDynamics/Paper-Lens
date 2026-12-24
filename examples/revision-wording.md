@@ -1,0 +1,3 @@
+## Results
+
+We varied the delay between pulses and recorded both the cavity voltage and the power at a separate pickup, as shown in Fig. 9(b). The blue circles refer to the voltage on the left axis. Between 1 and 4 ms the voltage rises from 20 to 31 mV. The four measurements show an uneven increase. At 3 ms the voltage is 26 mV, slightly below the reading of 27 mV at 2 ms. In contrast, the pickup power falls by 2 mW at each step, as indicated by the red squares on the right axis. We did not repeat the scan, so we cannot tell whether the small dip in voltage persists from one pulse sequence to the next.

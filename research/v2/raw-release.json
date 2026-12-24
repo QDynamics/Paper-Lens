@@ -1,0 +1,1099 @@
+{
+  "total": 2537,
+  "evaluated": 2508,
+  "changedViews": 169,
+  "changedScores": 0,
+  "whitespaceOnly": 168,
+  "sameWordSequences": true,
+  "panels": {
+    "generated": {
+      "regular": {
+        "pairs": 976,
+        "archived": 143,
+        "release": 270
+      },
+      "sensitivity": {
+        "pairs": 867,
+        "archived": 86,
+        "release": 212
+      }
+    },
+    "structure_and_organization": {
+      "regular": {
+        "pairs": 190,
+        "archived": 18,
+        "release": 32
+      },
+      "sensitivity": {
+        "pairs": 189,
+        "archived": 18,
+        "release": 32
+      }
+    },
+    "grammar_and_mechanics": {
+      "regular": {
+        "pairs": 191,
+        "archived": 22,
+        "release": 31
+      },
+      "sensitivity": {
+        "pairs": 189,
+        "archived": 22,
+        "release": 31
+      }
+    },
+    "major": {
+      "regular": {
+        "pairs": 51,
+        "archived": 2,
+        "release": 3
+      },
+      "sensitivity": {
+        "pairs": 51,
+        "archived": 2,
+        "release": 3
+      }
+    },
+    "minor": {
+      "regular": {
+        "pairs": 51,
+        "archived": 2,
+        "release": 4
+      },
+      "sensitivity": {
+        "pairs": 51,
+        "archived": 2,
+        "release": 4
+      }
+    }
+  },
+  "changes": {
+    "gen-ff2ccb6ba423d356bd54-original-abstract-0": {
+      "release": "0479864e756f1b9d7d8e7b47a30e6634d2f66a63c3625859b4c4f795b24a97ae",
+      "archived": "95d1e5b70d8b47ee088c6e77b589e50d4e5d8d8176cdfb727a283fec6eac113f",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-fa4ddf29f41b575377ce-original-abstract-0": {
+      "release": "c979fac47837d27052d7aeb36b476a850e42eb42b8706df2a6403d85a61830ba",
+      "archived": "3c42166afe0e14b4aeae5395177238898b64fc77b9b947ef50a39a428d2403ac",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-e29c9c180c6279b0b02a-original-abstract-0": {
+      "release": "47bdc869c6e77069defb5a44ed5372af3dfb5f3090c127699a479c2017afce04",
+      "archived": "f99bc4725a3a1c6277fb85f948acd557d394a8f334c009b4981adb2084eeee3a",
+      "sameWords": true,
+      "whitespaceOnly": false
+    },
+    "gen-a4ecdd704d258aa841bb-original-abstract-0": {
+      "release": "5ae0a56f6644a217c746f76724db94bd95c225f57ff40edaddf9819d48b8d1cf",
+      "archived": "73bf97d9f5b9fe26083cdeae36958ebdc6608b68cba52893a609cb62e18a7d29",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-49d180ecf56132819571-original-abstract-0": {
+      "release": "c81a07ddbd767637a8d54976e8114d5a89f93b33d1928d5508a48326e3b60cd2",
+      "archived": "efc2686c54a735647ea9eff4ee21bdbb8fda2b4b70c8e1e98d308303b0940987",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-4ec24a2d7f1dfae1f988-original-abstract-0": {
+      "release": "525e8cc16c4231d6d10fa0e82ffe824ba5bf764564fd3577c6c2e23f9647ec18",
+      "archived": "7c50d9493bd208644c5da61064d3f2a3b920a97b901f10e5a6c5c1a1f180b6bd",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-bb668ca95563216088b9-original-abstract-0": {
+      "release": "9d846b03033ac53fe4bf472cc15492410596a01ee8b7b055fc95412a2410ac3e",
+      "archived": "e94a16f56a4238ab59fad921790d936e7b9172a22cf848cd7615222dc6cb4bf7",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-709df012e236dc3f5c53-original-abstract-0": {
+      "release": "c111fafb84d959693a17123c4f1fecd37827cf654861262f766e6b60f6bc34e0",
+      "archived": "909cf26ef313be1b28d5cbcdb5e05dbfc92732d6064e8d8804b8183a32610c7a",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-5538e771949ffec150f6-original-abstract-0": {
+      "release": "5ec33a6e7e7f68091d8e784006d60995addebd1f9fcf2530e9183cf8ef85f6e9",
+      "archived": "2d2e401a04c0f22d3f23b4e25727a316cccef1a2db8ba82e4203d17fb2cb8f68",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-de5872c6bb4494cebd25-original-abstract-0": {
+      "release": "29ec0fb6a4dc569cbfb443b008f42fa4627c6260248bc50fc267d976158e6dce",
+      "archived": "dab264ae4a729bed921a5e42008867f7e412acb3f50788681a0e93497e7f124b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-4eef24c6b8248c2271f6-original-abstract-0": {
+      "release": "ca230da84dd82417f3a2d6246fa458e0a6e8623594aa7e6d64cd26332dc0cef3",
+      "archived": "248640341b51f1d08a40f089743722cdde93e4c58e485c41ef588749655bc072",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-339d9d13edbaa267cb97-original-abstract-0": {
+      "release": "93b41c6ea9bee64958077d6235555b8cf029206ca29081f3798cdb5e798ddc1b",
+      "archived": "f7a42c3ccbb0babf0c0a2b575bf8e1d864d9b60afcbbf0e3850a76d1171d0f2b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-67eab6db6703cdf9acf6-original-abstract-0": {
+      "release": "c0876d43a57415bd871d78d6e0cb67da0bd8d7186ee0ccd80e879409ac3acc54",
+      "archived": "30f588c0a51cfe6b14ca90f1d08d3a57be055d96e146e6a06d1d5e9c0ab922d7",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-9f1f9dce319c4700ef28-original-abstract-0": {
+      "release": "4711a38bb5cd69b35a110302569a6dfdc4488f2178a1ec332ef90d9c35b4e82b",
+      "archived": "79dd9c4d2e8e1513fb97e96de050dc6d8d01cd332fe7280370dc5ac080877d4e",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-f7c2599681e9284ce1c4-original-abstract-0": {
+      "release": "c568ca2bc2b5bec80dbe001b87543eaa73e5c77ffd228fd4f0b844fae58f606a",
+      "archived": "f96a2420cb4d64e183ba9b3eaaa35b38a1488020705749c5ee653e2be08c717b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-fbe697429f16141bc71e-generation-qwen2.5-7B-abstract-0": {
+      "release": "5cca332a5aa0c2142ee33b8cc4606e12f95c9fa56dda0b2bc30904cb7b359b85",
+      "archived": "bb03ca005af170378d66b565bc15d987bf2e0ff6daa6d618a04c958f955ff7b4",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-c6f3ac57944a531490cd-generation-qwen2.5-7B-abstract-0": {
+      "release": "f85cb0a59bfe6bfe596180c613d57afc265a3925962b55e238d813adbb98696a",
+      "archived": "d8706192d357cad0bdc88802a0addf28b9bc65b061ce6367963008263f185b0b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-d3b913cdf3e8a7978621-generation-qwen2.5-7B-abstract-0": {
+      "release": "e5db393b51e0d843c8b45de495c9b3cf2ee480ac9072d3744a8bb71d4763492c",
+      "archived": "39f246ed8b62276a509e05852de88f605383cf7b738c80578dc3059b72dafbed",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-08490295488a11890997-generation-qwen2.5-7B-abstract-0": {
+      "release": "bd4fcafb55b107d5c5c93d39d0569081727186d30ac5f641fb1b05ee0678a946",
+      "archived": "1cb6b0dab6d0a06df3b28290fe8349d2a3d0614eb37462985538653d7bc0baaa",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-dcb5d6e69e4ded78464a-generation-qwen2.5-7B-abstract-0": {
+      "release": "e4f252c77eba4e83483ca00ace8fb75aa7e12ed12d3cda9e85ba45a22d738619",
+      "archived": "a2342a8891cd3415473bafb46f33e2af753ab6c8c150da1634ebbfe765f2a600",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-8c004c94eb689b3765cc-generation-qwen2.5-7B-abstract-0": {
+      "release": "eeae3d9032d870b0fc4a31bab2be8644bf534582b1915a3fe072f0fbdb39e867",
+      "archived": "c533cb8e505a4fdb87214b85e6b7953222dce954ddf16695e4e15acae3587e5e",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-9b871512327c09ce91dd-generation-qwen2.5-7B-abstract-0": {
+      "release": "a651b91d6305a4b416fbd4b099723deb4e8c2802915331a3e8c782fee0d7438d",
+      "archived": "69f3d392675fdcb3cdb26e8b66b487ad2e0676b03d837e96c354e5a3d670f222",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-f391e014b2ee3a429552-generation-qwen2.5-7B-abstract-0": {
+      "release": "a9fb62a5a4a9ceca8b247f2d21b2ee66365ab2cc4ec72eeeff665bc666f66f07",
+      "archived": "5df9dde1a68bdcfb73e6f4ad58bc34b210e3dddc8280952bc1d1eb03cf942f2e",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-968076be2e38cf897d4d-generation-qwen2.5-7B-abstract-0": {
+      "release": "1de22956f30933c04776c9715ca3013f0f7fc365ae3b2b6efc106f02382a0aea",
+      "archived": "4ba900e0a07a3267262b6c4ea7e2d7db1e737a1b9e9d5526cb1710f778417325",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-a5ccb1c538e34663a658-generation-qwen2.5-7B-abstract-0": {
+      "release": "e03bbe512a13b5260ea2e58d96e911f6b9c9279e891500f91a14acc2b19b9a19",
+      "archived": "0efc594d24e7d76f9dc3ccf6d471404ff7159db7935ccc692c747b210334364a",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-1c49f22f6de9bd15e5e5-generation-qwen2.5-7B-abstract-0": {
+      "release": "1890898b51cffa3c1ec32ef5fd412fd4bbe74d58cc6406298bc9ee33341d2f86",
+      "archived": "c20ab1dc99f6a02911c06b78d194d2c5abf41b0d585122d1d56cd98eda1a563a",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-3538a1ef2e113da64249-generation-qwen2.5-7B-abstract-0": {
+      "release": "a99249f85e8a87d54d0a316adc8a282be720a1848bd95a9652430489a517a27b",
+      "archived": "f7ad68312382c43226608195a004aa07bfb6a5ad83ba4d0622de727eb3abc7d7",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-ee377871c73631fd6543-generation-qwen2.5-7B-abstract-0": {
+      "release": "f11e41fa8ddf18024351259bc48a909c063733cc45ba80dfcf5df28a448ceeb4",
+      "archived": "331cf662cf5afe4887684126f4457233142eda6af0469bf051567e1f75707263",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-9512d95d00d61bdec03d-generation-qwen2.5-7B-abstract-0": {
+      "release": "5f6638e00e6539d9f9a9cb7e47a6d85d02b7bb13203906c5ff2ef73920176bc4",
+      "archived": "5f24efc89578822461969cf0ad1d226e52fdf1f209658a1b27ee93768ce692c5",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-9400f1b21cb527d7fa3d-generation-qwen2.5-7B-abstract-0": {
+      "release": "cb5037bf89ef67c3a6e5f492ba8fdb3dbc733f194ff469795d265651fdf81688",
+      "archived": "4ae4d8a9d8d276417eae310cdb4b2524e9bec0f4f666c4070a9c286d265a80fc",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-52f14fc33ef45dd80ac2-generation-qwen2.5-7B-abstract-0": {
+      "release": "6c414f0b97384fe752ad961eb16b3ce28af3dc63ffaf9d063e3baad44487d857",
+      "archived": "9c57c15cfdae194fb34605d66fdbd856577aad659bbdf96786cc2c745037fc2a",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-8d1ede4f889e0ed6f082-generation-qwen2.5-7B-abstract-0": {
+      "release": "0880e496d3ea39e8251f4bb21d0c1c2b79bc5b1c66bb88ae4a5b97cbc26b1802",
+      "archived": "1419314d5a181e374b3c0fa19368a03adccd0c15aa95be9820d701da7e44397b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-8ede6b26343305e05c3c-generation-qwen2.5-7B-abstract-0": {
+      "release": "e444b91a467471a07dde43f691576504aa7346cc72b286f5970f1223b9fae64d",
+      "archived": "0f06e66ed351d95b9403382eab22ffb2197a6a5132a5b08816b3f8de7e42353c",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-355d8c0ee4e5698eaed3-generation-qwen2.5-7B-abstract-0": {
+      "release": "a590f06c307a91401b4ca5769afd6114c8a640445bb34b133be72448c08db01e",
+      "archived": "f25cae538ec65e84f018f729ca5887fed2463b8f96179ddf38c1820d4a5bd6fd",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-4ec9599fc203d176a301-generation-qwen2.5-7B-abstract-0": {
+      "release": "c74a0704d40ba5800cb60c98c71b8b2fd194930e1ee53707ec764e8e3439af5e",
+      "archived": "8545a8b6cc207b14a6f44717888b46babba904fa7b815c026070622bdeaa74c6",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-dac53c17c250fd4d4d81-generation-qwen2.5-7B-abstract-0": {
+      "release": "99769368324ecf38025277a03c91d1bdfc0a564dadc8694781ac084d277b20cf",
+      "archived": "00bb37152fabc47b22a4461d72e11d531ed9f33723a20bc677d781dc9518a604",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-0fd42b3f73c448b34940-generation-qwen2.5-7B-abstract-0": {
+      "release": "492c6cb693ef914532a2fcbaad4031adea615304049344daa30c2dbda70e7775",
+      "archived": "c2057aacb2b9b88e6a349c5feb4172955b4e6eeec8ae940190cfd88c4392efd2",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-87c7965a1cc6c11a653b-generation-qwen2.5-7B-abstract-0": {
+      "release": "4d02084dfae4d9613828d8786ff12ae77f9aa3b4e627d96555cb18d36702fc7b",
+      "archived": "9cd49a6011adacb98d51f2b3be496ba7ff89b758058c51c5499fab567993a0d7",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-ccbcd0d62f439eacea8b-generation-qwen2.5-72B-abstract-0": {
+      "release": "5dddecf4727eead561ae09bb42e8798d616f26479156cf718c0d36e7135a43e3",
+      "archived": "53aa05c222f09c6b7cfe5e9917bd54bab9d722d436655893a9a6478aca2415e2",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-284b7e6d788f363f910f-generation-qwen2.5-72B-abstract-0": {
+      "release": "0d4ea74d44aa489d3fb689c605a4f6d26edcbebc52b0deb361a1b7ae6956f009",
+      "archived": "2844e3dec613af7e10f8e696f3ffa03c37b2b7bf7707b567b6bad0fea748a3b2",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-2d1007980f49215311f7-generation-qwen2.5-72B-abstract-0": {
+      "release": "14f4f6efae1282b4667569c80964e57f321837b439e1b5f87d999229d13f4568",
+      "archived": "aa81fe634352b03aec065861f0d4cd7fbe01140ba33d8c249506a4b0692d6111",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-db55da3fc3098e9c4231-generation-qwen2.5-72B-abstract-0": {
+      "release": "d32093fe71ff6834d89d0eb57723c9bc98bcf4477fcdd31b08df9af67b33770a",
+      "archived": "9ae1708426743dd3fda720036aa871048418cb0fcce6679568bb88da69696bb0",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-a512db2741cd20693e4b-generation-qwen2.5-72B-abstract-0": {
+      "release": "cea090d2dc5c4eb57ec5d1ec8caae8c84d8225f9706d0b7db8cbfe85963dda92",
+      "archived": "ef321a165375c4b286434fbeeb95cc0bc4d23cf64ded9d4092dd4f0aeaf61dfc",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-4b227777d4dd1fc61c6f-generation-qwen2.5-72B-abstract-0": {
+      "release": "547a61b922b424ac8a0064419c47bc36fbddac8e185d907e505a7bb351453e05",
+      "archived": "e4ce0462ef9c50050b11d7c7758b43c4c062b44065ff5c011fa2c896ac2dbc25",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-abbb9233cee3e720b2a8-generation-qwen2.5-72B-abstract-0": {
+      "release": "7809760150937e36a93d351ec0a94309547192255fab3c26a738dd6975372a6f",
+      "archived": "449ba1587b5e68fc9e2918292662f807d9a9cfd625147bdbef27b74011285aca",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-684fe39f03758de6a882-generation-qwen2.5-72B-abstract-0": {
+      "release": "d7e9f3a6a9c9235e144a0641df908957116ee22e1ec8f517cc182a049ffdd54d",
+      "archived": "03356913548dbb71f5b3f0f459155fc3640edc163d8489a493b1ccd0d97beaad",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-f57e5cb1f4532c008183-generation-qwen2.5-72B-abstract-0": {
+      "release": "b56aac6b8dc95bfc75b93c976bb180b588505013c1614209a99f700102eea629",
+      "archived": "ab94737d056da562dd9a6a1c097bad94134ecf4663b539ccd4253df1c6e299cd",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-aaf01d71b55e51b1a305-generation-qwen2.5-72B-abstract-0": {
+      "release": "bcf8b30eb62357d6a076ae147f3c1dd07d13dc2848b9eaa28ef37cfbb702549b",
+      "archived": "8104aaa083b53adedd21f71202a8454ee1c020d4b76c4469244a964f95338212",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-d1c78c9aa5dcb0991f46-generation-qwen2.5-72B-abstract-0": {
+      "release": "396be3116b9036b9fcae01fb82df922fcc16a912237ecfc3c647d2ae74f56ad8",
+      "archived": "ade55e822498edeaf5fab4c7ab8d43e75c977fbc135ef827d01077afa4d84df2",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-76ebdb6d45c61ca12e62-generation-qwen2.5-72B-abstract-0": {
+      "release": "d6e61cd8bd52873f427ca14b4831f4b8df4f5405ab4d10ae884eecdce63bbc67",
+      "archived": "c022269ee8556fc55aaaacc036d5247dfda61c1a7f0c39c68c714fad4511b805",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-1e472b39b105d349bcd0-generation-qwen2.5-72B-abstract-0": {
+      "release": "5510ec286894d04bed98f899deeb92f51fd19322781806c35d62ddea6e0f7afa",
+      "archived": "ab494b7a5ae9cb4a398e8fa137649ec97a50b1a5569a4d727d2ddd7763dcd003",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-36790ecd55c2030dc553-generation-qwen2.5-72B-abstract-0": {
+      "release": "b442c178f66cd9e4505247784a130bf0a57f83f13f55e4f620bb1be69b6774d1",
+      "archived": "a13d067328982b5cfabfa01922cd47533cb617207b8feed0a6c0a4fcdc2db396",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-a4ecdd704d258aa841bb-generation-qwen2.5-72B-abstract-0": {
+      "release": "f3d7a796c6f58f64ac4055f278f151166763e04387ce73f016ff6bbb87c01531",
+      "archived": "7e021accff87f41804955497d8e3fd994dc181fccfe7a989b22c888b2005f439",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-6ea2fdb3399f4d2e806b-generation-qwen2.5-72B-abstract-0": {
+      "release": "a64736be017c051a0c227ce035192cfaf8fc74098853925fc85291dffe2a4e74",
+      "archived": "c268eff46723a87f7d54c03e9ce09214de40e12461572df9c50eb03fdc5c451e",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-9b09d7f65345fc85aaa8-generation-qwen2.5-72B-abstract-0": {
+      "release": "af40e481ef36b0d57218ddae26b2a5b17bc6a638946af082a4463f4a025ddb4e",
+      "archived": "4172e3d82f73809bb705dfe8f40bc7da788098477f19ad0acba7ff39fecd1a06",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-108c995b953c8a355611-generation-qwen2.5-72B-abstract-0": {
+      "release": "c8ed6b533808e863c86e19f67cc5b326a92b4206300e310ec20b636bb452e404",
+      "archived": "0c08fa767762b2343ea20955e2f5c55275a28fa23a922d6e4f44925d6d625219",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-0fbc9039145b6449a776-generation-qwen2.5-72B-abstract-0": {
+      "release": "ef86fea2b3d2f3cb61e69ed96d475857987ec4b727ac039547d1157f6bc4c835",
+      "archived": "6944fb21c74fc2473d23b0a14c287ad19cf13d0c0e7cbf3d6319bff722c4eb71",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-3635a91e3da857f7847f-generation-qwen2.5-72B-abstract-0": {
+      "release": "9831802d6516e86559d62ffc0d420c59719fc4ef0d291e7d4befd4810a400a68",
+      "archived": "4d4d5370f03067f11c90d064e3dbfb22a7a7f4349cc1cb41c2fc3e6acdcf55f1",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-1c6c0bb2c7ecdc3be8e1-generation-qwen2.5-72B-abstract-0": {
+      "release": "dd9723d334cfa4d9a9556bab89460565dfab49db858e1a89dbeea2b45fd2abb9",
+      "archived": "f7d8394554c8fd989b6d68310d13cfbd634de5ecfc124c6adf936f792da0f48a",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-c75d3f1f5bcd6914d033-generation-qwen2.5-72B-abstract-0": {
+      "release": "21932ebe0d0f82c9e2f1334f4582af9b9113d8d22f647db214a2c11a7f8522a0",
+      "archived": "7f099b70c263669f1484983ed22f9c17bcc714ece82710911eba3c0584917f60",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-8ef532f440c91b5dfa24-generation-qwen2.5-72B-abstract-0": {
+      "release": "77c96f239ef9abe704ac28f90b200d4377e245d24925fb01370a1824e49b112f",
+      "archived": "183246f5e2854080669056007fb9834d837a8d1edb39f80a0291122c4c521b7a",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-22cdd352056c42ac1a6d-generation-qwen2.5-72B-abstract-0": {
+      "release": "d53d42a02198b97d58ed7b893df0123ff7826fc42092b25d533e1ae3f0ec1d1c",
+      "archived": "c817378ad66be9f5c4ba591d297c5f424f00c8bd4951f62baec06490f5415af4",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-fbe10beedf9d29cf5313-generation-qwen2.5-72B-abstract-0": {
+      "release": "93d73f152fca0af2a7811455461453c76bb7541636a1459d2c5f9295f8043864",
+      "archived": "7d8938686c85cc6291d4ff81e05ef3c618da7a5f1ffc2a05fa970112a61b3403",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-2f1d593cd98cb5bf81eb-generation-qwen2.5-72B-abstract-0": {
+      "release": "e896f7a83d47cb38189c8dc87972b1745cae29e857d832af64c38a526a804755",
+      "archived": "283310a07422526ec3f16c3189e05fd5864b95c6710a96bcbd6f4593196ce27e",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-a807c0dc0a5b5ea4a70b-generation-qwen2.5-72B-abstract-0": {
+      "release": "48a41bab71fbb3e8b9fa657eb3fc56270406a55abcee344514c1dc8f7b38443d",
+      "archived": "fefe69ba16e57f6ceb90ec7d2903894a0c96008ab2fb2cffe7997b58a33d7eea",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-d80eae6e96d148b3b2ab-generation-qwen2.5-72B-abstract-0": {
+      "release": "5a91a3cd45a479d82f4658cb5c72e837f08aea9d1f17eb4fa106bb8cf4ad4d1f",
+      "archived": "e0080fd6108424c83b9a7412062e58c14bebcfa1c20d4b6f6025a02d81b08d56",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-130790feced08212eed7-generation-qwen2.5-72B-abstract-0": {
+      "release": "892e0502efebbe8d5ed7ffc53ac0035fbba13281ff16c95696d648dd56a242a9",
+      "archived": "e03e3c4dcd58edf47df73e5323e468873ea63a2c28b09b9608295ec1313a2a9b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-096012b7ebcaf56d1d63-generation-qwen2.5-72B-abstract-0": {
+      "release": "3c1b7149930c1d2601ca74c07824383bfa573ed279582074f7c2478f10fc606d",
+      "archived": "4b0ab80c27554d5465465240a8a8b0cf52997b777c9bb8b02d3df92f7ae893a6",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-084917af148384c1e839-generation-qwen2.5-72B-abstract-0": {
+      "release": "e17ffae8962b868673a977a759fc0be1e4e555d43e24f5a9efe7d449d1866784",
+      "archived": "64969e1a5e1c9adb20e75a77e04b9c9a7115cbf3a02f21aa04e64f4a5785f9f2",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-28955b1fb53203e2ff24-generation-qwen2.5-72B-abstract-0": {
+      "release": "7ef20f9a4a40974c47df7961d2da6aa2cf27a2ac6a90fc77d66e662b7489abd6",
+      "archived": "db668938954bf02cb73c40f3e3431ed9ad6be599744d9e6a57beaec4ba29f73c",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-35c71bd7eaf4607047bb-generation-qwen2.5-72B-abstract-0": {
+      "release": "88e8d75be19ce04865fa1a31a7a9ddbfd054b8067660b6e7d634cdc9bfa3f155",
+      "archived": "d539177695e0b03dbd707fee863785650164edabb5b4729f1455866da8b7d783",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-83f814f7a92e365cbd79-generation-qwen2.5-72B-abstract-0": {
+      "release": "19a76e1f5f5af0c59f713c2665e76a792c71a077c1950413c1bb929f88420860",
+      "archived": "9fa83c4b008bd9a6f83ce091f76a09c993a70dec56ee23be4fd4fec36a83e978",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-1a5659493256d9eb296e-generation-qwen2.5-72B-abstract-0": {
+      "release": "3ff248c4fabc1270ea940953124e1ef2f6214519daa52ae79457ff8f28f1d488",
+      "archived": "950dea902d771eccd47ddea58fbfb9a3c15a945495c7aa41ecc58cd2129af0e0",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-e7f6c011776e8db7cd33-generation-qwen2.5-72B-abstract-0": {
+      "release": "78f2deec5a449faf23c7f867f919ae4dcf41aa96cf9d2232d459e46b6051ee7c",
+      "archived": "6c250166a366cdc5ca74abb2aeef9ac6dcbd6812904ed9e010ba6fb40670b60e",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-c76b405781134be1dab7-generation-qwen2.5-72B-abstract-0": {
+      "release": "86e1d96dc224c64570bf47608de4906c171e675ed05f3d48776aa580ea879f52",
+      "archived": "72e0254a3a6748827b1d8c6d593e8468b061f684207b9b747945d151a9bce4a2",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-87e29676d583c04a1682-generation-qwen2.5-72B-abstract-0": {
+      "release": "3acdcfd2b6d41fe135265a9ee7cadaeee9beb7831abe08e9735f6742d3ee36df",
+      "archived": "3c5d18c7e2e878609e8e82aa666a47cbecbfc3a0dda6457f7f3a162491642413",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-339d9d13edbaa267cb97-generation-qwen2.5-72B-abstract-0": {
+      "release": "552fb5a415b2a49b375c0eca21ce5c8a215ad4bff58076e6ab1e2cb93cea3581",
+      "archived": "073d19c0699cc42447cccae03b5253f230c06f3d66788648d3d253b93e731052",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-c2077253a9b10166e7c8-generation-qwen2.5-72B-abstract-0": {
+      "release": "a24d1df5bc57bb37738316af53328439ffae623f385d5a1a880040b238167b46",
+      "archived": "49296bd4102a96284897a26cd4d2be73b8226683f993659fb969d859bba67cc1",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-2b4da94214015b4281ac-generation-qwen2.5-72B-abstract-0": {
+      "release": "06d942c7ee6bb4b86881210d38e3affed7fefdd8b7f96f7e2cb007e82898a7e1",
+      "archived": "f76d35b5105e1e5b3623fc0928d4408fbe863e70531f06cf56ff551e7e90dc22",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-96da2f8885ba92c9ca4d-generation-qwen2.5-72B-abstract-0": {
+      "release": "b906bdd47b501a242ec18b6e900fe3cea755dd8baf14126673e7c1281cce33c2",
+      "archived": "7f300fe568737a6d9bb57306784f4dbf28c5a9c5357f835487be74a7e653d3b1",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-96bb293aaa330ef307ee-generation-qwen2.5-72B-abstract-0": {
+      "release": "56cc2e5d9b7228217dc2bbb63b5eb60d49b0230e97a8523d9d15533b2f096194",
+      "archived": "93bc48f3f67169f4d183b60e823eb2bc935541b014236290e43336b1ff08f3d8",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-eef79a6a04f78a54832c-generation-qwen2.5-72B-abstract-0": {
+      "release": "474bfb35b31b0f376bfe810c8cf518c47e843062d99ce58288178ba9c30f7536",
+      "archived": "2a5a62b67a5eb022b6809302f444527cb9e3c48b073b94c45350b3b6201d6cc3",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-1d0ebea552eb43d0b1e1-generation-qwen2.5-72B-abstract-0": {
+      "release": "2e8b8cdd6f73f39acb4c5ff763ac35b0a0627ef123f796f27f9666cc784702f1",
+      "archived": "0721e06fbad5e18fb19548afe2639cbf41a77b8c9444df803b3b5057c7dbda41",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-db3defda18fafc0c1977-generation-qwen2.5-72B-abstract-0": {
+      "release": "0fe4fd4c51bbd9b2645ba523e86793a19bb61bb8435a5ac5bc6696108bbd511a",
+      "archived": "8fd8012c227711a93ea91800c5988e445032532ddcfa77d49923c36713aab03b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-4779bc407343d916c5a4-generation-qwen2.5-72B-abstract-0": {
+      "release": "fb35f2ba76b021c4ecf4ab70712222887a7ae4ea2397dfe8593b3460e3bd6015",
+      "archived": "0ffdc75c160f02b999a18d375b560143b87575d83d14d7fcb60136bcb367fb64",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-5e968ce47ce4a17e3823-generation-qwen2.5-72B-abstract-0": {
+      "release": "e7135dd16ca5998539e22c11f2038d3cdfbde2551cdb1bf3e0fdfd8a6bdf5979",
+      "archived": "c9fa5bdf10d6081492272d51689cd61c35e1579c389e5677f05f30de56158621",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-c837649cce43f2729138-generation-qwen2.5-72B-abstract-0": {
+      "release": "82c0e0d00aee6224db4ecc219d28b31b0d668302e89ac36e95f700c0e8be8dec",
+      "archived": "d23cf6ae05f70c8c943a349f446543eec8c1351a40a8aa08485bf2410b6113a6",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-28dae7c8bde2f3ca608f-generation-qwen2.5-72B-abstract-0": {
+      "release": "2fb5d98c591cc1e1de999222bdc82892a50b8db6c4ab24c01ca084ea9b80d74f",
+      "archived": "c6aa7446f5f2724aeda1ad1e3de640976508d20e385c02b8a701bff1a05fbdf8",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-97623535a9ed79620c0c-generation-qwen2.5-72B-abstract-0": {
+      "release": "a380f72ae60a23234569a00b28c91e2163a8addcf6bea95c4c10e7084dc19a36",
+      "archived": "f7a9b6feb6d0da3ec9eef2afd4fa22470b9fc37b1a11cfb5430770144bbe1bd0",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-fc47b34e36f4032acd1c-generation-qwen2.5-72B-abstract-0": {
+      "release": "3996242a292e7cd35f4670d92e4caa80cbba891a4f8b0811d39644baa9ab0d26",
+      "archived": "e1c24ffa0c3944f86a18a741e023e64cec35425d60008a4c58ac4cfd8c8cdb3b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-eb1e33e8a81b697b7585-generation-qwen2.5-72B-abstract-0": {
+      "release": "cfb8943e626c6af527175bc60db6b468f5260769d7c2ddf3d8fa78d7d27aea30",
+      "archived": "835d15315163def534e0932672b716c31da4e387bc9b0d74c206318a74733619",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-fa4ddf29f41b575377ce-generation-gpt-oss-120B-abstract-0": {
+      "release": "fbb9cb97d5b42a26b2a219084030f95b4a4c9e2da0ff841d1e767af9414f6321",
+      "archived": "0a224f8a3ffbbb3a0ca6d267846e37132bcac1d245ce788e0ccbbb835cd1ba03",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-612111a352a571cbed39-generation-gpt-oss-120B-abstract-0": {
+      "release": "515d3c215d6eb86ad98e1c28aad4b7cee9bd0241bce4e2f81f8319fe2f067d59",
+      "archived": "1d9719c18810ed1dd7d34b2afe5fa594bd406db1c8266150b2e44ffb40badec0",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-768b84ef05f655d57fe2-generation-gpt-oss-120B-abstract-0": {
+      "release": "ae65736cfffe6e70915fc552f24a12eb8e67916fe848a133f89469460c26b405",
+      "archived": "3cd20f746b3387c7e3abb5a52f278d4e6800ff2075aa366dfd0d4480f38f44f0",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-6ffbae9aaff664bd4739-generation-gpt-oss-120B-abstract-0": {
+      "release": "529107a2af4c3983bf2bfd22ce3f9d4858204197fd44b42c354b0820b9be4ba2",
+      "archived": "5410f9b77e1ed30c633d6ffe76d00b64915abe7d40ca143ba6ab5e556a64ce9c",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-a7f0b84de7a450eaf6ff-generation-gpt-oss-120B-abstract-0": {
+      "release": "1509135f774a0a5103cda156c57c11ad8e8615acf46f3fbaeb56a04ff4c78a3d",
+      "archived": "e1748d109583297eb557cb7ae945c5f7448fc3057d28d426ce62f903f2309bcf",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-090d3859ff6840b2280f-generation-gpt-oss-120B-abstract-0": {
+      "release": "20f875d581a5fb0e8e55d519d317f3a0057305904a504e3d59fcd197e74267ff",
+      "archived": "19dc4e273b819106cf051c2e8f3500fe5103f733f65eed36ccd20b71efcb6f75",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-c0d2d188feaa1562d9a1-generation-gpt-oss-120B-abstract-0": {
+      "release": "f79a0388024fdaec4da2584b2b328d2da382d0c9ed3dc16a4f6e034be43d5b38",
+      "archived": "ea0052e7ba4afa137bb3344674afbfe8d342927cde6106f7a5dccecdeaea6e32",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-8241649609f88ccd2a0a-generation-gpt-oss-120B-abstract-0": {
+      "release": "fc3116a9ffd511dd6059a6e94865158b54435f468585786a50987bb41f724c30",
+      "archived": "10b7f617a7859b9cad253c3ebc86a7515ca317c2fd12d8d8838ca3d24a05a0a1",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-2f74d62c5e51079f4e0d-generation-gpt-oss-120B-abstract-0": {
+      "release": "2ba6de42d148db8828e832da15368f5d28bf1cda7e465014892fcd6de7ae25cc",
+      "archived": "301e1c17df38329c8ff074beae48424423b41ad02bf07ccdf2d7ed4221ac1540",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-9869a8a3a11a33284dc2-generation-gpt-oss-120B-abstract-0": {
+      "release": "0fb602dc61e3ad99a82dfe4d35400e2a65809bb849576ea2f7669eb298d5742f",
+      "archived": "1b7207728ac81a2579641edb599877f76170228dfaaa3214014a938ab68a521f",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-314f04b30f62e0056bd0-generation-gpt-oss-120B-abstract-0": {
+      "release": "eb761ca6e00669d21b1517f585c937cc4c97f2375b9dad48deabaf9bcb68f144",
+      "archived": "2a9ac73c3b0c967207a301269a0e044a20464c3ee6ec43f9132c23b79b96671c",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-44c8031cb036a7350d8b-generation-gpt-oss-120B-abstract-0": {
+      "release": "32525f510a19c5f451296c3b12a6969f2db4cfdd75c6e6587e116e251cb6d8c4",
+      "archived": "1f0db0c38676e12f38f8857972cd5a6b6b9a133f58d1c9b68e051bab0014d78b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-67e9c3acebb154a282f3-generation-gpt-oss-120B-abstract-0": {
+      "release": "d0483d57ad03be1860b858fa86b7b6effdffc75c5f0aa5e25c799549b84f293a",
+      "archived": "c1cf66b53089e5b760c67d9fd9b4bf0a7446716e5b444a3d37eeda84d9a8544f",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-02837c1944876b4fa860-generation-gpt-oss-120B-abstract-0": {
+      "release": "01f98efa0d48f02828d6a4cec3f03657bf42bf8c116a829f256b64338856735c",
+      "archived": "e57fcbd3111c38b52ac7d37fbdc7e57c8d716e03bdd845db1359f8b4615d562f",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-76ba652cbd2ef1931d05-generation-gpt-oss-120B-abstract-0": {
+      "release": "acf3e1e47902fbe3cb634570a18c6e9a7d40223c511f88cb274b7dbc00599cd5",
+      "archived": "7f00cb409ba277f443996dfdc6cb00549a33a07b88a8381792796ce5e65e9c6c",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-12bdc9eedc0abc0dc0f5-generation-gpt-oss-120B-abstract-0": {
+      "release": "84c4eed9b7f4e0b645e493a46178b05335c09fc8f0ac6efcb4817a651981ff51",
+      "archived": "47f4b8c93edb6ff334c7c53a84aacfab345a3a58bff5ea3aba3e33e4644f48a0",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-10e4e7caf8b078429bb1-generation-gpt-oss-120B-abstract-0": {
+      "release": "7276a6b169aacfd43cd5915317cd11d32317cc7ab95b9608e646d4bb824b4b3e",
+      "archived": "77bf2e2e73cbb119a1ec1be148a384ea1c5fec07534ee9b521e9c7a8eb4520e3",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-bbb965ab0c80d6538cf2-generation-gpt-oss-120B-abstract-0": {
+      "release": "d1d1339780b69da63197a6a90a2b00316aa9d4077521072fca7f5647fc635c7f",
+      "archived": "ec9d7c0477e938adfc0e0917966abccddc7d923ca892455d3934651a48895eea",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-0a1f1256f9bac68e8064-generation-gpt-oss-120B-abstract-0": {
+      "release": "44cdc4171310ca503f0726230dd72288038238ac7316e201b12ea0f8b1e48436",
+      "archived": "739f9d1ed2d1e9601045ea660c5a4f8c4a11f42813925ba0adc28361f21dd05d",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-d4b9aead1dd10a596542-generation-gpt-oss-120B-abstract-0": {
+      "release": "79c5d05b3d4dd909eb4238158d2b21c46a67673d7ef5c47f9755761f6e0bfcd4",
+      "archived": "de6d570ac56c3a793c6fdb5d2bf68d691bd890fa2222e12c66a6a42bb0f4f682",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-02e6295d8f522840f09b-generation-gpt-oss-120B-abstract-0": {
+      "release": "8ca6997da99eefcfbf22e620dc5a02d0ca3882917f83828c52cae2dc58f1afac",
+      "archived": "6cbd96afc1df9c2d6db627c0d674ba070bd1aeb8bb15b7fcb0d4831ec8d16ffa",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-21eb478c997305f06e5e-generation-gpt-oss-120B-abstract-0": {
+      "release": "bb88396cfd097f7ddddae945231b5b5be3fd779d66d4470c012a6b81c4e5c2a0",
+      "archived": "8acb60f815e5f6655c0147659beee5e5fc8771b512c48dd4c8d58ddc113ac004",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-455ae2dfc77dd77562c0-generation-gpt-oss-120B-abstract-0": {
+      "release": "25d180e21a5a95f4df4dd17c5f1b51fb608b5d98f385de3e1ad8feaee3c693d4",
+      "archived": "6e9afdfe89935bab0c90dda57858a2f775f5ce7b73e0a6361083f7562787521e",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-de5872c6bb4494cebd25-generation-gpt-oss-120B-abstract-0": {
+      "release": "dcc8c75ddcb6958077a06893364358500a79ead49ea3b2d5a100e199a884200f",
+      "archived": "bcd1ccf20fb61e33d75ce578d47a2cd064c601378ed70230a7fbce0fe616dcf8",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-44cb730c420480a0477b-generation-gpt-oss-120B-abstract-0": {
+      "release": "af0986cf4167a9d13d0d874ab5ac685a5cf45438a62f58adf7560c5e8369aa3f",
+      "archived": "4b79274a3717ff4a6ebdf3c386d338b2695b77912b3f352c7b8857306738ed85",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-8ae4c23b80d1e7c8ff79-generation-gpt-oss-120B-abstract-0": {
+      "release": "1c5dff210f5132ea48ca4f6260fddd2e96ce7cea34bbd58edb81b14d78a84c7b",
+      "archived": "fb1118dce9e17e197dbf940c3a88d63341265e57ce7896be8df127949165298b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-8b496bf96bbcc9e5ac11-generation-gpt-oss-120B-abstract-0": {
+      "release": "e3227547cad923edbeb8834adf36d5394ed7deff4e6ca789493b429df01bdfe6",
+      "archived": "765d0ed4a854f46479d209b65e10f1b710b75ddb3da34244e9737fb24a16edbf",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-deeeb5df3f2cee6bf4e5-generation-gpt-oss-120B-abstract-0": {
+      "release": "6f69a605b40a470852557690d5e41ef59199f582f93dfe8a4cfb739e244040ca",
+      "archived": "0000059b7e89ecbca2df311e57a8f1e9f6cab93f9423ea5c43bce23659bfc83f",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-1038e0b72d98745fac0f-generation-gpt-oss-120B-abstract-0": {
+      "release": "af5718b9b832909c0dea7798c2d0d8a00c3719c86e6db887b23199e246fef373",
+      "archived": "0dc44c335755ab20e2935cbc2959327d6123f90ac6976d86ec61cb7e7866549c",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-ed0b853bd9c28435b6aa-generation-gpt-oss-120B-abstract-0": {
+      "release": "f007cb0be5658cb615469cbd56364c91c7e4f0bf4633086935075d04d9bfa378",
+      "archived": "05c67dd430510048ea76d510effacc4cd4dad6a91961ab73d42b1f8531cf6913",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-28ac593455c7f44e49e0-generation-gpt-oss-120B-abstract-0": {
+      "release": "a4a697408c91b11b2f3d1069d49917841ee9393af73ed8dd6ada987f5f34c87e",
+      "archived": "52b7dd99ac840fca45119f0482d3126026a2659815279c0166a8269a851c5984",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-155d1cf609cedded2fbc-generation-gpt-oss-120B-abstract-0": {
+      "release": "7154029f89c25d6bdb0ee858b9e41e2361281447965da9bda8fb75f5bef09050",
+      "archived": "6582e3a50395fba8729d25c07215992905e6625018f9ff39b60a2af7fb415563",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-73daa9289ddd08a53ba8-generation-gpt-oss-120B-abstract-0": {
+      "release": "07b432e9f5553f824f9b1f26b4b201710bbc96d6470d54854d67ee170410d048",
+      "archived": "4eae00d726498ea35b64b731873b02a9cebe7a225fbabab41ed2b1567bb16fdc",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-b6bc077d6675a7c8cc9e-generation-gpt-oss-120B-abstract-0": {
+      "release": "31efc0e64aa75bca3887fa5dacc5ace53ae6f4e69f3c1fc6f82291173812cac7",
+      "archived": "1f3d915697ee9eae6ff99f15a1db833972aaaba53765e2a424feb972688ea2f8",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-48f89b630677c2cbb70e-generation-gpt-oss-120B-abstract-0": {
+      "release": "779130b1cd0ac0228ab807d5fe630696f2f0a98ad3369db45b5e08c75f8a5d7f",
+      "archived": "8501a6855e0b9425d1940ca8dd2cd7749dca40f396d8e773af3d6217faffc6ba",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-79d6eaa2676189eb927f-generation-gpt-oss-120B-abstract-0": {
+      "release": "af7efc7803cb4b9f5b9d06f7af3efd48fb654a365c24f88e613bf0dea9c2312e",
+      "archived": "994c173449e6be274b1245dfda74aa1e5c5aa7af7f12357de27f5425a3f9743d",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-92c5fd0421c1d619cbf1-generation-gpt-oss-120B-abstract-0": {
+      "release": "bb057c7d02c105af1e9287b018beb9c7fe07ee45051bbcef0aefddcb57788169",
+      "archived": "2e1e58150a73cc9b27cbdbcc00bef4564b4b2cd79ee29327f70768d33b7be395",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-dccb3c52e7c79f7033e1-generation-gpt-oss-120B-abstract-0": {
+      "release": "fd6e00448f0c39ff7da0dca5d6db250b645cad8c128892aab6367cc8db044db1",
+      "archived": "402c802d2f9eb3d1da8905e5b2948075639b5b69dca606fd94e63290a78a62dd",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-6d094db49a6e224278dd-generation-gpt-oss-120B-abstract-0": {
+      "release": "792ca9329a36dac2f43ccb9e8b6a0d2e26f35d45838f4180fff9742f9fa5a244",
+      "archived": "bf8e0d6f79cfe654b457569cf56596b16b2636c5a8ad17dee7e78077d766d438",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-3ada92f28b4ceda38562-generation-gpt-oss-120B-abstract-0": {
+      "release": "f5c8a511c4853058de7777ba6139d57584e6a66ac59bde1488de774ab6c8fde9",
+      "archived": "a833137bcf3fa727fd5b5a56a97dc44d9e00fed3a3fc8e062786ff344057d79f",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-102624ac0a714fa26aa0-generation-gpt-oss-120B-abstract-0": {
+      "release": "ab6b11d75b8da23316b6656592a4a17476ddf255327d2ddaf1b24130727bf90b",
+      "archived": "3b6d5f4a8f51d3d8b84dde049f41e6d210776f5948bcba6af9515415cf0a31e4",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-ad3b83575249b68aab96-generation-gpt-oss-120B-abstract-0": {
+      "release": "a4ea14f4e3cf82dda47a0ab9412dfb7984722e609c92c4aab9fb5e97aa11d416",
+      "archived": "6ee60760a9bea1c5044a6bcd1deaf3fa159692eca472002e7846d589e93411ca",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-4a44dc15364204a80fe8-generation-gpt-oss-120B-abstract-0": {
+      "release": "19648772ae014374ff9f83af48a1b780b8f610ef72fc9bc3a3697414056033cf",
+      "archived": "6488aa7a04c39e9c31c7c16d31ec214ea482fc95b8c09ed4b1af7c2fd8b393ac",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-55f0124bb79f5c53d868-generation-gpt-oss-20B-abstract-0": {
+      "release": "2535df2f7443bd44f9a3c6a033f9730b06d01b985d60ff94e5419ab2512edce5",
+      "archived": "525189dbac46d5d91226557f3e6c927420fa2172f07a44cdd7354228bc2ec11b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-9ae2bdd7beedc2e766c6-generation-gpt-oss-20B-abstract-0": {
+      "release": "927572e15effd238b71c761b4118693e898a890f5c17be7f7959fa9698e55755",
+      "archived": "fa748246f76569a20d4f675557622ac4b358c7d7fbb038156d372e7acdf5c320",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-f626051bc94422f26f4b-generation-gpt-oss-20B-abstract-0": {
+      "release": "c590bfc5df9b0214234738b39d3689c7e8a5dbbf9977eddbec243e87caa356c2",
+      "archived": "896346c75cad53c3f1dc4cbc6b5c0231cccc2b0d5ff6e1afb2274a63b96eb087",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-a440868cf4311953cb45-generation-gpt-oss-20B-abstract-0": {
+      "release": "3ee15f55813a33a8d1fedf9609dfa006ee027a75c7188c313ec6eba7217a5ccf",
+      "archived": "47145fb25a5707fc6f0560011018d19cd5e95007f9af4ff765a4b9e948d6f450",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-290a0b92873bdf4e4798-generation-gpt-oss-20B-abstract-0": {
+      "release": "bb0bbe2ebbc27dc64345789730514a0ad15d8908589d389a3cbf90918e9d3be4",
+      "archived": "0196bfd37e7e1954c5765658dd295d0f6423269c0b6e65da1d5a5ff7d4b93006",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-2858dcd1057d3eae7f7d-generation-gpt-oss-20B-abstract-0": {
+      "release": "801e789a47f43eecc2a47fa981376cd1878811ba87421d02a145cbe061a2bbb0",
+      "archived": "b748ddb8a0ed9a178f29882bf655fe0e2c3eeb04bf8bcf042b74d2a3149dc98d",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-46f9d22816179479bd27-generation-gpt-oss-20B-abstract-0": {
+      "release": "577b4e8e049a40e7e2849877060278122fed8a562853d27efd064cc9b55457a4",
+      "archived": "f7eb8df6470870d43bf178d8c6d5c953cd06eb5d71a1863d5ecde8d09efe756d",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-b543b2a3edcc48cc0f9d-generation-gpt-oss-20B-abstract-0": {
+      "release": "dce0b9ecdc2965a11474d59576756a67113871cce31c27bd5c67366e93e0da11",
+      "archived": "05d87909e3d1ccee3ab8af5d21c688bbdebdcde45ec4048bfb8ffac05818e20f",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-ec1c7d93ba051204e4fe-generation-gpt-oss-20B-abstract-0": {
+      "release": "8364c1ec2feb5182be1f6cbf7fef3b68f9ae737d3a2b89c46f235fdd339f814e",
+      "archived": "23cc5a30ae52e638e437eb8cf6c1c52204bcede3e7fa2c004924ccd33798539c",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-48a1706eca5ee6148f74-generation-gpt-oss-20B-abstract-0": {
+      "release": "dadadab5bf35d08cee5de700a2ec0b8f056fd300051343510cf7b9be04a116b6",
+      "archived": "a2b9b365223707eeb3a444d6c63c2b6936f407ccb9dbd892f8d7c3a385c83ab5",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-e7866fdc6672f827c76f-generation-gpt-oss-20B-abstract-0": {
+      "release": "011558ce3d713823892c86a0b24c8aa20bd5a7c9b79d0f25be1545af7838f0f1",
+      "archived": "00536eb8c466130f77ea8c74c9ecfd14a32831db962903462673022f98b6aa61",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-4a8596a7790b5ca9e067-edit-gpt-oss-120B-structure_and_organization-50-4070c9deeeecad28-abstract-0": {
+      "release": "098b6fe38011f537e1e9ed1701628310c8c99d824dd6e88f6639d16bb5ece3d7",
+      "archived": "e77efb048b46715d30e16be1c251749f4d8a783e0cf8b0451b06cabf285bebcb",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-3c15285c04fff40024bb-edit-qwen2.5-72B-structure_and_organization-50-7a12c44ba94075eb-abstract-0": {
+      "release": "6418a30d767ca167a2893aed36b923fccddb12b9ff1773def96fc25db5bb5e2f",
+      "archived": "236655c11067b424b59a89c60585a2aa90396323e9df06344d495259436909ac",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-de5872c6bb4494cebd25-edit-llama3.3-70B-structure_and_organization-70-1aa58d4ebee188a6-abstract-0": {
+      "release": "cd6498421fdee0ba27c40cba1241054d92d2f34ef5ad839e66baa498bbf0250c",
+      "archived": "d064a76d18873b7120901b09e5f726de6424806e617805be2a3b836567d18a23",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-b7c7470e59e2a2df1bfd-edit-gpt-oss-120B-structure_and_organization-50-25a63c20de2728c0-abstract-0": {
+      "release": "e01534e8fce1194dc524458f78e6f36c8c45edafba393138ccdd4b584af62d6c",
+      "archived": "b73e82d9ed7fbd069c9adb42170a88c7e88996a9c719cd79f165fef98824db5a",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-87e29676d583c04a1682-edit-gpt-oss-120B-structure_and_organization-50-414e866f867e59a8-abstract-0": {
+      "release": "3552e98e94b454a463f5bd19732d3e72645bbf9acb6065abb82d8972f87b4590",
+      "archived": "97dbab8c989208c4ca6e756cac90973f0b1c2e352032e996db418cc772d992b5",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-b2cc86ae48fd3b877533-edit-qwen2.5-72B-structure_and_organization-50-aaab54d72e125f9c-abstract-0": {
+      "release": "ceb45f99d6d480abeb4f56d23d423e048fc75667c12dadf4c4793a69867cdff9",
+      "archived": "10fcb866d63a115f59aaab17f9c6affc5ee9bb2ae9a6b053982c2926eb86e838",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-455ae2dfc77dd77562c0-edit-qwen2.5-72B-grammar_and_mechanics-50-43413fdf4b7f42dd-abstract-0": {
+      "release": "74d32fe104a526b8fd4f3f6e039930e55b95d422a3465c8a4de8f9ecd557aca4",
+      "archived": "d45c0511f339cb65832f8d14a1e3204dcda4569838b86f35d15e6c1799a78b11",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-455ae2dfc77dd77562c0-edit-gpt-oss-120B-structure_and_organization-70-cfc97159285391f9-abstract-0": {
+      "release": "2e4e8d67481652aba884fec00414d90d7d76331f14acf83cc7755bcc5a18108d",
+      "archived": "8e19956ecd7f68b80e7e4c5bb71d9a3aed556a91241239c563ce366b7e541537",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-8ef532f440c91b5dfa24-edit-gpt-oss-120B-structure_and_organization-30-034e541d5e957dfc-abstract-0": {
+      "release": "d0c8ecd7f714d93c4da5486ad2c718e15774a7341b51a6fe5b84074cb055d286",
+      "archived": "8ff00ba1a6b02c338dd149e851e9fe8826288d014325afecaef7d8749f5a8004",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-02837c1944876b4fa860-edit-gpt-oss-120B-structure_and_organization-70-04030fd7c98c9d28-abstract-0": {
+      "release": "e5fe7531cc3e3558e91c77d2027de66bf22333c2fa5db7617ce450b7a69b4715",
+      "archived": "60528f7115b0dc877624d6d9ba90a2e8daa790e130bee71479e279cf1b5af951",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-9dcbe7e30f0bd6082734-edit-gpt-oss-120B-grammar_and_mechanics-30-f11364a89640ccb9-abstract-0": {
+      "release": "dcf8787d5e4054abb902241d1cd018f190a6cfee24bc2e6647481d51556c7fe6",
+      "archived": "1302f38aafc3ee4eeee65f34b60436a52ecc2bed5890e3888d7f4cd9b9960b28",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-367461e6dd07bdb57342-edit-gpt-oss-120B-grammar_and_mechanics-70-ff170074f2b7dc9f-abstract-0": {
+      "release": "01fdaa69f7a34d530d02ce22b02df33e8ada91f531164fc2e08c444fb20414b0",
+      "archived": "2a1389de9935acb6d993848cba5e70b84c5b91a50f069b98c23b36cd52695aaa",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-724213d95916de041564-edit-gpt-oss-120B-structure_and_organization-50-1966017e3259a738-abstract-0": {
+      "release": "1d6df891577af85d3dcd388d673d76c2a62adcd54a4a5c425c1197e2ec1751b3",
+      "archived": "fba7535b24980d04a3dc46fb57af695116deede7e17805bfcdb46b4ecf21983d",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-85e36899399df701301f-edit-qwen2.5-72B-grammar_and_mechanics-50-a51b61bae3f61684-abstract-0": {
+      "release": "579b28deeb52070eb0d3560f0023bbdc9bcbbfc9982b2974794859a3058fbc50",
+      "archived": "19dff5573396bf0ca8af5f22b94c90d20818454959e7b651ed243caf25e8539b",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-85e36899399df701301f-edit-gpt-oss-120B-structure_and_organization-50-7a90b6087edf251e-abstract-0": {
+      "release": "bb6f8fa84714f95db5c19262f5f332e07df93dc311eef0fb0bc7833e2525b6ff",
+      "archived": "9ae414074ee03fc040c02cc37aeaddd33905f1af497f64b20818c254dc96de3f",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-5904c93073387f898f4f-edit-gpt-oss-120B-grammar_and_mechanics-30-8ec4f2cd9bc4c4e2-abstract-0": {
+      "release": "8323a659dfd242a6bf27c2e617da5c16f57e1b09b77634d97bd91c30ad387488",
+      "archived": "2e8e52f089d920af28cef483b2f17af2605ebfbefc2af945487304b507d70e00",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-8a8b2d66735ed03d0841-edit-qwen2.5-72B-structure_and_organization-50-60a3e8baf677a559-abstract-0": {
+      "release": "a33ac5ea2c1edd03df443c11f63ebca58fdaf6099471567d6f5cf176d1186d12",
+      "archived": "05ea0b2e0d5680f9a48e18db77d661c0f303bfe1ae5f1b926722eba028f66364",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-debc96817a3523d6f3cd-edit-gpt-oss-120B-grammar_and_mechanics-70-b7bb4eecbcf796b2-abstract-0": {
+      "release": "7a908dedf05c1c7775373e067b7f948ea449cf7e10593a2fc6611d965aaa5b25",
+      "archived": "a8ceca73197f790990b9ba9cd8dda7ab50d5a33682560a73b186f566f60b7690",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-debc96817a3523d6f3cd-edit-gpt-oss-120B-structure_and_organization-30-242f6281c13eb4d2-abstract-0": {
+      "release": "9bfd7ab89494e3e5e5a1dc136bff2fdb1412ba4e8e9190bfb8362cff397ee3ff",
+      "archived": "b0e32d84d9dcf33397182e3ca57ffee7f17e266098fbe451e79b4ad7bb071386",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-eef79a6a04f78a54832c-edit-qwen2.5-72B-grammar_and_mechanics-30-e54c30caf94a08e4-abstract-0": {
+      "release": "ad8cc74b02bc79320a9cb73e1ddd3b10d023b2ebc634428d3c4bb8e5f4ef3aeb",
+      "archived": "cfc5e5d10bb227faecb12d1d0720fe8a45496a29cb4b105d18bfae722d224507",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "gen-084917af148384c1e839-edit-qwen2.5-72B-grammar_and_mechanics-30-9b35dd00c54714c1-abstract-0": {
+      "release": "627b0824af8942008ef86ef588c5e52bb892bf6ba5081da8a86a41c618bce8e5",
+      "archived": "6e29a41dc1c9adbeb016f83d3c42c5f2b6cee61df92b3d518bc8de372a2ba680",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "apt-a2663c5609916998f8d6-gpt-minor-abstract-0": {
+      "release": "97ad06c977fa6ab85a39c761bb5da234071ea56aecfd5e4daf1265968c9ba93c",
+      "archived": "3ced4a4940cfe7fe0444126b9766f1eaffb871b99ffa76711156ca4c9f55e985",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "apt-b7fdac8d63f3ae0f2f8c-gpt-minor-abstract-0": {
+      "release": "900c85e0c9dcef6e139e3112d9f4b6af38f2a36d5e561e48f8cab7fc12224aed",
+      "archived": "9082957b8c6876209cce344f9f033e2cd650694c2fca10f374a3062e1a192831",
+      "sameWords": true,
+      "whitespaceOnly": true
+    },
+    "apt-a2663c5609916998f8d6-gpt-major-abstract-0": {
+      "release": "9ea70262e0837fd4a5a8078cfaa55c68e79759df0094f270cb6edb9cc37c8510",
+      "archived": "b4d23869bbc147de257529bba443308c3b6a061e499618b79ffbe00a594a22bd",
+      "sameWords": true,
+      "whitespaceOnly": true
+    }
+  },
+  "sha256": {
+    "research/v2/raw-application.cjs": "ecf99ab1cc6cf6cfbca701949a975c6f43141faa169cec505139c1897b648304",
+    "research/v2/results/raw-scores.jsonl.gz": "dbce6366cc0101bdf5ada4d126ac401408f05f2ae4bab6ae9b964bdbc6fa5e20",
+    "research/v2/results/editing-scores.jsonl.gz": "2087cb4d6ef64bf9851f8bfd5777fbae7682a2f7bc178076880e28a4847054b5",
+    "research/v2/results/raw-application.json": "c94000e35821990f1739d9d5f0e30f04863fc01b68334394e19cb2cbef126b2b",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/typesetting.js": "988e3a78fa501426b4fd7e579a5abff8a3af488e1809a512bfc39c2efaf04373",
+    "lib/journal.js": "11a25e99044dea768096e47de19ff38533906f3eb17a002ac2e24a5699032fdc",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df",
+    "lib/manuscript.js": "9dc1c9b48ba7f7af4567a95bc5a5c525bbd76bddc853ebc571fb892a92f0a1f8",
+    "lib/abstract-scan.js": "2b3afe9a9409a2736739d4f920ca9a64eb296f1b5f6773c09cb7c14bdcd4aaf7",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5"
+  }
+}

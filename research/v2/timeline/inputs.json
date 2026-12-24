@@ -1,0 +1,12 @@
+{
+  "screen": "a4c0f3ae93b02795e86196b7ed8efadce739f1503a5a03b48a6f57b0f172333b",
+  "units": "860149036f97f9947377c75937c190314bbc58a2f722f17cb2009cfa945eff49",
+  "n": 1716,
+  "rows": 10028,
+  "missing": {
+    "length": 319,
+    "sections": 169,
+    "no sentence split": 2
+  },
+  "ordered": "39528bdecbfca8343822daa0bf824b0460817b0df1f487c80c90a47aeb2eedb0"
+}

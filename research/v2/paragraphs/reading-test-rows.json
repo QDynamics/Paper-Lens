@@ -1,0 +1,1990 @@
+{
+  "series": "e02e05448f1277032b4568abe63b798305b19d315f7bd14ce4ea18813a988c36",
+  "labels": "f461a9d3eb0b91022846fe8dc512a1016fd3ec571554c0686da1813ade9f3cc9",
+  "program": {
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/figures.js": "7ce7cd1be9179af046d075e0dfa578db8beb98fcb2e0f9a56c10ddf7e4f7bcc1",
+    "lib/figure-reading.js": "ad42d36b01b53220d683ecacb8bf626f7a58957986b3182d4f0358ab51a752f5",
+    "research/v2/reading-role.cjs": "4de7d10def0c8834203d32b6ac4290bfdee8025d90b253b8e3fea05ee88a9516",
+    "research/v2/paragraph-units.cjs": "58af0a5e784e1f612711f554596bd3024740af7d0e2512379cad096bb5197621"
+  },
+  "rows": [
+    {
+      "id": "human_0662",
+      "digest": "c3a8397b1013820d843927db21dc7c8a354410d5831978c7f2e9e9e9261b7eb4",
+      "mention": [
+        {
+          "sentence": 2,
+          "start": 409,
+          "end": 480
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "2b98b5feb5acdc537751d7abd625117f31142a71ff9a14345ed680e097b7f4f1"
+    },
+    {
+      "id": "human_0488",
+      "digest": "05b682bd4c6af97dc10710c7049ecd0231b4a9feba007fe7294baeaa06f2a0e5",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 59
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 60,
+          "end": 165,
+          "cue": {
+            "start": 60,
+            "end": 75
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            0
+          ]
+        },
+        {
+          "sentence": 3,
+          "start": 317,
+          "end": 576,
+          "cue": {
+            "start": 320,
+            "end": 329
+          },
+          "role": "observation",
+          "distance": 3,
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "paper": "cd9f271d6df21782891fef35cebcd0f773eb9e61c7bdf4667828effe0e5ebfa3"
+    },
+    {
+      "id": "human_0592",
+      "digest": "e6bc0e35ba0b98f947282f2f27f10a69684d1bac861675a10755e08528be07e1",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 166,
+          "end": 379
+        }
+      ],
+      "same": [
+        {
+          "sentence": 1,
+          "start": 166,
+          "end": 379
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 166,
+          "end": 379,
+          "cue": {
+            "start": 166,
+            "end": 173
+          },
+          "role": "observation",
+          "distance": 0,
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "paper": "b9fb173962dc7b5ffc9bddad981a216b32c33ff64ace28ec74c423df46a5d60e"
+    },
+    {
+      "id": "human_0870",
+      "digest": "e23089df6462459e00cbabf10c0c606e5cd2d1c5cfaa46eb2428cf8036e0b833",
+      "mention": [
+        {
+          "sentence": 2,
+          "start": 364,
+          "end": 577
+        }
+      ],
+      "same": [
+        {
+          "sentence": 2,
+          "start": 364,
+          "end": 577
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 4,
+          "start": 754,
+          "end": 928,
+          "cue": {
+            "start": 911,
+            "end": 927
+          },
+          "role": "comparison",
+          "distance": 2,
+          "refs": [
+            2
+          ]
+        },
+        {
+          "sentence": 5,
+          "start": 929,
+          "end": 1112,
+          "cue": {
+            "start": 1074,
+            "end": 1085
+          },
+          "role": "feature",
+          "distance": 3,
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "paper": "5d1b365daf237c9ecad09cdf7cded6c775025762f185981cbf24e4d4dbb7bb33"
+    },
+    {
+      "id": "human_0311",
+      "digest": "dba636701032661e4e44c0c7d2a69659d85412e669df2e01c8e16b1e0c2a21c8",
+      "mention": [
+        {
+          "sentence": 2,
+          "start": 408,
+          "end": 521
+        }
+      ],
+      "same": [
+        {
+          "sentence": 2,
+          "start": 408,
+          "end": 521
+        }
+      ],
+      "suggested": [],
+      "paper": "d5b9b4c559469bc8621929cd073f7ce1793eac611619382f94e17f057122d7b5"
+    },
+    {
+      "id": "human_0418",
+      "digest": "cf42aed05160f3338c9ac7fe463896f5321d33c5483f22f2b8d4b2946fc4349b",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 65
+        },
+        {
+          "sentence": 3,
+          "start": 448,
+          "end": 758
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "66b18e03bcac3f19483ec13823fd0a65d1a90c69eb174f8b59b08f7251fec061"
+    },
+    {
+      "id": "human_0153",
+      "digest": "f0870804415ce5aa7b626b9c06f3fd767b0406a522511ad75d0710e2030d3314",
+      "mention": [
+        {
+          "sentence": 3,
+          "start": 529,
+          "end": 661
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 5,
+          "start": 719,
+          "end": 860,
+          "cue": {
+            "start": 742,
+            "end": 748
+          },
+          "role": "inference",
+          "distance": 2,
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "paper": "6f40029d6504e9de31a6f7f209f43d4b90090f238a1f9c399251e15ffb890be8"
+    },
+    {
+      "id": "human_0261",
+      "digest": "92875c1e9965ea1ef24ca31ebf65e8ef6d6382213c0ed1653445d6680dba1237",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 112,
+          "end": 286
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "6d7052c7254a2aa09087e6b8df86a6081742085422a7ff4746b18e19492ed5a4"
+    },
+    {
+      "id": "human_0166",
+      "digest": "e7c3c412328280aa0a3ad4533d3f95d2f06de9f097ba0f15bed5aaf16454e062",
+      "mention": [
+        {
+          "sentence": 3,
+          "start": 284,
+          "end": 365
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "a8454231390cee02d62a397fb404e04e5c2fe963b16db314c1f0097f6518559a"
+    },
+    {
+      "id": "human_0025",
+      "digest": "fcdd526963fff4ef0bf87c148184eed91433848a29788bde8d5e5922b1a505ca",
+      "mention": [
+        {
+          "sentence": 3,
+          "start": 432,
+          "end": 488
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "6f40029d6504e9de31a6f7f209f43d4b90090f238a1f9c399251e15ffb890be8"
+    },
+    {
+      "id": "human_0463",
+      "digest": "a911efaf19ab1477dfcbb48f4b055af348f3249600e57c4fddfdc6071c0f5ff4",
+      "mention": [
+        {
+          "sentence": 4,
+          "start": 711,
+          "end": 823
+        },
+        {
+          "sentence": 9,
+          "start": 1187,
+          "end": 1271
+        }
+      ],
+      "same": [
+        {
+          "sentence": 9,
+          "start": 1187,
+          "end": 1271
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 5,
+          "start": 824,
+          "end": 869,
+          "cue": {
+            "start": 824,
+            "end": 835
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            4
+          ]
+        }
+      ],
+      "paper": "000b6de463952bc6274c3279660c8898f3b3d267cebb3369ae54b9aabed29401"
+    },
+    {
+      "id": "human_0866",
+      "digest": "9ad2fb64b69f7561c129ee065d54c379e48e2f28c3a889dc613ff8a1d683ba3d",
+      "mention": [
+        {
+          "sentence": 5,
+          "start": 1303,
+          "end": 1465
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 6,
+          "start": 1466,
+          "end": 1579,
+          "cue": {
+            "start": 1496,
+            "end": 1503
+          },
+          "role": "trend",
+          "distance": 1,
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "paper": "5d1b365daf237c9ecad09cdf7cded6c775025762f185981cbf24e4d4dbb7bb33"
+    },
+    {
+      "id": "human_0667",
+      "digest": "1f21f3b73a483e7be59974f5e3f15f9569ae9292a364c360b36e113030a08bf5",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 174
+        },
+        {
+          "sentence": 6,
+          "start": 798,
+          "end": 862
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 2,
+          "start": 319,
+          "end": 466,
+          "cue": {
+            "start": 319,
+            "end": 331
+          },
+          "role": "observation",
+          "distance": 2,
+          "refs": [
+            0
+          ]
+        },
+        {
+          "sentence": 3,
+          "start": 467,
+          "end": 545,
+          "cue": {
+            "start": 482,
+            "end": 496
+          },
+          "role": "observation",
+          "distance": 3,
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "paper": "a2710e2caac7d1e6e4c2be317d9a5ecb25c4ca108b31b134ad908c24245af187"
+    },
+    {
+      "id": "human_0245",
+      "digest": "88645384916a540e2e90010b95bd7ef0478b67ae7ce65ef7deb46d51a5b610f1",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 114
+        }
+      ],
+      "same": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 114
+        }
+      ],
+      "suggested": [],
+      "paper": "41d0245bd9e03c9a7443d532b2185bc41933037a257a21ea064bc4d38e98c6fd"
+    },
+    {
+      "id": "human_0937",
+      "digest": "51fa8468e90dd1bd164a4b3e9cc5811eb0416c656a3cbad55a74a193408e27c5",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 166
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "3eace51c0fa970a598a0d6dd31114a1296c43ba4ab21b05763c675c14434d6e6"
+    },
+    {
+      "id": "human_0581",
+      "digest": "a741e3cd4cddae1d5c7bdea1b0033a95c677b9c092c1498d092b4eff52830797",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 123,
+          "end": 201
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "27776dd1779010d6bbee3bd2b975fe3a0c304ca8036decc20acf67d8fb857e00"
+    },
+    {
+      "id": "human_0156",
+      "digest": "cb80005944642701f9b00600a4f905610c1c297f633f8ab5a271a790a41b2dd7",
+      "mention": [
+        {
+          "sentence": 4,
+          "start": 635,
+          "end": 727
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 6,
+          "start": 861,
+          "end": 971,
+          "cue": {
+            "start": 861,
+            "end": 876
+          },
+          "role": "observation",
+          "distance": 2,
+          "refs": [
+            4
+          ]
+        }
+      ],
+      "paper": "580bec0fad3a6fe5b159205a0665c4122dd3a37c4b728b6168d2ec308f28fd7f"
+    },
+    {
+      "id": "human_0682",
+      "digest": "d2f500c4ba7ea6dee278ecc5c7aea24d6662982cbdc0e484b106487f3bf2132e",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 180,
+          "end": 234
+        },
+        {
+          "sentence": 3,
+          "start": 405,
+          "end": 600
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "3eace51c0fa970a598a0d6dd31114a1296c43ba4ab21b05763c675c14434d6e6"
+    },
+    {
+      "id": "human_0335",
+      "digest": "ffceaab0e61d9a226204cb2178ddf168b8073060828017df08767a7152357658",
+      "mention": [
+        {
+          "sentence": 4,
+          "start": 805,
+          "end": 909
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 6,
+          "start": 1097,
+          "end": 1440,
+          "cue": {
+            "start": 1337,
+            "end": 1346
+          },
+          "role": "observation",
+          "distance": 2,
+          "refs": [
+            4,
+            4
+          ]
+        },
+        {
+          "sentence": 7,
+          "start": 1441,
+          "end": 1728,
+          "cue": {
+            "start": 1512,
+            "end": 1520
+          },
+          "role": "feature",
+          "distance": 3,
+          "refs": [
+            4,
+            4
+          ]
+        }
+      ],
+      "paper": "41d0245bd9e03c9a7443d532b2185bc41933037a257a21ea064bc4d38e98c6fd"
+    },
+    {
+      "id": "human_0320",
+      "digest": "7058b645843829266e55f8910a13a1ee6da306f7a1ec939231d12e022051bb07",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 158
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 159,
+          "end": 411,
+          "cue": {
+            "start": 213,
+            "end": 231
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            0,
+            0
+          ]
+        },
+        {
+          "sentence": 4,
+          "start": 933,
+          "end": 1121,
+          "cue": {
+            "start": 984,
+            "end": 999
+          },
+          "role": "observation",
+          "distance": 4,
+          "refs": [
+            0,
+            0
+          ]
+        }
+      ],
+      "paper": "1af13c5ffb1e74f4c9aa35c00475dab29fbd8fff340a5e9ab1a91bffd4bd4276"
+    },
+    {
+      "id": "human_0797",
+      "digest": "adf5b093266302cfe58e8363b1823b17618dfc28e107062469061e80fc2f09c5",
+      "mention": [
+        {
+          "sentence": 2,
+          "start": 350,
+          "end": 618
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 3,
+          "start": 619,
+          "end": 904,
+          "cue": {
+            "start": 841,
+            "end": 857
+          },
+          "role": "comparison",
+          "distance": 1,
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "paper": "d6b6f964bb46bc5df978c785157caf092f37bab4c9322189f386dd4d969f819f"
+    },
+    {
+      "id": "human_0080",
+      "digest": "47d8ef96f4e84bd3ef9f4922f2bb0eb9c3b6d3da72549685119b467aa35c13bc",
+      "mention": [
+        {
+          "sentence": 2,
+          "start": 293,
+          "end": 330
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "d5b9b4c559469bc8621929cd073f7ce1793eac611619382f94e17f057122d7b5"
+    },
+    {
+      "id": "human_0352",
+      "digest": "7a1d1e70e67a041fc1782bdfb8adae65e50c053bb2a9697b8711ef9b2e53a059",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 276
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "d6b6f964bb46bc5df978c785157caf092f37bab4c9322189f386dd4d969f819f"
+    },
+    {
+      "id": "human_0790",
+      "digest": "216a20be133218a880a9fdc7ddb3d3ddd471df85d9e2e318dfe01f97157d6414",
+      "mention": [
+        {
+          "sentence": 2,
+          "start": 818,
+          "end": 1004
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 566,
+          "end": 817,
+          "cue": {
+            "start": 735,
+            "end": 745
+          },
+          "role": "comparison",
+          "distance": -1,
+          "refs": [
+            2
+          ]
+        },
+        {
+          "sentence": 2,
+          "start": 818,
+          "end": 1004,
+          "cue": {
+            "start": 821,
+            "end": 830
+          },
+          "role": "observation",
+          "distance": 0,
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "paper": "7b091fb59efb675d5b51b44c26d72b01eed36d8d68720db1b3bcd226a5525257"
+    },
+    {
+      "id": "human_0142",
+      "digest": "249f068567094577d8bdb64f200706ce23a4262417bbf887835558fdb950c804",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 157,
+          "end": 376
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 2,
+          "start": 377,
+          "end": 691,
+          "cue": {
+            "start": 377,
+            "end": 385
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "paper": "cc46d9f5081d4485a20768be747b91f30420d955a7231265db55b5003f58580e"
+    },
+    {
+      "id": "human_0736",
+      "digest": "62679efcffd27e31faa8eee181136e8c2f45aefb2e82c75bcb6ed068d860441f",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 178
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "580bec0fad3a6fe5b159205a0665c4122dd3a37c4b728b6168d2ec308f28fd7f"
+    },
+    {
+      "id": "human_0733",
+      "digest": "66d2f25871fce0cbb74db6eb4197a9ed9c8057d20b3090cfd5221920157b4ead",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 201
+        }
+      ],
+      "same": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 201
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 2,
+          "start": 384,
+          "end": 563,
+          "cue": {
+            "start": 437,
+            "end": 443
+          },
+          "role": "inference",
+          "distance": 2,
+          "refs": [
+            0
+          ]
+        },
+        {
+          "sentence": 3,
+          "start": 564,
+          "end": 745,
+          "cue": {
+            "start": 568,
+            "end": 585
+          },
+          "role": "observation",
+          "distance": 3,
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "paper": "8bfac325e0da1c290a842ddda8449f36ca7942ddf2208a09c8e25ff69f107050"
+    },
+    {
+      "id": "human_0981",
+      "digest": "c09314bd8c3dc9e71f0da33da5e569e0034c3aa9aa4c75a897733c8df0b0649a",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 192
+        },
+        {
+          "sentence": 1,
+          "start": 193,
+          "end": 338
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 3,
+          "start": 523,
+          "end": 717,
+          "cue": {
+            "start": 569,
+            "end": 583
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            2
+          ]
+        },
+        {
+          "sentence": 4,
+          "start": 718,
+          "end": 842,
+          "cue": {
+            "start": 748,
+            "end": 754
+          },
+          "role": "inference",
+          "distance": 2,
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "paper": "a2710e2caac7d1e6e4c2be317d9a5ecb25c4ca108b31b134ad908c24245af187"
+    },
+    {
+      "id": "human_0597",
+      "digest": "6d9e2d3d26979845b06396632075619a6dd6bc132803b06d8f58ea3ce6cf5ce6",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 145,
+          "end": 295
+        },
+        {
+          "sentence": 3,
+          "start": 410,
+          "end": 465
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 2,
+          "start": 296,
+          "end": 409,
+          "cue": {
+            "start": 318,
+            "end": 341
+          },
+          "role": "feature",
+          "distance": 1,
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "paper": "3bc5ac29fb62e1b36ac50111e5d6f11516211e8835bc4abf42574ea5887f311a"
+    },
+    {
+      "id": "human_0922",
+      "digest": "83c4e87680065935e5f0fd49696190a7bba26fc58b920f5b92f141f8f015b4ae",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 282
+        },
+        {
+          "sentence": 2,
+          "start": 439,
+          "end": 655
+        }
+      ],
+      "same": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 282
+        },
+        {
+          "sentence": 2,
+          "start": 439,
+          "end": 655
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 283,
+          "end": 438,
+          "cue": {
+            "start": 283,
+            "end": 292
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            0
+          ]
+        },
+        {
+          "sentence": 3,
+          "start": 656,
+          "end": 817,
+          "cue": {
+            "start": 668,
+            "end": 678
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "paper": "e6a2eff19bf32278112ec3c2919d9fc5858e17d61881f1f398f91b2ce929c114"
+    },
+    {
+      "id": "human_0990",
+      "digest": "07abf3f65fa67ff381b5f558689680368987a7f292eb8bec26ea91abf6cf485f",
+      "mention": [
+        {
+          "sentence": 3,
+          "start": 493,
+          "end": 593
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "a5bd2e434917415a39c314e9158e00176912bde38dda9a9342c155353708e97a"
+    },
+    {
+      "id": "human_0075",
+      "digest": "c6f951e3a09e8661ae9e43120a1df0f33513e3449acced734a8eeef107b72d5a",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 65
+        },
+        {
+          "sentence": 3,
+          "start": 267,
+          "end": 443
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 5,
+          "start": 659,
+          "end": 733,
+          "cue": {
+            "start": 659,
+            "end": 671
+          },
+          "role": "observation",
+          "distance": 2,
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "paper": "8edf5136d45faae37f5cea9837f17589fc63b91b00142fa58646e8c12a251b0c"
+    },
+    {
+      "id": "human_0229",
+      "digest": "00ee410a0e4b1c55864a6e14af44aa858ec3da1679a10f3245d17d810009e1e1",
+      "mention": [
+        {
+          "sentence": 4,
+          "start": 883,
+          "end": 1037
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 3,
+          "start": 557,
+          "end": 882,
+          "cue": {
+            "start": 661,
+            "end": 666
+          },
+          "role": "trend",
+          "distance": -1,
+          "refs": [
+            4
+          ]
+        }
+      ],
+      "paper": "4e85b4f49529a0c91e207208d1a8bb12226bd07e71afd97c0c93e716ba0f6420"
+    },
+    {
+      "id": "human_0993",
+      "digest": "043029c30109c72e21243ecca158f25250b43c7d9898989557177d712950c1cd",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 72
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 73,
+          "end": 203,
+          "cue": {
+            "start": 159,
+            "end": 171
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            0
+          ]
+        },
+        {
+          "sentence": 2,
+          "start": 204,
+          "end": 270,
+          "cue": {
+            "start": 215,
+            "end": 228
+          },
+          "role": "trend",
+          "distance": 2,
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "paper": "58b85cb008c3ef0545298653f4f981a2ff553ae9c4836269662e979d22911764"
+    },
+    {
+      "id": "human_0625",
+      "digest": "39b931ca4dc3364b763df33e84ed6a18cb1329a1a992e8637efa334dbbb71ac0",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 116
+        }
+      ],
+      "same": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 116
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 117,
+          "end": 366,
+          "cue": {
+            "start": 155,
+            "end": 164
+          },
+          "role": "inference",
+          "distance": 1,
+          "refs": [
+            0
+          ]
+        },
+        {
+          "sentence": 3,
+          "start": 507,
+          "end": 750,
+          "cue": {
+            "start": 519,
+            "end": 530
+          },
+          "role": "observation",
+          "distance": 3,
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "paper": "58b85cb008c3ef0545298653f4f981a2ff553ae9c4836269662e979d22911764"
+    },
+    {
+      "id": "human_0057",
+      "digest": "09af908543a022fdf31bccf2f5f068b8800389a253aeb60865d1b085eb22ae00",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 90,
+          "end": 291
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 5,
+          "start": 673,
+          "end": 843,
+          "cue": {
+            "start": 673,
+            "end": 684
+          },
+          "role": "observation",
+          "distance": 4,
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "paper": "3eace51c0fa970a598a0d6dd31114a1296c43ba4ab21b05763c675c14434d6e6"
+    },
+    {
+      "id": "human_0546",
+      "digest": "f414a5477f849e9e9f8d722bf0226fc2beebb5c22f55ee9b15a887aa65960f46",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 134
+        },
+        {
+          "sentence": 3,
+          "start": 521,
+          "end": 660
+        }
+      ],
+      "same": [
+        {
+          "sentence": 3,
+          "start": 521,
+          "end": 660
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 135,
+          "end": 371,
+          "cue": {
+            "start": 135,
+            "end": 147
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            0
+          ]
+        },
+        {
+          "sentence": 2,
+          "start": 372,
+          "end": 520,
+          "cue": {
+            "start": 377,
+            "end": 391
+          },
+          "role": "observation",
+          "distance": 2,
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "paper": "e6a2eff19bf32278112ec3c2919d9fc5858e17d61881f1f398f91b2ce929c114"
+    },
+    {
+      "id": "human_0890",
+      "digest": "568fc355ff77cc508c87494a33a4b45459739a7c7c726c0b3d029450c2bbd4ba",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 85,
+          "end": 259
+        },
+        {
+          "sentence": 3,
+          "start": 345,
+          "end": 411
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 2,
+          "start": 260,
+          "end": 344,
+          "cue": {
+            "start": 260,
+            "end": 269
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            1,
+            1
+          ]
+        },
+        {
+          "sentence": 4,
+          "start": 412,
+          "end": 592,
+          "cue": {
+            "start": 543,
+            "end": 558
+          },
+          "role": "inference",
+          "distance": 1,
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "paper": "7b091fb59efb675d5b51b44c26d72b01eed36d8d68720db1b3bcd226a5525257"
+    },
+    {
+      "id": "human_0670",
+      "digest": "2e76c8df812a71720860996b970129cee978ab9554eb52edac3ffc9d0741d5ba",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 137,
+          "end": 198
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "d5b9b4c559469bc8621929cd073f7ce1793eac611619382f94e17f057122d7b5"
+    },
+    {
+      "id": "human_0028",
+      "digest": "9c1971a0e5b82809e8dee76feb0922a5bc82f73a51fa84410034187e8eca10fb",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 112
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 3,
+          "start": 258,
+          "end": 404,
+          "cue": {
+            "start": 355,
+            "end": 366
+          },
+          "role": "observation",
+          "distance": 3,
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "paper": "06010d0dfffe42a34b58cc4ab3ca5fd494a7239d1a30e59ddfdf2f4cc4afaed9"
+    },
+    {
+      "id": "human_0191",
+      "digest": "d3261a5fbd56745147cfe164155699871981b042ef343ae274e84110c8edbc52",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 100,
+          "end": 129
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 100,
+          "end": 129,
+          "cue": {
+            "start": 110,
+            "end": 120
+          },
+          "role": "observation",
+          "distance": 0,
+          "refs": [
+            1
+          ]
+        },
+        {
+          "sentence": 3,
+          "start": 187,
+          "end": 253,
+          "cue": {
+            "start": 236,
+            "end": 241
+          },
+          "role": "trend",
+          "distance": 2,
+          "refs": [
+            1
+          ]
+        }
+      ],
+      "paper": "6f40029d6504e9de31a6f7f209f43d4b90090f238a1f9c399251e15ffb890be8"
+    },
+    {
+      "id": "human_0016",
+      "digest": "56c7f3fd5398d1906593e3f813787e651342fcc9c93dd2ab1f686bcbd351db16",
+      "mention": [
+        {
+          "sentence": 2,
+          "start": 339,
+          "end": 623
+        },
+        {
+          "sentence": 4,
+          "start": 784,
+          "end": 975
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "15e45f8d525ce17b5b0ec9460c0e9eac54ab4e984426bef01c9135fe4b563024"
+    },
+    {
+      "id": "human_0599",
+      "digest": "b4b9018feb21e0cce62a11b6ddc8b43f21b3ed88afbcc17b3a80eabe6f9cdb6c",
+      "mention": [
+        {
+          "sentence": 7,
+          "start": 1288,
+          "end": 1436
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 6,
+          "start": 977,
+          "end": 1287,
+          "cue": {
+            "start": 977,
+            "end": 992
+          },
+          "role": "inference",
+          "distance": -1,
+          "refs": [
+            7
+          ]
+        }
+      ],
+      "paper": "d6b6f964bb46bc5df978c785157caf092f37bab4c9322189f386dd4d969f819f"
+    },
+    {
+      "id": "human_0938",
+      "digest": "952b91fce1d2a305534097502c5593516fa45cb171a963df37250fbbb6393405",
+      "mention": [
+        {
+          "sentence": 4,
+          "start": 1144,
+          "end": 1376
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 4,
+          "start": 1144,
+          "end": 1376,
+          "cue": {
+            "start": 1248,
+            "end": 1255
+          },
+          "role": "observation",
+          "distance": 0,
+          "refs": [
+            4
+          ]
+        }
+      ],
+      "paper": "31c5ca4422147b8e9de3ef2a4bc68aab824b50a4ac2d9278a7178994c3cbf2d4"
+    },
+    {
+      "id": "human_0564",
+      "digest": "ee708e2891e7fdb0576bc6b2167badef94e422d40804216759e2bcbb672388a7",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 92
+        },
+        {
+          "sentence": 4,
+          "start": 429,
+          "end": 497
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 5,
+          "start": 498,
+          "end": 667,
+          "cue": {
+            "start": 498,
+            "end": 514
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            4
+          ]
+        },
+        {
+          "sentence": 6,
+          "start": 668,
+          "end": 772,
+          "cue": {
+            "start": 689,
+            "end": 698
+          },
+          "role": "trend",
+          "distance": 2,
+          "refs": [
+            4
+          ]
+        }
+      ],
+      "paper": "a8454231390cee02d62a397fb404e04e5c2fe963b16db314c1f0097f6518559a"
+    },
+    {
+      "id": "human_0366",
+      "digest": "d9e08130368b0023850b47f54d530d3dda0ee9698bd1fa73a594870076fc5530",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 259
+        }
+      ],
+      "same": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 259
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 259,
+          "cue": {
+            "start": 107,
+            "end": 121
+          },
+          "role": "comparison",
+          "distance": 0,
+          "refs": [
+            0
+          ]
+        },
+        {
+          "sentence": 1,
+          "start": 260,
+          "end": 538,
+          "cue": {
+            "start": 260,
+            "end": 270
+          },
+          "role": "inference",
+          "distance": 1,
+          "refs": [
+            0
+          ]
+        }
+      ],
+      "paper": "c1d561e67959b5613eafcdd5d674b8e7f40ff2c0043ce9f599f04a028f0e03e3"
+    },
+    {
+      "id": "human_0012",
+      "digest": "7ef459a3305ae199a794f7136a78e73d10fb91446c48b7e508484016959f8c70",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 83
+        },
+        {
+          "sentence": 2,
+          "start": 237,
+          "end": 339
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 84,
+          "end": 236,
+          "cue": {
+            "start": 95,
+            "end": 105
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            0
+          ]
+        },
+        {
+          "sentence": 6,
+          "start": 893,
+          "end": 1011,
+          "cue": {
+            "start": 893,
+            "end": 903
+          },
+          "role": "inference",
+          "distance": 2,
+          "refs": [
+            4
+          ]
+        }
+      ],
+      "paper": "a5bd2e434917415a39c314e9158e00176912bde38dda9a9342c155353708e97a"
+    },
+    {
+      "id": "human_0384",
+      "digest": "9de2869a5645d58a79d968844eae43c88aa6b3ad5b4b517184e6d9d413886333",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 192,
+          "end": 902
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "4e85b4f49529a0c91e207208d1a8bb12226bd07e71afd97c0c93e716ba0f6420"
+    },
+    {
+      "id": "human_0197",
+      "digest": "47d73657c7a1a0b2b3bf65235d2e523c2924d4240c143b0a6baa4aaf048e3b39",
+      "mention": [
+        {
+          "sentence": 9,
+          "start": 2006,
+          "end": 2073
+        },
+        {
+          "sentence": 12,
+          "start": 2422,
+          "end": 2559
+        }
+      ],
+      "same": [
+        {
+          "sentence": 12,
+          "start": 2422,
+          "end": 2559
+        }
+      ],
+      "suggested": [],
+      "paper": "b1ad52bfd5bfb68da07961ef1b526443edd245dce595cda8b94fa0cd73234a3e"
+    },
+    {
+      "id": "human_0309",
+      "digest": "87afdb22a6e7f271db97d1a0d6d509318f07da40d4033b1744960a54e4fb004f",
+      "mention": [
+        {
+          "sentence": 9,
+          "start": 1335,
+          "end": 1386
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "663902d29d26979db09b9157ecb7d27b60b1576db931fddb4840977d29dcbb57"
+    },
+    {
+      "id": "human_0257",
+      "digest": "7320f3c05cdaadbcca04184fb5fa210e773f37fc7bde1646ad4e6985b94b961e",
+      "mention": [
+        {
+          "sentence": 3,
+          "start": 380,
+          "end": 578
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "6f40029d6504e9de31a6f7f209f43d4b90090f238a1f9c399251e15ffb890be8"
+    },
+    {
+      "id": "human_0322",
+      "digest": "ff127ed39550db5cf229ed2dbaca20521a7c7a1683408d244480cf0d78aa7961",
+      "mention": [
+        {
+          "sentence": 6,
+          "start": 812,
+          "end": 974
+        }
+      ],
+      "same": [
+        {
+          "sentence": 6,
+          "start": 812,
+          "end": 974
+        }
+      ],
+      "suggested": [],
+      "paper": "1af13c5ffb1e74f4c9aa35c00475dab29fbd8fff340a5e9ab1a91bffd4bd4276"
+    },
+    {
+      "id": "human_0657",
+      "digest": "25fd7f03fb7d14b15c0a02d61e4e823eb83f33d923f6ec477a541813a30617ed",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 309,
+          "end": 557
+        },
+        {
+          "sentence": 2,
+          "start": 558,
+          "end": 720
+        }
+      ],
+      "same": [
+        {
+          "sentence": 2,
+          "start": 558,
+          "end": 720
+        },
+        {
+          "sentence": 3,
+          "start": 721,
+          "end": 890
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 2,
+          "start": 558,
+          "end": 720,
+          "cue": {
+            "start": 571,
+            "end": 580
+          },
+          "role": "observation",
+          "distance": 0,
+          "refs": [
+            2
+          ]
+        },
+        {
+          "sentence": 3,
+          "start": 721,
+          "end": 890,
+          "cue": {
+            "start": 789,
+            "end": 800
+          },
+          "role": "observation",
+          "distance": 0,
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "paper": "a036e48d933d67476afb084728c4a3d7d8f5419067eb0c4c0d3bee1dadb81d0c"
+    },
+    {
+      "id": "human_0242",
+      "digest": "3a85e7627d518440a1a9be33674667014126c3a596d268d2d09358626f4f41e8",
+      "mention": [
+        {
+          "sentence": 4,
+          "start": 856,
+          "end": 958
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "31c5ca4422147b8e9de3ef2a4bc68aab824b50a4ac2d9278a7178994c3cbf2d4"
+    },
+    {
+      "id": "human_0201",
+      "digest": "fee9e706725e6f0887fd5af6c1434f195eeb9d1f8d41b98e5338b2f1f7a94713",
+      "mention": [
+        {
+          "sentence": 5,
+          "start": 543,
+          "end": 608
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 6,
+          "start": 609,
+          "end": 837,
+          "cue": {
+            "start": 612,
+            "end": 623
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            5
+          ]
+        },
+        {
+          "sentence": 7,
+          "start": 838,
+          "end": 1012,
+          "cue": {
+            "start": 843,
+            "end": 863
+          },
+          "role": "inference",
+          "distance": 2,
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "paper": "3bc5ac29fb62e1b36ac50111e5d6f11516211e8835bc4abf42574ea5887f311a"
+    },
+    {
+      "id": "human_0538",
+      "digest": "ce9dae68008936b7e8e08accafb7992e9bd57ebda653ad7a6f5a2ee22352cdc7",
+      "mention": [
+        {
+          "sentence": 0,
+          "start": 0,
+          "end": 96
+        },
+        {
+          "sentence": 3,
+          "start": 311,
+          "end": 382
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 4,
+          "start": 383,
+          "end": 492,
+          "cue": {
+            "start": 383,
+            "end": 399
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            3
+          ]
+        },
+        {
+          "sentence": 5,
+          "start": 493,
+          "end": 598,
+          "cue": {
+            "start": 546,
+            "end": 559
+          },
+          "role": "comparison",
+          "distance": 2,
+          "refs": [
+            3
+          ]
+        }
+      ],
+      "paper": "a8454231390cee02d62a397fb404e04e5c2fe963b16db314c1f0097f6518559a"
+    },
+    {
+      "id": "human_0744",
+      "digest": "961b9d940173c67fb7b8d0870d56380c01655dc7ebd6ad900e33e5911b50ca5d",
+      "mention": [
+        {
+          "sentence": 3,
+          "start": 448,
+          "end": 885
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "31c5ca4422147b8e9de3ef2a4bc68aab824b50a4ac2d9278a7178994c3cbf2d4"
+    },
+    {
+      "id": "human_0373",
+      "digest": "170a9767d3857756124a4125e71a85adccb9ea7b3f2012242af0686543f7e521",
+      "mention": [
+        {
+          "sentence": 1,
+          "start": 205,
+          "end": 325
+        },
+        {
+          "sentence": 2,
+          "start": 326,
+          "end": 446
+        }
+      ],
+      "same": [
+        {
+          "sentence": 2,
+          "start": 326,
+          "end": 446
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 1,
+          "start": 205,
+          "end": 325,
+          "cue": {
+            "start": 226,
+            "end": 236
+          },
+          "role": "observation",
+          "distance": 0,
+          "refs": [
+            1
+          ]
+        },
+        {
+          "sentence": 3,
+          "start": 447,
+          "end": 722,
+          "cue": {
+            "start": 466,
+            "end": 477
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "paper": "4f86f2faf2668ed6cad35b9f3fd11a2ce7226988e3960cf073d03a15266a3f67"
+    },
+    {
+      "id": "human_0679",
+      "digest": "023f54f320fb1d67b2336a98bb4cb67c9290e686fa573eb431f90d89195db51a",
+      "mention": [
+        {
+          "sentence": 2,
+          "start": 449,
+          "end": 510
+        },
+        {
+          "sentence": 5,
+          "start": 934,
+          "end": 1084
+        }
+      ],
+      "same": [
+        {
+          "sentence": 5,
+          "start": 934,
+          "end": 1084
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 3,
+          "start": 511,
+          "end": 715,
+          "cue": {
+            "start": 523,
+            "end": 533
+          },
+          "role": "observation",
+          "distance": 1,
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "paper": "025fb3c08b14de7204fea16fa4f6cec80e4b2aa0b5bf09fc8542012212e63c1d"
+    },
+    {
+      "id": "human_0175",
+      "digest": "c00b5a689cc7ccc0fc8fa280b985cc5aa2a6a4ea26980e261e52aeb0998c638d",
+      "mention": [
+        {
+          "sentence": 5,
+          "start": 512,
+          "end": 606
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 6,
+          "start": 607,
+          "end": 869,
+          "cue": {
+            "start": 635,
+            "end": 646
+          },
+          "role": "comparison",
+          "distance": 1,
+          "refs": [
+            5
+          ]
+        }
+      ],
+      "paper": "8e1c2b51dd304c1162d258295a712bf003665b9e165404608b5c5f86781c9a36"
+    },
+    {
+      "id": "human_0821",
+      "digest": "a70a6ab6d0f6dda440b9b934ac8e5477b3561706e0d80f909c0697330fa8d206",
+      "mention": [
+        {
+          "sentence": 9,
+          "start": 2037,
+          "end": 2225
+        }
+      ],
+      "same": [],
+      "suggested": [],
+      "paper": "31c5ca4422147b8e9de3ef2a4bc68aab824b50a4ac2d9278a7178994c3cbf2d4"
+    },
+    {
+      "id": "human_0398",
+      "digest": "836e561b2a7f7a363ca26886a7e575274549a635bbbb5ce97b94b7b24a40b430",
+      "mention": [
+        {
+          "sentence": 2,
+          "start": 256,
+          "end": 415
+        }
+      ],
+      "same": [
+        {
+          "sentence": 2,
+          "start": 256,
+          "end": 415
+        }
+      ],
+      "suggested": [
+        {
+          "sentence": 2,
+          "start": 256,
+          "end": 415,
+          "cue": {
+            "start": 343,
+            "end": 352
+          },
+          "role": "trend",
+          "distance": 0,
+          "refs": [
+            2
+          ]
+        },
+        {
+          "sentence": 3,
+          "start": 416,
+          "end": 518,
+          "cue": {
+            "start": 474,
+            "end": 484
+          },
+          "role": "feature",
+          "distance": 1,
+          "refs": [
+            2
+          ]
+        }
+      ],
+      "paper": "8bfac325e0da1c290a842ddda8449f36ca7942ddf2208a09c8e25ff69f107050"
+    },
+    {
+      "id": "human_0934",
+      "digest": "5d199e709e830f7e098fd36b7bde0af79995149883649914dfc9f7a50927f89f",
+      "mention": [
+        {
+          "sentence": 6,
+          "start": 931,
+          "end": 1126
+        }
+      ],
+      "same": [],
+      "suggested": [
+        {
+          "sentence": 7,
+          "start": 1127,
+          "end": 1246,
+          "cue": {
+            "start": 1148,
+            "end": 1167
+          },
+          "role": "trend",
+          "distance": 1,
+          "refs": [
+            6
+          ]
+        }
+      ],
+      "paper": "3778b278e3c4ccd53d2bac74d2f5d38595bcd0cf565faaa1302c4a60c0715832"
+    }
+  ]
+}

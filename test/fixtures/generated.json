@@ -1,0 +1,182 @@
+[
+  {
+    "id": "A1",
+    "topic": "自旋退相干",
+    "genre": "研究概述",
+    "text": "The ability to characterize spatial correlations in environmental noise is important for the development of reliable quantum sensors. In this study, we investigate how sensor separation influences the precision of differential phase measurements. Our approach combines a tunable pair of spin probes with a reference measurement under independent driving. The results provide insight into the spatial structure of fluctuations and highlight the importance of choosing an appropriate baseline for sensing in a shared environment."
+  },
+  {
+    "id": "A2",
+    "topic": "自旋退相干",
+    "genre": "实验方法",
+    "text": "We prepared the two spins with the same microwave pulse and allowed them to precess for 40 microseconds. After a second pulse we read out each spin separately. We interleaved measurements at separations of four and sixteen micrometres in blocks of twenty trials. Each block ended with a reference shot in which a separate coil drove each spin. The drive amplitudes were fixed throughout the run."
+  },
+  {
+    "id": "A3",
+    "topic": "自旋退相干",
+    "genre": "定量结果",
+    "text": "At a separation of four micrometres the variance of the phase difference was 0.012 square radians. Moving the probes to sixteen micrometres increased the variance to 0.036. The single spin variances changed by less than two percent. With independent drives the difference variance was 0.042 at both positions. The largest change occurred between six and ten micrometres, where we took three additional measurements on the return sweep."
+  },
+  {
+    "id": "A4",
+    "topic": "自旋退相干",
+    "genre": "局限讨论",
+    "text": "We measured only two components of the field, and both probes sampled the same plane. A current flowing along the edge of the chip could therefore produce the trend we attribute to the film. To distinguish the two sources we would need to translate the pair parallel to the edge at a fixed separation. The present scans place no bound on the correlation length in that direction."
+  },
+  {
+    "id": "A5",
+    "topic": "自旋退相干",
+    "genre": "LaTeX 推导",
+    "text": "Let $\\phi_1$ and $\\phi_2$ denote the accumulated phases. Subtracting the phases gives a random variable with variance\n\\begin{equation}\n V_- = V_1+V_2-2C_{12}.\n\\end{equation}\nHere $C_{12}$ is the covariance of the two phase records. For equal marginal variances the difference noise vanishes when the records coincide. If the records are independent, the covariance vanishes and the two variances add. These limits fix the sign of the covariance term in the estimator."
+  },
+  {
+    "id": "A6",
+    "topic": "自旋退相干",
+    "genre": "实验室记录",
+    "text": "The left coil cable slipped under the translation stage during the morning run. I put a strip of tape on it and repeated the four micrometre point before lunch. That point agreed with yesterday's value. I kept the first scan in a separate folder because the current monitor was disconnected for part of it. Please check the cable clearance at the far end before you start the return sweep."
+  },
+  {
+    "id": "B1",
+    "topic": "微波谐振腔",
+    "genre": "研究概述",
+    "text": "Accurate characterization of energy loss in microwave resonators is essential for improving the performance of quantum devices. This work presents a systematic investigation of the relationship between external coupling and the measured decay time. By combining time domain measurements with independent frequency sweeps, we evaluate the consistency of two widely used approaches. Our findings offer practical guidance for the design and characterization of resonators across a range of coupling conditions."
+  },
+  {
+    "id": "B2",
+    "topic": "微波谐振腔",
+    "genre": "实验方法",
+    "text": "We tuned the source to the peak of the transmission line and held its power fixed for twenty microseconds. An absorptive switch then disconnected the drive. The digitizer recorded both quadratures at intervals of eight nanoseconds. For each coupler position we acquired a second trace with the source off. We subtracted that trace before fitting the envelope and excluded the first eighty nanoseconds after the switch opened."
+  },
+  {
+    "id": "B3",
+    "topic": "微波谐振腔",
+    "genre": "定量结果",
+    "text": "The fitted field amplitude fell by a factor of two in 1.4 microseconds at the smallest gap. Increasing the gap by a quarter of a millimetre extended that time to 2.1 microseconds. The resonance frequency moved by only eight kilohertz over the same sweep. We repeated the measurement after closing the gap and recovered the original decay time to within forty nanoseconds."
+  },
+  {
+    "id": "B4",
+    "topic": "微波谐振腔",
+    "genre": "局限讨论",
+    "text": "The loss inferred from the decay includes power that escapes through the feed line. We did not measure the reflection from the cold end of that line. A standing wave could change the effective coupling as the resonance drifts, even if the tip remains still. This uncertainty matters most at the smallest gap. There the line width varies appreciably over a single temperature cycle."
+  },
+  {
+    "id": "B5",
+    "topic": "微波谐振腔",
+    "genre": "LaTeX 推导",
+    "text": "We write the freely evolving field as $a(t)=a_0\\exp(-\\kappa t/2)$ in a frame rotating at resonance. The stored energy is proportional to the squared modulus of the field. It therefore falls as $\\exp(-\\kappa t)$. A fit to the field gives a decay time twice that obtained from a fit to the energy. We use the latter time when converting the measured decay to a quality factor."
+  },
+  {
+    "id": "B6",
+    "topic": "微波谐振腔",
+    "genre": "实验室记录",
+    "text": "I saved the raw voltages as well as the averaged trace. The switch leaves a small step on the first ten samples, which is easy to miss once the display averages several runs. When I unplugged the source the step was still there. The spare switch is in the drawer next to the attenuators. I have left the coupler at the middle mark for tomorrow."
+  },
+  {
+    "id": "C1",
+    "topic": "光子符合计数",
+    "genre": "研究概述",
+    "text": "Photon coincidence measurements play an important role in the characterization of nonclassical light. We present a comparative study of timing windows for photon counting under variable background illumination. The analysis examines the interplay between detector timing uncertainty and accidental coincidences. Our results demonstrate the value of evaluating the temporal distribution of detection events when selecting a coincidence window and provide a basis for improving measurement protocols in optical experiments."
+  },
+  {
+    "id": "C2",
+    "topic": "光子符合计数",
+    "genre": "实验方法",
+    "text": "Two silicon detectors fed separate channels of a time tagger. We shifted the second record by the delay measured with a pulsed lamp, then formed a histogram of arrival time differences in bins of fifty picoseconds. Each acquisition lasted thirty seconds. We estimated the accidental background from two intervals of equal width placed eight nanoseconds on either side of the central peak. We used the same intervals for every pump power."
+  },
+  {
+    "id": "C3",
+    "topic": "光子符合计数",
+    "genre": "定量结果",
+    "text": "Opening the window from 0.4 to 1.2 nanoseconds admitted 318 additional pairs in the central peak. The side windows predicted 291 additional accidental pairs. After subtraction the increase was 27 pairs, smaller than the standard error of 34. At the lowest pump setting we recorded only nine events in the two side windows combined. We report the raw counts for that setting alongside the corrected rate."
+  },
+  {
+    "id": "C4",
+    "topic": "光子符合计数",
+    "genre": "局限讨论",
+    "text": "Our estimate assumes a constant background across the three windows. A weak shoulder on the late side of the peak makes that assumption questionable at high pump power. The shoulder moves when we exchange the detector cables. It could arise from a reflection in one of the timing channels. The current records do not separate such reflections from delayed photons produced in the crystal."
+  },
+  {
+    "id": "C5",
+    "topic": "光子符合计数",
+    "genre": "LaTeX 推导",
+    "text": "Suppose the two detectors register independent stationary streams with rates $r_1$ and $r_2$. In a run of length $T$ the first detector supplies $r_1T$ triggers on average. Each trigger admits an expected $r_2w$ events from the second stream in a window of total width $w$. Neglecting the edges of the record gives\n\\[N_{\\rm acc}=r_1r_2 wT.\\]\nWe count every pair in this expression, including pairs that share a trigger."
+  },
+  {
+    "id": "C6",
+    "topic": "光子符合计数",
+    "genre": "实验室记录",
+    "text": "The peak moved two bins to the right after we replaced the short cable. I used the lamp shot taken at noon to reset the delay and copied the old calibration into the run log. One of the files has only twelve seconds of data because the time tagger stopped when the disk filled up. Keep that file out of the thirty second averages until we have checked its exposure."
+  },
+  {
+    "id": "D1",
+    "topic": "磁通扫描",
+    "genre": "研究概述",
+    "text": "Precise control of magnetic flux is a central requirement for scalable superconducting circuits. In this work, we explore the influence of scan direction on the spectroscopic response of a tunable qubit. We combine bidirectional sweeps with repeated reference measurements to characterize the reproducibility of the frequency calibration. This study highlights the importance of accounting for the history of a control signal when assessing the stability of frequency tuning in quantum hardware."
+  },
+  {
+    "id": "D2",
+    "topic": "磁通扫描",
+    "genre": "实验方法",
+    "text": "We stepped the bias current from minus two to plus two milliamperes in increments of twenty microamperes and reversed the sweep without resetting the current source. At each point we waited five milliseconds before applying a weak probe. A reference measurement at zero bias followed every complete cycle. We extracted the line centre by fitting a Lorentzian over the same frequency interval for both directions of travel."
+  },
+  {
+    "id": "D3",
+    "topic": "磁通扫描",
+    "genre": "定量结果",
+    "text": "The two sweeps crossed the five gigahertz line at currents that differed by 36 microamperes. The difference fell to 11 microamperes when we increased the wait from five to fifty milliseconds. The zero bias reference drifted by 0.2 megahertz during the run. Converting that drift to current using the local slope accounts for about two microamperes of the observed shift."
+  },
+  {
+    "id": "D4",
+    "topic": "磁通扫描",
+    "genre": "局限讨论",
+    "text": "A slow response in the bias circuit would give a shift of the observed sign. Heating of the mixing chamber could also move the line during a sweep. The thermometer is read once per second, so a brief rise in temperature after a current step would escape detection. We cannot use these data alone to assign a relaxation time to the flux trapped in the film."
+  },
+  {
+    "id": "D5",
+    "topic": "磁通扫描",
+    "genre": "LaTeX 推导",
+    "text": "Near the crossing let $f(I)=f_0+s(I-I_0)$ with $s\\ne0$. If the effective current lags a linear ramp of speed $v$ by a time $\\tau$, the frequency shift on the rising ramp is $-sv\\tau$. Reversing the ramp changes the sign of that shift. The separation of the two crossings in the commanded current is therefore $2v\\tau$ in this approximation. We omit the turning points because the ramp speed changes there."
+  },
+  {
+    "id": "D6",
+    "topic": "磁通扫描",
+    "genre": "实验室记录",
+    "text": "The current source was still set to the fast range when I came in. I switched it back after the second sweep and wrote the time in the notebook. The first two files are useful for checking the sign of the shift. For the comparison of waiting times, start with the third file. The thermometer clock runs about a second ahead of the computer that records the spectra."
+  },
+  {
+    "id": "E1",
+    "topic": "干涉仪温漂",
+    "genre": "研究概述",
+    "text": "Thermal stability remains a major challenge in precision interferometry. Here we investigate the effect of a temperature gradient on the long term phase stability of a fibre interferometer. Our experimental approach combines distributed temperature measurements with continuous optical readout. The findings reveal a close relationship between local heating and phase drift and offer useful insights into the design of thermal management strategies for precision optical sensing."
+  },
+  {
+    "id": "E2",
+    "topic": "干涉仪温漂",
+    "genre": "实验方法",
+    "text": "We bonded a thermistor to each fibre spool with a drop of varnish. A third thermometer recorded the air temperature inside the enclosure. We drove the heater on the longer arm with a square pulse lasting sixty seconds and sampled the two output ports at ten hertz. Before every pulse we adjusted the reference arm to the middle of a fringe and recorded two minutes of baseline data."
+  },
+  {
+    "id": "E3",
+    "topic": "干涉仪温漂",
+    "genre": "定量结果",
+    "text": "The temperature difference between the spools reached 18 millikelvin forty seconds after the heater turned off. The optical phase peaked twelve seconds earlier. On the third run the peak phase was 0.31 radians, about half the value measured with twice the heater current. The air thermometer remained within one millikelvin of its initial reading throughout the first minute of each run."
+  },
+  {
+    "id": "E4",
+    "topic": "干涉仪温漂",
+    "genre": "局限讨论",
+    "text": "The thermistors contact the outside of each spool. An inner layer of fibre may warm before the outer surface responds. That delay could explain why the optical phase reaches its maximum before the measured temperature difference does. A quantitative estimate would require the radial temperature profile and the distribution of fibre turns. We recorded neither quantity during winding."
+  },
+  {
+    "id": "E5",
+    "topic": "干涉仪温漂",
+    "genre": "LaTeX 推导",
+    "text": "For a uniform arm of length $L$ the optical phase is $\\phi=2\\pi nL/\\lambda$. Holding the vacuum wavelength fixed and differentiating with respect to temperature gives\n\\begin{equation}\n\\frac{d\\phi}{dT}=\\frac{2\\pi L}{\\lambda}\\left(\\frac{dn}{dT}+n\\alpha\\right).\n\\end{equation}\nThe first term comes from the change in refractive index. The second accounts for expansion of the fibre. The expression applies to a free fibre at a uniform temperature. Tension in a wound spool can change both terms."
+  },
+  {
+    "id": "E6",
+    "topic": "干涉仪温漂",
+    "genre": "实验室记录",
+    "text": "I found a loose patch of tape on the second spool. The thermistor was still touching the varnish, but the last centimetre of wire had lifted off the rim. I pressed it down and repeated the short pulse with the lid shut. The temperature trace now rises a few seconds sooner. The optical trace looks much the same. Both files are in the evening run folder."
+  }
+]

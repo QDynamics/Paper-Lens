@@ -1,0 +1,4765 @@
+{
+  "schema": "paper-lens-input-timing/1",
+  "startUtc": "2026-12-24T03:27:46+00:00",
+  "versions": {
+    "release": "cecdb53c4918da274d661cacc11467199df9126971e2451bb02bbba47fa6ec3f",
+    "control": "2aba03f5b6d60a4becfa53779d3770a0cab1815765288175315b5e9d444a6990"
+  },
+  "unit": "Milliseconds except words, frames and counts. Median of four fills and forty edits per build and size.",
+  "summary": [
+    {
+      "words": 129,
+      "variant": "control",
+      "fills": 4,
+      "edits": 40,
+      "fillMedian": {
+        "sync": 48.7,
+        "total": 133.8,
+        "maxFrameGap": 49.15,
+        "frames": 1.0,
+        "events": 4.0
+      },
+      "editMedian": {
+        "sync": 3.7,
+        "total": 21.3,
+        "maxFrameGap": 6.7,
+        "frames": 1.0,
+        "events": 1.0
+      }
+    },
+    {
+      "words": 129,
+      "variant": "release",
+      "fills": 4,
+      "edits": 40,
+      "fillMedian": {
+        "sync": 33.25,
+        "total": 39.5,
+        "maxFrameGap": 33.8,
+        "frames": 1.0,
+        "events": 4.0
+      },
+      "editMedian": {
+        "sync": 3.0,
+        "total": 23.75,
+        "maxFrameGap": 7.7,
+        "frames": 1.0,
+        "events": 1.0
+      }
+    },
+    {
+      "words": 2000,
+      "variant": "control",
+      "fills": 4,
+      "edits": 40,
+      "fillMedian": {
+        "sync": 21.0,
+        "total": 376.4,
+        "maxFrameGap": 23.7,
+        "frames": 23.0,
+        "events": 108.0
+      },
+      "editMedian": {
+        "sync": 0.1,
+        "total": 256.85,
+        "maxFrameGap": 17.5,
+        "frames": 15.0,
+        "events": 1.0
+      }
+    },
+    {
+      "words": 2000,
+      "variant": "release",
+      "fills": 4,
+      "edits": 40,
+      "fillMedian": {
+        "sync": 1.05,
+        "total": 363.75,
+        "maxFrameGap": 23.65,
+        "frames": 23.0,
+        "events": 108.0
+      },
+      "editMedian": {
+        "sync": 0.1,
+        "total": 253.8,
+        "maxFrameGap": 17.55,
+        "frames": 15.0,
+        "events": 1.0
+      }
+    },
+    {
+      "words": 8409,
+      "variant": "control",
+      "fills": 4,
+      "edits": 40,
+      "fillMedian": {
+        "sync": 80.0,
+        "total": 554.45,
+        "maxFrameGap": 84.5,
+        "frames": 29.5,
+        "events": 435.0
+      },
+      "editMedian": {
+        "sync": 0.2,
+        "total": 288.25,
+        "maxFrameGap": 28.1,
+        "frames": 17.0,
+        "events": 1.0
+      }
+    },
+    {
+      "words": 8409,
+      "variant": "release",
+      "fills": 4,
+      "edits": 40,
+      "fillMedian": {
+        "sync": 2.15,
+        "total": 468.0,
+        "maxFrameGap": 31.9,
+        "frames": 29.0,
+        "events": 435.0
+      },
+      "editMedian": {
+        "sync": 0.2,
+        "total": 291.85,
+        "maxFrameGap": 26.9,
+        "frames": 17.0,
+        "events": 1.0
+      }
+    },
+    {
+      "words": 32000,
+      "variant": "control",
+      "fills": 4,
+      "edits": 40,
+      "fillMedian": {
+        "sync": 351.15,
+        "total": 1197.9,
+        "maxFrameGap": 364.3,
+        "frames": 48.0,
+        "events": 1662.0
+      },
+      "editMedian": {
+        "sync": 0.4,
+        "total": 429.8,
+        "maxFrameGap": 60.3,
+        "frames": 24.0,
+        "events": 1.0
+      }
+    },
+    {
+      "words": 32000,
+      "variant": "release",
+      "fills": 4,
+      "edits": 40,
+      "fillMedian": {
+        "sync": 7.5,
+        "total": 779.85,
+        "maxFrameGap": 74.1,
+        "frames": 44.0,
+        "events": 1662.0
+      },
+      "editMedian": {
+        "sync": 0.4,
+        "total": 418.85,
+        "maxFrameGap": 58.05,
+        "frames": 24.0,
+        "events": 1.0
+      }
+    }
+  ],
+  "runs": [
+    {
+      "browser": "150.0.4078.83",
+      "script": "9dd4eb668a14f08aa4ad27871953efa49e5e937e5147355fcb21fe4e7a845e25",
+      "runtime": "2aba03f5b6d60a4becfa53779d3770a0cab1815765288175315b5e9d444a6990",
+      "errors": [],
+      "requests": 0,
+      "records": [
+        {
+          "words": 129,
+          "sha256": "4723efe34feb187087cdd96e512cadb45b8ecc49bc7b0b60936133030ea10aac",
+          "restored": true,
+          "original": "129 words  ·  8 sentences",
+          "workers": 0,
+          "load": {
+            "sync": 57.39999997615814,
+            "total": 119.69999998807907,
+            "maxFrameGap": 113.80000001192093,
+            "frames": 1,
+            "complete": true,
+            "events": 4,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 3.300000011920929,
+              "max": 6.100000023841858
+            },
+            "total": {
+              "median": 21.100000023841858,
+              "max": 26.69999998807907
+            },
+            "maxFrameGap": {
+              "median": 6.400000035762787,
+              "max": 10.300000011920929
+            },
+            "frames": {
+              "median": 1,
+              "max": 1
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 4.5,
+              "total": 6.100000023841858,
+              "maxFrameGap": 5.100000023841858,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 6.100000023841858,
+              "total": 8.600000023841858,
+              "maxFrameGap": 7,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.5,
+              "total": 25.5,
+              "maxFrameGap": 9.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.300000011920929,
+              "total": 25,
+              "maxFrameGap": 8.800000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 5.100000023841858,
+              "total": 21.100000023841858,
+              "maxFrameGap": 6.400000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4.5,
+              "total": 20.399999976158142,
+              "maxFrameGap": 5.399999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.300000011920929,
+              "total": 20.599999964237213,
+              "maxFrameGap": 4.599999964237213,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.199999988079071,
+              "total": 25.5,
+              "maxFrameGap": 9.5,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.699999988079071,
+              "total": 21.30000001192093,
+              "maxFrameGap": 5.400000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.900000035762787,
+              "total": 26.69999998807907,
+              "maxFrameGap": 10.300000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 2000,
+          "sha256": "d644518ec5e55a41ec45720c4d24f3b187a76fd97e1e72f4284f93ab39be44b2",
+          "restored": true,
+          "original": "1,913 words  ·  134 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 17.80000001192093,
+            "total": 376.30000001192093,
+            "maxFrameGap": 25,
+            "frames": 23,
+            "complete": true,
+            "events": 108,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.10000002384185791,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 257.7999999523163,
+              "max": 260.89999997615814
+            },
+            "maxFrameGap": {
+              "median": 17.5,
+              "max": 22.69999998807907
+            },
+            "frames": {
+              "median": 15,
+              "max": 16
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.09999996423721313,
+              "total": 260.89999997615814,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 258.69999998807907,
+              "maxFrameGap": 17.400000035762787,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 255.9000000357628,
+              "maxFrameGap": 17.400000035762787,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 259,
+              "maxFrameGap": 21.100000023841858,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 247,
+              "maxFrameGap": 22.69999998807907,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 259.19999998807907,
+              "maxFrameGap": 17.5,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 256.89999997615814,
+              "maxFrameGap": 18.5,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 258.30000001192093,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 256.9000000357628,
+              "maxFrameGap": 17.5,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0,
+              "total": 257.7999999523163,
+              "maxFrameGap": 20.69999998807907,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 8409,
+          "sha256": "89507f73ffd586159c8206bc7fd8d31c42464f1587e87d7e2660b2a7743c97e1",
+          "restored": true,
+          "original": "8,061 words  ·  563 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 90.39999997615814,
+            "total": 582,
+            "maxFrameGap": 93.80000001192093,
+            "frames": 30,
+            "complete": true,
+            "events": 435,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.19999998807907104,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 286.89999997615814,
+              "max": 315.9000000357628
+            },
+            "maxFrameGap": {
+              "median": 24.100000023841858,
+              "max": 34.30000001192093
+            },
+            "frames": {
+              "median": 17,
+              "max": 20
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.19999998807907104,
+              "total": 315.9000000357628,
+              "maxFrameGap": 18.69999998807907,
+              "frames": 20,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 309.69999998807907,
+              "maxFrameGap": 21.80000001192093,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 288.69999998807907,
+              "maxFrameGap": 30.899999976158142,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 275.60000002384186,
+              "maxFrameGap": 29.69999998807907,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 286.89999997615814,
+              "maxFrameGap": 34.30000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 303.69999998807907,
+              "maxFrameGap": 24.100000023841858,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 290.2000000476837,
+              "maxFrameGap": 29.799999952316284,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 285.5,
+              "maxFrameGap": 22.19999998807907,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 268.69999998807907,
+              "maxFrameGap": 27.600000023841858,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 275.9000000357628,
+              "maxFrameGap": 23.399999976158142,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 32000,
+          "sha256": "2df6261d7dbb6d17ba5a26baa1b81e9438772bd602feb8946675692882899ac9",
+          "restored": true,
+          "original": "30,667 words  ·  2,147 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 326.29999989271164,
+            "total": 1157.7999999523163,
+            "maxFrameGap": 339.89999997615814,
+            "frames": 47,
+            "complete": true,
+            "events": 1662,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.40000003576278687,
+              "max": 0.7999999523162842
+            },
+            "total": {
+              "median": 416.80000001192093,
+              "max": 496.69999998807907
+            },
+            "maxFrameGap": {
+              "median": 58.90000003576279,
+              "max": 70.59999996423721
+            },
+            "frames": {
+              "median": 24,
+              "max": 28
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.30000001192092896,
+              "total": 496.69999998807907,
+              "maxFrameGap": 61,
+              "frames": 28,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.40000003576278687,
+              "total": 429.7000000476837,
+              "maxFrameGap": 70.59999996423721,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.7999999523162842,
+              "total": 448.7999999523163,
+              "maxFrameGap": 62.39999997615814,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.5,
+              "total": 416.80000001192093,
+              "maxFrameGap": 59.59999996423721,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.40000003576278687,
+              "total": 409.80000001192093,
+              "maxFrameGap": 69.30000001192093,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.5,
+              "total": 425.5,
+              "maxFrameGap": 53.59999996423721,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.699999988079071,
+              "total": 410.5,
+              "maxFrameGap": 58.90000003576279,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 415.5999999642372,
+              "maxFrameGap": 58.10000002384186,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.7000000476837158,
+              "total": 429.4000000357628,
+              "maxFrameGap": 54.80000001192093,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 385.4000000357628,
+              "maxFrameGap": 48.90000003576279,
+              "frames": 22,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        }
+      ],
+      "variant": "control"
+    },
+    {
+      "browser": "150.0.4078.83",
+      "script": "9dd4eb668a14f08aa4ad27871953efa49e5e937e5147355fcb21fe4e7a845e25",
+      "runtime": "cecdb53c4918da274d661cacc11467199df9126971e2451bb02bbba47fa6ec3f",
+      "errors": [],
+      "requests": 0,
+      "records": [
+        {
+          "words": 129,
+          "sha256": "4723efe34feb187087cdd96e512cadb45b8ecc49bc7b0b60936133030ea10aac",
+          "restored": true,
+          "original": "129 words  ·  8 sentences",
+          "workers": 0,
+          "load": {
+            "sync": 33.30000001192093,
+            "total": 37.30000001192093,
+            "maxFrameGap": 33.80000001192093,
+            "frames": 1,
+            "complete": true,
+            "events": 4,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 2.800000011920929,
+              "max": 4.400000035762787
+            },
+            "total": {
+              "median": 23.80000001192093,
+              "max": 29.900000035762787
+            },
+            "maxFrameGap": {
+              "median": 7.699999988079071,
+              "max": 13.700000047683716
+            },
+            "frames": {
+              "median": 1,
+              "max": 1
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 4.400000035762787,
+              "total": 17.30000001192093,
+              "maxFrameGap": 5,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.199999988079071,
+              "total": 22,
+              "maxFrameGap": 5.800000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.800000011920929,
+              "total": 29.900000035762787,
+              "maxFrameGap": 13.700000047683716,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.800000011920929,
+              "total": 27.100000023841858,
+              "maxFrameGap": 11,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.5,
+              "total": 23.80000001192093,
+              "maxFrameGap": 7.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.300000011920929,
+              "total": 26.599999964237213,
+              "maxFrameGap": 10.300000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.799999952316284,
+              "total": 21.099999964237213,
+              "maxFrameGap": 4.799999952316284,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.600000023841858,
+              "total": 24.5,
+              "maxFrameGap": 8.399999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.600000023841858,
+              "total": 23.30000001192093,
+              "maxFrameGap": 7.399999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.5,
+              "total": 28.400000035762787,
+              "maxFrameGap": 12.300000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 2000,
+          "sha256": "d644518ec5e55a41ec45720c4d24f3b187a76fd97e1e72f4284f93ab39be44b2",
+          "restored": true,
+          "original": "1,913 words  ·  134 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 1,
+            "total": 360.89999997615814,
+            "maxFrameGap": 25.399999976158142,
+            "frames": 23,
+            "complete": true,
+            "events": 108,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.10000002384185791,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 255.39999997615814,
+              "max": 261.60000002384186
+            },
+            "maxFrameGap": {
+              "median": 17.399999976158142,
+              "max": 22.100000023841858
+            },
+            "frames": {
+              "median": 15,
+              "max": 16
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.30000001192092896,
+              "total": 261.60000002384186,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 259.10000002384186,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 254.79999995231628,
+              "maxFrameGap": 17.19999998807907,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 243.89999997615814,
+              "maxFrameGap": 17.599999964237213,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 255.80000001192093,
+              "maxFrameGap": 17.5,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 243.5999999642372,
+              "maxFrameGap": 22.100000023841858,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0,
+              "total": 256.0999999642372,
+              "maxFrameGap": 17.80000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 258.60000002384186,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 255.39999997615814,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 243.39999997615814,
+              "maxFrameGap": 18.100000023841858,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 8409,
+          "sha256": "89507f73ffd586159c8206bc7fd8d31c42464f1587e87d7e2660b2a7743c97e1",
+          "restored": true,
+          "original": "8,061 words  ·  563 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 1.6999999284744263,
+            "total": 476.30000001192093,
+            "maxFrameGap": 21.30000001192093,
+            "frames": 30,
+            "complete": true,
+            "events": 435,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.19999998807907104,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 284.39999997615814,
+              "max": 295.4000000357628
+            },
+            "maxFrameGap": {
+              "median": 25.5,
+              "max": 39.30000001192093
+            },
+            "frames": {
+              "median": 16,
+              "max": 18
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.20000004768371582,
+              "total": 295.4000000357628,
+              "maxFrameGap": 23.5,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 284.69999998807907,
+              "maxFrameGap": 39.30000001192093,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 292.30000001192093,
+              "maxFrameGap": 23,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 292.89999997615814,
+              "maxFrameGap": 28.80000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 284.39999997615814,
+              "maxFrameGap": 29.30000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 291.89999997615814,
+              "maxFrameGap": 20.399999976158142,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 272.39999997615814,
+              "maxFrameGap": 29.400000035762787,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 276.2000000476837,
+              "maxFrameGap": 25.5,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0,
+              "total": 272.0999999642372,
+              "maxFrameGap": 28.400000035762787,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 277.0999999642372,
+              "maxFrameGap": 19.69999998807907,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 32000,
+          "sha256": "2df6261d7dbb6d17ba5a26baa1b81e9438772bd602feb8946675692882899ac9",
+          "restored": true,
+          "original": "30,667 words  ·  2,147 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 7.299999833106995,
+            "total": 904.7999999523163,
+            "maxFrameGap": 78.60000002384186,
+            "frames": 50,
+            "complete": true,
+            "events": 1662,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.6000000238418579,
+              "max": 1.100000023841858
+            },
+            "total": {
+              "median": 402.60000002384186,
+              "max": 479
+            },
+            "maxFrameGap": {
+              "median": 54.5,
+              "max": 67.89999997615814
+            },
+            "frames": {
+              "median": 23,
+              "max": 27
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.6000000238418579,
+              "total": 479,
+              "maxFrameGap": 57.59999996423721,
+              "frames": 27,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.40000003576278687,
+              "total": 401.60000002384186,
+              "maxFrameGap": 55.80000001192093,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.5,
+              "total": 418.19999998807907,
+              "maxFrameGap": 67.89999997615814,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.7999999523162842,
+              "total": 416.89999997615814,
+              "maxFrameGap": 45.5,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.800000011920929,
+              "total": 398.5,
+              "maxFrameGap": 54.40000003576279,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.699999988079071,
+              "total": 402.5,
+              "maxFrameGap": 54.5,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 1.100000023841858,
+              "total": 402.60000002384186,
+              "maxFrameGap": 49.19999998807907,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.6000000238418579,
+              "total": 402.10000002384186,
+              "maxFrameGap": 52,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.5,
+              "total": 433.60000002384186,
+              "maxFrameGap": 62.60000002384186,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.5,
+              "total": 427.60000002384186,
+              "maxFrameGap": 59.299999952316284,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        }
+      ],
+      "variant": "release"
+    },
+    {
+      "browser": "150.0.4078.83",
+      "script": "9dd4eb668a14f08aa4ad27871953efa49e5e937e5147355fcb21fe4e7a845e25",
+      "runtime": "cecdb53c4918da274d661cacc11467199df9126971e2451bb02bbba47fa6ec3f",
+      "errors": [],
+      "requests": 0,
+      "records": [
+        {
+          "words": 129,
+          "sha256": "4723efe34feb187087cdd96e512cadb45b8ecc49bc7b0b60936133030ea10aac",
+          "restored": true,
+          "original": "129 words  ·  8 sentences",
+          "workers": 0,
+          "load": {
+            "sync": 29.200000047683716,
+            "total": 33.30000001192093,
+            "maxFrameGap": 29.600000023841858,
+            "frames": 1,
+            "complete": true,
+            "events": 4,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 2.899999976158142,
+              "max": 4.799999952316284
+            },
+            "total": {
+              "median": 21.19999998807907,
+              "max": 26.19999998807907
+            },
+            "maxFrameGap": {
+              "median": 5.699999988079071,
+              "max": 10.199999988079071
+            },
+            "frames": {
+              "median": 1,
+              "max": 1
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 4.699999988079071,
+              "total": 11.100000023841858,
+              "maxFrameGap": 5.400000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4.599999964237213,
+              "total": 22.19999998807907,
+              "maxFrameGap": 5.899999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.199999988079071,
+              "total": 19.400000035762787,
+              "maxFrameGap": 3.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4.600000023841858,
+              "total": 15.199999988079071,
+              "maxFrameGap": 5.300000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 4.799999952316284,
+              "total": 21.19999998807907,
+              "maxFrameGap": 5.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.899999976158142,
+              "total": 24.69999998807907,
+              "maxFrameGap": 8.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.5,
+              "total": 22.19999998807907,
+              "maxFrameGap": 6,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.699999988079071,
+              "total": 26.19999998807907,
+              "maxFrameGap": 10.199999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.800000011920929,
+              "total": 20.200000047683716,
+              "maxFrameGap": 3.900000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.899999976158142,
+              "total": 25.399999976158142,
+              "maxFrameGap": 9.199999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 2000,
+          "sha256": "d644518ec5e55a41ec45720c4d24f3b187a76fd97e1e72f4284f93ab39be44b2",
+          "restored": true,
+          "original": "1,913 words  ·  134 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 1.0999999642372131,
+            "total": 366.60000002384186,
+            "maxFrameGap": 23.5,
+            "frames": 23,
+            "complete": true,
+            "events": 108,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.10000002384185791,
+              "max": 0.19999998807907104
+            },
+            "total": {
+              "median": 244.19999998807907,
+              "max": 263.9000000357628
+            },
+            "maxFrameGap": {
+              "median": 17.5,
+              "max": 20.599999964237213
+            },
+            "frames": {
+              "median": 14,
+              "max": 16
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.19999998807907104,
+              "total": 263.9000000357628,
+              "maxFrameGap": 17.69999998807907,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 243.9000000357628,
+              "maxFrameGap": 17.69999998807907,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 256.9000000357628,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 244.19999998807907,
+              "maxFrameGap": 20,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 256.69999998807907,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 259.80000001192093,
+              "maxFrameGap": 17.400000035762787,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 256.89999997615814,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 242.19999998807907,
+              "maxFrameGap": 20.599999964237213,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 241.80000001192093,
+              "maxFrameGap": 17.5,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 243.79999995231628,
+              "maxFrameGap": 17.600000023841858,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 8409,
+          "sha256": "89507f73ffd586159c8206bc7fd8d31c42464f1587e87d7e2660b2a7743c97e1",
+          "restored": true,
+          "original": "8,061 words  ·  563 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 1.7999999523162842,
+            "total": 448.10000002384186,
+            "maxFrameGap": 30.600000023841858,
+            "frames": 28,
+            "complete": true,
+            "events": 435,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.30000001192092896,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 292.7999999523163,
+              "max": 302.4000000357628
+            },
+            "maxFrameGap": {
+              "median": 24.69999998807907,
+              "max": 34.5
+            },
+            "frames": {
+              "median": 17,
+              "max": 18
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.19999998807907104,
+              "total": 296.7999999523163,
+              "maxFrameGap": 20.799999952316284,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 295.10000002384186,
+              "maxFrameGap": 33.80000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 302.4000000357628,
+              "maxFrameGap": 18,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 293.19999998807907,
+              "maxFrameGap": 18.600000023841858,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 288.9000000357628,
+              "maxFrameGap": 31.30000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 290.9000000357628,
+              "maxFrameGap": 28.200000047683716,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 289.60000002384186,
+              "maxFrameGap": 27.80000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 292.7999999523163,
+              "maxFrameGap": 34.5,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 295.60000002384186,
+              "maxFrameGap": 24.5,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 287.80000001192093,
+              "maxFrameGap": 24.69999998807907,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 32000,
+          "sha256": "2df6261d7dbb6d17ba5a26baa1b81e9438772bd602feb8946675692882899ac9",
+          "restored": true,
+          "original": "30,667 words  ·  2,147 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 7.699999809265137,
+            "total": 797.8999999761581,
+            "maxFrameGap": 70.30000001192093,
+            "frames": 45,
+            "complete": true,
+            "events": 1662,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.3999999761581421,
+              "max": 0.800000011920929
+            },
+            "total": {
+              "median": 416.69999998807907,
+              "max": 465.80000001192093
+            },
+            "maxFrameGap": {
+              "median": 58.5,
+              "max": 69.5
+            },
+            "frames": {
+              "median": 24,
+              "max": 27
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.30000001192092896,
+              "total": 412.80000001192093,
+              "maxFrameGap": 64.80000001192093,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 416.69999998807907,
+              "maxFrameGap": 60.10000002384186,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.40000003576278687,
+              "total": 433.69999998807907,
+              "maxFrameGap": 54.5,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 387.39999997615814,
+              "maxFrameGap": 58.5,
+              "frames": 22,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.800000011920929,
+              "total": 419.5,
+              "maxFrameGap": 51.60000002384186,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 390.60000002384186,
+              "maxFrameGap": 52.09999996423721,
+              "frames": 22,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 388.19999998807907,
+              "maxFrameGap": 46.90000003576279,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 465.80000001192093,
+              "maxFrameGap": 59.89999997615814,
+              "frames": 27,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.5,
+              "total": 456.5,
+              "maxFrameGap": 64.5,
+              "frames": 26,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.800000011920929,
+              "total": 441.69999998807907,
+              "maxFrameGap": 69.5,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        }
+      ],
+      "variant": "release"
+    },
+    {
+      "browser": "150.0.4078.83",
+      "script": "9dd4eb668a14f08aa4ad27871953efa49e5e937e5147355fcb21fe4e7a845e25",
+      "runtime": "2aba03f5b6d60a4becfa53779d3770a0cab1815765288175315b5e9d444a6990",
+      "errors": [],
+      "requests": 0,
+      "records": [
+        {
+          "words": 129,
+          "sha256": "4723efe34feb187087cdd96e512cadb45b8ecc49bc7b0b60936133030ea10aac",
+          "restored": true,
+          "original": "129 words  ·  8 sentences",
+          "workers": 0,
+          "load": {
+            "sync": 48.5,
+            "total": 152.70000004768372,
+            "maxFrameGap": 49,
+            "frames": 1,
+            "complete": true,
+            "events": 4,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 4,
+              "max": 5.400000035762787
+            },
+            "total": {
+              "median": 20.900000035762787,
+              "max": 24.80000001192093
+            },
+            "maxFrameGap": {
+              "median": 5.800000011920929,
+              "max": 8.800000011920929
+            },
+            "frames": {
+              "median": 1,
+              "max": 1
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 5,
+              "total": 14.099999964237213,
+              "maxFrameGap": 5.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4.699999988079071,
+              "total": 18,
+              "maxFrameGap": 5.5,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 5.400000035762787,
+              "total": 18.5,
+              "maxFrameGap": 6.300000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4,
+              "total": 24.30000001192093,
+              "maxFrameGap": 8.100000023841858,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.099999964237213,
+              "total": 21.30000001192093,
+              "maxFrameGap": 5.800000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.100000023841858,
+              "total": 24.80000001192093,
+              "maxFrameGap": 8.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.900000035762787,
+              "total": 20.900000035762787,
+              "maxFrameGap": 4.900000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4.700000047683716,
+              "total": 23.80000001192093,
+              "maxFrameGap": 7.800000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 4.5,
+              "total": 17.5,
+              "maxFrameGap": 5.200000047683716,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.100000023841858,
+              "total": 24.80000001192093,
+              "maxFrameGap": 8.800000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 2000,
+          "sha256": "d644518ec5e55a41ec45720c4d24f3b187a76fd97e1e72f4284f93ab39be44b2",
+          "restored": true,
+          "original": "1,913 words  ·  134 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 21.299999952316284,
+            "total": 375,
+            "maxFrameGap": 22.399999976158142,
+            "frames": 23,
+            "complete": true,
+            "events": 108,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.09999996423721313,
+              "max": 0.2999999523162842
+            },
+            "total": {
+              "median": 254.19999998807907,
+              "max": 259.9000000357628
+            },
+            "maxFrameGap": {
+              "median": 17.599999964237213,
+              "max": 22.80000001192093
+            },
+            "frames": {
+              "median": 15,
+              "max": 15
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.09999996423721313,
+              "total": 254.19999998807907,
+              "maxFrameGap": 22.80000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 244.60000002384186,
+              "maxFrameGap": 18.69999998807907,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 254.19999998807907,
+              "maxFrameGap": 17.400000035762787,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 259.39999997615814,
+              "maxFrameGap": 17.5,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.2999999523162842,
+              "total": 251,
+              "maxFrameGap": 17.80000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 259.5,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 257.5,
+              "maxFrameGap": 17.400000035762787,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 244.10000002384186,
+              "maxFrameGap": 17.899999976158142,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 240.39999997615814,
+              "maxFrameGap": 19.80000001192093,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 259.9000000357628,
+              "maxFrameGap": 17.599999964237213,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 8409,
+          "sha256": "89507f73ffd586159c8206bc7fd8d31c42464f1587e87d7e2660b2a7743c97e1",
+          "restored": true,
+          "original": "8,061 words  ·  563 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 58.69999998807907,
+            "total": 499.39999997615814,
+            "maxFrameGap": 62.39999997615814,
+            "frames": 28,
+            "complete": true,
+            "events": 435,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.19999998807907104,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 290.19999998807907,
+              "max": 308.89999997615814
+            },
+            "maxFrameGap": {
+              "median": 23.799999952316284,
+              "max": 39.89999997615814
+            },
+            "frames": {
+              "median": 18,
+              "max": 18
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.19999998807907104,
+              "total": 287.10000002384186,
+              "maxFrameGap": 28,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 293.89999997615814,
+              "maxFrameGap": 18.900000035762787,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 308.89999997615814,
+              "maxFrameGap": 39.80000001192093,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 305.5,
+              "maxFrameGap": 39.89999997615814,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 305.69999998807907,
+              "maxFrameGap": 21.399999976158142,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 290.19999998807907,
+              "maxFrameGap": 23.799999952316284,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 271.69999998807907,
+              "maxFrameGap": 30.200000047683716,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 302.39999997615814,
+              "maxFrameGap": 20.30000001192093,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 287.80000001192093,
+              "maxFrameGap": 19.19999998807907,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 289.80000001192093,
+              "maxFrameGap": 27.399999976158142,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 32000,
+          "sha256": "2df6261d7dbb6d17ba5a26baa1b81e9438772bd602feb8946675692882899ac9",
+          "restored": true,
+          "original": "30,667 words  ·  2,147 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 295.99999952316284,
+            "total": 1057.5999999642372,
+            "maxFrameGap": 306.5999999642372,
+            "frames": 43,
+            "complete": true,
+            "events": 1662,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.3999999761581421,
+              "max": 0.699999988079071
+            },
+            "total": {
+              "median": 419.89999997615814,
+              "max": 464.2999999523163
+            },
+            "maxFrameGap": {
+              "median": 55.90000003576279,
+              "max": 70.89999997615814
+            },
+            "frames": {
+              "median": 24,
+              "max": 28
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.3999999761581421,
+              "total": 464.2999999523163,
+              "maxFrameGap": 50.19999998807907,
+              "frames": 28,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 427,
+              "maxFrameGap": 70.89999997615814,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 407.2999999523163,
+              "maxFrameGap": 41.89999997615814,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 404.5,
+              "maxFrameGap": 58.40000003576279,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.2999999523162842,
+              "total": 419.89999997615814,
+              "maxFrameGap": 69.60000002384186,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.699999988079071,
+              "total": 459.5,
+              "maxFrameGap": 61.19999998807907,
+              "frames": 26,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.6000000238418579,
+              "total": 433.39999997615814,
+              "maxFrameGap": 55.90000003576279,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 403.80000001192093,
+              "maxFrameGap": 49.5,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.2999999523162842,
+              "total": 432.5,
+              "maxFrameGap": 57.40000003576279,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 411.80000001192093,
+              "maxFrameGap": 49.19999998807907,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        }
+      ],
+      "variant": "control"
+    },
+    {
+      "browser": "150.0.4078.83",
+      "script": "9dd4eb668a14f08aa4ad27871953efa49e5e937e5147355fcb21fe4e7a845e25",
+      "runtime": "cecdb53c4918da274d661cacc11467199df9126971e2451bb02bbba47fa6ec3f",
+      "errors": [],
+      "requests": 0,
+      "records": [
+        {
+          "words": 129,
+          "sha256": "4723efe34feb187087cdd96e512cadb45b8ecc49bc7b0b60936133030ea10aac",
+          "restored": true,
+          "original": "129 words  ·  8 sentences",
+          "workers": 0,
+          "load": {
+            "sync": 33.200000047683716,
+            "total": 138.60000002384186,
+            "maxFrameGap": 33.80000001192093,
+            "frames": 1,
+            "complete": true,
+            "events": 4,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 2.899999976158142,
+              "max": 4.399999976158142
+            },
+            "total": {
+              "median": 25.30000001192093,
+              "max": 27
+            },
+            "maxFrameGap": {
+              "median": 9.199999988079071,
+              "max": 10.900000035762787
+            },
+            "frames": {
+              "median": 1,
+              "max": 1
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 3.699999988079071,
+              "total": 22.80000001192093,
+              "maxFrameGap": 6.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3,
+              "total": 26.19999998807907,
+              "maxFrameGap": 10.199999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.5,
+              "total": 26.19999998807907,
+              "maxFrameGap": 10.300000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4.399999976158142,
+              "total": 25.30000001192093,
+              "maxFrameGap": 9.199999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3,
+              "total": 22.899999976158142,
+              "maxFrameGap": 6.899999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.600000023841858,
+              "total": 27,
+              "maxFrameGap": 10.900000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.5,
+              "total": 23.700000047683716,
+              "maxFrameGap": 7.700000047683716,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.5,
+              "total": 26.69999998807907,
+              "maxFrameGap": 10.399999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.899999976158142,
+              "total": 24.30000001192093,
+              "maxFrameGap": 8.199999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.899999976158142,
+              "total": 27,
+              "maxFrameGap": 10.599999964237213,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 2000,
+          "sha256": "d644518ec5e55a41ec45720c4d24f3b187a76fd97e1e72f4284f93ab39be44b2",
+          "restored": true,
+          "original": "1,913 words  ·  134 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 1.399999976158142,
+            "total": 350.30000001192093,
+            "maxFrameGap": 19.599999964237213,
+            "frames": 22,
+            "complete": true,
+            "events": 108,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.10000002384185791,
+              "max": 0.20000004768371582
+            },
+            "total": {
+              "median": 243.4000000357628,
+              "max": 267.80000001192093
+            },
+            "maxFrameGap": {
+              "median": 19.100000023841858,
+              "max": 21.400000035762787
+            },
+            "frames": {
+              "median": 14,
+              "max": 16
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.19999998807907104,
+              "total": 267.80000001192093,
+              "maxFrameGap": 18.5,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 255.9000000357628,
+              "maxFrameGap": 19.30000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 255.4000000357628,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 242.5,
+              "maxFrameGap": 21.400000035762787,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 240,
+              "maxFrameGap": 20.899999976158142,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0,
+              "total": 243.60000002384186,
+              "maxFrameGap": 17.5,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 255.69999998807907,
+              "maxFrameGap": 19.5,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 243.30000001192093,
+              "maxFrameGap": 19.100000023841858,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 241.69999998807907,
+              "maxFrameGap": 17.5,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 243.4000000357628,
+              "maxFrameGap": 19.30000001192093,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 8409,
+          "sha256": "89507f73ffd586159c8206bc7fd8d31c42464f1587e87d7e2660b2a7743c97e1",
+          "restored": true,
+          "original": "8,061 words  ·  563 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 2.4999999403953552,
+            "total": 490.2000000476837,
+            "maxFrameGap": 34.10000002384186,
+            "frames": 30,
+            "complete": true,
+            "events": 435,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.19999998807907104,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 300.0999999642372,
+              "max": 308.89999997615814
+            },
+            "maxFrameGap": {
+              "median": 22.099999964237213,
+              "max": 38.39999997615814
+            },
+            "frames": {
+              "median": 18,
+              "max": 19
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.20000004768371582,
+              "total": 308.30000001192093,
+              "maxFrameGap": 18.30000001192093,
+              "frames": 19,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 308.89999997615814,
+              "maxFrameGap": 19.899999976158142,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 288.0999999642372,
+              "maxFrameGap": 22.099999964237213,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 291.7999999523163,
+              "maxFrameGap": 20.400000035762787,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 287.30000001192093,
+              "maxFrameGap": 30.19999998807907,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 308.0999999642372,
+              "maxFrameGap": 27.5,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 299.89999997615814,
+              "maxFrameGap": 38.39999997615814,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 300.0999999642372,
+              "maxFrameGap": 18.899999976158142,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 301.60000002384186,
+              "maxFrameGap": 30.099999964237213,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 307.10000002384186,
+              "maxFrameGap": 24.5,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 32000,
+          "sha256": "2df6261d7dbb6d17ba5a26baa1b81e9438772bd602feb8946675692882899ac9",
+          "restored": true,
+          "original": "30,667 words  ·  2,147 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 7.900000154972076,
+            "total": 761.8000000119209,
+            "maxFrameGap": 60.39999997615814,
+            "frames": 43,
+            "complete": true,
+            "events": 1662,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.40000003576278687,
+              "max": 1
+            },
+            "total": {
+              "median": 445.2999999523163,
+              "max": 505.69999998807907
+            },
+            "maxFrameGap": {
+              "median": 67.89999997615814,
+              "max": 86.30000001192093
+            },
+            "frames": {
+              "median": 25,
+              "max": 27
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.40000003576278687,
+              "total": 458.2000000476837,
+              "maxFrameGap": 54.700000047683716,
+              "frames": 26,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 1,
+              "total": 475.69999998807907,
+              "maxFrameGap": 78,
+              "frames": 26,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.6000000238418579,
+              "total": 505.69999998807907,
+              "maxFrameGap": 86.30000001192093,
+              "frames": 27,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.800000011920929,
+              "total": 470.10000002384186,
+              "maxFrameGap": 67.89999997615814,
+              "frames": 27,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.6000000238418579,
+              "total": 433,
+              "maxFrameGap": 62.5,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 445.2999999523163,
+              "maxFrameGap": 69.09999996423721,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.40000003576278687,
+              "total": 434.5,
+              "maxFrameGap": 64.89999997615814,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.40000003576278687,
+              "total": 459.19999998807907,
+              "maxFrameGap": 72.30000001192093,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.699999988079071,
+              "total": 420.89999997615814,
+              "maxFrameGap": 72.89999997615814,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.40000003576278687,
+              "total": 405,
+              "maxFrameGap": 56,
+              "frames": 22,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        }
+      ],
+      "variant": "release"
+    },
+    {
+      "browser": "150.0.4078.83",
+      "script": "9dd4eb668a14f08aa4ad27871953efa49e5e937e5147355fcb21fe4e7a845e25",
+      "runtime": "2aba03f5b6d60a4becfa53779d3770a0cab1815765288175315b5e9d444a6990",
+      "errors": [],
+      "requests": 0,
+      "records": [
+        {
+          "words": 129,
+          "sha256": "4723efe34feb187087cdd96e512cadb45b8ecc49bc7b0b60936133030ea10aac",
+          "restored": true,
+          "original": "129 words  ·  8 sentences",
+          "workers": 0,
+          "load": {
+            "sync": 47.09999996423721,
+            "total": 51.30000001192093,
+            "maxFrameGap": 47.5,
+            "frames": 1,
+            "complete": true,
+            "events": 4,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 2.899999976158142,
+              "max": 5
+            },
+            "total": {
+              "median": 23.30000001192093,
+              "max": 27
+            },
+            "maxFrameGap": {
+              "median": 7.400000035762787,
+              "max": 11.099999964237213
+            },
+            "frames": {
+              "median": 1,
+              "max": 1
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 4.299999952316284,
+              "total": 7.699999988079071,
+              "maxFrameGap": 4.899999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 5,
+              "total": 21.69999998807907,
+              "maxFrameGap": 5.800000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.900000035762787,
+              "total": 17.5,
+              "maxFrameGap": 4.600000023841858,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.5,
+              "total": 27,
+              "maxFrameGap": 10.899999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.899999976158142,
+              "total": 24,
+              "maxFrameGap": 8.099999964237213,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.400000035762787,
+              "total": 26,
+              "maxFrameGap": 9.900000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.900000035762787,
+              "total": 23.30000001192093,
+              "maxFrameGap": 7.400000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4,
+              "total": 27,
+              "maxFrameGap": 11.099999964237213,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.699999988079071,
+              "total": 21.299999952316284,
+              "maxFrameGap": 5.199999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.400000035762787,
+              "total": 26.400000035762787,
+              "maxFrameGap": 10.200000047683716,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 2000,
+          "sha256": "d644518ec5e55a41ec45720c4d24f3b187a76fd97e1e72f4284f93ab39be44b2",
+          "restored": true,
+          "original": "1,913 words  ·  134 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 20.69999998807907,
+            "total": 376.5,
+            "maxFrameGap": 21.80000001192093,
+            "frames": 23,
+            "complete": true,
+            "events": 108,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.10000002384185791,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 251.30000001192093,
+              "max": 257.69999998807907
+            },
+            "maxFrameGap": {
+              "median": 17.400000035762787,
+              "max": 21.80000001192093
+            },
+            "frames": {
+              "median": 15,
+              "max": 15
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.09999996423721313,
+              "total": 251.30000001192093,
+              "maxFrameGap": 21.80000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 243.30000001192093,
+              "maxFrameGap": 17.400000035762787,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 257.69999998807907,
+              "maxFrameGap": 17.200000047683716,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 243.39999997615814,
+              "maxFrameGap": 17.69999998807907,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0,
+              "total": 256.5,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 257.39999997615814,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 253.69999998807907,
+              "maxFrameGap": 18.19999998807907,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 256.80000001192093,
+              "maxFrameGap": 20.899999976158142,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 246.4000000357628,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 243.60000002384186,
+              "maxFrameGap": 19.600000023841858,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 8409,
+          "sha256": "89507f73ffd586159c8206bc7fd8d31c42464f1587e87d7e2660b2a7743c97e1",
+          "restored": true,
+          "original": "8,061 words  ·  563 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 78.80000007152557,
+            "total": 549.3999999761581,
+            "maxFrameGap": 83.89999997615814,
+            "frames": 29,
+            "complete": true,
+            "events": 435,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.10000002384185791,
+              "max": 0.20000004768371582
+            },
+            "total": {
+              "median": 288.69999998807907,
+              "max": 302.9000000357628
+            },
+            "maxFrameGap": {
+              "median": 28.30000001192093,
+              "max": 36.59999996423721
+            },
+            "frames": {
+              "median": 17,
+              "max": 19
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.10000002384185791,
+              "total": 302.9000000357628,
+              "maxFrameGap": 28.099999964237213,
+              "frames": 19,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 293.30000001192093,
+              "maxFrameGap": 32.799999952316284,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 293,
+              "maxFrameGap": 36.59999996423721,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 287.2999999523163,
+              "maxFrameGap": 20.69999998807907,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 289.5,
+              "maxFrameGap": 30.599999964237213,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 292.19999998807907,
+              "maxFrameGap": 26.30000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 286.4000000357628,
+              "maxFrameGap": 28.30000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 274.10000002384186,
+              "maxFrameGap": 30.899999976158142,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 288.69999998807907,
+              "maxFrameGap": 25.899999976158142,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 276.2000000476837,
+              "maxFrameGap": 31.5,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 32000,
+          "sha256": "2df6261d7dbb6d17ba5a26baa1b81e9438772bd602feb8946675692882899ac9",
+          "restored": true,
+          "original": "30,667 words  ·  2,147 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 405.1999998688698,
+            "total": 1410.8999999761581,
+            "maxFrameGap": 419.19999998807907,
+            "frames": 57,
+            "complete": true,
+            "events": 1662,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.40000003576278687,
+              "max": 0.6000000238418579
+            },
+            "total": {
+              "median": 438.0999999642372,
+              "max": 476.19999998807907
+            },
+            "maxFrameGap": {
+              "median": 68.39999997615814,
+              "max": 79.10000002384186
+            },
+            "frames": {
+              "median": 24,
+              "max": 27
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.2999999523162842,
+              "total": 469.89999997615814,
+              "maxFrameGap": 75.30000001192093,
+              "frames": 27,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.40000003576278687,
+              "total": 457.5,
+              "maxFrameGap": 79.10000002384186,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 446,
+              "maxFrameGap": 54.30000001192093,
+              "frames": 26,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.2999999523162842,
+              "total": 476.19999998807907,
+              "maxFrameGap": 69.69999998807907,
+              "frames": 27,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.6000000238418579,
+              "total": 418.30000001192093,
+              "maxFrameGap": 51.30000001192093,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.5999999642372131,
+              "total": 435.39999997615814,
+              "maxFrameGap": 62.59999996423721,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.5,
+              "total": 456.19999998807907,
+              "maxFrameGap": 68.39999997615814,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 422.5,
+              "maxFrameGap": 74.20000004768372,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.5999999642372131,
+              "total": 438.0999999642372,
+              "maxFrameGap": 76.39999997615814,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.5,
+              "total": 416.9000000357628,
+              "maxFrameGap": 57.5,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        }
+      ],
+      "variant": "control"
+    },
+    {
+      "browser": "150.0.4078.83",
+      "script": "9dd4eb668a14f08aa4ad27871953efa49e5e937e5147355fcb21fe4e7a845e25",
+      "runtime": "2aba03f5b6d60a4becfa53779d3770a0cab1815765288175315b5e9d444a6990",
+      "errors": [],
+      "requests": 0,
+      "records": [
+        {
+          "words": 129,
+          "sha256": "4723efe34feb187087cdd96e512cadb45b8ecc49bc7b0b60936133030ea10aac",
+          "restored": true,
+          "original": "129 words  ·  8 sentences",
+          "workers": 0,
+          "load": {
+            "sync": 48.89999997615814,
+            "total": 147.89999997615814,
+            "maxFrameGap": 49.30000001192093,
+            "frames": 1,
+            "complete": true,
+            "events": 4,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 3.5,
+              "max": 6.199999988079071
+            },
+            "total": {
+              "median": 20.400000035762787,
+              "max": 25
+            },
+            "maxFrameGap": {
+              "median": 5.300000011920929,
+              "max": 8.800000011920929
+            },
+            "frames": {
+              "median": 1,
+              "max": 1
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 6.199999988079071,
+              "total": 8,
+              "maxFrameGap": 7,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4.5,
+              "total": 6.5,
+              "maxFrameGap": 5.300000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 4.199999988079071,
+              "total": 17.100000023841858,
+              "maxFrameGap": 4.800000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.899999976158142,
+              "total": 25,
+              "maxFrameGap": 8.800000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.300000011920929,
+              "total": 20.400000035762787,
+              "maxFrameGap": 4.200000047683716,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.5,
+              "total": 23.80000001192093,
+              "maxFrameGap": 7.599999964237213,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.899999976158142,
+              "total": 20.099999964237213,
+              "maxFrameGap": 4.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 4.199999988079071,
+              "total": 24,
+              "maxFrameGap": 8.300000011920929,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.300000011920929,
+              "total": 21,
+              "maxFrameGap": 5,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.299999952316284,
+              "total": 24.299999952316284,
+              "maxFrameGap": 8.099999964237213,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 2000,
+          "sha256": "d644518ec5e55a41ec45720c4d24f3b187a76fd97e1e72f4284f93ab39be44b2",
+          "restored": true,
+          "original": "1,913 words  ·  134 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 27.899999976158142,
+            "total": 420.69999998807907,
+            "maxFrameGap": 29.599999964237213,
+            "frames": 25,
+            "complete": true,
+            "events": 108,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.19999998807907104,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 257.30000001192093,
+              "max": 264.5
+            },
+            "maxFrameGap": {
+              "median": 17.400000035762787,
+              "max": 25.600000023841858
+            },
+            "frames": {
+              "median": 15,
+              "max": 16
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.19999998807907104,
+              "total": 264.5,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 258.39999997615814,
+              "maxFrameGap": 17.5,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 254.60000002384186,
+              "maxFrameGap": 17.400000035762787,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 259,
+              "maxFrameGap": 20,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 249.80000001192093,
+              "maxFrameGap": 25.600000023841858,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 257.30000001192093,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 254.5,
+              "maxFrameGap": 19.600000023841858,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 258,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 253.19999998807907,
+              "maxFrameGap": 21.600000023841858,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 258.89999997615814,
+              "maxFrameGap": 17.200000047683716,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 8409,
+          "sha256": "89507f73ffd586159c8206bc7fd8d31c42464f1587e87d7e2660b2a7743c97e1",
+          "restored": true,
+          "original": "8,061 words  ·  563 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 81.20000010728836,
+            "total": 559.5,
+            "maxFrameGap": 85.09999996423721,
+            "frames": 30,
+            "complete": true,
+            "events": 435,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.10000002384185791,
+              "max": 0.20000004768371582
+            },
+            "total": {
+              "median": 277.0999999642372,
+              "max": 313
+            },
+            "maxFrameGap": {
+              "median": 28.299999952316284,
+              "max": 33.39999997615814
+            },
+            "frames": {
+              "median": 16,
+              "max": 19
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.10000002384185791,
+              "total": 313,
+              "maxFrameGap": 28.5,
+              "frames": 19,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 291.80000001192093,
+              "maxFrameGap": 30.80000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 287.2000000476837,
+              "maxFrameGap": 30.5,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 275.30000001192093,
+              "maxFrameGap": 28.100000023841858,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 287.80000001192093,
+              "maxFrameGap": 26.80000001192093,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 277.0999999642372,
+              "maxFrameGap": 33.39999997615814,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 287.7999999523163,
+              "maxFrameGap": 19.69999998807907,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.09999996423721313,
+              "total": 276.5,
+              "maxFrameGap": 29.600000023841858,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 270.10000002384186,
+              "maxFrameGap": 27.599999964237213,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 276.39999997615814,
+              "maxFrameGap": 28.299999952316284,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 32000,
+          "sha256": "2df6261d7dbb6d17ba5a26baa1b81e9438772bd602feb8946675692882899ac9",
+          "restored": true,
+          "original": "30,667 words  ·  2,147 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 376,
+            "total": 1238,
+            "maxFrameGap": 388.69999998807907,
+            "frames": 49,
+            "complete": true,
+            "events": 1662,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.40000003576278687,
+              "max": 0.8999999761581421
+            },
+            "total": {
+              "median": 431.9000000357628,
+              "max": 559.9000000357628
+            },
+            "maxFrameGap": {
+              "median": 64.10000002384186,
+              "max": 92.69999998807907
+            },
+            "frames": {
+              "median": 25,
+              "max": 31
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.20000004768371582,
+              "total": 477.2000000476837,
+              "maxFrameGap": 74.19999998807907,
+              "frames": 27,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.40000003576278687,
+              "total": 554.4000000357628,
+              "maxFrameGap": 92.69999998807907,
+              "frames": 30,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.5,
+              "total": 559.9000000357628,
+              "maxFrameGap": 79.39999997615814,
+              "frames": 31,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.8999999761581421,
+              "total": 461,
+              "maxFrameGap": 64.10000002384186,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 429.9000000357628,
+              "maxFrameGap": 57.59999996423721,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.5,
+              "total": 431.9000000357628,
+              "maxFrameGap": 65.80000001192093,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 413.80000001192093,
+              "maxFrameGap": 57.5,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 420.69999998807907,
+              "maxFrameGap": 51.09999996423721,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.5999999642372131,
+              "total": 418.5,
+              "maxFrameGap": 51.59999996423721,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.5,
+              "total": 476,
+              "maxFrameGap": 70.5,
+              "frames": 26,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        }
+      ],
+      "variant": "control"
+    },
+    {
+      "browser": "150.0.4078.83",
+      "script": "9dd4eb668a14f08aa4ad27871953efa49e5e937e5147355fcb21fe4e7a845e25",
+      "runtime": "cecdb53c4918da274d661cacc11467199df9126971e2451bb02bbba47fa6ec3f",
+      "errors": [],
+      "requests": 0,
+      "records": [
+        {
+          "words": 129,
+          "sha256": "4723efe34feb187087cdd96e512cadb45b8ecc49bc7b0b60936133030ea10aac",
+          "restored": true,
+          "original": "129 words  ·  8 sentences",
+          "workers": 0,
+          "load": {
+            "sync": 36.19999998807907,
+            "total": 41.69999998807907,
+            "maxFrameGap": 36.89999997615814,
+            "frames": 1,
+            "complete": true,
+            "events": 4,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 3,
+              "max": 4.599999964237213
+            },
+            "total": {
+              "median": 22.599999964237213,
+              "max": 27.299999952316284
+            },
+            "maxFrameGap": {
+              "median": 6.399999976158142,
+              "max": 11.199999988079071
+            },
+            "frames": {
+              "median": 1,
+              "max": 1
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 4.599999964237213,
+              "total": 18.30000001192093,
+              "maxFrameGap": 5,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3,
+              "total": 22,
+              "maxFrameGap": 6,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.199999988079071,
+              "total": 20.5,
+              "maxFrameGap": 4.299999952316284,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.300000011920929,
+              "total": 25.5,
+              "maxFrameGap": 9.399999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 3.300000011920929,
+              "total": 23.600000023841858,
+              "maxFrameGap": 7.600000023841858,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3,
+              "total": 26.899999976158142,
+              "maxFrameGap": 10.699999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.899999976158142,
+              "total": 22.599999964237213,
+              "maxFrameGap": 6.399999976158142,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 3.099999964237213,
+              "total": 27.299999952316284,
+              "maxFrameGap": 11.199999988079071,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 2.800000011920929,
+              "total": 20.5,
+              "maxFrameGap": 4.400000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 2.800000011920929,
+              "total": 26.5,
+              "maxFrameGap": 10.400000035762787,
+              "frames": 1,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 2000,
+          "sha256": "d644518ec5e55a41ec45720c4d24f3b187a76fd97e1e72f4284f93ab39be44b2",
+          "restored": true,
+          "original": "1,913 words  ·  134 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 0.7999999523162842,
+            "total": 384.10000002384186,
+            "maxFrameGap": 23.80000001192093,
+            "frames": 24,
+            "complete": true,
+            "events": 108,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.10000002384185791,
+              "max": 0.30000001192092896
+            },
+            "total": {
+              "median": 244.80000001192093,
+              "max": 265
+            },
+            "maxFrameGap": {
+              "median": 17.399999976158142,
+              "max": 22
+            },
+            "frames": {
+              "median": 14,
+              "max": 16
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.30000001192092896,
+              "total": 265,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0,
+              "total": 243.19999998807907,
+              "maxFrameGap": 20.399999976158142,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0,
+              "total": 255.60000002384186,
+              "maxFrameGap": 17.19999998807907,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 243.60000002384186,
+              "maxFrameGap": 19.5,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0,
+              "total": 252.80000001192093,
+              "maxFrameGap": 17.19999998807907,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 244.5,
+              "maxFrameGap": 17.30000001192093,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 256.60000002384186,
+              "maxFrameGap": 17.399999976158142,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 244.80000001192093,
+              "maxFrameGap": 17.600000023841858,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 237.89999997615814,
+              "maxFrameGap": 22,
+              "frames": 14,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.20000004768371582,
+              "total": 258.60000002384186,
+              "maxFrameGap": 17.299999952316284,
+              "frames": 15,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 8409,
+          "sha256": "89507f73ffd586159c8206bc7fd8d31c42464f1587e87d7e2660b2a7743c97e1",
+          "restored": true,
+          "original": "8,061 words  ·  563 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 2.7000001072883606,
+            "total": 459.69999998807907,
+            "maxFrameGap": 33.19999998807907,
+            "frames": 28,
+            "complete": true,
+            "events": 435,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.19999998807907104,
+              "max": 0.3999999761581421
+            },
+            "total": {
+              "median": 279.89999997615814,
+              "max": 292.5
+            },
+            "maxFrameGap": {
+              "median": 27.399999976158142,
+              "max": 36
+            },
+            "frames": {
+              "median": 16,
+              "max": 18
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.3999999761581421,
+              "total": 289.5,
+              "maxFrameGap": 27.399999976158142,
+              "frames": 18,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0,
+              "total": 276.9000000357628,
+              "maxFrameGap": 31.100000023841858,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 272.2000000476837,
+              "maxFrameGap": 24,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 276.19999998807907,
+              "maxFrameGap": 27.899999976158142,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 292.5,
+              "maxFrameGap": 36,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 271.5,
+              "maxFrameGap": 31.399999976158142,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.10000002384185791,
+              "total": 279.89999997615814,
+              "maxFrameGap": 22.600000023841858,
+              "frames": 16,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 292.5,
+              "maxFrameGap": 18.399999976158142,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 288.19999998807907,
+              "maxFrameGap": 26.399999976158142,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 292,
+              "maxFrameGap": 30.19999998807907,
+              "frames": 17,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        },
+        {
+          "words": 32000,
+          "sha256": "2df6261d7dbb6d17ba5a26baa1b81e9438772bd602feb8946675692882899ac9",
+          "restored": true,
+          "original": "30,667 words  ·  2,147 sentences",
+          "workers": 2,
+          "load": {
+            "sync": 4.600000023841858,
+            "total": 721.5,
+            "maxFrameGap": 77.89999997615814,
+            "frames": 40,
+            "complete": true,
+            "events": 1662,
+            "changed": 1,
+            "input": "insertText"
+          },
+          "values": {
+            "sync": {
+              "median": 0.3999999761581421,
+              "max": 0.6000000238418579
+            },
+            "total": {
+              "median": 411.5999999642372,
+              "max": 446.30000001192093
+            },
+            "maxFrameGap": {
+              "median": 54.69999998807907,
+              "max": 63.19999998807907
+            },
+            "frames": {
+              "median": 24,
+              "max": 25
+            },
+            "events": {
+              "median": 1,
+              "max": 1
+            }
+          },
+          "edits": [
+            {
+              "sync": 0.3999999761581421,
+              "total": 421.80000001192093,
+              "maxFrameGap": 62.30000001192093,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 414.5,
+              "maxFrameGap": 54.39999997615814,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.5999999642372131,
+              "total": 411.5,
+              "maxFrameGap": 47.700000047683716,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 428.80000001192093,
+              "maxFrameGap": 63.19999998807907,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 414.80000001192093,
+              "maxFrameGap": 57,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.30000001192092896,
+              "total": 405.30000001192093,
+              "maxFrameGap": 56.200000047683716,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 404.30000001192093,
+              "maxFrameGap": 52.10000002384186,
+              "frames": 23,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.6000000238418579,
+              "total": 446.30000001192093,
+              "maxFrameGap": 61.80000001192093,
+              "frames": 25,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            },
+            {
+              "sync": 0.3999999761581421,
+              "total": 411.5999999642372,
+              "maxFrameGap": 54.30000001192093,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "insertText"
+            },
+            {
+              "sync": 0.19999998807907104,
+              "total": 411.19999998807907,
+              "maxFrameGap": 54.69999998807907,
+              "frames": 24,
+              "complete": true,
+              "events": 1,
+              "changed": 1,
+              "input": "deleteWordBackward"
+            }
+          ]
+        }
+      ],
+      "variant": "release"
+    }
+  ]
+}

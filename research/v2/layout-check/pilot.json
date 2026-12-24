@@ -1,0 +1,123 @@
+{
+  "methods": {
+    "research/v2/layout_input.py": "c84e9c571da099dd98218ed25f2c3a33f9ab92661237b6f2393c57ee97f56a27",
+    "research/v2/layout-panels.cjs": "b21da26c8d98486f6acf25f18fbdaa575e5ece0121742b644dc578ec9663266f",
+    "lib/structure.js": "7a640b31dda3efe89f6d425c42ad52b5b7b85276060ff8b993b96aea0f14e99b",
+    "lib/prose.js": "c2a86aedbbf30340e7237a8423d304deeb5be38344779509881cc98364dae9c5",
+    "lib/signals.js": "39ac0f41872c19e39748d2f21359de63b6eca1c5aab57f9899092d74096c40df"
+  },
+  "diagnostics": {
+    "wrap": {
+      "seen": 1043,
+      "transformed": 1043,
+      "missing": 0,
+      "input": 1,
+      "terms": 1,
+      "n": 1,
+      "breaks": 5,
+      "cites": 2,
+      "eq": 0,
+      "role": 0,
+      "ref": 0,
+      "skip": 7
+    },
+    "emphasis": {
+      "seen": 1043,
+      "transformed": 997,
+      "missing": 46,
+      "input": 10,
+      "terms": 0,
+      "n": 0,
+      "breaks": 997,
+      "cites": 0,
+      "eq": 0,
+      "role": 0,
+      "ref": 0
+    },
+    "link": {
+      "seen": 1043,
+      "transformed": 1043,
+      "missing": 0,
+      "input": 1040,
+      "terms": 1040,
+      "n": 1040,
+      "breaks": 1040,
+      "cites": 0,
+      "eq": 0,
+      "role": 0,
+      "ref": 0,
+      "skip": 3
+    },
+    "color": {
+      "seen": 1043,
+      "transformed": 1043,
+      "missing": 0,
+      "input": 1043,
+      "terms": 1043,
+      "n": 1043,
+      "breaks": 1043,
+      "cites": 0,
+      "eq": 0,
+      "role": 0,
+      "ref": 0
+    },
+    "cite": {
+      "seen": 1043,
+      "transformed": 1043,
+      "missing": 0,
+      "input": 1043,
+      "terms": 0,
+      "n": 0,
+      "breaks": 76,
+      "cites": 1043,
+      "eq": 0,
+      "role": 0,
+      "ref": 0
+    },
+    "citeOption": {
+      "seen": 1043,
+      "transformed": 1043,
+      "missing": 0,
+      "input": 1043,
+      "terms": 0,
+      "n": 0,
+      "breaks": 76,
+      "cites": 1043,
+      "eq": 0,
+      "role": 0,
+      "ref": 0
+    },
+    "math": {
+      "seen": 1043,
+      "transformed": 1043,
+      "missing": 0,
+      "input": 1043,
+      "terms": 0,
+      "n": 0,
+      "breaks": 76,
+      "cites": 0,
+      "eq": 1043,
+      "role": 0,
+      "ref": 0
+    },
+    "mathWrap": {
+      "seen": 1043,
+      "transformed": 1043,
+      "missing": 0,
+      "input": 1043,
+      "terms": 0,
+      "n": 0,
+      "breaks": 76,
+      "cites": 0,
+      "eq": 1043,
+      "role": 0,
+      "ref": 0
+    }
+  },
+  "skips": {
+    "abstract/syntax": 119,
+    "introduction/syntax": 53,
+    "figure/syntax": 62
+  },
+  "sample": "a2f8d5d38487e6d377f585cf3730fe0dc56cd86bae81ff29e7e7355c6a371f3d"
+}

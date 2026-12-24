@@ -1,0 +1,70 @@
+{
+  "schema": "paper-lens-whole-replay/1",
+  "fields": 8000,
+  "counts": {
+    "quick": {
+      "inputs": 8000,
+      "budgets": {
+        "p05": {
+          "evaluated": 21176,
+          "above": 1039,
+          "words": 2431764,
+          "highlighted": 127740,
+          "introEligible": 5354
+        },
+        "p01": {
+          "evaluated": 21176,
+          "above": 310,
+          "words": 2431764,
+          "highlighted": 37286,
+          "introEligible": 5354
+        }
+      }
+    },
+    "desklib": {
+      "inputs": 7969,
+      "budgets": {
+        "p05": {
+          "evaluated": 21175,
+          "above": 5150,
+          "words": 2431618,
+          "highlighted": 589529,
+          "introEligible": 5354
+        },
+        "p01": {
+          "evaluated": 21175,
+          "above": 2325,
+          "words": 2431618,
+          "highlighted": 271654,
+          "introEligible": 5354
+        }
+      }
+    },
+    "luca": {
+      "inputs": 7969,
+      "budgets": {
+        "p05": {
+          "evaluated": 21175,
+          "above": 2475,
+          "words": 2431618,
+          "highlighted": 293511,
+          "introEligible": 5354
+        },
+        "p01": {
+          "evaluated": 21175,
+          "above": 793,
+          "words": 2431618,
+          "highlighted": 91358,
+          "introEligible": 5354
+        }
+      }
+    }
+  },
+  "inputs": "0428d0381fd7412baf07f5ae680e4e2c791f97bc31f104a59af9c83f8f18456f",
+  "files": {
+    "research/v2/whole_replay.py": "1d0db4aef3d35caa9c1135ee4dc9edd4fc1a5d9ded152920f60b523d8265dad9",
+    "research/v2/whole-desklib.jsonl.gz": "913367d3feed80455ade33c601e5a8bf6317d95a96174795bfa1a576872694e7",
+    "research/v2/whole-luca.jsonl.gz": "a7a322fd0db1063e79e95c23d3fbdb7bd5447767ea3fee51f53c45e3deca036e"
+  },
+  "decisions": "1696f861c9957982ff5bbebd9f2998d3526f1a69f820393a85f73c2c6227ae57"
+}

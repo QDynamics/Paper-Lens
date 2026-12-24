@@ -1,0 +1,723 @@
+{
+ "wave": 1,
+ "stats": {
+  "supported": {
+   "n": 15,
+   "reference": {
+    "supported": 7,
+    "insufficient": 8
+   }
+  },
+  "conflict": {
+   "n": 4,
+   "reference": {
+    "insufficient": 4
+   }
+  },
+  "insufficient": {
+   "n": 24,
+   "reference": {
+    "insufficient": 21,
+    "supported": 3
+   }
+  },
+  "removed": {
+   "n": 0,
+   "reference": {}
+  },
+  "changed": {
+   "n": 0,
+   "reference": {}
+  }
+ },
+ "judgments": [
+  {
+   "i": 1,
+   "paper": "PMC4703867",
+   "target": [
+    651,
+    654
+   ],
+   "match": [
+    2579,
+    2580
+   ],
+   "digest": "7382011eeb310d6e24ed0652a234ab5418482e4f4477f734ade293aa94d87577",
+   "label": "insufficient",
+   "why": "Distance a protocol might reach and radius of a group of cities differ. The comma also split a number.",
+   "status": "insufficient"
+  },
+  {
+   "i": 2,
+   "paper": "PMC5751531",
+   "target": [
+    1182,
+    1183
+   ],
+   "match": [
+    30055,
+    30056
+   ],
+   "digest": "302a44779b8453abb2fa4b1de1bfe623a9a25cf52e0c44e71b9a77e3ad2b3ee0",
+   "label": "supported",
+   "why": "The shielded high-Tc sensor resolution, thermal condition and approximate spectral units agree.",
+   "status": "supported"
+  },
+  {
+   "i": 3,
+   "paper": "PMC8397396",
+   "target": [
+    700,
+    706
+   ],
+   "match": [
+    16708,
+    16714
+   ],
+   "digest": "3718c666b3750a5bf4ec1066ba83c1b5d4fb2cb513ac0c7aebc9f3d902a52c87",
+   "label": "supported",
+   "why": "Same weak-link dimension, device and processing method.",
+   "status": "supported"
+  },
+  {
+   "i": 4,
+   "paper": "PMC4923889",
+   "target": [
+    744,
+    748
+   ],
+   "match": [
+    27270,
+    27274
+   ],
+   "digest": "14da9bf1eeb0dacaebb25c2026bb3fed7f10c1c989d2e3c7203258c7d2604320",
+   "label": "supported",
+   "why": "Same theoretical fidelity in the fault-detection scheme.",
+   "status": "supported"
+  },
+  {
+   "i": 5,
+   "paper": "PMC5893579",
+   "target": [
+    837,
+    840
+   ],
+   "match": [
+    19257,
+    19260
+   ],
+   "digest": "1e20ca148792c95e52d345bcdd40b81953e2381a95679f5da3ca20f9adea0728",
+   "label": "insufficient",
+   "why": "The linked distance and source agree. The security criterion and simulation conditions are not established in the quoted line.",
+   "status": "insufficient"
+  },
+  {
+   "i": 6,
+   "paper": "PMC5376194",
+   "target": [
+    384,
+    385
+   ],
+   "match": [
+    10000,
+    10005
+   ],
+   "digest": "412c3c337db194d89c652556eb27c442ede3ed6045c8cca7da7eb8e1c3975a31",
+   "label": "insufficient",
+   "why": "Group notation was read as a measurement.",
+   "status": "insufficient"
+  },
+  {
+   "i": 7,
+   "paper": "PMC4995410",
+   "target": [
+    303,
+    304
+   ],
+   "match": [
+    5953,
+    5954
+   ],
+   "digest": "491d2c0c2dd6313016839d4fe623dcf447873e1447f873f1754f6aff7f9f7045",
+   "label": "insufficient",
+   "why": "A formula denominator and a crossing condition are not counterpart data.",
+   "status": "insufficient"
+  },
+  {
+   "i": 8,
+   "paper": "PMC7221079",
+   "target": [
+    345,
+    346
+   ],
+   "match": [
+    9795,
+    9801
+   ],
+   "digest": "fb9634d73bdd9244359ae1bd998994513c846d0ce77f3d68e58ee2d771528250",
+   "label": "insufficient",
+   "why": "An enumeration marker does not report the well width.",
+   "status": "insufficient"
+  },
+  {
+   "i": 9,
+   "paper": "PMC6110844",
+   "target": [
+    1263,
+    1267
+   ],
+   "match": [
+    13965,
+    13974
+   ],
+   "digest": "ee01cbb900e9c30a38fdb1121bb6c8a1f0f5472c5c6f79af11bd4698d2ecbf25",
+   "label": "supported",
+   "why": "The quoted example supports an observed central T1 for one spin with that material and mechanism. It preserves the uncertainty in the body.",
+   "status": "supported"
+  },
+  {
+   "i": 10,
+   "paper": "PMC7423956",
+   "target": [
+    593,
+    597
+   ],
+   "match": [
+    6214,
+    6215
+   ],
+   "digest": "40c58dab4653118393f678a00513ceb597f57a70a3dc0b03c091fd96dd236e67",
+   "label": "insufficient",
+   "why": "Figure index cannot validate protocol efficiency.",
+   "status": "insufficient"
+  },
+  {
+   "i": 11,
+   "paper": "PMC5278555",
+   "target": [
+    727,
+    741
+   ],
+   "match": [
+    18870,
+    18875
+   ],
+   "digest": "2091bb89450ce5ae9bd7ddeb74523da8f042126255553c2f10425f4d64081686",
+   "label": "insufficient",
+   "why": "The selected transit interval and decoherence range outside the channels are different quantities.",
+   "status": "insufficient"
+  },
+  {
+   "i": 12,
+   "paper": "PMC6783466",
+   "target": [
+    782,
+    785
+   ],
+   "match": [
+    7152,
+    7155
+   ],
+   "digest": "782390d21c64db8ae1e7ef292a7d3b461be6e4f64718f6340e538df7a0e15204",
+   "label": "insufficient",
+   "why": "Number of trials does not establish transfer efficiency.",
+   "status": "insufficient"
+  },
+  {
+   "i": 13,
+   "paper": "PMC8222255",
+   "target": [
+    691,
+    694
+   ],
+   "match": [
+    21045,
+    21048
+   ],
+   "digest": "cf1a2cd1a757453086b2a3b8e75db0c2e603701388076a2e16a702307135389f",
+   "label": "insufficient",
+   "why": "Both digits belong to an organism identifier. No measured quantity.",
+   "status": "supported"
+  },
+  {
+   "i": 14,
+   "paper": "PMC6877623",
+   "target": [
+    1343,
+    1345
+   ],
+   "match": [
+    13615,
+    13616
+   ],
+   "digest": "99618eb81b7c321e7ac5232c40eb13d6ba4d3116d8e2498088beeab83d094805",
+   "label": "insufficient",
+   "why": "The candidate count selected is a different member of the register-size list.",
+   "status": "insufficient"
+  },
+  {
+   "i": 15,
+   "paper": "PMC7979934",
+   "target": [
+    402,
+    403
+   ],
+   "match": [
+    19072,
+    19073
+   ],
+   "digest": "d1f855107c405876197a82bb3c126ed0f299b3e87e9fb5559b7e8995eff55e61",
+   "label": "insufficient",
+   "why": "A mathematical design family, not an observation.",
+   "status": "supported"
+  },
+  {
+   "i": 16,
+   "paper": "PMC5241816",
+   "target": [
+    920,
+    926
+   ],
+   "match": [
+    13789,
+    13790
+   ],
+   "digest": "b4f8f6da277198c02b4d986937e8df3f6be3703abf02a7ad3b676c0d28953166",
+   "label": "insufficient",
+   "why": "Supplement number supplies no information on bandwidth.",
+   "status": "insufficient"
+  },
+  {
+   "i": 17,
+   "paper": "PMC6979489",
+   "target": [
+    771,
+    774
+   ],
+   "match": [
+    26874,
+    26878
+   ],
+   "digest": "9d3678e20584f4e4c409747578496c88bc062859a10f06821d7f313083991799",
+   "label": "insufficient",
+   "why": "Possible performance after improvement differs from the claimed firing efficiency for this circuit.",
+   "status": "conflict"
+  },
+  {
+   "i": 18,
+   "paper": "PMC5056425",
+   "target": [
+    238,
+    244
+   ],
+   "match": [
+    19305,
+    19311
+   ],
+   "digest": "1986706751717f79b2f08e33e84166b1d4504060ee1dd30fc5c013359d03673a",
+   "label": "insufficient",
+   "why": "Matching specimen and magnitude. The evidence line alone leaves the pulse sequence unspecified.",
+   "status": "supported"
+  },
+  {
+   "i": 19,
+   "paper": "PMC4964601",
+   "target": [
+    164,
+    168
+   ],
+   "match": [
+    2449,
+    2453
+   ],
+   "digest": "9824118d61e00e49c54842046b036e2141669fd62bb8a762a31ad5761ac9f9d8",
+   "label": "insufficient",
+   "why": "The numbers are dates attached to different protocols.",
+   "status": "insufficient"
+  },
+  {
+   "i": 20,
+   "paper": "PMC7039952",
+   "target": [
+    863,
+    864
+   ],
+   "match": [
+    17038,
+    17039
+   ],
+   "digest": "1987e2c804f159fd9dea9797eeced84c28a3b2361530cbbd898faecd6eeba237",
+   "label": "insufficient",
+   "why": "Device name and number of atomic levels differ.",
+   "status": "insufficient"
+  },
+  {
+   "i": 21,
+   "paper": "PMC8363628",
+   "target": [
+    992,
+    993
+   ],
+   "match": [
+    21128,
+    21131
+   ],
+   "digest": "27c964666e6bacaac3878d5d4ee2bab6da1a032d644acb2684c9139d48ac087c",
+   "label": "insufficient",
+   "why": "Device geometry and a conductance quantum are different objects.",
+   "status": "insufficient"
+  },
+  {
+   "i": 22,
+   "paper": "PMC8709233",
+   "target": [
+    1182,
+    1185
+   ],
+   "match": [
+    9303,
+    9306
+   ],
+   "digest": "28a133ca7c20ce6abc62cc58567a0a4ed79a150cc386da80586c9001a8656432",
+   "label": "insufficient",
+   "why": "The result line omits the low-concentration subgroup restriction.",
+   "status": "insufficient"
+  },
+  {
+   "i": 23,
+   "paper": "PMC8496835",
+   "target": [
+    1380,
+    1383
+   ],
+   "match": [
+    42315,
+    42318
+   ],
+   "digest": "7e7dd3a76bb9195ce2474366fecde3261667e39701f92bb2583b3de1a03c2f65",
+   "label": "supported",
+   "why": "Same algorithm, count reduction and quality constraint.",
+   "status": "supported"
+  },
+  {
+   "i": 24,
+   "paper": "PMC6068148",
+   "target": [
+    852,
+    865
+   ],
+   "match": [
+    15741,
+    15746
+   ],
+   "digest": "4d1301161a0d60dc34d88c317aea0b00c12d751511c1eae7a385e206820f19be",
+   "label": "supported",
+   "why": "Same pair efficiency per pulse, central value and parenthesized uncertainty.",
+   "status": "insufficient"
+  },
+  {
+   "i": 25,
+   "paper": "PMC6168592",
+   "target": [
+    658,
+    664
+   ],
+   "match": [
+    11329,
+    11333
+   ],
+   "digest": "21e70f044d1ac8484f52408e885cd2b29a5462f4c2576b3a97a7abadac321e4c",
+   "label": "insufficient",
+   "why": "Layer thickness and a loss threshold for bandwidth are unrelated.",
+   "status": "conflict"
+  },
+  {
+   "i": 26,
+   "paper": "PMC7733461",
+   "target": [
+    1184,
+    1188
+   ],
+   "match": [
+    17434,
+    17435
+   ],
+   "digest": "460324ca2ca1cb26f022d2a60472b155762f0b342e537e7d68ef9e743da8b192",
+   "label": "insufficient",
+   "why": "Temperature cannot be checked against order of correlation. Rendering may be incomplete.",
+   "status": "insufficient"
+  },
+  {
+   "i": 27,
+   "paper": "PMC8139991",
+   "target": [
+    430,
+    431
+   ],
+   "match": [
+    17293,
+    17294
+   ],
+   "digest": "97e624d076b6f9662d4cd4581f70aad71dc8f51a9e699054a76c32848e0fc078",
+   "label": "insufficient",
+   "why": "Spin and a symmetry label are distinct. Neither is a measurement.",
+   "status": "supported"
+  },
+  {
+   "i": 28,
+   "paper": "PMC4990698",
+   "target": [
+    700,
+    701
+   ],
+   "match": [
+    9000,
+    9002
+   ],
+   "digest": "65553e997a13eb520b2adce5b9ca23a83978b1ef65a7284f4a581e6841049885",
+   "label": "insufficient",
+   "why": "Group label compared with valley designation.",
+   "status": "insufficient"
+  },
+  {
+   "i": 29,
+   "paper": "PMC4549787",
+   "target": [
+    278,
+    279
+   ],
+   "match": [
+    2495,
+    2496
+   ],
+   "digest": "d533ed598b7f18bcfa2b246eaf1f0313ea67a8b818c7671b9d894669f17721c3",
+   "label": "supported",
+   "why": "Both passages give the same factor and key transformation. The anchor only covers the numerator.",
+   "status": "insufficient"
+  },
+  {
+   "i": 30,
+   "paper": "PMC8518920",
+   "target": [
+    1654,
+    1655
+   ],
+   "match": [
+    14271,
+    14272
+   ],
+   "digest": "ba2208dad39c224bfd2dc4fce57c019a25b5d5c98ebb7f197e4e09b180ff7009",
+   "label": "insufficient",
+   "why": "Digits form a variable subscript, not an estimated relaxation time.",
+   "status": "supported"
+  },
+  {
+   "i": 31,
+   "paper": "PMC4958996",
+   "target": [
+    1008,
+    1013
+   ],
+   "match": [
+    6334,
+    6349
+   ],
+   "digest": "a3f62b0205f56d7667bbfd60bdcb7e5eec99696b101cbc26ff36b7d7c35efc5a",
+   "label": "insufficient",
+   "why": "Ideal precision and recorded precision must be separated.",
+   "status": "conflict"
+  },
+  {
+   "i": 32,
+   "paper": "PMC6218477",
+   "target": [
+    829,
+    832
+   ],
+   "match": [
+    11953,
+    11956
+   ],
+   "digest": "0e82e9aad3f6ff853d4a647f26b94629c84a8599795767894af84b332e746fd2",
+   "label": "supported",
+   "why": "Operating field, orientation and order of improvement are supported, independent of the causal explanation.",
+   "status": "supported"
+  },
+  {
+   "i": 33,
+   "paper": "PMC7162903",
+   "target": [
+    165,
+    168
+   ],
+   "match": [
+    27017,
+    27020
+   ],
+   "digest": "b6a0b1c281e88858e0e8a191238f1464dc724a6e692ef05d5fdeb53b29ed175e",
+   "label": "insufficient",
+   "why": "An orientation identifier is not a measured quantity.",
+   "status": "supported"
+  },
+  {
+   "i": 34,
+   "paper": "PMC8413270",
+   "target": [
+    828,
+    830
+   ],
+   "match": [
+    19924,
+    19926
+   ],
+   "digest": "3545d5ed30fe29b09b2a0ed0f3869e8bd47ce4b3e360b8cf625ba8abfc060cc5",
+   "label": "supported",
+   "why": "Both passages give the same spin-orbit energy scale and qualifier.",
+   "status": "supported"
+  },
+  {
+   "i": 35,
+   "paper": "PMC8651664",
+   "target": [
+    1374,
+    1375
+   ],
+   "match": [
+    19558,
+    19562
+   ],
+   "digest": "fbf2db19c726475724c4b8bc10d08b1a295ce4fbe0b7d84ba553756df050996a",
+   "label": "insufficient",
+   "why": "List number and dose-error upper bound are incomparable.",
+   "status": "insufficient"
+  },
+  {
+   "i": 36,
+   "paper": "PMC8179312",
+   "target": [
+    1197,
+    1198
+   ],
+   "match": [
+    31454,
+    31455
+   ],
+   "digest": "c80a286f9665678089a558d061c0e242e63cd1f4afa653328e14fc31a0a4beb8",
+   "label": "insufficient",
+   "why": "The quoted calculation does not establish the bound across the molecular examples.",
+   "status": "supported"
+  },
+  {
+   "i": 37,
+   "paper": "PMC4667619",
+   "target": [
+    751,
+    758
+   ],
+   "match": [
+    4076,
+    4083
+   ],
+   "digest": "909b1cc238ca7f06d387a2e424b0d41c890612e47eec3140c7313561fa05b163",
+   "label": "supported",
+   "why": "Both endpoints, electron counts and tunnel-rate measurements correspond.",
+   "status": "insufficient"
+  },
+  {
+   "i": 38,
+   "paper": "PMC5931988",
+   "target": [
+    231,
+    232
+   ],
+   "match": [
+    19005,
+    19009
+   ],
+   "digest": "89691a39f186891416da8167c601e4aa6540b6c0b9c7875f2066be0c533a7531",
+   "label": "insufficient",
+   "why": "Inverse frequency in a noise law and a time have different functions.",
+   "status": "insufficient"
+  },
+  {
+   "i": 39,
+   "paper": "PMC5823872",
+   "target": [
+    274,
+    287
+   ],
+   "match": [
+    22640,
+    22645
+   ],
+   "digest": "e8ce64ba1db84eefa90c6b6b1cd847d9f152b17dfdae306635154cb93cadbd74",
+   "label": "insufficient",
+   "why": "Device size and coherence time differ.",
+   "status": "conflict"
+  },
+  {
+   "i": 40,
+   "paper": "PMC4995461",
+   "target": [
+    758,
+    759
+   ],
+   "match": [
+    4368,
+    4369
+   ],
+   "digest": "777faaa4f51409db677f4cf5867d75e7ddf768abc70ba7376141bcaad8d43f5b",
+   "label": "insufficient",
+   "why": "Both references are to a group designation.",
+   "status": "insufficient"
+  },
+  {
+   "i": 41,
+   "paper": "PMC8323083",
+   "target": [
+    1509,
+    1515
+   ],
+   "match": [
+    24936,
+    24942
+   ],
+   "digest": "60d1af351e8f712464a003f73347c42385a87bcf667688e9c88ef884e36de521",
+   "label": "insufficient",
+   "why": "One sentence identifies the hardware, the other only a training time and separate inference. Scope uncertain.",
+   "status": "supported"
+  },
+  {
+   "i": 42,
+   "paper": "PMC8519572",
+   "target": [
+    1008,
+    1009
+   ],
+   "match": [
+    20255,
+    20256
+   ],
+   "digest": "0cc95a74025cb5e1b962d6dc496c6e94e55ce1454084d6bd3ecba206a35ea707",
+   "label": "insufficient",
+   "why": "Ratio of rates and cooling factor differ.",
+   "status": "insufficient"
+  },
+  {
+   "i": 43,
+   "paper": "PMC7513036",
+   "target": [
+    258,
+    259
+   ],
+   "match": [
+    3606,
+    3608
+   ],
+   "digest": "420f5188564be628e77eb37bfeecf661b323a298504be1b7e424c76596d56931",
+   "label": "insufficient",
+   "why": "Compound name and a molecular mass are unrelated.",
+   "status": "insufficient"
+  }
+ ]
+}

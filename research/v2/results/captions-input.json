@@ -1,0 +1,33 @@
+{
+  "candidates": {
+    "scicap-test": 3076,
+    "scicap-cal": 2977,
+    "vistext-test": 415
+  },
+  "windows": 6700,
+  "skipped": {
+    "scicap-test-original-30": 2234,
+    "scicap-test-original-60": 2871,
+    "scicap-test-generated-30": 1210,
+    "scicap-test-generated-60": 2933,
+    "scicap-cal-original-60": 2778,
+    "scicap-cal-generated-60": 2863,
+    "scicap-cal-original-30": 2208,
+    "scicap-cal-generated-30": 1149,
+    "vistext-test-original-30": 232,
+    "vistext-test-original-60": 372,
+    "vistext-test-generated-30": 126,
+    "vistext-test-generated-60": 196
+  },
+  "duplicate": 6,
+  "previousOverlap": 0,
+  "calibrationOverlap": 0,
+  "excluded": [
+    "0499842fb19a1e7864eb",
+    "3bc905a4bc09d15ad2c1",
+    "49ca16e76965700f51c7",
+    "624ddebdde42e958d1cc",
+    "66d741a27ad9cbcd831b",
+    "962537d58e82d126dc47"
+  ]
+}

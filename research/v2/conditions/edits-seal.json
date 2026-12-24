@@ -1,0 +1,19 @@
+{
+  "method": "fae57897739f066d34a84ebfe1f73d7b75011be146a30a0edca5896ef2586798",
+  "sample": "efc975774f00c45d76d8035a4944ab84bd56f6a89a5a069b28b80ef5b5dae20e",
+  "drafts": "49716011862c0901de4fad1626d99844ce297747a0f02f3fa2cc8631e354e41d",
+  "n": 72,
+  "tasks": {
+    "abstract/polish": 24,
+    "introduction/reorder": 24,
+    "figure/hybrid": 24,
+    "abstract/reorder": 24,
+    "introduction/hybrid": 24,
+    "figure/polish": 24,
+    "abstract/hybrid": 24,
+    "introduction/polish": 24,
+    "figure/reorder": 24
+  },
+  "model": "gpt-6.3-astra",
+  "scope": "One developer session. Only selected fragments edited. No independent humans."
+}

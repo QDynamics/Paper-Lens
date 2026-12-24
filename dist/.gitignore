@@ -1,0 +1,4 @@
+# Keep the tested source files and checksum in Git. Rebuild the large duplicate locally.
+/paper-lens-offline-2.0.0.zip
+!/.gitignore
+!/README.md

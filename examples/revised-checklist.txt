@@ -1,0 +1,77 @@
+PAPER LENS 2.0.0  /  PRIVATE REVIEW
+Quick scan · On device · auto · Plain or Markdown
+Draft 467c0a2eccf5 · 341 prose words · 4 sections
+
+0 of 4 windows above cutoff · 0 of 315 compared words (0%)
+315 words scored · 315 compared · 0 without a cutoff · 26 unassessed
+1 scientific item to review · 2 local evidence matches
+Highlights measure coverage. They cannot identify who wrote a passage.
+Separate archive rank · 24.6 across the archive windows, weighted by word count. Its scale differs from coverage.
+
+Writing signals
+───────────────
+Physics setting · 5% reference target per window. A longer paper gives more opportunities for false alarms.
+Windows with a role-specific physics comparison · 3 of 4.
+221 words use nearby reference lengths.
+No window exceeded its cutoff. Brief edits and mixed writing can be missed.
+    W1 · Abstract · L3 C1 · 94 words
+    Archive rank · Raw 45.072 / cutoff 62.551 · at or below
+    W2 · Introduction · L7 C1 · 94 words
+    Body contrast · Raw -2.234 / cutoff 0.285 · at or below · approximate length
+    W3 · Results · L13 C1 · 73 words
+    Body contrast · Raw -2.905 / cutoff 0.071 · at or below · approximate length
+  … 1 more in the JSON report.
+
+By section · scored words, compared words and windows above cutoff
+  Abstract · L1 C1 · 94/94 scored · 94 compared · 0/1 above
+  Introduction · L5 C1 · 94/94 scored · 94 compared · 0/1 above
+  Results · L11 C1 · 73/99 scored · 73 compared · 0/1 above
+  Discussion · L19 C1 · 54/54 scored · 54 compared · 0/1 above
+
+Claims and evidence
+───────────────────
+[ ] L15 C204 · Evidence incomplete · Check figure:2 (b)
+    The imported panel or legend does not identify one series for this claim.
+    L17 C99 · Caption figure:2 (b)
+    Link the exact panel, series and comparison interval.
+
+Argument and clarity
+────────────────────
+No open items found by these checks. Verify the underlying claim and its scope.
+
+Reading map
+───────────
+First candidate sentences only. A missing link does not prove the idea is absent.
+  Abstract
+    Question · S2 · L3 C96
+    Method · S5 · L3 C321
+    Mechanism · S1 · L3 C1
+    Baseline · S2 · L3 C96
+    Result · S6 · L3 C362
+    Quantitative result · S6 · L3 C362
+    Scope · S5 · L3 C321
+  Introduction
+    Prior work · S11 · L9 C1
+    Gap · S10 · L7 C124
+    Limitation · S15 · L9 C256
+    Mechanism · S8 · L7 C1
+    Contribution · check manually
+  Results
+    Observation · S23 · L17 C11
+    Comparison · S23 · L17 C11
+    Interpretation · check manually
+    Causal claim · check manually
+
+Changes from the earlier draft
+──────────────────────────────
+4 revised · 16 added · 10 removed · 2 moved
+Check both passages before interpreting a change. Editing history does not identify the editor.
+
+Scope and trace
+───────────────
+Positions count from 1 in the reviewed text or selection, in UTF-16 columns. Project entries use the source file where available.
+This short report omits secondary analyses and may limit lists. Save JSON for all measured windows, references and evidence locations.
+Scientific prompts are separate from the detector. Images and cited articles require independent review.
+Draft SHA-256 · 467c0a2eccf5b10552da049633fdc571301652aa95030f0e1810a8eb891b10c6
+Earlier draft SHA-256 · 158d19bf1f0eab1af4c0a634bbdc0fe257892399d55647412509b42b31a23cca
+Parsed data SHA-256 · c351ef57471690732ab9e3d308f784e5947b69688fd665496867cb2581c7dd74

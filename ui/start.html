@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-@STYLEHASH@'; connect-src 'none'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Lens · 开始使用</title>
+<style>@STYLE@</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#14483e"/><g fill="none" stroke-width="2.2"><circle cx="15" cy="18" r="8.5" stroke="#e1f4d9"/><circle cx="23" cy="18" r="8.5" stroke="#f9c375"/><path d="M29 24l4 4" stroke="#f9c375"/></g></svg>Paper Lens<span>2.0</span></div>
+ <span class="badge">离线使用</span>
+</header>
+<main>
+ <div class="hero">
+  <section class="welcome">
+   <h1>检查英文科研稿</h1>
+   <p>从摘要、引言和图解读开始。查看哪些段落出现 AI 写作信号，再回到原句和数据，核对论证与结论。</p>
+   <div class="actions">
+    <a id="editor" class="primary" href="@APP@">打开 AI 检测器 <span aria-hidden="true">→</span></a>
+    <a id="vsix" href="@VSIX@" download>下载 VSIX</a>
+   </div>
+   <p class="sub">直接打开即可编辑。快速检查无需账号、Python 或外接分类器。关闭前请另存需要的稿件。</p>
+   <details><summary>在 VS Code 中使用</summary>
+    <p>打开 <b>Extensions → … → Install from VSIX…</b>，选择 <code>dist/paper-lens-@VERSION@.vsix</code>。用命令面板运行 <b>Paper Lens: AI Detector</b>。无选区时检查整篇，有选区时只检查所选文字。有旧稿时，可用 <b>Paper Lens: Compare Two or Three Drafts</b> 核对提示变化或合稿用词。</p>
+   </details>
+  </section>
+  <aside aria-labelledby="example">
+   <div class="apart"><h2 id="example">图 2(a) 与原句</h2><span>虚构示例</span></div>
+   <blockquote lang="en">In Fig. 2(a), the echo visibility <mark>rises</mark> as the pulse delay increases.</blockquote>
+   <svg class="chart" viewBox="0 0 400 164" role="img" aria-label="回波可见度在延迟 1、2、4 毫秒时分别为 0.81、0.62、0.43，误差列均为 0.02">
+    <g fill="none" stroke="#dbe6df">
+     <path d="M52 33H365 M52 73H365 M52 113H365"/>
+     <path stroke="#889f95" d="M52 13V123H365"/>
+    </g>
+    <g text-anchor="end" font-size="12" fill="#5a6a63"><text x="43" y="37">0.8</text><text x="43" y="77">0.6</text><text x="43" y="117">0.4</text></g>
+    <g text-anchor="middle" font-size="12" fill="#53635d"><text transform="translate(13 68) rotate(-90)">Visibility</text><text x="72" y="139">1</text><text x="162" y="139">2</text><text x="342" y="139">4</text><text x="206" y="158">Pulse delay (ms)</text></g>
+    @POINTS@
+   </svg>
+   <p>三个测点依次下降。正文的 <b lang="en">rises</b> 和数据冲突。仅凭这个趋势还无法确认变化的原因。</p>
+  </aside>
+ </div>
+ <section class="start">
+  <h2>第一次检查</h2>
+  <ol>
+   <li><h3>选对正文类型</h3><p>用左上角文件菜单打开稿件。粘贴无标题摘要时选择 <b>Abstract</b>。可用 <b>Try a paper with a figure</b> 载入上面的虚构示例。</p></li>
+   <li><h3>回到被标出的句子</h3><p>在 <b>Inspect windows</b> 里看阈值和上下文。高亮比例是可比文字的覆盖率。低分也可能漏掉 AI 重写。</p></li>
+   <li><h3>核对科学证据</h3><p>在 <b>Science → Evidence</b> 检查数值、范围和图注。示例中第四台器件误差为 3.6%，也与摘要的“全部低于 3%”矛盾。</p></li>
+  </ol>
+ </section>
+ <nav aria-label="补充工具">
+  <a id="drafts" href="@DRAFTS@"><span>两稿与三稿对照 <b aria-hidden="true">↗</b></span><p>用两版检查原话为何进了提示窗。合稿时回看两份旧稿，核对不等号、引文和公式。</p></a>
+  <a id="compare" href="@PAIR@"><span>同一篇稿件的两份报告 <b aria-hidden="true">↗</b></span><p>用不同设置检查同一篇原文，各保存一份 JSON。并排查看每个位置的阈值和判定。</p></a>
+  <a id="studies" href="@BENCH@"><span>检测效果与漏检案例 <b aria-hidden="true">↗</b></span><p>按任务查看检出率、原稿误报和可用样本数。包括量子摘要、引言与科研图解读。</p></a>
+ </nav>
+ <section class="more">
+  <details><summary>用两篇示例稿复核图解读</summary>
+   <p>依次试用<a href="@EXAMPLES@manuscript.md" download>初稿</a>、<a href="@EXAMPLES@manuscript-revised.md" download>修订稿</a>和<a href="@EXAMPLES@figure.csv" download>图表数据</a>。在应用中通过 <b>Figure data → Example → Check data</b> 载入同一组三个测点。两稿都可能没有 AI 高亮，只有初稿存在上述两处冲突。面板 2(b) 仍缺少独立数据。</p>
+  </details>
+  <details><summary>看引言开头和检查整节，结果会差多少</summary>
+   <p>打开<a id="scope" href="@SCOPE@">摘要和引言的实测对照</a>，选择量子物理或全部学科，比较两种范围下的原稿提示和改写检出。每组固定相同论文。还可以看两款本地检测器在哪些稿件上有分歧，以及根据科研材料起草时漏掉了多少。</p>
+  </details>
+  <details><summary>两代检测器有什么差别</summary>
+   <p>打开<a id="versions" href="@VERSIONS@">1.1 与 2.0 的同文对照</a>。用同一批量子物理引言，先看两代各自提示的篇数，再看实测误报率相同时的检出率。可选择摘要、混写和其他材料。</p>
+  </details>
+  <details><summary>可选的本地分类和命令行</summary>
+   <p>在包含 <code>package.json</code> 的目录中，用 Node.js 22.11 或更高版本检查虚构稿。输出文件名必须未被占用。</p>
+   <pre>node scripts/analyze.cjs examples/manuscript.md --data examples/figure.csv --output review.json</pre>
+   <p>可选的 Desklib 和 Lukkinen 需要另行安装，权重不包含在包内。以下是 Windows 上选择 Desklib 的示例。第一条在已有环境中做本地校验，不下载文件。第二条用已安装的分类器核对每个主窗口。</p>
+   <pre>py -3.12 scripts/setup_local.py desklib
+node scripts/analyze.cjs examples/coincidence.md --engine desklib --check-batches --output local-review.json</pre>
+   <p>首次安装需要 Python 3.11 或 3.12 和网络。先阅读<a href="@VENDOR@STUDIES.md">来源和许可</a>。如需安装，再给第一条命令加 <code>--install</code>。选择 Lukkinen 时把 <code>desklib</code> 换成 <code>luca</code>。两种权重各约 1.75 和 2.24 GB，环境另占空间。已有合适的环境时无须重复安装。</p>
+   <p>在 VS Code 可用 <b>Run on device</b>。独立网页的 <b>Export windows</b> 会保存含正文的输入文件。明确要使用本地组件时，执行下面的命令，然后用 <b>Load scores</b> 载入该文件对应的新结果。完整研究记录和开发文档见独立源码包。</p>
+   <pre>py -3.12 scripts/score_file.py desklib "draft.paper-lens-input.json"</pre>
+  </details>
+  <details><summary>隐私、文件与结论范围</summary>
+   <p>本地快速分析不发送正文。报告和导出的窗口可能包含稿件内容。私人文件请放在合适的本地目录，留意系统同步与备份。使用可选的在线连接器会向第三方发送经你确认的文字。</p>
+   <p>本程序独立于 Grammarly。没有高亮不能证明纯人工写作，有高亮也不能证明作者用了 AI。证据提示不会提高 AI 分数。原图需由人阅读，结构化数据可在本机核查。</p>
+   <p><a href="@VENDOR@NOTICES.md">第三方组件声明</a> · <a href="@VENDOR@STUDIES.md">数据和研究材料</a></p>
+  </details>
+ </section>
+</main>
+<footer>Paper Lens @VERSION@　·　Windows 桌面版实测　·　请先完整解压再打开</footer>
+</body>
+</html>
