@@ -1,4 +1,4 @@
-PAPER LENS 2.0.0  /  PRIVATE REVIEW
+PAPER LENS 2.1.0  /  PRIVATE REVIEW
 Quick scan · On device · auto · Plain or Markdown
 Draft 467c0a2eccf5 · 341 prose words · 4 sections
 
@@ -21,6 +21,22 @@ No window exceeded its cutoff. Brief edits and mixed writing can be missed.
     W3 · Results · L13 C1 · 73 words
     Body contrast · Raw -2.905 / cutoff 0.071 · at or below · approximate length
   … 1 more in the JSON report.
+
+BODY AND INTRODUCTION REFERENCES
+────────────────────────────────
+Section 2 · introduction selected · body 0/94 · introduction 0/94 · decisions changed 0.
+
+PARAGRAPHS AND TRANSITIONS
+──────────────────────────
+Context scores have no cutoffs. Editorial cues and shared terms do not establish logic or authorship.
+  P1 · L3 C1 · Mechanism, Result, Question, Method, Quantitative result, Gap
+  P2 · L7 C1 · Result, Method, Gap, Limitation, Open question
+  P3 · L9 C1 · Prior work, Method, Mechanism, Limitation, Motivation
+  P4 · L13 C1 · Method, Mechanism, Result, Quantitative result
+  P5 · L15 C1 · Result, Observation
+  P7 · L21 C1 · Result, Interpretation, Method, Gap, Mechanism, Limitation, Open question
+  P2 to P3 · Which question does this choice of method address?
+  P4 to P5 · Does the comparison keep the observable, baseline and conditions fixed?
 
 By section · scored words, compared words and windows above cutoff
   Abstract · L1 C1 · 94/94 scored · 94 compared · 0/1 above

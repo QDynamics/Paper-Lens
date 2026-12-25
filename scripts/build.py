@@ -41,7 +41,8 @@ def engine_modules():
           "modules['./references/paragraphs.json'] = "+read('lib/references/paragraphs.json')+";",
           "modules['./reading-reference.json'] = "+read('lib/reading-reference.json')+";",
           "modules['./budgets.json'] = "+read('lib/budgets.json')+";"]
-    for key in ["prose","passages","review","detect","report","structure","quantities","legend","datasets","paired","extrema","figures","figure-reading","figure-spans","panel-index","reading-links","reading","claim-context","claims","trace","science","contrast","adapters","phrasing","signals","typesetting","journal","context","omissions","neighborhood","temporal","paragraph-scan","abstract-scan","local-sentences","subject-comparison","revision","revision-focus","revision-scope","claim-strength","claim-match","discourse","role-reference","abstract-roles","quarter-plan","quarters","note-pattern","note-scope","note-comparison","pair-reading","pair-policy","inspection","section-scope","observation","observation-policy","version-words","version-reference","version-transfer","version-comparison","stability","manuscript","aggregate","locality","project","triple-reference","triple","audit","coverage-note","text-review"]:
+    js.append("modules['./references/intro-mean.json'] = "+read('lib/references/intro-mean.json')+";")
+    for key in ["prose","passages","review","detect","report","structure","quantities","legend","datasets","paired","extrema","figures","figure-reading","figure-spans","panel-index","reading-links","reading","claim-context","claims","trace","science","contrast","adapters","phrasing","signals","typesetting","journal","context","omissions","neighborhood","temporal","paragraph-scan","abstract-scan","local-sentences","subject-comparison","revision","revision-focus","revision-scope","claim-strength","claim-match","discourse","role-reference","abstract-roles","quarter-plan","quarters","note-pattern","note-scope","note-comparison","pair-reading","pair-policy","inspection","section-scope","observation","observation-policy","version-words","version-reference","version-transfer","version-comparison","stability","flow","manuscript","aggregate","section-review","locality","project","triple-reference","triple","audit","coverage-note","text-review"]:
         name,filename="./"+key,"lib/"+key+".js"
         js.append("modules['"+name+"'] = (()=>{const module={exports:{}};\n"+read(filename)+"\nreturn module.exports;})();")
         js.append("modules['../lib/"+key+"']=modules['"+name+"'];")
@@ -56,13 +57,13 @@ def web():
     js.append("modules['fiction']= "+json.dumps(read("examples/manuscript.md"))+";")
     js.append("modules['figureExample']= "+json.dumps(read("examples/figure.csv"))+";")
     js.append("modules['../lib/body-statistics.json']=modules['./body-statistics.json'];")
-    for name in ["detector","compute","plot","reader","sequence","length-guide","workbench","app"]:
+    for name in ["detector","compute","plot","reader","sequence","length-guide","flow-panel","workbench","app"]:
         js.append("modules['"+name+"'] = (()=>{const module={exports:{}};\n"+read('ui/'+name+'.js')+"\nreturn module.exports;})();")
     js.append("})();")
     js = "\n".join(js)
     assert "</script" not in js.lower()
     digest = base64.b64encode(hashlib.sha256(js.encode()).digest()).decode()
-    page = read("ui/index.html").replace("/*STYLE*/",read("ui/style.css")+"\n"+read("ui/detector.css")+"\n"+read("ui/workbench.css")).replace("/*APP*/",js).replace("__HASH__",digest)
+    page = read("ui/index.html").replace("/*STYLE*/",read("ui/style.css")+"\n"+read("ui/detector.css")+"\n"+read("ui/workbench.css")+"\n"+read("ui/flow-panel.css")).replace("/*APP*/",js).replace("__HASH__",digest)
     HTML.write_bytes(page.encode())
     print(HTML.name, HTML.stat().st_size, "bytes")
 
@@ -195,7 +196,8 @@ def package():
                      "examples/note-drafts.md","research/v2/measurement/SOURCES.md",
                      "research/v2/NOTES-TRANSFER.md","research/v2/length-plan.md",
                      "lib/audit.js","lib/coverage-note.js","lib/text-review.js","lib/editor.js","lib/claim-context.js","lib/claims.js","scripts/analyze.cjs",
-                     "scripts/repeatability.cjs",
+                     "scripts/repeatability.cjs","scripts/compare-grammarly.cjs",
+                     "lib/flow.js","lib/section-review.js","lib/references/intro-mean.json","docs/UPGRADE-2.1.md",
                      "lib/aggregate.js","lib/paper-reference.json","lib/locality.js","lib/mixed-reference.json","lib/project.js",
                      "lib/quarters.js","lib/quarter-plan.js","lib/quarter-reference.json",
                      "scripts/classify.py","scripts/classifiers.json","scripts/fetch_classifiers.py","scripts/setup_local.py","scripts/score_file.py",

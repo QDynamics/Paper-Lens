@@ -1,0 +1,314 @@
+{
+  "inputSHA256": "f6474129a9c17bd41a71b76b7d5b22df0864225420a1c1b6ed8534a86f1dbddd",
+  "files": {
+    "quantum-revisions/windows.jsonl": "a7272dd777897aac92b3526b3d895abaea5ac5c812b68f4b0cca4b1706c86e68",
+    "measurement/windows.jsonl": "d920ef0c464fd426bab3a90c15c62bbf845c7a1900e9e193828523cfc483e6d5",
+    "measurement/drafts.json": "6efb7beb983029a6f90a19764bb297bc19c2ad1fb99585052b54cf2713ad988b"
+  },
+  "results": {
+    "quick": {
+      "raid/below": {
+        "n": 199,
+        "assessed": 199,
+        "alert": 6,
+        "omitted": 0
+      },
+      "raid/above": {
+        "n": 199,
+        "assessed": 162,
+        "alert": 90,
+        "omitted": 37
+      },
+      "revision/initial": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 2,
+        "omitted": 0
+      },
+      "revision/original": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 1,
+        "omitted": 0
+      },
+      "revision/light": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 2,
+        "omitted": 0
+      },
+      "revision/rewrite": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 3,
+        "omitted": 0
+      },
+      "revision/mixed": {
+        "n": 58,
+        "assessed": 57,
+        "alert": 0,
+        "omitted": 1
+      },
+      "notes-abstract/published": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 2,
+        "omitted": 0
+      },
+      "notes-abstract/draft": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 0,
+        "omitted": 0
+      },
+      "notes-abstract/mixed": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 0,
+        "omitted": 0
+      },
+      "notes-introduction/published": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 8,
+        "omitted": 0
+      },
+      "notes-introduction/draft": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 0,
+        "omitted": 0
+      },
+      "notes-introduction/mixed": {
+        "n": 60,
+        "assessed": 59,
+        "alert": 2,
+        "omitted": 1
+      },
+      "notes-figure/published": {
+        "n": 52,
+        "assessed": 52,
+        "alert": 0,
+        "omitted": 0
+      },
+      "notes-figure/draft": {
+        "n": 52,
+        "assessed": 52,
+        "alert": 0,
+        "omitted": 0
+      },
+      "notes-figure/mixed": {
+        "n": 52,
+        "assessed": 52,
+        "alert": 0,
+        "omitted": 0
+      }
+    },
+    "desklib": {
+      "component": {
+        "revision": "fe9b4da50ee2cca5c877d607640681609170e363",
+        "device": "cuda",
+        "precision": "fp16"
+      },
+      "raid/below": {
+        "n": 199,
+        "assessed": 199,
+        "alert": 2,
+        "omitted": 0
+      },
+      "raid/above": {
+        "n": 199,
+        "assessed": 162,
+        "alert": 121,
+        "omitted": 37
+      },
+      "revision/initial": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 1,
+        "omitted": 0
+      },
+      "revision/original": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 1,
+        "omitted": 0
+      },
+      "revision/light": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 2,
+        "omitted": 0
+      },
+      "revision/rewrite": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 1,
+        "omitted": 0
+      },
+      "revision/mixed": {
+        "n": 58,
+        "assessed": 57,
+        "alert": 0,
+        "omitted": 1
+      },
+      "notes-abstract/published": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 3,
+        "omitted": 0
+      },
+      "notes-abstract/draft": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 0,
+        "omitted": 0
+      },
+      "notes-abstract/mixed": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 0,
+        "omitted": 0
+      },
+      "notes-introduction/published": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 1,
+        "omitted": 0
+      },
+      "notes-introduction/draft": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 1,
+        "omitted": 0
+      },
+      "notes-introduction/mixed": {
+        "n": 60,
+        "assessed": 59,
+        "alert": 1,
+        "omitted": 1
+      },
+      "notes-figure/published": {
+        "n": 52,
+        "assessed": 52,
+        "alert": 1,
+        "omitted": 0
+      },
+      "notes-figure/draft": {
+        "n": 52,
+        "assessed": 52,
+        "alert": 0,
+        "omitted": 0
+      },
+      "notes-figure/mixed": {
+        "n": 52,
+        "assessed": 52,
+        "alert": 0,
+        "omitted": 0
+      }
+    },
+    "luca": {
+      "component": {
+        "revision": "907bd83ee697a8f94b4299057b4c9c5d90e26349",
+        "device": "cuda",
+        "precision": "fp16"
+      },
+      "raid/below": {
+        "n": 199,
+        "assessed": 199,
+        "alert": 2,
+        "omitted": 0
+      },
+      "raid/above": {
+        "n": 199,
+        "assessed": 162,
+        "alert": 132,
+        "omitted": 37
+      },
+      "revision/initial": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 2,
+        "omitted": 0
+      },
+      "revision/original": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 0,
+        "omitted": 0
+      },
+      "revision/light": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 7,
+        "omitted": 0
+      },
+      "revision/rewrite": {
+        "n": 58,
+        "assessed": 58,
+        "alert": 19,
+        "omitted": 0
+      },
+      "revision/mixed": {
+        "n": 58,
+        "assessed": 57,
+        "alert": 4,
+        "omitted": 1
+      },
+      "notes-abstract/published": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 4,
+        "omitted": 0
+      },
+      "notes-abstract/draft": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 15,
+        "omitted": 0
+      },
+      "notes-abstract/mixed": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 4,
+        "omitted": 0
+      },
+      "notes-introduction/published": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 1,
+        "omitted": 0
+      },
+      "notes-introduction/draft": {
+        "n": 60,
+        "assessed": 60,
+        "alert": 6,
+        "omitted": 0
+      },
+      "notes-introduction/mixed": {
+        "n": 60,
+        "assessed": 59,
+        "alert": 2,
+        "omitted": 1
+      },
+      "notes-figure/published": {
+        "n": 52,
+        "assessed": 52,
+        "alert": 3,
+        "omitted": 0
+      },
+      "notes-figure/draft": {
+        "n": 52,
+        "assessed": 52,
+        "alert": 6,
+        "omitted": 0
+      },
+      "notes-figure/mixed": {
+        "n": 52,
+        "assessed": 52,
+        "alert": 1,
+        "omitted": 0
+      }
+    }
+  }
+}

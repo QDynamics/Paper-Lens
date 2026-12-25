@@ -1,4 +1,6 @@
-# Paper Lens 2.0 中文使用指南
+# Paper Lens 2.1 中文使用指南
+
+[2.1 新功能与限制](UPGRADE-2.1.md) · [2.1 实验报告](../research/v21/REPORT.md)
 
 [下载与简介](../README.md) · [两稿与三稿对照](DRAFTS.md) · [数据与隐私](PRIVACY.md) · [离线交互对照](Benchmarks.html) · [性能实测](../research/v2/REPORT.md) · [技术说明](../research/METHOD.md) · [开发与测试](DEVELOPMENT.md)
 
@@ -6,12 +8,12 @@
 
 ## 第一次使用
 
-**从中文入口开始**　已在源码目录时，打开 [Start.html](Start.html)。若使用 `paper-lens-desktop-2.0.0.zip`，先完整解压，再打开顶层的 `Start.html`，保留同一目录内的子文件夹。图 2(a) 的例子展示怎样用原始数据核对上升或下降的说法。轻量包不含研究归档和模型权重。独立使用 VSIX 时，在命令面板进入，无需启动页。 本页的安装文件和校验文件链接针对解压后的完整源码包。研究报告中的源码、数据和测试链接也以完整源码包的目录结构为准。
+**从中文入口开始**　已在源码目录时，打开 [Start.html](Start.html)。若使用 `paper-lens-desktop-2.1.0.zip`，先完整解压，再打开顶层的 `Start.html`，保留同一目录内的子文件夹。图 2(a) 的例子展示怎样用原始数据核对上升或下降的说法。轻量包不含研究归档和模型权重。独立使用 VSIX 时，在命令面板进入，无需启动页。 本页的安装文件和校验文件链接针对解压后的完整源码包。研究报告中的源码、数据和测试链接也以完整源码包的目录结构为准。
 
 ![中文入口及三个测点的图解读练习](images/desktop-start.png)
 
 - **浏览器**。把 [Paper Lens.html](../dist/Paper%20Lens.html) 下载到本地再打开。点击左侧文件名，选择 **Open file…** 读取 UTF-8 文本、Markdown 或 LaTeX，单文件上限 2,000,000 字节。也可从 **New draft** 开始。离开前用 **Copy** 或 **Download a copy**，网页没有自动保存。
-- **VS Code 桌面版 1.100 或更高版本**。在扩展栏的省略号菜单选择 **Install from VSIX…**，选择 [本地安装包](../dist/paper-lens-2.0.0.vsix)。打开文稿，按 Ctrl+Shift+P，运行 **Paper Lens: AI Detector**。留空选择分析当前文件，选中一段则只分析这段。**Paper Lens: Check Scientific Evidence** 直接打开证据视图。
+- **VS Code 桌面版 1.100 或更高版本**。在扩展栏的省略号菜单选择 **Install from VSIX…**，选择 [本地安装包](../dist/paper-lens-2.1.0.vsix)。打开文稿，按 Ctrl+Shift+P，运行 **Paper Lens: AI Detector**。留空选择分析当前文件，选中一段则只分析这段。**Paper Lens: Check Scientific Evidence** 直接打开证据视图。
 - **修改与复核**。先在面板内修改，等待重新分析。单文件可用 **Apply to VS Code** 写回原范围，再由编辑器保存或撤销。出现 **Source changed** 时先复制自己的改动，从更新后的源文件重新打开。已运行的本地分类器和网站分数不会沿用到新稿。报告失效后可用 **Find prior previews** 回看仍能定位的原摘录。
 - **改稿**　有一份旧稿，打开[两稿变化](Drafts.html)，或运行 **Paper Lens: Compare Two or Three Drafts**，选择 **两稿变化**。A 放旧稿、C 放当前稿。两版各算一次，核对同一位置在前后文里的提示。 [点线](DRAFTS.md)表示完整写法不同或另有相同的六词片段。遇到功率单位、负号、测量条件和重复段落，请查看两处原文。
 - **合稿**　有两份参考稿时，打开[三稿对照](Drafts.html)，或从 VS Code 运行 **Paper Lens: Compare Two or Three Drafts**。前者独立运行，后者能把当前稿里的选词定位回编辑器。

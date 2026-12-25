@@ -20,8 +20,8 @@ DOC=ROOT/'docs'/'Start.html'
 NAME='Paper Lens '+VERSION
 KIT=bundle.DIST/('paper-lens-desktop-'+VERSION+'.zip')
 CHECK=KIT.with_suffix('.zip.sha256')
-SCRIPTS='analyze.cjs repeatability.cjs score_file.py classify.py setup_local.py fetch_classifiers.py classifiers.json'.split()
-STATIC=['package.json','docs/Compare.html','docs/Drafts.html','docs/Sections.html','docs/DetectorVersions.html','docs/Benchmarks.html','docs/PRIVACY.md','vendor/NOTICES.md','vendor/STUDIES.md']
+SCRIPTS='analyze.cjs compare-grammarly.cjs repeatability.cjs score_file.py classify.py setup_local.py fetch_classifiers.py classifiers.json'.split()
+STATIC=['docs/UPGRADE-2.1.md','package.json','docs/Compare.html','docs/Drafts.html','docs/Sections.html','docs/DetectorVersions.html','docs/Benchmarks.html','docs/PRIVACY.md','vendor/NOTICES.md','vendor/STUDIES.md']
 
 def plot():
     rows=list(csv.DictReader((ROOT/'examples/figure.csv').read_text('utf8').splitlines()))
@@ -46,7 +46,7 @@ def page(portable=False):
     h=base64.b64encode(sha256(css.encode()).digest()).decode()
     top='' if portable else '../'
     docs='docs/' if portable else ''
-    values=dict(STYLEHASH=h,STYLE=css,VERSION=VERSION,POINTS=plot(),APP=top+'dist/Paper%20Lens.html',
+    values=dict(UPGRADE=docs+'UPGRADE-2.1.md',STYLEHASH=h,STYLE=css,VERSION=VERSION,POINTS=plot(),APP=top+'dist/Paper%20Lens.html',
                 VSIX=top+bundle.BUILDS[1],BENCH=docs+'Benchmarks.html',PAIR=docs+'Compare.html',
                 SCOPE=docs+'Sections.html',DRAFTS=docs+'Drafts.html',VERSIONS=docs+'DetectorVersions.html',
                 EXAMPLES=top+'examples/',VENDOR=top+'vendor/')

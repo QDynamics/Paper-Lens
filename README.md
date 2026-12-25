@@ -1,6 +1,8 @@
-# Paper Lens 2.0
+# Paper Lens 2.1
 
-**日常写作**　已安装扩展时，按 `Ctrl+Shift+P` 运行 **Paper Lens: AI Detector**。可直接看[中文指南](docs/USAGE.md)。在浏览器里写作，建议解压轻量包 `paper-lens-desktop-2.0.0.zip`，打开顶层 `Start.html`。已在源码目录时可直接[打开中文入口](docs/Start.html)。单文件编辑器、[两稿与三稿对照](docs/Drafts.html)、同稿对照、检测效果、章节对照页和 VS Code 安装包都可单独使用。完整研究复算请使用 `paper-lens-offline-2.0.0.zip`。
+**2.1 新增**　[引言检测与跨段核查指南](docs/UPGRADE-2.1.md) · [实测报告和失败记录](research/v21/REPORT.md)。检查整段引言请选 Introduction。新版用逐窗百分位的加权平均补充原有窗口覆盖率。两种读数分别报告。下文的 2.0 实验保留原始版本和口径。
+
+**日常写作**　已安装扩展时，按 `Ctrl+Shift+P` 运行 **Paper Lens: AI Detector**。可直接看[中文指南](docs/USAGE.md)。在浏览器里写作，建议解压轻量包 `paper-lens-desktop-2.1.0.zip`，打开顶层 `Start.html`。已在源码目录时可直接[打开中文入口](docs/Start.html)。单文件编辑器、[两稿与三稿对照](docs/Drafts.html)、同稿对照、检测效果、章节对照页和 VS Code 安装包都可单独使用。完整研究复算请使用 `paper-lens-offline-2.1.0.zip`。
 
 Review English research writing in VS Code or in one offline HTML file. Inspect unusual wording in context, follow an abstract claim to the results and check a figure interpretation against its caption or data. The draft stays editable. You decide whether each finding warrants a change.
 
@@ -8,9 +10,9 @@ The full source archive contains the research data, tests and documentation link
 
 **[Compare 1.1 with 2.0 on the same papers](docs/DetectorVersions.html)** · [两代检测器实测](docs/DetectorVersions.html)　切换实际提示和相同误报率下的排序，查看摘要、引言与混写。两代原稿误报和改写检出都可能下降。
 
-**中文快速入口**　下载 [HTML](dist/Paper%20Lens.html) 后在本地打开，或在 VS Code 安装 [VSIX](dist/paper-lens-2.0.0.vsix)。用 **Paper Lens: AI Detector** 检查整稿或选区，用 **Paper Lens: Check Current Section** 只检查光标所在小节。粘贴无标题的摘要请选择 **Abstract**。先看高亮覆盖的原文，再用 **Science** 核对论证和证据。短文、轻度润色和读图起草容易漏检。[中文操作图解](docs/USAGE.md) · [逐项验收](docs/ACCEPTANCE.md)
+**中文快速入口**　下载 [HTML](dist/Paper%20Lens.html) 后在本地打开，或在 VS Code 安装 [VSIX](dist/paper-lens-2.1.0.vsix)。用 **Paper Lens: AI Detector** 检查整稿或选区，用 **Paper Lens: Check Current Section** 只检查光标所在小节。粘贴无标题的摘要请选择 **Abstract**。先看高亮覆盖的原文，再用 **Science** 核对论证和证据。短文、轻度润色和读图起草容易漏检。[中文操作图解](docs/USAGE.md) · [逐项验收](docs/ACCEPTANCE.md)
 
-**[VS Code extension](dist/paper-lens-2.0.0.vsix) · [Standalone HTML](dist/Paper%20Lens.html) · [中文使用指南](docs/USAGE.md) · [离线交互对照](docs/Benchmarks.html) · [实测与局限](research/v2/REPORT.md) · [Checksums](dist/SHA256SUMS)**
+**[VS Code extension](dist/paper-lens-2.1.0.vsix) · [Standalone HTML](dist/Paper%20Lens.html) · [中文使用指南](docs/USAGE.md) · [离线交互对照](docs/Benchmarks.html) · [实测与局限](research/v2/REPORT.md) · [Checksums](dist/SHA256SUMS)**
 
 ![Paper Lens locates the first introduction passage above the cutoff. The selected 69 words account for 27 percent of the comparable prose.](docs/images/review-passages.png)
 
@@ -119,6 +121,6 @@ For a narrower location, enable **Show 30-word targets** or add `--targets` to t
 
 [Build and test](docs/DEVELOPMENT.md) · [Acceptance matrix](docs/ACCEPTANCE.md) · [Low false-positive comparisons](research/v2/CALIBRATION.md) · [Methods](research/METHOD.md) · [Reproduce evaluations](research/v2/REPRODUCE.md) · [Reader study](docs/READERS.md) · [Change log](CHANGELOG.md) · [Third-party notices](vendor/NOTICES.md) · [Study attribution](vendor/STUDIES.md)
 
-The offline source bundle `dist/paper-lens-offline-2.0.0.zip` includes tests and derived evaluation records. Verify the archive against its adjacent `.sha256` file before extraction. Third-party classifier weights, original research datasets, private drafts and credentials are excluded. Review each upstream licence before installing or redistributing optional components.
+The offline source bundle `dist/paper-lens-offline-2.1.0.zip` includes tests and derived evaluation records. Verify the archive against its adjacent `.sha256` file before extraction. Third-party classifier weights, original research datasets, private drafts and credentials are excluded. Review each upstream licence before installing or redistributing optional components.
 
 The VSIX contains the software, examples and user documentation. Links to research code and data ledgers in the reports use the directory layout of the complete source bundle. Extract that bundle before running the studies or following their file links. [Development session record](docs/EXECUTION.md).

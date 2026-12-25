@@ -358,7 +358,7 @@ const receiptNames=['docs/Drafts.html','test/drafts.cjs','ui/pair-core.js','ui/o
     checked.push('Repeated 8,820-word paired draft, paging and switching modes preserves inactive input and discards stale results');
     assert.ok(workers>=20);
     assert.deepEqual(errors,[]);assert.deepEqual(requests,[]);
-    const receipt={version:'2.0.0',files:Object.fromEntries(receiptNames.map(s=>[s,sha(s)])),
+    const receipt={version:require('../package.json').version,files:Object.fromEntries(receiptNames.map(s=>[s,sha(s)])),
       widths,checked,real,compared,long,engine:browser.version(),workers,errors,requests};
     writeFileSync(join(output,local?'local-receipt.json':'receipt.json'),JSON.stringify(receipt,null,2)+'\n');
     console.log(JSON.stringify({...receipt,files:Object.keys(receipt.files).length}));

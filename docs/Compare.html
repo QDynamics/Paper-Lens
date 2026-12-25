@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-c6zqI7yftcS+65ULZhH4we7SlXpXs2uFQ5Uggcx3xYs='; style-src 'sha256-TO5m5FsdlBR/phrUco5XRLMsUky3md/04hFrIIUJhH8='; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-arSSnEvHeal0pQLNdQRiK8mtMVLuCDEH6SS/QSIxiKw='; style-src 'sha256-TO5m5FsdlBR/phrUco5XRLMsUky3md/04hFrIIUJhH8='; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Paper Lens · 同稿对照</title>
 <style>:root{--ink:#152e2b;--muted:#536560;--paper:#f4f6f2;--line:#d4ded8;--a:#0c6353;--a-light:#e2f3ed;--b:#3657a1;--b-light:#e9effc;--alarm:#9a4217;--warm:#fff0df;--quiet:#eef1ee;--accent:#0f584e;color-scheme:light}
@@ -172,7 +172,7 @@ details p{margin-top:8px;overflow-wrap:anywhere}
     <details><summary>怎样理解这些数字和数据权限？</summary>
       <p>窗口是评分使用的一段连续正文。覆盖率使用报警窗口的词数除以该报告有参考的词数。上方筛选按钮按窗口计数。不同设置不会在此合成为新判定。5% 与 1% 是单个窗口的原稿误报校准目标。</p>
       <p>本页核对报告中声明的原文指纹、窗口边界、阈值与判定。没有报告签名或独立作者验证。即使检查通过，文件仍可能经过修改。只打开可信来源的报告。</p>
-      <p>支持 Paper Lens 2.0.0 审计 JSON，每份至多 64 MiB 和 20,000 个主窗口。原文可选，使用不超过 8 MiB 的 UTF-8 文本，换行归一为 LF。位置按审阅时的选区或展开文本计，行列从 1 开始，UTF-16 区间从 0 开始且不含右端。</p>
+      <p>支持 Paper Lens 2.0 / 2.1 审计 JSON，每份至多 64 MiB 和 20,000 个主窗口。原文可选，使用不超过 8 MiB 的 UTF-8 文本，换行归一为 LF。位置按审阅时的选区或展开文本计，行列从 1 开始，UTF-16 区间从 0 开始且不含右端。</p>
       <p>文件只在本页内存中读取。页面不联网，也不持久化稿件。清空会移除当前显示的内容，不会删除磁盘文件或下载记录。导出的 CSV 包含位置和判别值，请按科研记录保管。</p>
       <p id="digest"></p>
     </details>
@@ -237,7 +237,7 @@ function validEnvelope(data,n){
   const axes=['a','b','both','none','missing'];
   const digest=/^[0-9a-f]{64}$/;
   class InputError extends Error{}
-  function demand(ok,msg='文件内容与 Paper Lens 2.0 的报告格式或计数不符，请重新导出 JSON 报告。'){
+  function demand(ok,msg='文件内容与 Paper Lens 2.x 的报告格式或计数不符，请重新导出 JSON 报告。'){
     if(!ok)throw new InputError(msg);
   }
   function integer(v,min=0){return Number.isSafeInteger(v)&&v>=min&&v<=1e8;}
@@ -342,8 +342,8 @@ function validEnvelope(data,n){
     return counts;
   }
   function read(r){
-    demand(r?.schema==='paper-lens-review/2'&&r.version==='2.0.0',
-      '请选择 Paper Lens 2.0.0 的「Save JSON」报告。窗口输入、评分文件和纯文本不能在这里打开。');
+    demand(r?.schema==='paper-lens-review/2'&&['2.0.0','2.1.0'].includes(r.version),
+      '请选择 Paper Lens 2.0 或 2.1 的「Save JSON」报告。窗口输入、评分文件和纯文本不能在这里打开。');
     const hash=r.inputs?.sha256?.draft,len=r.inputs?.characters;
     demand(typeof hash==='string'&&digest.test(hash)&&integer(len)&&len<=10000000);
     const settings=readSettings(r.settings),t=r.research?.summary,list=r.research?.windows;
@@ -365,7 +365,7 @@ function validEnvelope(data,n){
     const coverage=checked?100*alertWords/checked:null;
     demand(coverage===t.coverage);
     const repeat=Object.hasOwn(r.research,'batchReview')?batch(r.research.batchReview,rows,settings):null;
-    return {hash,len,settings,rows,total:t.total,...counts,coverage,repeat};
+    return {version:r.version,hash,len,settings,rows,total:t.total,...counts,coverage,repeat};
   }
   function category(a,b){
     if(!a.ref||b&&!b.ref)return 'missing';
@@ -376,6 +376,7 @@ function validEnvelope(data,n){
   function combine(a,b=null){
     if(b){
       demand(a.hash===b.hash&&a.len===b.len,'两份报告的正文指纹不同。请对同一份原文分别导出两份报告。');
+      demand(a.version===b.version,'两份报告的 Paper Lens 版本不同，请用同一版本重新检测。');
       demand(a.total===b.total&&same(a.settings,b.settings,['profile','tex'])&&a.rows.length===b.rows.length&&
         a.rows.every((w,i)=>same(w,b.rows[i],groupKeys)),
         '两份报告的段落、窗口或章节设置不同。请保持格式、入口和选区一致后重新导出。');

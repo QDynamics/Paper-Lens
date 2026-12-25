@@ -1,0 +1,56 @@
+{
+  "study": "IDMGSP CC · retrospective / Physics",
+  "calibration": 1230,
+  "methods": {
+    "quick": {
+      "p05": 48.011070110701105,
+      "p01": 66.15570934256056
+    },
+    "desklib": {
+      "p05": 75.2,
+      "p01": 86.97101449275362
+    },
+    "luca": {
+      "p05": 71.24137931034483,
+      "p01": 81.89473684210526
+    }
+  },
+  "quantum": {
+    "quick": {
+      "p05": {
+        "original": 3,
+        "rewrite": 40,
+        "n": 141
+      },
+      "p01": {
+        "original": 0,
+        "rewrite": 15,
+        "n": 141
+      }
+    },
+    "desklib": {
+      "p05": {
+        "original": 6,
+        "rewrite": 128,
+        "n": 141
+      },
+      "p01": {
+        "original": 2,
+        "rewrite": 103,
+        "n": 141
+      }
+    },
+    "luca": {
+      "p05": {
+        "original": 11,
+        "rewrite": 91,
+        "n": 141
+      },
+      "p01": {
+        "original": 2,
+        "rewrite": 52,
+        "n": 141
+      }
+    }
+  }
+}

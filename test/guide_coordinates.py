@@ -45,7 +45,7 @@ def with_sources(obj):
 
 
 def examine(report, tex=False, budget='p05'):
-    assert report['schema'] == 'paper-lens-review/2' and report['version'] == '2.0.0'
+    assert report['schema'] == 'paper-lens-review/2' and report['version'] == json.loads((ROOT/'package.json').read_bytes())['version']
     settings = report['settings']
     assert settings['tex'] is tex and settings['budget'] == budget
     return [v['anchor'] for v in report['science']['findings'] if v['status'] == 'conflict']
@@ -66,6 +66,16 @@ def project_check(folder):
     located = [a for conflict in conflicts for a in conflict['sources']]
     assert [a['file'] for a in located] == [1, 2]
     assert [quote(texts[a['file']], a) for a in located] == QUOTES
+    # Include the new flow anchors while preserving the original 63-span check.
+    def located_spans(view):
+        return {(s['file'],s['start'],s['end']) for ref in with_sources(view) for s in ref['sources']}
+    flow = r['research'].pop('flow')
+    original = located_spans(r)
+    r['research']['flow'] = flow
+    if folder == PROJECT:
+        assert len(original) == 63
+        assert len(located_spans(flow)) == 16
+        assert len(located_spans(flow) - original) == 2
     spans = set()
     for ref in with_sources(r):
         expected = []
@@ -86,7 +96,7 @@ def project_check(folder):
 
 
 def check():
-    assert project_check(PROJECT) == 63
+    assert project_check(PROJECT) == 65
     with TemporaryDirectory(prefix='Paper Lens ') as parent:
         folder = Path(parent) / '改稿 一'
         folder.mkdir()
@@ -120,7 +130,7 @@ def check():
     contexts = research['windows'][0]['contexts']
     assert contexts['complete'] and contexts['method'] == 'rank' and len(contexts['rows']) == 5
     print('CLI examples verified. Figure 2a, two conflicts, five abstract contexts,',
-          '63 source ranges and', shifted, 'in a BOM/CRLF copy with non-BMP comments.')
+          '65 source ranges (63 existing plus 2 new) and', shifted, 'in a BOM/CRLF copy with non-BMP comments.')
 
 
 if __name__ == '__main__':

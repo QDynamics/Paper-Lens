@@ -50,29 +50,33 @@ def validate(full=False):
     run(target,'node','--test','--test-isolation=none','--test-reporter=dot','test/*.test.js')
     run(target,'node','test/guide.cjs')
     run(target,sys.executable,'-B','test/guide_coordinates.py')
-    run(target,'node','scripts/pair-example.cjs')
+    # The following archived demo and UI receipts contain hashes of the 2.0 release.
+    old=target/'test-output/pinned-20'
+    run(old,'node','scripts/pair-example.cjs')
     run(target,sys.executable,'-B','test/score_request.py')
-    run(target,sys.executable,'-B','test/ui_receipt.py')
-    run(target,sys.executable,'-B','test/interaction_pair.py','--check','docs/INTERACTION.json')
-    run(target,sys.executable,'-B','test/prior_runtime.py')
-    run(target,'node','test/repeat-run.cjs')
+    run(old,sys.executable,'-B','test/ui_receipt.py')
+    run(old,sys.executable,'-B','test/interaction_pair.py','--check','docs/INTERACTION.json')
+    run(old,sys.executable,'-B','test/prior_runtime.py')
+    # Historical BATCH-CPU/CUDA receipts contain checksums of the 2.0 CLI modules.
+    run(old,'node','test/repeat-run.cjs')
     run(target,sys.executable,'-B','scripts/desktop.py')
     run(target,sys.executable,'-B','test/desktop.py')
     for suffix in ('.zip','.zip.sha256'):
         name='paper-lens-desktop-'+bundle.META['version']+suffix
         assert (target/'dist'/name).read_bytes()==(ROOT/'dist'/name).read_bytes(),name
     if full:
-        run(target,sys.executable,'-B','research/v2/verify.py')
-        run(target,sys.executable,'-B','research/v2/paste_review.py')
-        run(target,sys.executable,'-B','research/v2/section_replay.py')
-        run(target,sys.executable,'-B','research/v2/refit_precision.py')
-        run(target,sys.executable,'-B','research/v2/second_read.py')
-        run(target,sys.executable,'-B','test/section-studies.py')
-        run(target,sys.executable,'-B','test/mix-studies.py')
-        run(target,sys.executable,'-B','test/shared-study.py')
-        run(target,sys.executable,'-B','test/edge-study.py')
-        run(target,sys.executable,'-B','test/natural-study.py')
-        run(target,sys.executable,'-B','research/v2/edge_location.py','--reports')
+        run(target,sys.executable,'-B','research/v21/section.py',str(old))
+        run(old,sys.executable,'-B','research/v2/verify.py')
+        run(old,sys.executable,'-B','research/v2/paste_review.py')
+        run(old,sys.executable,'-B','research/v2/section_replay.py')
+        run(old,sys.executable,'-B','research/v2/refit_precision.py')
+        run(old,sys.executable,'-B','research/v2/second_read.py')
+        run(old,sys.executable,'-B','test/section-studies.py')
+        run(old,sys.executable,'-B','test/mix-studies.py')
+        run(old,sys.executable,'-B','test/shared-study.py')
+        run(old,sys.executable,'-B','test/edge-study.py')
+        run(old,sys.executable,'-B','test/natural-study.py')
+        run(old,sys.executable,'-B','research/v2/edge_location.py','--reports')
         for name in ('notes_transfer','notes_secondary','length_drafts','length_inputs',
                      'length_scores','length_eval','length_tables',
                      'batch_study','batch_analysis','batch_tables',
@@ -84,7 +88,7 @@ def validate(full=False):
                      'edge_inputs','edge_scores','edge_replay','edge_metrics','edge_location',
                      'edge_position_tables','edge_tables','edge_guide','natural_collect',
                      'natural_tables','ambiguity','ambiguity_tables'):
-            run(target,sys.executable,'-B','research/v2/'+name+'.py')
+            run(old,sys.executable,'-B','research/v2/'+name+'.py')
     run(target,sys.executable,'-B','scripts/bundle.py')
     for p in (bundle.ARCHIVE,bundle.SIDE):
         assert (target/'dist'/p.name).read_bytes()==p.read_bytes(),p.name

@@ -1,10 +1,12 @@
-# Build and test Paper Lens 2.0
+# Build and test Paper Lens 2.1
+
+Use [the 2.1 report](../research/v21/REPORT.md) for the current checks. Run `python test/legacy.py` to restore the frozen 2.0 sources under `test-output/pinned-20`. Execute commands tied to 2.0 study digests and recorded browser receipts there. The current release runs its own browser and packaging checks. The historical procedures follow.
 
 [Product](../README.md) · [Methods](../research/METHOD.md) · [Experimental reproduction](../research/v2/REPRODUCE.md) · [Acceptance](ACCEPTANCE.md) · [Data handling](PRIVACY.md)
 
 ## Offline build
 
-Use a checkout or the unpacked 2.0.0 offline source bundle. The local release may be ahead of the public repository. Work in the directory containing `package.json`. Python 3.11+ and Node.js 22.11+ are recommended. The base build uses the Python standard library, checked-in statistics and the bundled MCP client. There is no dependency installation or network access for these steps.
+Use a checkout or the unpacked 2.1.0 offline source bundle. For byte-for-byte releases and the historical VSIX check, use the same Python 3.12.10 runtime with zlib 1.3.1 for every build and test invocation. Python 3.14.7 with zlib-ng produced different compressed bytes in the initial build. The uncompressed contents of all 330 VSIX entries agreed. The local release may be ahead of the public repository. Work in the directory containing `package.json`. Python 3.11+ and Node.js 22.11+ are recommended. The base build uses the Python standard library, checked-in statistics and the bundled MCP client. There is no dependency installation or network access for these steps.
 
 ```powershell
 python -B scripts/evidence_page.py --check
@@ -20,7 +22,7 @@ node scripts/analyze.cjs --help
 python -B test/guide_coordinates.py
 ```
 
-The build writes `dist/Paper Lens.html`, `dist/paper-lens-2.0.0.vsix` and `dist/SHA256SUMS`. The checksums are relative to `dist`. Compare them with `Get-FileHash -Algorithm SHA256 -LiteralPath 'dist/Paper Lens.html','dist/paper-lens-2.0.0.vsix'` on Windows or run `sha256sum -c SHA256SUMS` inside that folder. Edit source modules and rebuild. Changing the generated JavaScript directly invalidates its inline script integrity check.
+The build writes `dist/Paper Lens.html`, `dist/paper-lens-2.1.0.vsix` and `dist/SHA256SUMS`. The checksums are relative to `dist`. Compare them with `Get-FileHash -Algorithm SHA256 -LiteralPath 'dist/Paper Lens.html','dist/paper-lens-2.1.0.vsix'` on Windows or run `sha256sum -c SHA256SUMS` inside that folder. Edit source modules and rebuild. Changing the generated JavaScript directly invalidates its inline script integrity check.
 
 ```powershell
 node scripts/analyze.cjs examples/manuscript.md --data examples/figure.csv --output my-review.json
@@ -220,9 +222,9 @@ Use the same VS Code root and Playwright environment as for the panel test. Run 
 
 ### Desktop writing kit
 
-Use `docs/Start.html` in the source tree. For an extracted `dist/paper-lens-desktop-2.0.0.zip` open `Start.html` at the top of the extracted folder. The archive contains the editor, the [draft comparison](Drafts.html), four separate report pages, the VSIX, examples, the quick CLI and the scripts to use optional local detectors. References in technical notices and the extension manual may refer to files in the full source bundle. Neither ZIP includes model weights, a Python environment or raw study archives.
+Use `docs/Start.html` in the source tree. For an extracted `dist/paper-lens-desktop-2.1.0.zip` open `Start.html` at the top of the extracted folder. The archive contains the editor, the [draft comparison](Drafts.html), four separate report pages, the VSIX, examples, the quick CLI and the scripts to use optional local detectors. References in technical notices and the extension manual may refer to files in the full source bundle. Neither ZIP includes model weights, a Python environment or raw study archives.
 
-The VSIX and desktop ZIP contain a subset of the full tree. [The packaging step](../scripts/packaged_docs.py) keeps links to shipped files and HTTPS links intact. A link to an omitted source artifact is printed with its path from the root of `paper-lens-offline-2.0.0.zip`. Missing images, paths absent from the source archive and lost fragments fail packaging. [A separate check](../test/package_links.py) resolves every remaining link against the actual archive, reconstructs each changed URL and compares the entire Markdown file byte for byte with its original. The source ZIP contains the unchanged documents.
+The VSIX and desktop ZIP contain a subset of the full tree. [The packaging step](../scripts/packaged_docs.py) keeps links to shipped files and HTTPS links intact. A link to an omitted source artifact is printed with its path from the root of `paper-lens-offline-2.1.0.zip`. Missing images, paths absent from the source archive and lost fragments fail packaging. [A separate check](../test/package_links.py) resolves every remaining link against the actual archive, reconstructs each changed URL and compares the entire Markdown file byte for byte with its original. The source ZIP contains the unchanged documents.
 
 ```powershell
 python -B scripts/desktop.py --page

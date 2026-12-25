@@ -64,7 +64,7 @@ h1{margin-bottom:10px}.start{padding-top:18px}nav{gap:10px}li,ol{gap:11px}aside,
 </head>
 <body>
 <header>
- <div class="brand"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#14483e"/><g fill="none" stroke-width="2.2"><circle cx="15" cy="18" r="8.5" stroke="#e1f4d9"/><circle cx="23" cy="18" r="8.5" stroke="#f9c375"/><path d="M29 24l4 4" stroke="#f9c375"/></g></svg>Paper Lens<span>2.0</span></div>
+ <div class="brand"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#14483e"/><g fill="none" stroke-width="2.2"><circle cx="15" cy="18" r="8.5" stroke="#e1f4d9"/><circle cx="23" cy="18" r="8.5" stroke="#f9c375"/><path d="M29 24l4 4" stroke="#f9c375"/></g></svg>Paper Lens<span>2.1</span></div>
  <span class="badge">离线使用</span>
 </header>
 <main>
@@ -73,12 +73,13 @@ h1{margin-bottom:10px}.start{padding-top:18px}nav{gap:10px}li,ol{gap:11px}aside,
    <h1>检查英文科研稿</h1>
    <p>从摘要、引言和图解读开始。查看哪些段落出现 AI 写作信号，再回到原句和数据，核对论证与结论。</p>
    <div class="actions">
+    <a href="UPGRADE-2.1.md">2.1 引言与跨段检测指南</a>
     <a id="editor" class="primary" href="../dist/Paper%20Lens.html">打开 AI 检测器 <span aria-hidden="true">→</span></a>
-    <a id="vsix" href="../dist/paper-lens-2.0.0.vsix" download>下载 VSIX</a>
+    <a id="vsix" href="../dist/paper-lens-2.1.0.vsix" download>下载 VSIX</a>
    </div>
    <p class="sub">直接打开即可编辑。快速检查无需账号、Python 或外接分类器。关闭前请另存需要的稿件。</p>
    <details><summary>在 VS Code 中使用</summary>
-    <p>打开 <b>Extensions → … → Install from VSIX…</b>，选择 <code>dist/paper-lens-2.0.0.vsix</code>。用命令面板运行 <b>Paper Lens: AI Detector</b>。无选区时检查整篇，有选区时只检查所选文字。有旧稿时，可用 <b>Paper Lens: Compare Two or Three Drafts</b> 核对提示变化或合稿用词。</p>
+    <p>打开 <b>Extensions → … → Install from VSIX…</b>，选择 <code>dist/paper-lens-2.1.0.vsix</code>。用命令面板运行 <b>Paper Lens: AI Detector</b>。无选区时检查整篇，有选区时只检查所选文字。有旧稿时，可用 <b>Paper Lens: Compare Two or Three Drafts</b> 核对提示变化或合稿用词。</p>
    </details>
   </section>
   <aside aria-labelledby="example">
@@ -145,6 +146,6 @@ node scripts/analyze.cjs examples/coincidence.md --engine desklib --check-batche
   </details>
  </section>
 </main>
-<footer>Paper Lens 2.0.0　·　Windows 桌面版实测　·　请先完整解压再打开</footer>
+<footer>Paper Lens 2.1.0　·　Windows 桌面版实测　·　请先完整解压再打开</footer>
 </body>
 </html>

@@ -1,5 +1,12 @@
 # Changes in Paper Lens
 
+## 2.1.0 · Scientific introductions
+
+- Align punctuation after masked inline math across automatic and LaTeX analysis. Keep source coordinates for formula checks.
+- Compare body and introduction thresholds on identical observations. Show the weighted mean percentile for eligible introductions separately from the existing highlights.
+- Inspect argument cues and complete sentences across paragraph boundaries. Optional local detectors score the additional text separately.
+- Add an offline comparison with pasted Grammarly summaries and a [retrospective evaluation](research/v21/REPORT.md). The [guide](docs/UPGRADE-2.1.md) explains the new readings and their limitations.
+
 ## 2.0.0 · Local research release
 
 The default workflow reviews English scientific manuscripts on the device. Existing 1.1.0 drafts and text reports require no migration. The project view is read-only with respect to the underlying files. Keep the previous VSIX if you need the original interface.

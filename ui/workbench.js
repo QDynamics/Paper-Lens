@@ -1,5 +1,6 @@
 'use strict';
 
+const {mountReview}=require('flow-panel');
 const {summarize,engines,panels}=require('../lib/signals');
 const {layout,inspect:scan,empirical}=require('../lib/abstract-scan');
 const {inputDigests,createReport}=require('../lib/audit');
@@ -125,7 +126,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
     $('localStatus').textContent=$('deepStatus').textContent=text;
     $('localStatus').hidden=!text;
     $('stopDeep').hidden=!task;
-    $('localEngine').disabled=$('withParagraphs').disabled=$('withSentenceScores').disabled=!!task;
+    $('localEngine').disabled=$('withParagraphs').disabled=$('withFlow').disabled=$('withSentenceScores').disabled=!!task;
     paragraphControl();
     $('runDeep').disabled=!!task||paused||!blocks.some(b=>b.eligible)||!snapshot;
     $('exportWindows').disabled=!snapshot||!blocks.some(b=>b.eligible);
@@ -278,6 +279,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
     exportButton.title='Preview a private checklist or save a text or JSON report';
     exportButton.disabled=!!task||!source.trim();
     overview.append(row(el('span','fine',tag+' · '+sum.checked+'/'+sum.total+' words compared'),spacer(),exportButton,link));
+    mountReview({overview,blocks,options:settings(),snapshot,extra,el,button,para,goto,inspect,sourceText});
     if(extra?.comparisons){
       const n=Object.values(extra.comparisons).reduce((sum,x)=>sum+x.evaluated,0);
       para(overview,n?n+' sentence '+(n===1?'change':'changes')+' checked locally. Open Sentence & wording in a window.':
@@ -1970,10 +1972,10 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
 
   const requestParagraphs=()=>$('localEngine').value==='desklib'&&$('withParagraphs').checked&&!$('rawOnly').checked;
   const requestPlan=()=>prepareLocal(snapshot,source,{
-    neighborhood:$('withContext').checked,paragraphs:requestParagraphs(),sentenceEffects:$('withSentenceScores').checked});
+    neighborhood:$('withContext').checked,paragraphs:requestParagraphs(),flow:$('withFlow').checked,sentenceEffects:$('withSentenceScores').checked});
   function describeSentences(){
     const hint=$('sentenceHint');
-    if(!$('withSentenceScores').checked||!snapshot||source!==draft.value){
+    if(!($('withSentenceScores').checked||$('withFlow').checked)||!snapshot||source!==draft.value){
       hint.textContent='Run extra local checks with each eligible sentence left out. No sentence verdicts.';
       return;
     }
@@ -1981,7 +1983,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
     try{localPayload(plan);}catch(e){hint.textContent=e.message;return;}
     const n=plan.texts.length-plan.original;
     hint.textContent=plan.original+' original '+(plan.original===1?'input':'inputs')+' + '+n+
-      ' extra. At least 6 words per full sentence and 30 left. Only the original windows affect highlights.';
+      ' extra. '+(plan.tables?'Omissions require 6 words per sentence and 30 left. ':'')+'Only the original windows affect highlights.';
   }
   const sentenceWindow=()=>!extra&&!detail.hidden&&detail.querySelector('.sentenceMenu[open] .scoreChanges')?blocks[index]?.id:undefined;
   let reportEpoch=0;
@@ -2060,7 +2062,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
   $('hostLocal').hidden=!host;
   $('fileLocal').hidden=!!host;
   $('openLocal').onclick=()=>{status(statusMessage);describeSentences();localDialog.showModal();};
-  $('withSentenceScores').onchange=$('withParagraphs').onchange=describeSentences;
+  $('withFlow').onchange=$('withSentenceScores').onchange=$('withParagraphs').onchange=describeSentences;
   $('localEngine').onchange=()=>{
     paragraphControl();
     describeSentences();
@@ -2095,7 +2097,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
     try{obj=JSON.parse(raw);}catch{throw Error('Select a valid Paper Lens score file.');}
     if(!globalThis.crypto?.subtle)throw Error('This browser cannot validate score files.');
     const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(texts)))),b=>b.toString(16).padStart(2,'0')).join('');
-    if(token!==revision||plan.paragraphs!==requestParagraphs()||!!plan.tables!==$('withSentenceScores').checked||
+    if(token!==revision||!!plan.flow!==$('withFlow').checked||plan.paragraphs!==requestParagraphs()||!!plan.tables!==$('withSentenceScores').checked||
        engine!==$('localEngine').value||obj?.schema!=='paper-lens-scores/2'||hash!==obj.fingerprint||!['cpu','cuda'].includes(obj.device)||!['fp16','fp32'].includes(obj.precision))
       throw Error('These scores do not match the current windows. Export and score the latest draft.');
     localResult(obj,plan,engine);

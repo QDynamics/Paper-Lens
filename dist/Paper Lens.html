@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-MGj4a/pskcx4HMuwGOUTGbxQMoHulKQoNVjXRRUA3as='; worker-src blob:; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-jLqvGP0vaW4UQJeOaa5zx6RBes/99shjDKtq5qVwdjU='; worker-src blob:; img-src data:; base-uri 'none'; form-action 'none'">
   <title>Paper Lens · AI Detector</title>
   <style>*{box-sizing:border-box}
 :root{color-scheme:light;--bg:#f6f7f5;--paper:#fff;--ink:#202f2d;--muted:#60716f;--faint:#edf1ee;--line:#dde4df;--accent:#155d51;--wash:#e8f4ef;--sub:#f7faf8;--serif:Georgia,"Times New Roman",serif;--shadow:0 1px 2px #1e3a2e07,0 3px 10px #1e3a2e03;--width:1290px}
@@ -690,7 +690,32 @@ mark.labMark.sourceTarget{--state:var(--accent);background:color-mix(in srgb,var
  .oneChange .changeWords{display:none}
  .skippedChange{grid-column:2/5}
 }
-@media(forced-colors:active){.changeTrack i{background:CanvasText;forced-color-adjust:none}}</style>
+@media(forced-colors:active){.changeTrack i{background:CanvasText;forced-color-adjust:none}}
+.flowReview { margin:10px 0; border:1px solid var(--line,#d8dedc); border-radius:10px; overflow:hidden; }
+.flowReview .flowMean { font-size:12px; line-height:1.6; padding:9px 12px; background:rgba(38,151,133,.09); font-variant-numeric:tabular-nums; }
+.flowReview .flowAlert { background:rgba(208,123,43,.14); }
+.flowFold + .flowFold,.flowMean + .flowFold { border-top:1px solid var(--line,#d8dedc); }
+.flowFold > summary { padding:10px 12px; font-weight:650; font-size:12px; cursor:pointer; }
+.flowFold > summary span { float:right; font-weight:500; opacity:.85; }
+.flowReview { container-type:inline-size; }
+.flowFold.sensitive > summary span,.flowScore.switched { font-weight:700; text-decoration:underline; text-decoration-color:#d58b4e; text-underline-offset:3px; }
+.flowNav,.flowCues { display:flex; align-items:center; flex-wrap:wrap; gap:5px; margin:5px 0; }
+.flowNav { justify-content:space-between; margin:0 10px; font-size:12px; }
+.flowBody { padding:4px 12px 12px; font-size:12px; line-height:1.5; overflow-wrap:anywhere; }
+.flowLine { display:grid; grid-template-columns:minmax(95px,auto) 1fr 58px; align-items:center; gap:6px; margin-top:7px; font-variant-numeric:tabular-nums; }
+.flowRail { height:7px; border-radius:4px; overflow:hidden; background:rgba(150,157,157,.22); }
+.flowRail div { background:#8c99b3; height:100%; }
+.flowLine.chosen .flowRail div { background:#1c917f; }
+.flowLine strong,.flowLine b { text-align:right; }
+.flowLink { border-left:3px solid #248877; margin:8px 0; padding:6px 9px; background:rgba(41,136,113,.065); }
+.flowReview summary { cursor:pointer; }
+.flowCues .softButton,.flowLink .softButton { font-size:11px; max-width:100%; white-space:normal; height:auto; padding:3px 7px; margin-right:2px; }
+.flowReview .flowScore { display:block; text-align:left; padding:5px 0; width:100%; color:inherit; white-space:pre-wrap; background:transparent; border:0; font:11px/1.6 monospace; cursor:pointer; }
+.flowLine.rawLine { grid-template-columns:minmax(0,1fr) auto 54px; }
+.flowLine.rawLine .link { text-align:left; white-space:normal; }
+.flowInput { opacity:.83; margin:3px 0; font-size:11px; }
+.flowInput p { max-height:14em; overflow:auto; font-size:12px; }
+@container (max-width:280px) { .flowFold > summary span { display:block; float:none; } }</style>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -714,7 +739,7 @@ mark.labMark.sourceTarget{--state:var(--accent);background:color-mix(in srgb,var
       <svg width="36" height="36" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="10" fill="#17584f"/><path d="M10 9h17M10 14h12M10 19h7M10 24h5" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/><circle cx="23.3" cy="22" r="5.6" fill="none" stroke="#bdf1cd" stroke-width="2.2"/><path d="m27.5 26.1 3.8 3.8" stroke="#bdf1cd" stroke-width="2.6" stroke-linecap="round"/></svg>
       <span>Paper Lens</span>
     </div>
-    <span class="edition">2.0</span><span class="strap">Scientific writing</span>
+    <span class="edition">2.1</span><span class="strap">Scientific writing</span>
     <div class="spacer"></div>
     <span class="local" id="privacy" title="Local analysis runs without an upload"><svg class="icon"><use href="#i-shield"/></svg><span id="mode">On device</span></span>
     <button class="subtle" id="help" aria-label="How it works"><svg class="icon"><use href="#i-info"/></svg><span>How it works</span></button>
@@ -885,6 +910,8 @@ mark.labMark.sourceTarget{--state:var(--accent);background:color-mix(in srgb,var
     <label class="contextControl"><input type="checkbox" id="withParagraphs"> Compare whole paragraphs <span class="fine">Experimental</span></label>
     <p class="fine" id="paragraphHint"></p>
   </div>
+  <label class="contextControl"><input type="checkbox" id="withFlow"> Score paragraphs, sentence groups and transitions</label>
+  <p class="fine">Extra raw scores for context only. These do not affect coverage.</p>
   <label class="contextControl"><input type="checkbox" id="withSentenceScores" aria-describedby="sentenceHint"> Compare sentence changes</label>
   <p class="fine" id="sentenceHint">Score the same window again with one full sentence left out. Adds local work. No sentence verdicts.</p>
   <div id="hostLocal" hidden>
@@ -17777,6 +17804,62 @@ modules['./budgets.json'] = {
     }
   }
 };
+modules['./references/intro-mean.json'] = {
+  "study": "IDMGSP CC · retrospective / Physics",
+  "calibration": 1230,
+  "methods": {
+    "quick": {
+      "p05": 48.011070110701105,
+      "p01": 66.15570934256056
+    },
+    "desklib": {
+      "p05": 75.2,
+      "p01": 86.97101449275362
+    },
+    "luca": {
+      "p05": 71.24137931034483,
+      "p01": 81.89473684210526
+    }
+  },
+  "quantum": {
+    "quick": {
+      "p05": {
+        "original": 3,
+        "rewrite": 40,
+        "n": 141
+      },
+      "p01": {
+        "original": 0,
+        "rewrite": 15,
+        "n": 141
+      }
+    },
+    "desklib": {
+      "p05": {
+        "original": 6,
+        "rewrite": 128,
+        "n": 141
+      },
+      "p01": {
+        "original": 2,
+        "rewrite": 103,
+        "n": 141
+      }
+    },
+    "luca": {
+      "p05": {
+        "original": 11,
+        "rewrite": 91,
+        "n": 141
+      },
+      "p01": {
+        "original": 2,
+        "rewrite": 52,
+        "n": 141
+      }
+    }
+  }
+};
 modules['./prose'] = (()=>{const module={exports:{}};
 'use strict';
 
@@ -21883,7 +21966,11 @@ function parseSource(source,format='auto',profile='auto'){
 // introduced artificial gaps before punctuation. Keep punctuation counts
 // and every word offset fixed. Numeric checks use the original document.
 function languageView(doc,source){
-  if(!doc.tex)return {doc,moves:[]};
+  // Dollar math can already be masked by the Markdown/plain parser.
+  // Restrict relocation to known math spans there. Never enable TeX
+  // comment parsing for a paragraph just because a dollar appeared.
+  const ends=doc.tex?null:new Map(doc.equations.filter(e=>e.kind==='inline').map(e=>[e.end,e.start]));
+  if(ends&&!ends.size)return {doc,moves:[]};
   const masked=doc.masked,parts=[],moves=[];
   let last=0;
   for(const m of masked.matchAll(/\s+/g)){
@@ -21892,6 +21979,10 @@ function languageView(doc,source){
     const suffix=masked.slice(end,end+8).match(/^[.,;:!?]+/)[0];
     if(!/\s/.test(masked[end+suffix.length]||' '))continue;
     const gap=source.slice(at,end);
+    if(ends){
+      const first=ends.get(at+gap.trimEnd().length);
+      if(first===undefined||first<at||source.slice(at,first).trim())continue;
+    }
     if(!/[}$]|\\(?:\(|\[|%)/.test(gap)||/(?:^|[^\\])%/.test(gap)||/\r?\n[ \t]*\r?\n/.test(gap))continue;
     if(/\\(?:begin|end|chapter|(?:sub)*section|caption|includegraphics)\b/.test(gap))continue;
     moves.push({at,after:end,count:suffix.length});
@@ -21955,7 +22046,7 @@ function finish(b,source){
 }
 function scored(lang,source,cache,options){
   const blocks=score(lang.doc,cache,options.budget,options.domain,options.rawOnly);
-  if(!lang.doc.tex)return blocks;
+  if(!lang.doc.tex&&!lang.moves.length)return blocks;
   restoreEnds(blocks,lang.moves);
   if(lang.doc.layout?.decorations)for(const b of blocks)finish(b,source);
   return blocks;
@@ -22423,9 +22514,20 @@ function prepareLocal(result,source,options={}){
   const original=texts.length;
   const tables=options.sentenceEffects?[]:null;
   const request={texts,original,paragraphs,tables};
-  if(!tables||!original||original>1200)return request;
+  if(!(tables||options.flow)||!original||original>1200)return request;
   const slots=new Map(texts.map((s,i)=>[s,i]));
-  for(const b of blocks){
+  if(options.flow){
+    request.flow=(result.flow?.rows||[]).map(r=>{
+      if(!r.text)return null;
+      if(!slots.has(r.text)){
+        slots.set(r.text,texts.length);
+        texts.push(r.text);
+      }
+      return slots.get(r.text);
+    });
+    if(texts.length>1200)return {...request,overflow:true};
+  }
+  if(tables)for(const b of blocks){
     if(!b.eligible)continue;
     const rows=[];
     const intact=typeof source==='string'&&
@@ -22474,6 +22576,11 @@ function readLocal(plan,input,engine){
   const rows=input.rows.map(r=>({raw:r.raw.slice(),margin:r.margin,clipped:r.clipped}));
   const summary={schema,engine,revision,device,precision,fingerprint,seconds,setup,
     paragraphs:plan.paragraphs,rows:rows.slice(0,plan.original)};
+  if(plan.flow)summary.flow=plan.flow.map(slot=>{
+    if(slot==null)return null;
+    const item=rows[slot];
+    return {engine,clipped:item.clipped,raw:item.clipped?null:item.margin};
+  });
   if(!plan.tables)return summary;
   summary.comparisons=Object.create(null);
   summary.comparedInputs={primary:plan.original,additional:rows.length-plan.original};
@@ -24030,10 +24137,133 @@ function stability(plan,blocks,{extra=false,position=span,previous=span}={}){
 module.exports={prepareStability,stability,intersect};
 return module.exports;})();
 modules['../lib/stability']=modules['./stability'];
+modules['./flow'] = (()=>{const module={exports:{}};
+'use strict';
+const {compact,overlaps}=require('./structure');
+const {contrast}=require('./contrast');
+const stats=require('./body-statistics.json');
+const {joinDecorations}=require('./typesetting');
+
+// Review cues, not labels. Keep anchors on visible, offset-preserving prose.
+const patterns=[
+  ['Motivation',/\b(?:need(?:s|ed)?|requires?|essential|can fail|challenge|limited by|bottleneck|difficult|must)\b/i],
+  ['Open question',/\b(?:unclear|remains? (?:unknown|open|unresolved)|unexplained|cannot|fails? to|not yet|little is known|whether)\b/i],
+  ['Example',/\b(?:consider|suppose|for example|for instance|as an example)\b/i],
+  ['Mechanism',/\b(?:because|arises? from|results? from|due to|induces?|mediates?|cancels?|commutes?|reverses?|accumulat(?:es?|ion)|depends? on|leads? to|driven by)\b/i],
+  ['Contribution',/\b(?:here\s+we|we\s+(?:propose|introduce|present|identify|derive|isolate|develop|demonstrate|report|establish|show)|our\s+(?:method|approach|model|results?|work))\b/i],
+  ['Comparison',/\b(?:relative to|compared (?:with|to)|baseline|in contrast|whereas|control group|outperforms?)\b/i]
+];
+const labels=new Set(['Question','Gap','Method','Result','Contribution','Quantitative result','Interpretation','Limitation','Mechanism','Prior work','Observation']);
+const stop=new Set('these those their which where while hence since using without within whether through other first after before would could shows study shown figure results between about above below because there however across under method found quantum general different similar'.split(' '));
+function keywords(text,start){
+  const out=new Map();
+  for(const m of text.matchAll(/\b[A-Za-z][a-zA-Z-]{4,}\b/g)){
+    const w=m[0].toLowerCase();
+    if(!stop.has(w)&&!out.has(w))out.set(w,{start:start+m.index,end:start+m.index+w.length});
+  }
+  return out;
+}
+function outline(doc,p,masked){
+  const cues=new Map();
+  for(const id of p.sentences){
+    const s=doc.sentences[id],v=masked.slice(s.start,s.end);
+    for(const [label,re] of patterns){
+      const m=v.match(re);
+      if(m&&!cues.has(label))cues.set(label,{label,sentence:id,start:s.start+m.index,end:s.start+m.index+m[0].length});
+    }
+    if(s.citations.length&&!cues.has('Prior work')){
+      const {start,end}=s.citations[0];
+      cues.set('Prior work',{label:'Prior work',sentence:id,start,end});
+    }
+    for(const label of s.roles||[])if(labels.has(label)&&!cues.has(label))
+      cues.set(label,{label,sentence:id,start:s.start,end:s.end});
+  }
+  return [...cues.values()].sort((a,b)=>a.start-b.start);
+}
+function question(prev,current){
+  const before=new Set(prev.cues.map(c=>c.label)),now=new Set(current.cues.map(c=>c.label));
+  if(before.has('Prior work')&&!now.has('Prior work'))
+    return 'Which limitation of the cited work motivates this step?';
+  if(now.has('Contribution')&&before.has('Mechanism'))
+    return 'Which prediction of the mechanism does the proposed method test?';
+  if(before.has('Example')&&now.has('Mechanism'))
+    return 'What assumption lets the example support the general explanation?';
+  if(now.has('Comparison')||now.has('Result'))
+    return 'Does the comparison keep the observable, baseline and conditions fixed?';
+  if(now.has('Method'))return 'Which question does this choice of method address?';
+  return 'What premise or quantity carries over to the next paragraph?';
+}
+function buildFlow(doc,source,blocks){
+  const rows=[],paragraphs=[],links=[],masked=doc.masked;
+  const excluded=new Set();
+  for(const b of blocks)if(b.unmatched==='proof'||!b.eligible)
+    for(let i=b.paragraph;i<=doc.sentences[b.to].paragraph;i++)excluded.add(i);
+  function group(kind,first,last){
+    const a=doc.sentences[first],b=doc.sentences[last],start=a.start,end=b.end;
+    const n=b.first+b.n-a.first,v=masked.slice(start,end);
+    const text=(doc.layout?.decorations&&joinDecorations(v,source,start))||compact(v);
+    const alpha=text.match(/\p{L}/gu)?.length||0;
+    const reason=n<30?'short':n>360||text.length>12000?'long':
+      !alpha||(text.match(/[A-Za-z]/g)||[]).length<.85*alpha?'language':null;
+    const id=rows.length;
+    rows.push({id,kind,first,last,start,end,n,paragraph:a.paragraph,toParagraph:b.paragraph,
+      reason,text:reason?null:text,quick:reason?null:contrast(text,stats[n<90?'60':'120'])});
+    return id;
+  }
+  let prev=null,lastWords;
+  for(const p of doc.paragraphs){
+    if(!['abstract','body','introduction','results','discussion','figure'].includes(p.kind)||doc.sections[p.section].proof||excluded.has(p.id)){
+      prev=null;continue;
+    }
+    const ids=p.sentences,from=ids[0],to=ids.at(-1);
+    const entry={paragraph:p.id,section:p.section,kind:p.kind,start:p.start,end:p.end,
+      cues:outline(doc,p,masked),whole:group('paragraph',from,to),groups:[],
+      formulae:overlaps(doc.equations,p.start,p.end).map(({start,end})=>({start,end}))};
+    paragraphs.push(entry);
+    // Non-overlapping sentence groups. Never cut a sentence to hit the target.
+    if(p.n>120&&ids.length>1){
+      let anchor=from,total=0,remaining=p.n;
+      for(const id of ids){
+        const n=doc.sentences[id].n;
+        if((total>=60&&total+n>120&&remaining>=30)||(total&&n>120)||total>120){
+          entry.groups.push(group('sentences',anchor,id-1));anchor=id;total=0;
+        }
+        total+=n;remaining-=n;
+      }
+      if(anchor!==from)entry.groups.push(group('sentences',anchor,to));
+    }
+    const words=keywords(masked.slice(p.start,p.end),p.start);
+    if(prev&&prev.section===p.section&&prev.kind===p.kind){
+      const shared=[];
+      for(const [key,left] of lastWords)if(words.has(key)){
+        shared.push({left,right:words.get(key)});
+        if(shared.length===3)break;
+      }
+      const left=doc.paragraphs[prev.paragraph].sentences;
+      // Keep text on both sides. Do not rescore hidden intervening markup.
+      const i=left[Math.max(0,left.length-2)],j=ids[Math.min(1,ids.length-1)];
+      links.push({from:prev.paragraph,to:p.id,shared,question:question(prev,entry),row:group('bridge',i,j)});
+    }
+    prev=entry;lastWords=words;
+  }
+  return {paragraphs,links,rows};
+}
+function flowReport(flow,extra,position){
+  if(!flow)return;
+  const locate=({start,end,...rest})=>({...rest,...position({start,end})});
+  return {scope:'Context scores have no cutoffs. Editorial cues and shared terms do not establish logic or authorship.',
+    paragraphs:flow.paragraphs.map(p=>({...locate(p),cues:p.cues.map(locate),formulae:p.formulae.map(position)})),
+    links:flow.links.map(l=>({...l,shared:l.shared.map(s=>({left:position(s.left),right:position(s.right)}))})),
+    rows:flow.rows.map(({text,...r})=>({...locate(r),local:extra?.flow?.[r.id]}))};
+}
+module.exports={buildFlow,flowReport};
+return module.exports;})();
+modules['../lib/flow']=modules['./flow'];
 modules['./manuscript'] = (()=>{const module={exports:{}};
 'use strict';
 
 const {languageView,scored,joinDecorations}=require('./typesetting');
+const {buildFlow}=require('./flow');
 const {parseJournal:parseSource}=require('./journal');
 const {sectionScope}=require('./section-scope');
 const {science}=require('./science');
@@ -24118,7 +24348,7 @@ function analyze(text,format='auto',options={},cache=createCache()){
   const sameContext=prepareStability(doc,text,blocks,format,contextOptions,cache,previous);
   const noteSources=options.rawOnly?[]:noteInputs(lang.doc,blocks);
   const paragraphSources=options.rawOnly?[]:prepareParagraphs(lang.doc);
-  if(doc.tex&&(lang.moves.length||doc.layout?.decorations)){
+  if(lang.moves.length||doc.layout?.decorations){
     const harmonize=item=>{
       if(!item.text||!doc.layout?.decorations)return;
       const joined=joinDecorations(lang.doc.masked.slice(item.start,item.end),text,item.start);
@@ -24141,8 +24371,9 @@ function analyze(text,format='auto',options={},cache=createCache()){
     doc.layout={...doc.layout,punctuation:lang.moves.length,
       compared:blocks.filter(b=>b.typeset||b.joined).map(b=>b.id)};
   }
+  const flow=buildFlow(lang.doc,text,blocks);
   const elapsed=performance.now()-t;
-  return {doc,warnings,checks,sequences,inspection,figureReadings,panelMentions,blocks,summary,legacy,editorial,revisions,revisionFocus,claimStrength,versionPair,sameContext,affected,targetStudy,noteSources,paragraphSources,standalone,elapsed};
+  return {doc,flow,warnings,checks,sequences,inspection,figureReadings,panelMentions,blocks,summary,legacy,editorial,revisions,revisionFocus,claimStrength,versionPair,sameContext,affected,targetStudy,noteSources,paragraphSources,standalone,elapsed};
 }
 // Do not send token arrays or repeated intermediate strings to the UI.
 function compactReview(r){
@@ -24220,6 +24451,64 @@ function grouped(blocks,options={}){
 module.exports={grouped,summarizeGroup};
 return module.exports;})();
 modules['../lib/aggregate']=modules['./aggregate'];
+modules['./section-review'] = (()=>{const module={exports:{}};
+'use strict';
+const {reference}=require('./signals');
+const {summarizeGroup}=require('./aggregate');
+const study=require('./references/intro-mean.json');
+
+// Compare two references on the very same inputs, never rescan or select
+// the more sensitive result. A figure reference is a third profile.
+function compareSections(blocks,options={}){
+  const {domain='physics',budget='p05'}=options;
+  if(domain!=='physics'||options.rawOnly)return [];
+  const sections=new Map();
+  for(const b of blocks){
+    if(!['introduction','body'].includes(b.kind))continue;
+    if(!sections.has(b.section))sections.set(b.section,[]);
+    sections.get(b.section).push(b);
+  }
+  const items=[];
+  for(const [section,all] of sections){
+    const rows=[],used=[];
+    let body=0,intro=0,words=0;
+    for(const b of all){
+      if(b.unmatched||b.clipped||!b.check||b.check.budget!==budget||
+          !['body','short'].includes(b.ref)||b.role?.startsWith('figure'))continue;
+      const a=reference(b.raw,b.ref,b.engine,budget);
+      const z=reference(b.raw,b.ref,b.engine,budget,b.ref==='short'?'introduction60':'introduction120');
+      if(!a||!z?.role)continue;
+      rows.push({id:b.id,raw:b.raw,words:b.n,body:a.threshold,introduction:z.threshold,
+        bodyAbove:a.above,introAbove:z.above,changed:a.above!==z.above});
+      words+=b.n;
+      if(a.above)body+=b.n;
+      if(z.above)intro+=b.n;
+      used.push(b);
+    }
+    if(!words)continue;
+    const r={section,active:all[0].kind,words,body,intro,skipped:all.length-used.length,
+      changes:rows.filter(b=>b.changed).map(b=>b.id),rows};
+    if(r.active==='introduction'){
+      const g=summarizeGroup(used,'introduction',options);
+      if(g.state==='experimental'){
+        const gapPP=(g.fraction-g.threshold)*100;
+        const swing=used.filter(b=>((g.aboveWords+(b.check.above?-b.n:b.n))/words>g.threshold)!==g.above).map(b=>b.id);
+        r.coverage={threshold:g.threshold,above:g.above,gapPP,swing};
+        const t=study.methods[g.method]?.[budget];
+        if(Number.isFinite(t)&&all[0]===used[0]&&all.every(b=>!b.clipped&&!b.unmatched)&&
+           used.every(b=>b.check.role?.startsWith('introduction'))){
+          r.mean={method:g.method,score:g.mean,threshold:t,above:g.mean>t,study:study.study,
+            calibration:study.calibration,independentOfHighlights:true};
+        }
+      }
+    }
+    items.push(r);
+  }
+  return items;
+}
+module.exports={compareSections};
+return module.exports;})();
+modules['../lib/section-review']=modules['./section-review'];
 modules['./locality'] = (()=>{const module={exports:{}};
 'use strict';
 const reference=require('./mixed-reference.json');
@@ -24485,6 +24774,8 @@ return module.exports;})();
 modules['../lib/triple']=modules['./triple'];
 modules['./audit'] = (()=>{const module={exports:{}};
 'use strict';
+const {compareSections}=require('./section-review');
+const {flowReport}=require('./flow');
 const {panelReport}=require('./panel-index');
 const {omissions}=require('./omissions');
 const {measured}=require('./local-sentences');
@@ -24534,7 +24825,7 @@ function inputDigests(source,prior='',data=[]){
   return Promise.all([fingerprint(source),prior.trim()?fingerprint(prior):null,data.length?fingerprint(JSON.stringify(data)):null])
     .then(([draft,previous,evidence])=>({draft,previous,evidence}));
 }
-function createReport({source,result,blocks,options={},data=[],fingerprints,extra=null,imported=false,version='2.0.0',project=null}){
+function createReport({source,result,blocks,options={},data=[],fingerprints,extra=null,imported=false,version='2.1.0',project=null}){
   const position=indexLines(source,project),d=result.doc;
   const words=d.words??d.tokens.length;
   const bySection=new Map(),byParagraph=new Map();
@@ -24620,7 +24911,7 @@ function createReport({source,result,blocks,options={},data=[],fingerprints,extr
       convention:'UTF-8 text with LF line endings. Half-open UTF-16 offsets. Lines and columns start at 1. IDs, sorted series and point indices start at 0.',
       scope:'Current local text or selection. The numerical evidence hash covers the parsed, sorted series. No image interpretation.'},
     settings:{profile:result.standalone?'figure-summary':options.profile||'auto',tex:d.tex,domain:options.domain||'physics',budget:options.budget||'p05',
-      abstractMetric:extra?null:options.abstractMetric||'rank',contexts:!!options.neighborhood,rawOnly:!!options.rawOnly||!!result.standalone,
+      abstractMetric:extra?null:options.abstractMetric||'rank',contexts:!!options.neighborhood,flowScores:!!extra?.flow,rawOnly:!!options.rawOnly||!!result.standalone,
       bodyMetric:extra?null:options.bodyMetric||'contrast',paragraphs:!!paragraphs,three:options.three||null,versionCheck:!!versions,targets:!!result.targetStudy,noteComparison:!!notes,subject:subject?.subject||'off',
       detector:extra?{engine:extra.engine,revision:extra.revision,precision:extra.precision,device:extra.device,
         source:imported?'imported-unverified':'local',fingerprint:extra.fingerprint,comparedInputs:extra.comparedInputs} : {engine:'quick'}},
@@ -24630,7 +24921,7 @@ function createReport({source,result,blocks,options={},data=[],fingerprints,extr
       'Evidence checks apply only to stated comparisons. Suggested reading roles need review. Visual inspection and citation verification are external to this report.',
       'Check both numerical observations. None of 16 remaining abstract-value warnings could be confirmed in a developer review of 164 pairs. Four of 31 simulated differences previously caught were downgraded.',
       'This file can include project filenames, short quotations, headings, scientific terms, numerical claims and evidence labels. Treat it as sensitive.'],
-    research:{summary,groups:grouped(blocks,options),windows,adjacent:locality(blocks,options.budget),noteComparison:notes,subjectComparison:subject,
+    research:{summary,sectionReview:compareSections(blocks,options),flow:flowReport(result.flow,extra,position),groups:grouped(blocks,options),windows,adjacent:locality(blocks,options.budget),noteComparison:notes,subjectComparison:subject,
       paragraphs,versions,three:inspectThree(source,result,options,position),targets:targetsView(result.targetStudy,options.budget,position)},
     archive:{words:legacy.total,marked:legacy.marked,coverage:legacy.score,rank:legacy.meanRank,margin:legacy.meanMargin,withheld:legacy.withheld,
       passages:legacy.chunks.map(r=>({...position(r),words:r.n,level:r.level,rank:r.index,margin:r.margin}))},
@@ -24795,6 +25086,24 @@ function textReview(report){
   if(missing.length){
     add('Outside the comparison · '+count(missing.length,'window'));
     take(missing,5,windowLine);
+  }
+  if(research.sectionReview?.length){
+    section('BODY AND INTRODUCTION REFERENCES');
+    for(const r of research.sectionReview){
+      add('Section '+(r.section+1)+' · '+r.active+' selected · body '+r.body+'/'+r.words+
+        ' · introduction '+r.intro+'/'+r.words+' · decisions changed '+r.changes.length+'.');
+      if(r.coverage)add('  Introduction coverage minus cutoff '+number(r.coverage.gapPP,4)+' percentage points.');
+      if(r.mean)add('  Experimental mean percentile '+number(r.mean.score,4)+' / '+number(r.mean.threshold,4)+
+        (r.mean.above?' · above':' · at or below')+' · historical comparison only.');
+    }
+  }
+  const flow=research.flow;
+  if(flow?.paragraphs?.length){
+    section('PARAGRAPHS AND TRANSITIONS');
+    add(flow.scope);
+    take(flow.paragraphs,20,p=>add('  P'+(p.paragraph+1)+' · '+place(p)+' · '+(p.cues.map(c=>c.label).join(', ')||'No cues')));
+    take(flow.links,20,l=>add('  P'+(l.from+1)+' to P'+(l.to+1)+' · '+l.question));
+    take(flow.rows.filter(r=>r.local),20,r=>add('  '+r.kind+' · '+place(r)+' · '+name(r.local.engine)+' · '+(r.local.clipped?'clipped':number(r.local.raw))));
   }
   const groups=(research.groups||[]).filter(g=>!['no-windows','too-short'].includes(g.state));
   if(groups.length){
@@ -25728,9 +26037,153 @@ function pairNumbers(raw,cut){
 }
 module.exports={lengthGuide,pairNumbers};
 return module.exports;})();
+modules['flow-panel'] = (()=>{const module={exports:{}};
+'use strict';
+const {compareSections}=require('../lib/section-review');
+const study=require('./references/intro-mean.json');
+const fixed=(x,d=3)=>Number.isFinite(x)?x.toFixed(d):'—';
+const percent=(n,d)=>fixed(100*n/d,2)+'%';
+function mountReview({overview,blocks,options,snapshot,extra,el,button,para,goto,inspect,sourceText}){
+  const flow=snapshot.flow;
+  const profiles=compareSections(blocks,options);
+  if(!profiles.length&&!flow?.paragraphs.length)return;
+  const panel=el('div','flowReview');
+  overview.append(panel);
+  const fold=(title,tag)=>{
+    const box=el('details','flowFold');
+    const header=el('summary','',title);
+    header.append(el('span','',tag));
+    box.append(header);panel.append(box);
+    return box;
+  };
+  const nav=(target,list,render)=>{
+    const strip=el('div','flowNav'),view=el('div','flowBody');
+    let i=0;
+    const info=el('strong','');
+    const back=button('‹','step',()=>update(i-1)),next=button('›','step',()=>update(i+1));
+    back.setAttribute('aria-label','Previous item');
+    next.setAttribute('aria-label','Next item');
+    if(list.length>1){
+      strip.append(back,info,next);target.append(strip);
+    }
+    target.append(view);
+    function update(n){
+      i=Math.max(0,Math.min(list.length-1,n));back.disabled=i===0;next.disabled=i===list.length-1;
+      info.textContent=(i+1)+' / '+list.length;
+      view.replaceChildren();
+      render(view,list[i]);
+    }
+    update(0);
+  };
+  if(profiles.length){
+    const flips=profiles.reduce((n,r)=>n+r.changes.length,0);
+    const banner=profiles.find(r=>r.mean);
+    if(banner){
+      const m=banner.mean,card=el('div','flowMean'+(m.above?' flowAlert':''));
+      card.append(el('b','','Introduction · '+(m.above?'above':'at or below')+' experimental line'),
+        el('div','','Mean percentile '+fixed(m.score,2)+' / '+fixed(m.threshold,2)));
+      if(banner.coverage?.swing.length&&Math.abs(banner.coverage.gapPP)<0.1)
+        card.append(el('div','','Near the coverage cutoff · '+fixed(banner.coverage.gapPP,4)+' pp'));
+      if(profiles.filter(p=>p.mean).length>1)card.append(el('small','','First eligible introduction · see all sections below'));
+      panel.append(card);
+    }
+    const box=fold('Reference sensitivity',flips?flips+' changed':'Same decisions');
+    if(flips)box.classList.add('sensitive');
+    nav(box,profiles,(v,r)=>{
+      v.append(el('b','',snapshot.doc.sections[r.section].title||'Section '+(r.section+1)));
+      for(const [key,label,n] of [['body','Body',r.body],['introduction','Introduction',r.intro]]){
+        const line=el('div','flowLine'+(key===r.active?' chosen':''));
+        const rail=el('div','flowRail'),fill=el('div','');
+        fill.style.width=percent(n,r.words);rail.append(fill);
+        line.append(el('span','',label+(key===r.active?' ✓':'')),rail,el('strong','',percent(n,r.words)));
+        v.append(line);
+      }
+      para(v,'Same raw scores · '+r.words+' comparable words. The selected reference (✓) controls highlights.'+
+        (r.skipped?' '+r.skipped+' other windows excluded.':'')+
+        (r.active==='body'?' For a pasted introduction, select Introduction in the section menu.':''));
+      if(r.coverage){
+        const c=r.coverage;
+        para(v,'Coverage '+fixed(100*r.intro/r.words,4)+'% · line '+fixed(100*c.threshold,4)+'% · gap '+
+          (c.gapPP>0?'+':'')+fixed(c.gapPP,4)+' percentage points.'+(c.swing.length?
+          ' Changing the decision for one window could reverse the section result.':''),'caution');
+      }
+      if(r.mean){
+        const m=r.mean,q=study.quantum?.[m.method]?.[options.budget];
+        para(v,'Experimental mean '+fixed(m.score,4)+' / '+fixed(m.threshold,4)+' · '+
+          (m.above?'above':'at or below')+'. Word-weighted percentiles retain variation below the window cutoffs. No change to highlights.');
+        if(q)para(v,'Retrospective quantum check · '+q.original+'/'+q.n+' originals and '+q.rewrite+'/'+q.n+
+          ' rewrites above the mean cutoff. An alert cannot identify an author.');
+      }
+      const list=el('details','flowTable');
+      list.append(el('summary','','Window scores and cutoffs'));
+      list.ontoggle=()=>{
+        if(!list.open||list.childElementCount>1)return;
+        para(list,'Window   /   Raw   /   Body line   /   Intro line');
+        for(const b of r.rows){
+          const jump=button('W'+(b.id+1)+'   '+[b.raw,b.body,b.introduction].map(x=>fixed(x,4)).join('   ')+
+            (b.changed?'   ↕':''),'flowScore'+(b.changed?' switched':''),()=>inspect(b.id));
+          jump.title=b.changed?'Different decisions · inspect this window':'Inspect this window';
+          list.append(jump);
+        }
+      };
+      v.append(list);
+    });
+  }
+  if(!flow?.paragraphs.length)return;
+  const review=fold('Argument & context',flow.paragraphs.length+' ¶');
+  const links=new Map(flow.links.map(l=>[l.to,l]));
+  nav(review,flow.paragraphs,(v,p)=>{
+    const link=links.get(p.paragraph);
+    const heading=button('¶ '+(p.paragraph+1)+' · '+p.kind+' · '+flow.rows[p.whole].n+' words','link',()=>goto(p));
+    v.append(heading);
+    const cues=el('div','flowCues');
+    for(const c of p.cues)cues.append(button(c.label,'softButton',()=>goto(c)));
+    if(!p.cues.length)para(cues,'No explicit argument cues found.');
+    v.append(cues);
+    if(link){
+      const q=el('div','flowLink');
+      q.append(button('¶ '+(link.from+1)+' → '+(link.to+1),'link',()=>goto(flow.rows[link.row])));
+      para(q,link.question);
+      for(const s of link.shared){
+        const term=sourceText(s.left);
+        q.append(button(term+' ↔','softButton',()=>goto({start:s.left.start,end:s.right.end})));
+      }
+      v.append(q);
+    }
+    if(p.formulae.length){
+      const math=el('div','flowCues');
+      para(math,'Masked in language scores · inspect symbols in the source.');
+      for(const [i,f] of p.formulae.slice(0,16).entries()){
+        const formula=sourceText(f);
+        const safe=formula.length<=30&&!/[%\r\n]/.test(formula);
+        math.append(button(safe?formula:'Formula '+(i+1),'softButton',()=>goto(f)));
+      }
+      if(p.formulae.length>16)math.append(button('All '+p.formulae.length+' · view paragraph','link',()=>goto(p)));
+      v.append(math);
+    }
+    const scores=[p.whole,...p.groups,...(link?[link.row]:[])];
+    para(v,'Raw context scores · '+(extra?.flow?extra.engine:'offline contrast')+'. No cutoff or authorship label. Cues are reading prompts.');
+    for(const id of scores){
+      const r=flow.rows[id],local=extra?.flow?.[id];
+      const label={paragraph:'Whole paragraph',sentences:'Sentences',bridge:'Across paragraphs'}[r.kind];
+      const line=el('div','flowLine rawLine');
+      line.append(button(label+' · S'+(r.first+1)+'–'+(r.last+1),'link',()=>goto(r)),
+        el('span','fine',r.n+'w'),el('b','',r.reason||(local?.clipped?'clipped':fixed(local?local.raw:r.quick))));
+      v.append(line);
+      if(r.text){
+        const input=el('details','flowInput');
+        input.append(el('summary','','Scored text'),el('p','',r.text));
+        v.append(input);
+      }
+    }
+  });
+}
+module.exports={mountReview};
+return module.exports;})();
 modules['workbench'] = (()=>{const module={exports:{}};
 'use strict';
 
+const {mountReview}=require('flow-panel');
 const {summarize,engines,panels}=require('../lib/signals');
 const {layout,inspect:scan,empirical}=require('../lib/abstract-scan');
 const {inputDigests,createReport}=require('../lib/audit');
@@ -25856,7 +26309,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
     $('localStatus').textContent=$('deepStatus').textContent=text;
     $('localStatus').hidden=!text;
     $('stopDeep').hidden=!task;
-    $('localEngine').disabled=$('withParagraphs').disabled=$('withSentenceScores').disabled=!!task;
+    $('localEngine').disabled=$('withParagraphs').disabled=$('withFlow').disabled=$('withSentenceScores').disabled=!!task;
     paragraphControl();
     $('runDeep').disabled=!!task||paused||!blocks.some(b=>b.eligible)||!snapshot;
     $('exportWindows').disabled=!snapshot||!blocks.some(b=>b.eligible);
@@ -26009,6 +26462,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
     exportButton.title='Preview a private checklist or save a text or JSON report';
     exportButton.disabled=!!task||!source.trim();
     overview.append(row(el('span','fine',tag+' · '+sum.checked+'/'+sum.total+' words compared'),spacer(),exportButton,link));
+    mountReview({overview,blocks,options:settings(),snapshot,extra,el,button,para,goto,inspect,sourceText});
     if(extra?.comparisons){
       const n=Object.values(extra.comparisons).reduce((sum,x)=>sum+x.evaluated,0);
       para(overview,n?n+' sentence '+(n===1?'change':'changes')+' checked locally. Open Sentence & wording in a window.':
@@ -27701,10 +28155,10 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
 
   const requestParagraphs=()=>$('localEngine').value==='desklib'&&$('withParagraphs').checked&&!$('rawOnly').checked;
   const requestPlan=()=>prepareLocal(snapshot,source,{
-    neighborhood:$('withContext').checked,paragraphs:requestParagraphs(),sentenceEffects:$('withSentenceScores').checked});
+    neighborhood:$('withContext').checked,paragraphs:requestParagraphs(),flow:$('withFlow').checked,sentenceEffects:$('withSentenceScores').checked});
   function describeSentences(){
     const hint=$('sentenceHint');
-    if(!$('withSentenceScores').checked||!snapshot||source!==draft.value){
+    if(!($('withSentenceScores').checked||$('withFlow').checked)||!snapshot||source!==draft.value){
       hint.textContent='Run extra local checks with each eligible sentence left out. No sentence verdicts.';
       return;
     }
@@ -27712,7 +28166,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
     try{localPayload(plan);}catch(e){hint.textContent=e.message;return;}
     const n=plan.texts.length-plan.original;
     hint.textContent=plan.original+' original '+(plan.original===1?'input':'inputs')+' + '+n+
-      ' extra. At least 6 words per full sentence and 30 left. Only the original windows affect highlights.';
+      ' extra. '+(plan.tables?'Omissions require 6 words per sentence and 30 left. ':'')+'Only the original windows affect highlights.';
   }
   const sentenceWindow=()=>!extra&&!detail.hidden&&detail.querySelector('.sentenceMenu[open] .scoreChanges')?blocks[index]?.id:undefined;
   let reportEpoch=0;
@@ -27791,7 +28245,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
   $('hostLocal').hidden=!host;
   $('fileLocal').hidden=!!host;
   $('openLocal').onclick=()=>{status(statusMessage);describeSentences();localDialog.showModal();};
-  $('withSentenceScores').onchange=$('withParagraphs').onchange=describeSentences;
+  $('withFlow').onchange=$('withSentenceScores').onchange=$('withParagraphs').onchange=describeSentences;
   $('localEngine').onchange=()=>{
     paragraphControl();
     describeSentences();
@@ -27826,7 +28280,7 @@ function create({$,el,button,spacer,draft,mirror,host,sync,show,toast,refresh,ma
     try{obj=JSON.parse(raw);}catch{throw Error('Select a valid Paper Lens score file.');}
     if(!globalThis.crypto?.subtle)throw Error('This browser cannot validate score files.');
     const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(texts)))),b=>b.toString(16).padStart(2,'0')).join('');
-    if(token!==revision||plan.paragraphs!==requestParagraphs()||!!plan.tables!==$('withSentenceScores').checked||
+    if(token!==revision||!!plan.flow!==$('withFlow').checked||plan.paragraphs!==requestParagraphs()||!!plan.tables!==$('withSentenceScores').checked||
        engine!==$('localEngine').value||obj?.schema!=='paper-lens-scores/2'||hash!==obj.fingerprint||!['cpu','cuda'].includes(obj.device)||!['fp16','fp32'].includes(obj.precision))
       throw Error('These scores do not match the current windows. Export and score the latest draft.');
     localResult(obj,plan,engine);

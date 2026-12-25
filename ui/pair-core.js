@@ -13,7 +13,7 @@ const Comparisons=(()=>{
   const axes=['a','b','both','none','missing'];
   const digest=/^[0-9a-f]{64}$/;
   class InputError extends Error{}
-  function demand(ok,msg='文件内容与 Paper Lens 2.0 的报告格式或计数不符，请重新导出 JSON 报告。'){
+  function demand(ok,msg='文件内容与 Paper Lens 2.x 的报告格式或计数不符，请重新导出 JSON 报告。'){
     if(!ok)throw new InputError(msg);
   }
   function integer(v,min=0){return Number.isSafeInteger(v)&&v>=min&&v<=1e8;}
@@ -118,8 +118,8 @@ const Comparisons=(()=>{
     return counts;
   }
   function read(r){
-    demand(r?.schema==='paper-lens-review/2'&&r.version==='2.0.0',
-      '请选择 Paper Lens 2.0.0 的「Save JSON」报告。窗口输入、评分文件和纯文本不能在这里打开。');
+    demand(r?.schema==='paper-lens-review/2'&&['2.0.0','2.1.0'].includes(r.version),
+      '请选择 Paper Lens 2.0 或 2.1 的「Save JSON」报告。窗口输入、评分文件和纯文本不能在这里打开。');
     const hash=r.inputs?.sha256?.draft,len=r.inputs?.characters;
     demand(typeof hash==='string'&&digest.test(hash)&&integer(len)&&len<=10000000);
     const settings=readSettings(r.settings),t=r.research?.summary,list=r.research?.windows;
@@ -141,7 +141,7 @@ const Comparisons=(()=>{
     const coverage=checked?100*alertWords/checked:null;
     demand(coverage===t.coverage);
     const repeat=Object.hasOwn(r.research,'batchReview')?batch(r.research.batchReview,rows,settings):null;
-    return {hash,len,settings,rows,total:t.total,...counts,coverage,repeat};
+    return {version:r.version,hash,len,settings,rows,total:t.total,...counts,coverage,repeat};
   }
   function category(a,b){
     if(!a.ref||b&&!b.ref)return 'missing';
@@ -152,6 +152,7 @@ const Comparisons=(()=>{
   function combine(a,b=null){
     if(b){
       demand(a.hash===b.hash&&a.len===b.len,'两份报告的正文指纹不同。请对同一份原文分别导出两份报告。');
+      demand(a.version===b.version,'两份报告的 Paper Lens 版本不同，请用同一版本重新检测。');
       demand(a.total===b.total&&same(a.settings,b.settings,['profile','tex'])&&a.rows.length===b.rows.length&&
         a.rows.every((w,i)=>same(w,b.rows[i],groupKeys)),
         '两份报告的段落、窗口或章节设置不同。请保持格式、入口和选区一致后重新导出。');

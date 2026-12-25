@@ -207,6 +207,14 @@ async function test() {
         assert.deepEqual(first,again);
         assert.equal(measured(reduced,again).evaluated,8);
         componentChecks.push('installed '+engine+' sentence comparisons with unchanged context scores');
+        const introText=source+'\n\n'+source;
+        const intro=analyze(introText,'auto',{profile:'introduction'});
+        const flowPlan=prepareLocal(intro,introText,{flow:true});
+        const flowExtra=readLocal(flowPlan,await local.score(flowPlan.texts,flowPlan.primary),engine);
+        assert.ok(flowExtra.flow.some(v=>Number.isFinite(v?.raw)));
+        const review=moduleAt('section-review').compareSections(inspect(intro.blocks,flowExtra,{}));
+        assert.ok(review.some(r=>r.mean?.method===engine));
+        componentChecks.push('installed 2.1 '+engine+' section mean and optional context scoring');
         if(engine==='desklib'){
           const {paragraphView}=moduleAt('paragraph-scan');
           const raw=fs.readFileSync(path.join(extension.extensionPath,'examples','paragraphs.md'),'utf8');

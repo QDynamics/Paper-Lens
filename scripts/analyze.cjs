@@ -29,6 +29,7 @@ const help=[
   '  --body contrast | edits | cross       (quick only, edits 90–149, cross exactly 120 words)',
   '  --raw-only    No prose cutoff or archive flags. Recommended for PDF extracts and proofs.',
   '  --contexts    Include an extra 60-word context study of eligible abstracts.',
+  '  --flow               Add local raw scores for intact paragraphs, sentences and transitions.',
   '  --sentence-effects   Compare scores after omitting each eligible sentence (extra local runs when requested).',
   '  --paragraphs  Compare 90–360 word body paragraphs with their highest window (Desklib only).',
   '  --three N      Check one group of three body paragraphs starting at N (1-based, CS reference).',
@@ -49,7 +50,7 @@ function parse(argv){
     subject:['off','quantum','physics'],domain:['physics','general'],budget:['p05','p01'],engine:['quick','luca','desklib'],abstract:['rank','combined','shift'],body:['contrast','edits','cross']};
   const options=Object.fromEntries([...Object.keys(choices),'three','data','prior','output'].map(k=>[k,{type:'string'}]));
   options.include={type:'string',multiple:true};
-  for(const k of ['help','contexts','targets','paragraphs','cpu','raw-only','note-drafts','version-check','sentence-effects','text-report','check-batches'])options[k]={type:'boolean'};
+  for(const k of ['help','contexts','targets','paragraphs','cpu','raw-only','note-drafts','version-check','flow','sentence-effects','text-report','check-batches'])options[k]={type:'boolean'};
   const {values:v,positionals}=parseArgs({args:argv,options,allowPositionals:true});
   if(v.help)return {help:true};
   if(positionals.length!==1)throw Error('Choose one manuscript file. See --help.');
@@ -112,6 +113,7 @@ async function run(v){
   const options={data,prior,profile:v.profile,domain:v.domain,budget:v.budget,abstractMetric:v.abstract,bodyMetric:v.body,neighborhood:!!v.contexts,targets:!!v.targets,rawOnly:!!v['raw-only']};
   options.noteComparison=!!v['note-drafts'];
   options.versionCheck=!!v['version-check'];
+  options.flow=!!v.flow;
   options.sentenceEffects=!!v['sentence-effects'];
   options.three=v.three;
   options.subject=v.subject;

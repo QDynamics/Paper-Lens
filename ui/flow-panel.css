@@ -1,0 +1,25 @@
+.flowReview { margin:10px 0; border:1px solid var(--line,#d8dedc); border-radius:10px; overflow:hidden; }
+.flowReview .flowMean { font-size:12px; line-height:1.6; padding:9px 12px; background:rgba(38,151,133,.09); font-variant-numeric:tabular-nums; }
+.flowReview .flowAlert { background:rgba(208,123,43,.14); }
+.flowFold + .flowFold,.flowMean + .flowFold { border-top:1px solid var(--line,#d8dedc); }
+.flowFold > summary { padding:10px 12px; font-weight:650; font-size:12px; cursor:pointer; }
+.flowFold > summary span { float:right; font-weight:500; opacity:.85; }
+.flowReview { container-type:inline-size; }
+.flowFold.sensitive > summary span,.flowScore.switched { font-weight:700; text-decoration:underline; text-decoration-color:#d58b4e; text-underline-offset:3px; }
+.flowNav,.flowCues { display:flex; align-items:center; flex-wrap:wrap; gap:5px; margin:5px 0; }
+.flowNav { justify-content:space-between; margin:0 10px; font-size:12px; }
+.flowBody { padding:4px 12px 12px; font-size:12px; line-height:1.5; overflow-wrap:anywhere; }
+.flowLine { display:grid; grid-template-columns:minmax(95px,auto) 1fr 58px; align-items:center; gap:6px; margin-top:7px; font-variant-numeric:tabular-nums; }
+.flowRail { height:7px; border-radius:4px; overflow:hidden; background:rgba(150,157,157,.22); }
+.flowRail div { background:#8c99b3; height:100%; }
+.flowLine.chosen .flowRail div { background:#1c917f; }
+.flowLine strong,.flowLine b { text-align:right; }
+.flowLink { border-left:3px solid #248877; margin:8px 0; padding:6px 9px; background:rgba(41,136,113,.065); }
+.flowReview summary { cursor:pointer; }
+.flowCues .softButton,.flowLink .softButton { font-size:11px; max-width:100%; white-space:normal; height:auto; padding:3px 7px; margin-right:2px; }
+.flowReview .flowScore { display:block; text-align:left; padding:5px 0; width:100%; color:inherit; white-space:pre-wrap; background:transparent; border:0; font:11px/1.6 monospace; cursor:pointer; }
+.flowLine.rawLine { grid-template-columns:minmax(0,1fr) auto 54px; }
+.flowLine.rawLine .link { text-align:left; white-space:normal; }
+.flowInput { opacity:.83; margin:3px 0; font-size:11px; }
+.flowInput p { max-height:14em; overflow:auto; font-size:12px; }
+@container (max-width:280px) { .flowFold > summary span { display:block; float:none; } }

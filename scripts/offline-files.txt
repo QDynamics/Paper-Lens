@@ -33,6 +33,7 @@ docs/SECTION-CHECKS.json
 docs/Sections.html
 docs/Start.html
 docs/UI-CHECKS.json
+docs/UPGRADE-2.1.md
 docs/USAGE.md
 docs/VERSION-CHECKS.json
 docs/WALKTHROUGH.md
@@ -138,6 +139,7 @@ lib/figure-reading.js
 lib/figure-reference.json
 lib/figure-spans.js
 lib/figures.js
+lib/flow.js
 lib/grammarly.js
 lib/inspection.js
 lib/journal.js
@@ -179,6 +181,7 @@ lib/reading-reference.json
 lib/reading.js
 lib/references/figure-reading.json
 lib/references/figure-summary.json
+lib/references/intro-mean.json
 lib/references/paragraphs.json
 lib/references/subjects.json
 lib/report.js
@@ -189,6 +192,7 @@ lib/revision.js
 lib/role-reference.js
 lib/scan-windows.js
 lib/science.js
+lib/section-review.js
 lib/section-scope.js
 lib/section-selection.js
 lib/signals.js
@@ -1179,12 +1183,22 @@ research/v2/whole_switch.py
 research/v2/whole_tables.py
 research/v2/windows.cjs
 research/v2/wordcounts.cjs
+research/v21/EXECUTION.md
+research/v21/REPORT.md
+research/v21/baseline.json.gz
+research/v21/controls.cjs
+research/v21/controls.json
+research/v21/controls.py
+research/v21/parity.cjs
+research/v21/section.json
+research/v21/section.py
 scripts/analyze.cjs
 scripts/build.py
 scripts/bundle.py
 scripts/change-csv.cjs
 scripts/classifiers.json
 scripts/classify.py
+scripts/compare-grammarly.cjs
 scripts/compare_page.py
 scripts/connector-deps/package-lock.json
 scripts/connector-deps/package.json
@@ -1208,6 +1222,7 @@ test/aggregate.test.js
 test/ambiguity.test.js
 test/audit.test.js
 test/browser-v2.cjs
+test/browser-v21.cjs
 test/browser.cjs
 test/bundle.py
 test/change-review.test.js
@@ -1259,6 +1274,7 @@ test/interaction.cjs
 test/interaction_pair.py
 test/journal.test.js
 test/ledger.test.js
+test/legacy.py
 test/legend.test.js
 test/length-guide.test.js
 test/length-ui.cjs
@@ -1313,6 +1329,7 @@ test/trace.test.js
 test/typesetting.test.js
 test/ui_receipt.py
 test/v2.test.js
+test/v21.test.js
 test/version-comparison.test.js
 test/version-page.cjs
 test/version-words.test.js
@@ -1331,6 +1348,8 @@ ui/drafts.js
 ui/evidence.css
 ui/evidence.html
 ui/evidence.js
+ui/flow-panel.css
+ui/flow-panel.js
 ui/index.html
 ui/length-guide.js
 ui/overlap-core.js
